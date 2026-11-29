@@ -25,6 +25,7 @@ const SHELL = [
   'app/js/lessons.js',
   'app/js/offline.js',
   'app/js/engine/data.js',
+  'app/js/engine/exam.js',
   'app/js/engine/plan.js',
   'app/js/engine/review.js',
   'app/js/engine/select.js',

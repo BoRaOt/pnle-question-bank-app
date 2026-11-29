@@ -53,3 +53,17 @@ export function summarize(items) {
     avgSeconds: answered ? Math.round(ms / answered / 1000) : 0,
   };
 }
+
+// Rapid fire: 60-second rounds of quick questions.
+export const RAPID_SECONDS = 60;
+export function rapidTimeLeft(startedAt, now) {
+  return Math.max(0, RAPID_SECONDS - (now - startedAt) / 1000);
+}
+export function rapidOver(startedAt, now) {
+  return rapidTimeLeft(startedAt, now) <= 0;
+}
+// A quick question: short to read, no long situation.
+export const QUICK_STEM = 220;
+export function isQuick(q) {
+  return typeof q.stem === 'string' && q.stem.length <= QUICK_STEM && !/\n/.test(q.stem.trim());
+}
