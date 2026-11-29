@@ -1,0 +1,119 @@
+// What the learner sees after answering: right or wrong in words and a
+// symbol, why, the sources and the topic.
+
+import { h } from './dom.js';
+import { app, update } from '../app.js';
+import { setNote } from '../engine/store.js';
+import { lessonFor } from '../lessons.js';
+
+export const ORIGIN_LABEL = {
+  philippine: 'Philippine',
+  who: 'WHO',
+  us_open: 'Open or US source, not Philippine',
+};
+export function originLabel(o) {
+  return ORIGIN_LABEL[o] || 'Other source';
+}
+
+function cap(text) {
+  const t = String(text || '').trim();
+  return t ? t[0].toUpperCase() + t.slice(1) : t;
+}
+
+export function sourcesBlock(q) {
+  const list = Array.isArray(q.sources) ? q.sources : [];
+  if (!list.length) return null;
+  return h('div', { class: 'why' },
+    h('h3', { text: list.length > 1 ? 'Sources' : 'Source' }),
+    h('ul', { class: 'sources' }, list.map((s) =>
+      h('li', {},
+        String(s.name || ''),
+        s.page ? `, ${s.page}` : '',
+        h('span', { class: 'tag', text: originLabel(s.origin) })))));
+}
+
+export function pictureBlock(q) {
+  const pic = q.picture;
+  if (!pic || typeof pic.file !== 'string') return null;
+  if (!/^[A-Za-z0-9_-]+(\/[A-Za-z0-9_-]+)*\.(png|jpe?g|svg|webp|gif)$/i.test(pic.file)) return null;
+  const img = h('img', { src: `images/${pic.file}`, alt: String(pic.alt || ''), loading: 'lazy' });
+  const fig = h('figure', {}, img, pic.alt ? h('figcaption', { text: String(pic.alt) }) : null);
+  img.addEventListener('error', () => {
+    fig.replaceChildren(h('p', { class: 'muted small', text: 'The picture for this question could not be opened.' }));
+  });
+  const btn = h('button', { type: 'button', class: 'link', 'aria-expanded': 'true' }, 'Hide picture');
+  btn.addEventListener('click', () => {
+    const show = fig.hidden;
+    fig.hidden = !show;
+    btn.textContent = show ? 'Hide picture' : 'Show picture';
+    btn.setAttribute('aria-expanded', String(show));
+  });
+  return h('div', {}, btn, fig);
+}
+
+// shown: result of arrangeOptions; chosen: original key the learner chose.
+export function feedbackBlock(q, shown, chosen, { elaborate = true } = {}) {
+  const toShown = (orig) => shown.options.find((o) => o.origKey === orig);
+  const right = toShown(q.answer);
+  const correct = chosen === q.answer;
+  const wrongs = Array.isArray(q.wrong_option_rationales) ? q.wrong_option_rationales : [];
+  const why = (orig) => (wrongs.find((w) => w.key === orig) || {}).rationale;
+  const box = h('div', { class: 'feedback' });
+
+  if (!chosen) {
+    box.append(h('p', { class: 'verdict wrong', text: `– Not answered. The answer is ${right.key}.` }));
+  } else if (correct) {
+    box.append(h('p', { class: 'verdict right', text: `✓ Right. The answer is ${right.key}.` }));
+  } else {
+    box.append(h('p', { class: 'verdict wrong', text: `✗ Not right. You chose ${toShown(chosen).key}. The answer is ${right.key}.` }));
+  }
+
+  box.append(h('div', { class: 'why' },
+    h('h3', { text: `Why ${right.key} is right` }),
+    h('p', {}, h('strong', { text: `${right.key}. ${right.text}` })),
+    h('p', { text: q.rationale || '' })));
+
+  if (chosen && !correct) {
+    const mine = toShown(chosen);
+    box.append(h('div', { class: 'why' },
+      h('h3', { text: `Why ${mine.key} is not right` }),
+      h('p', {}, h('strong', { text: `${mine.key}. ${mine.text}` })),
+      h('p', { text: cap(why(chosen) || 'No reason is given for this option.') })));
+  }
+
+  const others = shown.options.filter((o) => o.origKey !== q.answer && o.origKey !== chosen);
+  if (others.length) {
+    box.append(h('details', {},
+      h('summary', { text: 'Why the other options are not right' }),
+      h('ul', {}, others.map((o) => h('li', {}, h('strong', { text: `${o.key}. ${o.text}: ` }), cap(why(o.origKey) || 'No reason is given.'))))));
+  }
+
+  box.append(sourcesBlock(q));
+  if (q.lesson_title) box.append(h('p', {}, h('strong', { text: 'Topic: ' }), String(q.lesson_title)));
+  const lesson = lessonFor(q);
+  if (lesson) box.append(lesson);
+
+  if (elaborate && chosen && !correct) box.append(elaborationBox(q));
+  return box;
+}
+
+// Optional: explain in your own words. Saved in My notes. Never scored.
+export function elaborationBox(q) {
+  const existing = (app.progress.answers[q.id] || {}).note || '';
+  const id = `note-${q.id}`;
+  const area = h('textarea', { id, rows: '3', maxlength: '2000' });
+  area.value = existing;
+  const status = h('p', { class: 'small muted', 'aria-live': 'polite' });
+  const save = h('button', { type: 'button' }, 'Save to my notes');
+  save.addEventListener('click', () => {
+    update((p) => setNote(p, q, area.value));
+    status.textContent = area.value.trim() ? 'Saved in My notes.' : 'Note cleared.';
+  });
+  const wrap = h('details', { class: 'card', open: existing ? true : null },
+    h('summary', { text: 'In your own words, why is the answer right? (optional)' }),
+    h('label', { for: id, class: 'small' }, 'Write a line or two. You can skip this.'),
+    area,
+    h('div', { class: 'actions' }, save),
+    status);
+  return wrap;
+}

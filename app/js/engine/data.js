@@ -109,3 +109,24 @@ export function isUsableQuestion(q) {
   if (!keys.includes(q.answer)) return false;
   return q.options.every((o) => typeof o.text === 'string');
 }
+
+// Fetch one file of this site to store it for offline use. Returns its size.
+export function browserFetchSize(version) {
+  return async function fetchSize(path) {
+    if (!isSafePath(path)) throw new Error(`Not a file of this app: ${path}`);
+    const url = version ? `${path}?v=${encodeURIComponent(version)}` : path;
+    const res = await fetch(url, { credentials: 'omit' });
+    if (!res.ok) throw new Error(`Could not open ${path} (${res.status})`);
+    const blob = await res.blob();
+    return blob.size;
+  };
+}
+
+// Every data file the app can use, from the index.
+export function allDataPaths(index) {
+  const out = [PATHS.index, PATHS.tos];
+  for (const [s, v] of Object.entries((index && index.subjects) || {})) {
+    for (const line of Object.keys(v.tos_lines || {})) out.push(PATHS.line(s, line));
+  }
+  return out;
+}
