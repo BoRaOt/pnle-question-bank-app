@@ -1,0 +1,276 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-b-3",
+ "questions": [
+  {
+   "id": "Q-NP2-0176",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the fetus, which opening lets blood pass from the right atrium to the left atrium?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ductus arteriosus"
+    },
+    {
+     "key": "B",
+     "text": "Ductus venosus"
+    },
+    {
+     "key": "C",
+     "text": "Foramen ovale"
+    },
+    {
+     "key": "D",
+     "text": "Umbilical artery"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The foramen ovale is an opening in the interatrial septum that lets blood flow from the right to the left atrium; it closes as the newborn breathes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the ductus arteriosus joins the pulmonary trunk to the aorta"
+    },
+    {
+     "key": "B",
+     "rationale": "the ductus venosus joins the umbilical vein to the vena cava"
+    },
+    {
+     "key": "D",
+     "rationale": "umbilical arteries carry blood to the placenta"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anatomy and Physiology 2e, OpenStax, 2022",
+     "page": "p.919",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blood flow before and after birth, and how a heart defect changes it",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0178",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does tetralogy of Fallot cause a baby to look blue?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low-oxygen blood from the right ventricle mixes into the left side"
+    },
+    {
+     "key": "B",
+     "text": "The lungs receive far too much blood from the heart"
+    },
+    {
+     "key": "C",
+     "text": "The baby's blood carries far too few red blood cells to the body"
+    },
+    {
+     "key": "D",
+     "text": "The foramen ovale closes much too early after birth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In tetralogy of Fallot, pulmonary narrowing and a septal opening let low-oxygen blood from the right ventricle flow into the left and out to the body.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "too much lung blood flow is left-to-right shunting"
+    },
+    {
+     "key": "C",
+     "rationale": "these babies often have extra red cells"
+    },
+    {
+     "key": "D",
+     "rationale": "early closure is not the defect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anatomy and Physiology 2e, OpenStax, 2022",
+     "page": "p.800",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tetralogy of Fallot",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0403",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a crying fit, 10-month-old Jaime, who has tetralogy of Fallot, suddenly turns deeply blue. The nurse has started to calm him. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lay him flat on his back"
+    },
+    {
+     "key": "B",
+     "text": "Encourage him to keep crying to open his lungs"
+    },
+    {
+     "key": "C",
+     "text": "Hold him in a knee-chest position"
+    },
+    {
+     "key": "D",
+     "text": "Give him a bottle feed to settle him"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In a hypercyanotic spell the child is calmed and placed knee-chest, which raises systemic resistance and sends more blood to the lungs; oxygen is given as prescribed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat does not reduce the shunt"
+    },
+    {
+     "key": "B",
+     "rationale": "crying worsens the spell"
+    },
+    {
+     "key": "D",
+     "rationale": "feeding adds work during a spell"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2441",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tetralogy of Fallot",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0406",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The parents of Ana, 3, who has tetralogy of Fallot, say she squats down after running. They have been pulling her up. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let her squat, because it helps blood reach her lungs"
+    },
+    {
+     "key": "B",
+     "text": "Keep her from squatting because it strains her heart"
+    },
+    {
+     "key": "C",
+     "text": "Make her lie flat whenever she gets tired"
+    },
+    {
+     "key": "D",
+     "text": "Stop all her play so she never gets tired"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Children with this defect squat instinctively; the knee-to-chest position raises systemic resistance, reduces right-to-left shunting and sends more blood to the lungs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "squatting helps, so it is not stopped"
+    },
+    {
+     "key": "C",
+     "rationale": "lying flat does not have this effect"
+    },
+    {
+     "key": "D",
+     "rationale": "she can play; squatting helps her recover"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2388",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tetralogy of Fallot",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0422",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Jaime had a blue spell and was placed knee-chest and given oxygen as prescribed. Which finding shows the care worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is crying harder than before"
+    },
+    {
+     "key": "B",
+     "text": "His lips stay dark blue after ten minutes"
+    },
+    {
+     "key": "C",
+     "text": "He has become limp and hard to rouse"
+    },
+    {
+     "key": "D",
+     "text": "His colour turns pinker and he is calmer"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Knee-chest positioning and oxygen aim to reduce right-to-left shunting and raise saturation, shown by better colour and a calmer child.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "crying worsens the spell"
+    },
+    {
+     "key": "B",
+     "rationale": "persistent cyanosis means it has not worked"
+    },
+    {
+     "key": "C",
+     "rationale": "limpness is a danger sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2441, p.2409",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tetralogy of Fallot",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

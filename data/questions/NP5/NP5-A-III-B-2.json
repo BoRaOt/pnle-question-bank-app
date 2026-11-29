@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-B-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0058",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Abner, 60, has a radial arterial line. A doctor asks the nurse to give an IV antibiotic through it. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it slowly through the line"
+    },
+    {
+     "key": "B",
+     "text": "Flush it with the antibiotic first"
+    },
+    {
+     "key": "C",
+     "text": "Give it and watch the hand"
+    },
+    {
+     "key": "D",
+     "text": "Decline; nothing is given through it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "No medicine, bolus or maintenance fluid may ever run through an arterial line, and arterial lines must not be mistaken for venous lines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "medicines are not infused"
+    },
+    {
+     "key": "B",
+     "rationale": "no medicines go in"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not allowed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.19",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Watching pressure and flow: arterial and central lines",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0158",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gwen teaches the family of Lolo Ben, 75, with heart failure, at a clinic in Iloilo. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weight gain is a good sign of appetite"
+    },
+    {
+     "key": "B",
+     "text": "Lying flat is the best way to sleep"
+    },
+    {
+     "key": "C",
+     "text": "Skip the water pill on busy days"
+    },
+    {
+     "key": "D",
+     "text": "Report frothy pink sputum at once"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In heart failure, frothy pink sputum, crackles and low oxygen saturation suggest pulmonary oedema with respiratory distress, which needs urgent attention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weight gain may be fluid"
+    },
+    {
+     "key": "B",
+     "rationale": "orthopnoea makes flat lying hard"
+    },
+    {
+     "key": "C",
+     "rationale": "adherence is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.448",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute heart failure and fluid in the lungs",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0656",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila, 70, with heart failure, wakes up gasping, coughing frothy sputum, with crackles. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a large drink of water"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the morning doctor"
+    },
+    {
+     "key": "C",
+     "text": "Sit her up and give oxygen"
+    },
+    {
+     "key": "D",
+     "text": "Lay her flat to rest"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Heart failure brings difficulty breathing when lying flat, frothy pink sputum and crackles; sitting upright and oxygen support breathing while help is sought.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluid is the problem"
+    },
+    {
+     "key": "B",
+     "rationale": "this is urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this worsens breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.448",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute heart failure and fluid in the lungs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0669",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lita, 50, in the ICU, has a new central venous catheter. The nurse has checked its dressing. What should the nurse do next before using it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Confirm the tip position first"
+    },
+    {
+     "key": "B",
+     "text": "Flush it with any fluid at hand"
+    },
+    {
+     "key": "C",
+     "text": "Use it at once for blood"
+    },
+    {
+     "key": "D",
+     "text": "Remove the dressing to look inside"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The tip position of a central line is checked as agency policy sets out, for example by fluoroscopy, a chest X-ray after insertion or a magnet tip locator.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "placement must be confirmed"
+    },
+    {
+     "key": "D",
+     "rationale": "this risks infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.102",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Watching pressure and flow: arterial and central lines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0675",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Totoy, 72, with heart failure, has gained weight over three days and has more ankle swelling. The nurse is reviewing his care. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Remove his ankle stockings only"
+    },
+    {
+     "key": "B",
+     "text": "Encourage more fluids to flush his kidneys"
+    },
+    {
+     "key": "C",
+     "text": "Check weights and I&O, then report"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it as weight from food"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Response to diuretic therapy in heart failure is monitored by daily weights and strict intake and output, and fluid restriction may be needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this does not address fluid"
+    },
+    {
+     "key": "B",
+     "rationale": "fluid adds to overload"
+    },
+    {
+     "key": "D",
+     "rationale": "it may be fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.451",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute heart failure and fluid in the lungs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

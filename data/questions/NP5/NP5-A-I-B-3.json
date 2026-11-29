@@ -1,0 +1,438 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-B-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0101",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does cultural humility mean for a nurse in mental health care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Asking the family to decide for the client"
+    },
+    {
+     "key": "B",
+     "text": "Knowing everything about every culture"
+    },
+    {
+     "key": "C",
+     "text": "Learning about others' cultures while exploring one's own biases"
+    },
+    {
+     "key": "D",
+     "text": "Treating all clients the same way regardless of culture"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Cultural humility means respecting and learning other people's cultures while looking honestly at one's own biases, a learning that lasts a whole career.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the meaning"
+    },
+    {
+     "key": "B",
+     "rationale": "it is a lifelong process"
+    },
+    {
+     "key": "D",
+     "rationale": "this ignores culture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.246",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Culture and mental health",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0201",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to the WHO World Mental Health Report, roughly what share of the world's people have a mental disorder?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About one in eight"
+    },
+    {
+     "key": "B",
+     "text": "About one in fifty"
+    },
+    {
+     "key": "C",
+     "text": "About one in a thousand"
+    },
+    {
+     "key": "D",
+     "text": "About one in two"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The WHO World Mental Health Report estimates that roughly one person in eight worldwide has a mental disorder, most often anxiety or depression.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is far too low"
+    },
+    {
+     "key": "C",
+     "rationale": "this confuses rare disorders"
+    },
+    {
+     "key": "D",
+     "rationale": "this is too high"
+    }
+   ],
+   "sources": [
+    {
+     "name": "World Mental Health Report, WHO, 2022",
+     "page": "p.17",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Mental health around the world and in our region",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0410",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town in Negros plans an anti-stigma campaign for mental health. The nurse has reviewed the WHO report. What should she recommend next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Show frightening images of mental illness"
+    },
+    {
+     "key": "B",
+     "text": "Keep people with mental illness out of the campaign"
+    },
+    {
+     "key": "C",
+     "text": "Focus only on posters with statistics"
+    },
+    {
+     "key": "D",
+     "text": "Include people with lived experience"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO reports that anti-stigma work, especially social contact through which people with lived experience shift attitudes, can reduce stigma and discrimination in the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fear raises stigma"
+    },
+    {
+     "key": "B",
+     "rationale": "their contact is the key"
+    },
+    {
+     "key": "C",
+     "rationale": "social contact works better"
+    }
+   ],
+   "sources": [
+    {
+     "name": "World Mental Health Report, WHO, 2022",
+     "page": "p.18",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Stigma and how nurses reduce it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0417",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does WHO recommend task-sharing with primary health care workers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is used only in rich countries"
+    },
+    {
+     "key": "B",
+     "text": "It replaces all specialist mental health care in hospitals"
+    },
+    {
+     "key": "C",
+     "text": "It helps close the treatment gap"
+    },
+    {
+     "key": "D",
+     "text": "It lowers the quality of care on purpose"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO reports that sharing tasks with primary care workers narrows the treatment gap and widens coverage for the priority mental health conditions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is used widely"
+    },
+    {
+     "key": "B",
+     "rationale": "specialists still have a role"
+    },
+    {
+     "key": "D",
+     "rationale": "it increases coverage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "World Mental Health Report, WHO, 2022",
+     "page": "p.21",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Mental health around the world and in our region",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0419",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When an individual's cultural beliefs are built into their health care, what is this called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cultural relativism"
+    },
+    {
+     "key": "B",
+     "text": "Culturally responsive care"
+    },
+    {
+     "key": "C",
+     "text": "Ethnocentrism"
+    },
+    {
+     "key": "D",
+     "text": "Assimilation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When a person's cultural beliefs are integrated into their care it is called culturally responsive care, which supports a trusting, effective relationship with the client.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a different concept"
+    },
+    {
+     "key": "C",
+     "rationale": "this judges others by one's own culture"
+    },
+    {
+     "key": "D",
+     "rationale": "this is adopting a new culture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.240",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Culture and mental health",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0420",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ambo, 62, on an MAO inhibitor for depression, says he also takes herbal remedies from a local healer. What is the nurse's priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Double his medicine so it works despite the herbs"
+    },
+    {
+     "key": "B",
+     "text": "Ignore the remedies since they are natural"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to stop seeing the healer"
+    },
+    {
+     "key": "D",
+     "text": "List all his remedies to check interactions"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nurses allow traditional remedies where possible but gather a full history of medicines, herbs and foods to avoid interactions; herbal remedies such as St. John's wort interact with antidepressants.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "herbs can interact with medicines"
+    },
+    {
+     "key": "C",
+     "rationale": "traditional care can be included"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.241, p.140",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Culture and mental health",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0421",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pacita, 70, speaks only Waray and is admitted to a Manila psychiatric ward. Her grandson offers to translate. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Interview her in English slowly"
+    },
+    {
+     "key": "B",
+     "text": "Arrange a medical interpreter before the interview"
+    },
+    {
+     "key": "C",
+     "text": "Let the grandson translate everything"
+    },
+    {
+     "key": "D",
+     "text": "Skip the interview until she learns Tagalog"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When English is not the client's main language, the nurse determines whether a medical interpreter is needed before proceeding with interview questions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she may not understand"
+    },
+    {
+     "key": "C",
+     "rationale": "a trained interpreter is preferred"
+    },
+    {
+     "key": "D",
+     "rationale": "this delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.250",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Culture and mental health",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0422",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do many people around the world still use traditional healers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are near, affordable and familiar"
+    },
+    {
+     "key": "B",
+     "text": "Traditional healers always cure mental illness"
+    },
+    {
+     "key": "C",
+     "text": "Western medicine is not available anywhere in the country"
+    },
+    {
+     "key": "D",
+     "text": "Traditional healing is required by law"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Traditional healing stays popular because healers are easy to reach, cost little, are familiar and know the local language and culture.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not claimed"
+    },
+    {
+     "key": "C",
+     "rationale": "it is available in many places"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a choice, not a law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.242",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Culture and mental health",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

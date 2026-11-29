@@ -1,0 +1,222 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-6",
+ "questions": [
+  {
+   "id": "Q-NP2-0132",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-6",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health centre plans follow-up for women after birth to catch late bleeding. Which plan fits WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach that all late bleeding after the birth is normal and needs nothing at all"
+    },
+    {
+     "key": "B",
+     "text": "Teach that bleeding after day 1 with a soft, large uterus or bad smell needs care"
+    },
+    {
+     "key": "C",
+     "text": "Check only the women who had a caesarean birth at the hospital"
+    },
+    {
+     "key": "D",
+     "text": "Stop follow-up after the first day if the mother feels well"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Secondary PPH is increased bleeding between 24 hours and six weeks after childbirth, with a uterus softer and larger than expected and sometimes foul-smelling bleeding, often from retained fragments or infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "late heavy bleeding is not normal"
+    },
+    {
+     "key": "C",
+     "rationale": "all mothers need follow-up"
+    },
+    {
+     "key": "D",
+     "rationale": "follow-up continues after day one"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.190, p.175",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Other problems after birth: wound problems, anemia, retained placenta pieces",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0226",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a ruptured ectopic pregnancy an emergency?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It usually ends with a healthy birth at term"
+    },
+    {
+     "key": "B",
+     "text": "It causes only mild cramps"
+    },
+    {
+     "key": "C",
+     "text": "It resolves without treatment"
+    },
+    {
+     "key": "D",
+     "text": "It can cause heavy internal bleeding and shock"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Ruptured ectopic pregnancy causes collapse, fast weak pulse, hypotension and abdominal pain from internal bleeding; immediate laparotomy is needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it cannot lead to a healthy birth"
+    },
+    {
+     "key": "B",
+     "rationale": "pain is acute, not mild"
+    },
+    {
+     "key": "C",
+     "rationale": "it needs urgent treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.160",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Ectopic pregnancy and molar pregnancy",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0680",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a district hospital emergency room tonight, four women in early pregnancy arrive. Who needs care first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with mild nausea in the morning and a poor appetite"
+    },
+    {
+     "key": "B",
+     "text": "A woman with sudden pelvic pain, a fast pulse and low BP"
+    },
+    {
+     "key": "C",
+     "text": "A woman with light spotting and normal vital signs today"
+    },
+    {
+     "key": "D",
+     "text": "A woman asking about her due date and her next visit"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Collapse, fast weak pulse and hypotension with pain suggest ruptured ectopic pregnancy, an emergency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nausea is common"
+    },
+    {
+     "key": "C",
+     "rationale": "light spotting with stable signs is not first"
+    },
+    {
+     "key": "D",
+     "rationale": "dates can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.160",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Ectopic pregnancy and molar pregnancy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0757",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-6",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A woman with a wound infection after caesarean was treated. Which finding shows the care worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The wound edges are hard and red"
+    },
+    {
+     "key": "B",
+     "text": "The wound still drains pus each day at the edges"
+    },
+    {
+     "key": "C",
+     "text": "The wound is clean and dry with no pus"
+    },
+    {
+     "key": "D",
+     "text": "Redness spreads past the incision edge"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Wound cellulitis: painful tender wound, erythema and oedema beyond edge, hardened edges, purulent discharge; before discharge the wound should be clean and dry.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hard red edges show infection"
+    },
+    {
+     "key": "B",
+     "rationale": "pus shows infection"
+    },
+    {
+     "key": "D",
+     "rationale": "spreading redness shows infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.272, p.97",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Other problems after birth: wound problems, anemia, retained placenta pieces",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

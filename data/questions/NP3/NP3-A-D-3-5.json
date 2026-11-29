@@ -1,0 +1,546 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-3-5",
+ "questions": [
+  {
+   "id": "Q-NP3-0056",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 48, on immunosuppressants after a transplant, says he skipped two days of doses because he ran out. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him to double the next dose"
+    },
+    {
+     "key": "B",
+     "text": "Report the missed doses and arrange his supply"
+    },
+    {
+     "key": "C",
+     "text": "Tell him a few days off is harmless"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to stop them for good"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Immunosuppressants are lifelong; patients are taught not to miss a dose and not to run out of medicine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not safe advice"
+    },
+    {
+     "key": "C",
+     "rationale": "missed doses risk rejection"
+    },
+    {
+     "key": "D",
+     "rationale": "they are lifelong"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.826",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Organ transplant 2: lifelong medicines and infection risk",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0151",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Graft rejection belongs to which type of hypersensitivity reaction?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Type 1, immediate IgE allergy"
+    },
+    {
+     "key": "B",
+     "text": "Type 2, cytotoxic antibodies"
+    },
+    {
+     "key": "C",
+     "text": "Type 4, delayed, T-cell"
+    },
+    {
+     "key": "D",
+     "text": "Type 3, immune complexes"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Type 4 hypersensitivity is a delayed, T-cell mediated reaction; examples include contact dermatitis, tuberculin skin test reactions and graft rejection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is allergy"
+    },
+    {
+     "key": "B",
+     "rationale": "that is transfusion reaction"
+    },
+    {
+     "key": "D",
+     "rationale": "that is lupus"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Organ transplant 1: matching, and the types of rejection",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0252",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is first-person consent in organ donation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The family decides after the death"
+    },
+    {
+     "key": "B",
+     "text": "The person signs up before death"
+    },
+    {
+     "key": "C",
+     "text": "The doctor decides for the person"
+    },
+    {
+     "key": "D",
+     "text": "The hospital owns the organs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "First-person consent is when a person signs up as an organ donor before death; if none exists, family members are asked to decide.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is used if no first-person consent"
+    },
+    {
+     "key": "C",
+     "rationale": "not the meaning"
+    },
+    {
+     "key": "D",
+     "rationale": "not the meaning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1635",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Organ donation and the law",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0263",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Joy, 45, on transplant medicines, wants to join a crowded fiesta and asks about safety. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid crowds and wash her hands often"
+    },
+    {
+     "key": "B",
+     "text": "Her medicines prevent all infections anyway"
+    },
+    {
+     "key": "C",
+     "text": "She should stop her medicines for the fiesta"
+    },
+    {
+     "key": "D",
+     "text": "Crowds are safe if she eats well"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Increased susceptibility to infection is a complication of immunosuppression, so patients are taught hand hygiene and avoiding large crowds.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they increase infection risk"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping risks rejection"
+    },
+    {
+     "key": "D",
+     "rationale": "crowds raise risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.826",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Organ transplant 2: lifelong medicines and infection risk",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0560",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 50, had a kidney transplant. He asks why he must take several immune-lowering medicines. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They cure his old kidney disease"
+    },
+    {
+     "key": "B",
+     "text": "They lower the risk of rejection"
+    },
+    {
+     "key": "C",
+     "text": "They are needed only for the first week"
+    },
+    {
+     "key": "D",
+     "text": "They protect him from all infections"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Immunosuppression aims to reduce the risk of graft rejection and is taken for life, though it raises infection risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they prevent rejection"
+    },
+    {
+     "key": "C",
+     "rationale": "they are lifelong"
+    },
+    {
+     "key": "D",
+     "rationale": "they raise infection risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.826",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Organ transplant 1: matching, and the types of rejection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0561",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Diaz, 52, on transplant medicines, has a temperature of 38.6 °C and chills. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a cold drink and recheck tomorrow"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to stop his medicines"
+    },
+    {
+     "key": "C",
+     "text": "Report it promptly as possible infection"
+    },
+    {
+     "key": "D",
+     "text": "Encourage him to walk outside"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Immunosuppression increases infection risk, so fever in a transplant patient needs prompt reporting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "needs prompt action"
+    },
+    {
+     "key": "B",
+     "rationale": "stopping risks rejection"
+    },
+    {
+     "key": "D",
+     "rationale": "not the action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.826",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Organ transplant 2: lifelong medicines and infection risk",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0563",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should organ donation be talked about during advance planning?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is a personal choice made ahead"
+    },
+    {
+     "key": "B",
+     "text": "It is decided by the hospital"
+    },
+    {
+     "key": "C",
+     "text": "It is required of every adult"
+    },
+    {
+     "key": "D",
+     "text": "It is discussed after death"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Organ donation is a personal decision that should be considered during advance planning.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is personal"
+    },
+    {
+     "key": "C",
+     "rationale": "it is voluntary"
+    },
+    {
+     "key": "D",
+     "rationale": "planning ahead is advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1634",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Organ donation and the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0566",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which of these is commonly procured for organ donation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Appendix"
+    },
+    {
+     "key": "B",
+     "text": "Gallbladder"
+    },
+    {
+     "key": "C",
+     "text": "Tonsils"
+    },
+    {
+     "key": "D",
+     "text": "Kidney"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Common organs procured for donation include the heart, kidney, liver, lungs, pancreas and intestines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a donated organ"
+    },
+    {
+     "key": "B",
+     "rationale": "not a donated organ"
+    },
+    {
+     "key": "C",
+     "rationale": "not a donated organ"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1634",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Organ donation and the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0575",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After a liver transplant, Aling Delia, 55, is going home on several medicines. What should the nurse teach about monitoring the new liver?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report signs that the graft is failing"
+    },
+    {
+     "key": "B",
+     "text": "Stop the medicines when she feels well"
+    },
+    {
+     "key": "C",
+     "text": "Avoid all follow-up visits"
+    },
+    {
+     "key": "D",
+     "text": "Graft problems never happen after surgery"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nursing care for type 4 reactions includes monitoring graft sites for signs of rejection; immunosuppressants are taken for life.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they are lifelong"
+    },
+    {
+     "key": "C",
+     "rationale": "follow-up is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "rejection can occur"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Organ transplant 1: matching, and the types of rejection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0576",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The family of a young man with a fatal head injury asks about organ donation. Time is short. Who should the nurse involve to guide the conversation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No one, she should decide for the family"
+    },
+    {
+     "key": "B",
+     "text": "Unit leaders and trained donation organisation staff"
+    },
+    {
+     "key": "C",
+     "text": "Only the hospital cashier"
+    },
+    {
+     "key": "D",
+     "text": "The patient's employer"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nurses are not alone in this process and may rely on unit leadership, charge nurses and trained organ procurement representatives to talk with families.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "consent is theirs"
+    },
+    {
+     "key": "C",
+     "rationale": "not their role"
+    },
+    {
+     "key": "D",
+     "rationale": "not their role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1635",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Organ donation and the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

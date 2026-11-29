@@ -1,0 +1,330 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-E-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0073",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Arnel Cruz, 36, with severe burns, develops fast breathing, a fast pulse and low pressure from widespread vessel dilation. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Remove his IV line to prevent infection"
+    },
+    {
+     "key": "B",
+     "text": "Give a sedative to slow his breathing"
+    },
+    {
+     "key": "C",
+     "text": "Report it as a possible body-wide inflammatory response"
+    },
+    {
+     "key": "D",
+     "text": "Encourage him to walk to improve the circulation in his legs"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Massive vasodilation, low pressure, fast pulse and fast breathing in response to infection, autoimmune disorders or burns is the systemic inflammatory response syndrome, which can be fatal, so it is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he needs access"
+    },
+    {
+     "key": "B",
+     "rationale": "this hides a danger sign"
+    },
+    {
+     "key": "D",
+     "rationale": "he is unstable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.256",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The body-wide inflammatory response",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0171",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the definitive test for sepsis named in a medical-surgical nursing text?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blood culture"
+    },
+    {
+     "key": "B",
+     "text": "Urine dipstick"
+    },
+    {
+     "key": "C",
+     "text": "Chest X-ray"
+    },
+    {
+     "key": "D",
+     "text": "Fingerstick glucose"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Blood culture is the test that confirms sepsis, but results take one to three days, so a rapid screen may be used early and broad-spectrum antibiotics are often started when sepsis is suspected.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a screening test"
+    },
+    {
+     "key": "C",
+     "rationale": "it may show a source only"
+    },
+    {
+     "key": "D",
+     "rationale": "this does not confirm sepsis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1007",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sepsis and septic shock",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0273",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 59, three days after major trauma, has a high fever, fast pulse and fast breathing. The ward has a fever protocol. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cover her with heavy blankets"
+    },
+    {
+     "key": "B",
+     "text": "Assess her fully and report the systemic signs"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the next routine round"
+    },
+    {
+     "key": "D",
+     "text": "Give an antipyretic as per protocol and stop there"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The inflammatory response may be triggered by trauma, infection or other noxious events, and when it becomes body-wide it can affect every system, so the signs are assessed and reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this raises her temperature"
+    },
+    {
+     "key": "C",
+     "rationale": "the change needs action now"
+    },
+    {
+     "key": "D",
+     "rationale": "the cause must be reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.256",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The body-wide inflammatory response",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0716",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Tomas, 75, admitted for pneumonia, becomes confused, with fast breathing and a fast pulse. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a sleeping tablet for the confusion"
+    },
+    {
+     "key": "B",
+     "text": "Report the signs at once as possible sepsis"
+    },
+    {
+     "key": "C",
+     "text": "Recheck tomorrow"
+    },
+    {
+     "key": "D",
+     "text": "Ask the family to calm him"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The inflammatory response to infection can become sepsis, an overreaction of the immune system, and early recognition and treatment are key to survival.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this hides a danger sign"
+    },
+    {
+     "key": "C",
+     "rationale": "the change needs action now"
+    },
+    {
+     "key": "D",
+     "rationale": "the cause must be found"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1005",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The body-wide inflammatory response",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0731",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gino teaches a student how the body-wide inflammatory response can progress. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It affects only the injured area"
+    },
+    {
+     "key": "B",
+     "text": "It occurs only after infection"
+    },
+    {
+     "key": "C",
+     "text": "It can progress to sepsis and septic shock"
+    },
+    {
+     "key": "D",
+     "text": "It usually settles without any treatment"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The response can progress from the systemic inflammatory response to sepsis, then severe sepsis with organ malfunction, then septic shock with low pressure despite adequate fluids.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is body-wide"
+    },
+    {
+     "key": "B",
+     "rationale": "trauma and burns can trigger it"
+    },
+    {
+     "key": "D",
+     "rationale": "it can be fatal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1005",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The body-wide inflammatory response",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0829",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse reviews the labs of Mr. Rey Castro, 67, with suspected sepsis: lactate high, platelets low, clotting times long and D-dimer high. How should the nurse interpret these results?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They mean sepsis is ruled out"
+    },
+    {
+     "key": "B",
+     "text": "They show dehydration only"
+    },
+    {
+     "key": "C",
+     "text": "They fit sepsis with a clotting problem"
+    },
+    {
+     "key": "D",
+     "text": "They are normal results in older adults"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A medical-surgical text lists high lactate, long clotting times, low platelets and high D-dimer among results seen in suspected sepsis, and septic shock often brings clotting abnormalities.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they support sepsis"
+    },
+    {
+     "key": "B",
+     "rationale": "they show more than fluid loss"
+    },
+    {
+     "key": "D",
+     "rationale": "these are abnormal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1007",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sepsis and septic shock",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

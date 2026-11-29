@@ -1,0 +1,389 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-4-c",
+ "questions": [
+  {
+   "id": "Q-NP2-0029",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During an oxytocin drip, Nurse Liza finds six contractions in 10 minutes in Aling Rosa. Whose finding needs action first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman on oxytocin with three contractions in 10 minutes"
+    },
+    {
+     "key": "B",
+     "text": "Aling Rosa's, so the infusion should be stopped"
+    },
+    {
+     "key": "C",
+     "text": "A woman in early labour walking the hall with her husband"
+    },
+    {
+     "key": "D",
+     "text": "A woman resting quietly after a normal birth an hour ago"
+    }
+   ],
+   "answer": "B",
+   "rationale": "If there are more than five contractions in 10 minutes or any lasts longer than 60 seconds, stop the infusion and manage as hyperstimulation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "three in 10 minutes is not hyperstimulation"
+    },
+    {
+     "key": "C",
+     "rationale": "early labour walking is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "rest after birth is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.356",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Oxytocin to start or strengthen labor",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0710",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-c",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A labouring woman, Dina, has only two short tightenings in 10 minutes and slow progress. Nurse Mae plans care. Which plan fits WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report weak contractions and support augmentation as ordered"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to push hard now, before the cervix is fully open"
+    },
+    {
+     "key": "C",
+     "text": "Stop all her fluids and food until the baby is born"
+    },
+    {
+     "key": "D",
+     "text": "Wait with no checks until the next morning shift"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Two contractions or fewer in 10 minutes, each lasting less than 40 seconds, suggest inadequate uterine activity, managed with augmentation as ordered.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pushing early is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids and food are encouraged"
+    },
+    {
+     "key": "D",
+     "rationale": "monitoring continues throughout labour"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.218",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dystocia 1: when the contractions are the problem",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0711",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-c",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman with a large baby asks the nurse why she must stay in hospital for the birth. The nurse has explained the risks. What should she teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stuck shoulders can happen and need a team ready"
+    },
+    {
+     "key": "B",
+     "text": "A big baby always comes faster"
+    },
+    {
+     "key": "C",
+     "text": "The size of the baby does not matter for birth"
+    },
+    {
+     "key": "D",
+     "text": "Big babies never need help"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Be prepared for shoulder dystocia at all births, especially if a large baby is anticipated, with several persons available to help.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "large babies may be slower"
+    },
+    {
+     "key": "C",
+     "rationale": "size does matter"
+    },
+    {
+     "key": "D",
+     "rationale": "help may be needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.243",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dystocia 2: when the baby's size or position is the problem",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0713",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman is on an oxytocin infusion on a busy ward. Which task can the nurse give to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Helping the woman turn onto her left side"
+    },
+    {
+     "key": "B",
+     "text": "Adjusting the oxytocin rate on the pump"
+    },
+    {
+     "key": "C",
+     "text": "Judging the contraction pattern on the labour chart"
+    },
+    {
+     "key": "D",
+     "text": "Deciding when to stop the oxytocin infusion"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Helping with position is a basic task; adjusting rates, judging contractions and stopping the drug need clinical reasoning.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "rate changes need the nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "judging needs reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping is a clinical decision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.356",
+     "origin": "who"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Oxytocin to start or strengthen labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0737",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The charge nurse compares four labour charts at the start of her shift. Which woman's chart calls for action first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One whose dilatation is on track with the expected line"
+    },
+    {
+     "key": "B",
+     "text": "One whose dilatation line has crossed right of the alert line"
+    },
+    {
+     "key": "C",
+     "text": "One in early labour with good contractions and a calm mood"
+    },
+    {
+     "key": "D",
+     "text": "One whose baby's heart rate has stayed normal all along"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Cervical dilatation to the right of the alert line suggests prolonged active phase; she is reassessed and referral considered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "on-track labour is not first"
+    },
+    {
+     "key": "C",
+     "rationale": "early labour with good contractions is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "normal FHR is reassuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.218",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dystocia 1: when the contractions are the problem",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0738",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-c",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do malpresentations raise the risk of uterine rupture?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They make the uterus thinner before labour"
+    },
+    {
+     "key": "B",
+     "text": "They stop contractions at once"
+    },
+    {
+     "key": "C",
+     "text": "They cause the placenta to separate"
+    },
+    {
+     "key": "D",
+     "text": "They can lead to obstructed labour"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Malpresentations increase the risk for uterine rupture because of the potential for obstructed labour.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "thinning is not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "contractions usually continue"
+    },
+    {
+     "key": "C",
+     "rationale": "separation is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.230",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dystocia 2: when the baby's size or position is the problem",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0739",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-c",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the difference between induction and augmentation of labour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Induction is for twins; augmentation is for one baby"
+    },
+    {
+     "key": "B",
+     "text": "Induction starts labour; augmentation strengthens labour already begun"
+    },
+    {
+     "key": "C",
+     "text": "Induction is by surgery; augmentation is by pills"
+    },
+    {
+     "key": "D",
+     "text": "They mean the same thing"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Induction artificially stimulates the uterus to start labour; augmentation stimulates the uterus during labour to increase contractions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "twins are not the difference"
+    },
+    {
+     "key": "C",
+     "rationale": "both may use medicines"
+    },
+    {
+     "key": "D",
+     "rationale": "the two terms differ"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.349",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Oxytocin to start or strengthen labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

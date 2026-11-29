@@ -1,0 +1,600 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-V-2-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0039",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A couple in infertility treatment was given support by the nurse. Which finding shows the support helped?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They avoid talking about their feelings with anyone"
+    },
+    {
+     "key": "B",
+     "text": "They talk about their stress and know where to get help"
+    },
+    {
+     "key": "C",
+     "text": "They blame each other for not getting pregnant"
+    },
+    {
+     "key": "D",
+     "text": "They stopped all treatment out of fear and worry about cost"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Stress can be profound during infertility treatment; the nurse addresses psychosocial factors and supports the couple.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "avoidance is not the goal"
+    },
+    {
+     "key": "C",
+     "rationale": "blame harms the couple"
+    },
+    {
+     "key": "D",
+     "rationale": "fear-driven stopping is not the goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.200",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infertility: causes, treatment options and the couple's distress",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0133",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the definition of infertility used in the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No pregnancy after 1 month of regular unprotected sex"
+    },
+    {
+     "key": "B",
+     "text": "Any pregnancy that ends in a miscarriage"
+    },
+    {
+     "key": "C",
+     "text": "Having only one child after many years of marriage"
+    },
+    {
+     "key": "D",
+     "text": "No pregnancy after 1 year of regular unprotected sex"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Infertility is the inability to become pregnant after 1 year of regular sexual intercourse without using any birth control.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one month is too short"
+    },
+    {
+     "key": "B",
+     "rationale": "miscarriage is not the definition"
+    },
+    {
+     "key": "C",
+     "rationale": "one child is not infertility"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.162",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertility assessment 1: the woman",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0140",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae at a fertility clinic is preparing instructions for men giving a semen sample. Which plan fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Collect the sample after a night with no sleep at all to be sure"
+    },
+    {
+     "key": "B",
+     "text": "Collect with any lubricant and bring it the next day"
+    },
+    {
+     "key": "C",
+     "text": "Abstain 3 to 7 days, use the clinic's container, bring it within 1 hour"
+    },
+    {
+     "key": "D",
+     "text": "Collect the sample after two weeks with no ejaculation"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The sample is collected after 3 to 7 days of abstinence, in the provided container, avoiding saliva and most lubricants, and brought within 1 hour if collected at home.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sleep is not the rule"
+    },
+    {
+     "key": "B",
+     "rationale": "most lubricants and delays are avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "two weeks is too long"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.191",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertility assessment 2: the man",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0239",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn taught a couple at a fertility clinic what is checked when a pregnancy does not happen. Which statement shows they understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The egg, the sperm and a healthy uterus for implantation are checked"
+    },
+    {
+     "key": "B",
+     "text": "Only the woman's age is checked to find the cause of it"
+    },
+    {
+     "key": "C",
+     "text": "Only the man's weight is checked to find the cause"
+    },
+    {
+     "key": "D",
+     "text": "Causes are not looked for; couples just keep trying"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Three factors are essential: release of an egg, presence of sperm and a healthy environment for implantation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "more than age is checked"
+    },
+    {
+     "key": "C",
+     "rationale": "more than weight is checked"
+    },
+    {
+     "key": "D",
+     "rationale": "causes are looked for"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.162",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infertility: causes, treatment options and the couple's distress",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0779",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is hysterosalpingography done in a fertility work-up?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To check whether the fallopian tubes are open"
+    },
+    {
+     "key": "B",
+     "text": "To count the sperm"
+    },
+    {
+     "key": "C",
+     "text": "To measure the woman's hormone levels in her blood"
+    },
+    {
+     "key": "D",
+     "text": "To find the baby's heartbeat"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hysterosalpingography uses dye and x-ray to evaluate tubal patency; blocked tubes make pregnancy unlikely.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sperm count is a semen test"
+    },
+    {
+     "key": "C",
+     "rationale": "hormones are blood tests"
+    },
+    {
+     "key": "D",
+     "rationale": "there is no pregnancy yet"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.191",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertility assessment 1: the woman",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0781",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man's semen analysis showed low counts. He asks what he can do. The nurse has explained the result. What should she teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid heat to the scrotum and wear loose underwear"
+    },
+    {
+     "key": "B",
+     "text": "Use hot baths every day to boost his sperm count"
+    },
+    {
+     "key": "C",
+     "text": "Wear tight briefs for support"
+    },
+    {
+     "key": "D",
+     "text": "Nothing he does can affect sperm"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Ways to improve fertility include wearing loose underwear; raising scrotal temperature may reduce sperm count.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "heat reduces sperm count"
+    },
+    {
+     "key": "C",
+     "rationale": "tight briefs raise heat"
+    },
+    {
+     "key": "D",
+     "rationale": "lifestyle can help"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertility assessment 2: the man",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0782",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An infertility clinic has a nurse and a trained aide. Which task can the nurse give to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Deciding which treatment the couple should start"
+    },
+    {
+     "key": "B",
+     "text": "Interpreting the woman's hormone test results"
+    },
+    {
+     "key": "C",
+     "text": "Reminding a woman of her injection schedule, as taught"
+    },
+    {
+     "key": "D",
+     "text": "Assessing a woman's pain after a treatment cycle"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Reinforcing teaching can be assigned; choosing treatment, interpreting results and assessing pain need clinical reasoning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "treatment choice needs reasoning"
+    },
+    {
+     "key": "B",
+     "rationale": "interpreting needs reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "assessing needs reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infertility: causes, treatment options and the couple's distress",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0783",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A man with a varicocele had it corrected and changed his habits. Which result shows the care helped?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He now takes long hot baths every day"
+    },
+    {
+     "key": "B",
+     "text": "He has stopped all follow-up"
+    },
+    {
+     "key": "C",
+     "text": "A repeat semen analysis shows improved sperm values"
+    },
+    {
+     "key": "D",
+     "text": "His partner was not assessed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Varicoceles may impact spermatogenesis and may be removed; correcting underlying causes is the first treatment step; semen analysis evaluates sperm quantity and quality.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "heat reduces sperm count"
+    },
+    {
+     "key": "B",
+     "rationale": "follow-up is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "both partners are assessed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.183, p.193",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertility assessment 2: the man",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0801",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rina, 30, has been trying to conceive. The nurse has taken her history. What should she teach about timing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Have sex only once each month, on day 14 of the cycle"
+    },
+    {
+     "key": "B",
+     "text": "Track ovulation and have sex every other day in the fertile window"
+    },
+    {
+     "key": "C",
+     "text": "Avoid sex during the whole week before ovulation"
+    },
+    {
+     "key": "D",
+     "text": "Timing does not affect the chance of pregnancy at all"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Teach tracking ovulation by basal body temperature, ovulation predictor kits or cervical mucus; intercourse at least every other day in the fertile window.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "once a month lowers the chance"
+    },
+    {
+     "key": "C",
+     "rationale": "the week before is fertile"
+    },
+    {
+     "key": "D",
+     "rationale": "timing matters a great deal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertility assessment 1: the woman",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0802",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A fertility clinic is busy today. Which task can the nurse give to the clinic aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Interpreting the man's semen analysis results"
+    },
+    {
+     "key": "B",
+     "text": "Deciding if the man needs a testicular ultrasound"
+    },
+    {
+     "key": "C",
+     "text": "Judging whether the semen sample is acceptable"
+    },
+    {
+     "key": "D",
+     "text": "Handing out the container and instructions the nurse prepared"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Handing over prepared materials reinforces nurse teaching; interpreting results, ordering tests and judging samples need clinical reasoning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "interpreting needs reasoning"
+    },
+    {
+     "key": "B",
+     "rationale": "deciding needs reasoning"
+    },
+    {
+     "key": "C",
+     "rationale": "judging needs reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertility assessment 2: the man",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0815",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are both partners assessed at the same time when a couple has infertility?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The woman is the cause in nearly every couple"
+    },
+    {
+     "key": "B",
+     "text": "The man is the cause in nearly every couple"
+    },
+    {
+     "key": "C",
+     "text": "It saves the clinic money and has no other purpose"
+    },
+    {
+     "key": "D",
+     "text": "Causes may lie with either partner, so both are checked"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Assessment of both partners should occur at the same time so the provider has a full picture of the clinical issues impacting the couple.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "men can be a cause"
+    },
+    {
+     "key": "B",
+     "rationale": "women can be a cause"
+    },
+    {
+     "key": "C",
+     "rationale": "the reason is clinical"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.191",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertility assessment 1: the woman",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

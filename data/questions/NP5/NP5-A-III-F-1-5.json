@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-F-1-5",
+ "questions": [
+  {
+   "id": "Q-NP5-0077",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the chain of survival described as a chain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only hospital care matters"
+    },
+    {
+     "key": "B",
+     "text": "The links can be done in any order"
+    },
+    {
+     "key": "C",
+     "text": "It describes the equipment needed"
+    },
+    {
+     "key": "D",
+     "text": "Each urgent action depends on the one before"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The European Resuscitation Council presents the chain of survival as linked urgent actions, from prevention and fast recognition through early CPR and defibrillation to recovery; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "early bystander action matters"
+    },
+    {
+     "key": "B",
+     "rationale": "this is order matters"
+    },
+    {
+     "key": "C",
+     "rationale": "it describes actions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ERC Guidelines 2025: Layperson Book, European Resuscitation Council",
+     "page": "p.5",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiac arrest 1: recognising it and the chain of survival",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0746",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man collapses in the hospital lobby. Nurse Dan is with a nursing aide and a security guard. Which task should Nurse Dan give the security guard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Deciding whether the man is dead or only fainted"
+    },
+    {
+     "key": "B",
+     "text": "Leading the resuscitation"
+    },
+    {
+     "key": "C",
+     "text": "Calling the emergency team and bringing the defibrillator"
+    },
+    {
+     "key": "D",
+     "text": "Giving the man IV medicines"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The chain of survival stresses fast recognition and calling for help, then early CPR and defibrillation, so calling and fetching the defibrillator can go to a helper while the nurse starts CPR.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not his role"
+    },
+    {
+     "key": "B",
+     "rationale": "this needs a trained lead"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs a nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ERC Guidelines 2025: Layperson Book, European Resuscitation Council",
+     "page": "p.5",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiac arrest 1: recognising it and the chain of survival",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0748",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana is called to three people in the hospital garden. Whom should she help first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The boy with a bleeding knee scrape"
+    },
+    {
+     "key": "B",
+     "text": "The man who is unresponsive and gasping"
+    },
+    {
+     "key": "C",
+     "text": "The woman who fainted, is now awake and talking"
+    },
+    {
+     "key": "D",
+     "text": "The man with chest pain who is talking"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A person who is unresponsive and not breathing normally is in cardiac arrest, and gasping or noisy breaths are not normal breathing, so CPR is started at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is minor"
+    },
+    {
+     "key": "C",
+     "rationale": "she is breathing"
+    },
+    {
+     "key": "D",
+     "rationale": "he is breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ERC Guidelines 2025: Layperson Book, European Resuscitation Council",
+     "page": "p.23",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiac arrest 1: recognising it and the chain of survival",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0772",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which signs show that a person is in cardiac arrest, according to a European guideline for lay people?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breathing normally with a weak pulse"
+    },
+    {
+     "key": "B",
+     "text": "Unresponsive and not breathing normally"
+    },
+    {
+     "key": "C",
+     "text": "Awake and breathing fast"
+    },
+    {
+     "key": "D",
+     "text": "Pale but talking clearly"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The European Resuscitation Council says the signs of cardiac arrest are that the person is unresponsive and not breathing normally, and gasping is not normal breathing; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not arrest"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not arrest"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not arrest"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ERC Guidelines 2025: Layperson Book, European Resuscitation Council",
+     "page": "p.23",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiac arrest 1: recognising it and the chain of survival",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,4076 @@
+{
+ "subject": "NP1",
+ "tos_line": "NP1-A-IV-B",
+ "questions": [
+  {
+   "id": "Q-NP1-0073",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A jobless father in Samar thinks he is not covered by PhilHealth because he pays nothing. What does the UHC Act say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only paying members are covered"
+    },
+    {
+     "key": "B",
+     "text": "Every Filipino is automatically included"
+    },
+    {
+     "key": "C",
+     "text": "Only workers in the city are covered"
+    },
+    {
+     "key": "D",
+     "text": "He must buy a card first"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Every Filipino citizen is automatically included in the National Health Insurance Program.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "coverage is not limited to payers"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not limited to city workers"
+    },
+    {
+     "key": "D",
+     "rationale": "no card purchase is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0163",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the Universal Health Care Act guarantee all Filipinos?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Free private hospital rooms for every Filipino family"
+    },
+    {
+     "key": "B",
+     "text": "Equitable access to quality, affordable care"
+    },
+    {
+     "key": "C",
+     "text": "Care for PhilHealth payers"
+    },
+    {
+     "key": "D",
+     "text": "A doctor in every household"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The UHC Law guarantees equitable access to quality and affordable health care for all Filipinos.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "private rooms are not guaranteed"
+    },
+    {
+     "key": "C",
+     "rationale": "it covers all Filipinos"
+    },
+    {
+     "key": "D",
+     "rationale": "a doctor per household is not promised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0174",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay health board in Cavite links its goals to the SDGs. How many goals and targets does the 2030 Agenda have?",
+   "options": [
+    {
+     "key": "A",
+     "text": "8 goals and 21 targets"
+    },
+    {
+     "key": "B",
+     "text": "10 goals and 100 targets"
+    },
+    {
+     "key": "C",
+     "text": "17 goals and 169 targets"
+    },
+    {
+     "key": "D",
+     "text": "20 goals and 200 targets"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The 2030 Agenda has 17 goals with 169 targets.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "8 goals belonged to the earlier MDGs"
+    },
+    {
+     "key": "B",
+     "rationale": "10 goals is not the count"
+    },
+    {
+     "key": "D",
+     "rationale": "20 goals is not the count"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The 17 Sustainable Development Goals, United Nations",
+     "page": "p.1",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0264",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a consultation for one man's cough an individual-based service under the UHC rules?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It traces to one person, with little population effect"
+    },
+    {
+     "key": "B",
+     "text": "It reaches the whole town at once through the radio"
+    },
+    {
+     "key": "C",
+     "text": "It changes the town's water supply"
+    },
+    {
+     "key": "D",
+     "text": "It is paid by the barangay"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Individual-based services can be traced to one recipient and have limited effect at a population level.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that describes population-based services"
+    },
+    {
+     "key": "C",
+     "rationale": "water work is population-based"
+    },
+    {
+     "key": "D",
+     "rationale": "payment does not define it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0275",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae of Iloilo compares SDG target 3.8 with the UHC Act for her team. How do the two relate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The UHC Act rejects the SDG target"
+    },
+    {
+     "key": "B",
+     "text": "Target 3.8 is about road safety"
+    },
+    {
+     "key": "C",
+     "text": "They are unrelated"
+    },
+    {
+     "key": "D",
+     "text": "Both seek coverage with financial protection"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Target 3.8 seeks universal health coverage with financial risk protection; the UHC Act seeks to realize universal health care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Act works toward it"
+    },
+    {
+     "key": "B",
+     "rationale": "3.8 is about health coverage"
+    },
+    {
+     "key": "C",
+     "rationale": "they are related"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.3",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0367",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which law is the Universal Health Care Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RA 11223"
+    },
+    {
+     "key": "B",
+     "text": "RA 11463"
+    },
+    {
+     "key": "C",
+     "text": "RA 7160"
+    },
+    {
+     "key": "D",
+     "text": "RA 10606"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The Universal Health Care Act is RA 11223, signed in 2019.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the Malasakit Centers Act"
+    },
+    {
+     "key": "C",
+     "rationale": "the Local Government Code"
+    },
+    {
+     "key": "D",
+     "rationale": "the 2013 PhilHealth law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.8",
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0369",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Dengue cases rose in three puroks, and the rural health unit has treated each sick child it saw. The nurse now plans the next step for the whole barangay. Which population-based service comes next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A follow-up visit for each treated child"
+    },
+    {
+     "key": "B",
+     "text": "A barangay-wide vector control drive"
+    },
+    {
+     "key": "C",
+     "text": "Blood tests for the children's parents"
+    },
+    {
+     "key": "D",
+     "text": "Home tablets for every family with fever"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Vector control reaches whole population groups, so it is a population-based service.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it traces back to one child"
+    },
+    {
+     "key": "C",
+     "rationale": "tests trace back to one person"
+    },
+    {
+     "key": "D",
+     "rationale": "medicines are individual care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0370",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town is joining its province-wide health system under the UHC Act. The mayor asks the public health nurse who will manage the pooled Special Health Fund. What should she answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The municipal treasurer alone"
+    },
+    {
+     "key": "B",
+     "text": "The PhilHealth regional office"
+    },
+    {
+     "key": "C",
+     "text": "The Provincial Health Board"
+    },
+    {
+     "key": "D",
+     "text": "The barangay council of each village"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Act gives the Provincial and City Health Boards the job of managing the Special Health Fund.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the fund is pooled at province level"
+    },
+    {
+     "key": "B",
+     "rationale": "PhilHealth pays providers, it does not manage the fund"
+    },
+    {
+     "key": "D",
+     "rationale": "barangays do not manage it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0371",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A first-time mother due next month tells the nurse at the health station that she lost her PhilHealth card. She fears she will be turned away at the birthing facility. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She must pay every cost until a new card comes"
+    },
+    {
+     "key": "B",
+     "text": "She should give birth at home to avoid charges"
+    },
+    {
+     "key": "C",
+     "text": "She must first pay a year of missed premiums"
+    },
+    {
+     "key": "D",
+     "text": "She can still use her benefits without the card"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Under the UHC Act a PhilHealth ID card is not required to use any health service.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no card is needed"
+    },
+    {
+     "key": "B",
+     "rationale": "a facility birth is safer and covered"
+    },
+    {
+     "key": "C",
+     "rationale": "missed premiums do not block benefits"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0372",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit nurse sorts this month's planned activities for her report to the municipal health officer. Which activity is an individual-based service?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The prenatal check of one mother"
+    },
+    {
+     "key": "B",
+     "text": "The radio health talk"
+    },
+    {
+     "key": "C",
+     "text": "The dengue case reporting"
+    },
+    {
+     "key": "D",
+     "text": "The spraying of the flooded purok"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Individual-based services trace back to one recipient, like one mother's prenatal check.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "promotion reaches a whole group"
+    },
+    {
+     "key": "C",
+     "rationale": "surveillance covers the population"
+    },
+    {
+     "key": "D",
+     "rationale": "vector control covers the population"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0373",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay health team runs safe motherhood classes for pregnant women. The municipal health officer asks the nurse to name the global goal this work supports in the team's report. Which goal should she name?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Goal 1: no poverty"
+    },
+    {
+     "key": "B",
+     "text": "Goal 3: good health and well-being"
+    },
+    {
+     "key": "C",
+     "text": "Goal 4: quality education"
+    },
+    {
+     "key": "D",
+     "text": "Goal 6: clean water and sanitation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH says the Safe Motherhood Program contributes to achieving SDG 3, good health and well-being.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a different goal"
+    },
+    {
+     "key": "C",
+     "rationale": "classes are not schooling"
+    },
+    {
+     "key": "D",
+     "rationale": "a different goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH CHD Cordillera Program Briefer, DOH, 2020",
+     "page": "p.47",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0374",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A city health office wants to show its progress toward SDG target 3.8 in a yearly report. The planning nurse must choose what to measure. Which plan tracks both parts of the target?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Count the new hospital beds each year"
+    },
+    {
+     "key": "B",
+     "text": "Count the barangays that have a health station"
+    },
+    {
+     "key": "C",
+     "text": "Track service coverage and households' out-of-pocket spending"
+    },
+    {
+     "key": "D",
+     "text": "Track the number of SDG meetings held"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Target 3.8's indicators are coverage of essential services and households' out-of-pocket spending on health.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "beds are an input, not coverage"
+    },
+    {
+     "key": "B",
+     "rationale": "stations are not coverage of services"
+    },
+    {
+     "key": "D",
+     "rationale": "meetings measure activity, not health"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.4",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0375",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse preparing a health talk for parents finds an old poster with eight development goals for 2015. She wants current material for her talk. What should she use next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The same eight goals, still in force"
+    },
+    {
+     "key": "B",
+     "text": "A newer list of eight goals for 2030"
+    },
+    {
+     "key": "C",
+     "text": "The targets without their goals"
+    },
+    {
+     "key": "D",
+     "text": "The seventeen goals of the 2030 Agenda"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The eight Millennium goals ended in 2015; the 2030 Agenda has seventeen Sustainable Development Goals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the eight goals ended in 2015"
+    },
+    {
+     "key": "B",
+     "rationale": "there are seventeen, not eight"
+    },
+    {
+     "key": "C",
+     "rationale": "targets belong to their goals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The 17 Sustainable Development Goals, United Nations",
+     "page": "p.3, p.4",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0376",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does WHO call primary health care the engine for universal health coverage and the health SDGs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Most projected SDG health gains could come through it"
+    },
+    {
+     "key": "B",
+     "text": "It replaces hospitals in every country"
+    },
+    {
+     "key": "C",
+     "text": "It is fully paid for by WHO"
+    },
+    {
+     "key": "D",
+     "text": "It deals mainly with surgery"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO estimates about 75 percent of the projected SDG health gains could be achieved through primary health care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "hospitals remain part of the system"
+    },
+    {
+     "key": "C",
+     "rationale": "countries finance their own care"
+    },
+    {
+     "key": "D",
+     "rationale": "it covers promotion to palliation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.1-2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0385",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family moves to a new city and asks the health centre nurse when they may start using services under Universal Health Care. They fear a waiting period. What should the nurse tell them first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "After six months of paid premiums"
+    },
+    {
+     "key": "B",
+     "text": "Right away: every Filipino has immediate eligibility"
+    },
+    {
+     "key": "C",
+     "text": "After their PhilHealth cards arrive"
+    },
+    {
+     "key": "D",
+     "text": "After the city council approves them"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The UHC Act grants every Filipino immediate eligibility and access to health services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no waiting period in the Act"
+    },
+    {
+     "key": "C",
+     "rationale": "no card is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "no approval is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0386",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse plans a barangay-wide health promotion drive on healthy eating. A parent asks who will pay for it. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Each family pays a small fee to join"
+    },
+    {
+     "key": "B",
+     "text": "PhilHealth pays per person who attends"
+    },
+    {
+     "key": "C",
+     "text": "The barangay must raise the money itself"
+    },
+    {
+     "key": "D",
+     "text": "It is government-funded and free at the point of service"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Population-based services such as health promotion are financed by the national government and free at the point of service.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "population services are free"
+    },
+    {
+     "key": "B",
+     "rationale": "PhilHealth pays for individual care"
+    },
+    {
+     "key": "C",
+     "rationale": "the national government finances it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0761",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the UHC rules, what is the foundation of the HCPN?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The apex hospital, where referrals end"
+    },
+    {
+     "key": "B",
+     "text": "The private pharmacies"
+    },
+    {
+     "key": "C",
+     "text": "The provincial capitol"
+    },
+    {
+     "key": "D",
+     "text": "The primary care provider network"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The primary care provider network, a group of primary care providers, is the foundation of the HCPN.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the apex hospital is the end of referral"
+    },
+    {
+     "key": "B",
+     "rationale": "pharmacies are not the base"
+    },
+    {
+     "key": "C",
+     "rationale": "the capitol is not a care provider"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0813",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under Universal Health Care, what does the DOH envision assigning to every Filipino?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A private hospital room"
+    },
+    {
+     "key": "B",
+     "text": "A primary care provider"
+    },
+    {
+     "key": "C",
+     "text": "A personal doctor at home"
+    },
+    {
+     "key": "D",
+     "text": "A free ambulance"
+    }
+   ],
+   "answer": "B",
+   "rationale": "UHC envisions that every Filipino is assigned to a primary care provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no room is assigned"
+    },
+    {
+     "key": "C",
+     "rationale": "home doctors are not promised"
+    },
+    {
+     "key": "D",
+     "rationale": "no ambulance is assigned"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1129",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a barangay assembly, a councilor asks the nurse what the Universal Health Care Act aims for. Which answer is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Free hospital rooms for every Filipino who asks"
+    },
+    {
+     "key": "B",
+     "text": "Hospital care first, with primary care as a backup"
+    },
+    {
+     "key": "C",
+     "text": "Equitable access to quality, affordable care, with financial protection"
+    },
+    {
+     "key": "D",
+     "text": "Private insurance for every working adult"
+    }
+   ],
+   "answer": "C",
+   "rationale": "RA 11223 aims for equitable access to quality, affordable care and protection against financial risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Act is about needed care, not free rooms on request"
+    },
+    {
+     "key": "B",
+     "rationale": "primary care is the first point of care"
+    },
+    {
+     "key": "D",
+     "rationale": "the Act is not a private insurance law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.8",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1131",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse of a rural health unit lists four activities for the month. Which one is a population-based health service?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A fasting blood sugar test for a farmer"
+    },
+    {
+     "key": "B",
+     "text": "Antenatal care for a woman in her fifth month"
+    },
+    {
+     "key": "C",
+     "text": "A dental check-up for a schoolchild"
+    },
+    {
+     "key": "D",
+     "text": "Larviciding of water containers in every purok"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Vector control has population groups as recipients, so it is population-based.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "traced to one person: individual-based"
+    },
+    {
+     "key": "B",
+     "rationale": "traced to one woman: individual-based"
+    },
+    {
+     "key": "C",
+     "rationale": "traced to one child: individual-based"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1132",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Vector control, environmental health, occupational safety and food safety measures together make up which population-based service?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Epidemiologic surveillance"
+    },
+    {
+     "key": "B",
+     "text": "Health protection"
+    },
+    {
+     "key": "C",
+     "text": "Health promotion"
+    },
+    {
+     "key": "D",
+     "text": "Emergency preparedness"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH manual groups these four measures as health protection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "surveillance watches disease reports"
+    },
+    {
+     "key": "C",
+     "rationale": "promotion is talks and campaigns"
+    },
+    {
+     "key": "D",
+     "rationale": "preparedness is for emergencies"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.12",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1133",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lina was referred from her rural health unit to the provincial hospital and has now been discharged. Under the two-way referral system, where should her follow-up be coordinated?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At the provincial hospital, by the doctor who treated her"
+    },
+    {
+     "key": "B",
+     "text": "At the apex hospital, to be safe"
+    },
+    {
+     "key": "C",
+     "text": "At her rural health unit, which coordinates her care"
+    },
+    {
+     "key": "D",
+     "text": "At whichever clinic she chooses later"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The primary care facility is the navigator and coordinator of care in a two-way referral system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the hospital refers her back for follow-up"
+    },
+    {
+     "key": "B",
+     "rationale": "the apex hospital is for specialized care"
+    },
+    {
+     "key": "D",
+     "rationale": "care is coordinated, not left to chance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1134",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOH maternal and newborn manual, what is the default catchment area for delivering integrated services?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay where the mother lives"
+    },
+    {
+     "key": "B",
+     "text": "The province-wide or city-wide health system"
+    },
+    {
+     "key": "C",
+     "text": "The municipality and its rural health unit"
+    },
+    {
+     "key": "D",
+     "text": "The whole administrative region"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The province-wide or city-wide health system is the default catchment area.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too small to give every service"
+    },
+    {
+     "key": "C",
+     "rationale": "one town cannot give every service"
+    },
+    {
+     "key": "D",
+     "rationale": "the region is not the default unit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1135",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A tricycle driver with no employer earns barely enough for food, and the DSWD lists his household as poor. Under the UHC Act, what is his PhilHealth status?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Not a member until he pays"
+    },
+    {
+     "key": "B",
+     "text": "A direct contributor who must pay monthly"
+    },
+    {
+     "key": "C",
+     "text": "A member only after he gets an ID card"
+    },
+    {
+     "key": "D",
+     "text": "An indirect contributor, his premium paid by the government"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Those not among the direct contributors are indirect contributors, with premiums subsidised by the national government.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "every Filipino is automatically included"
+    },
+    {
+     "key": "B",
+     "rationale": "he lacks the capacity to pay"
+    },
+    {
+     "key": "C",
+     "rationale": "an ID is not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1136",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A retired teacher paid PhilHealth premiums for twelve years before retirement age. What kind of member is she?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A lifetime member"
+    },
+    {
+     "key": "B",
+     "text": "A sponsored member"
+    },
+    {
+     "key": "C",
+     "text": "An indigent member"
+    },
+    {
+     "key": "D",
+     "text": "Not a member any more"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A former member who reached retirement age and paid at least 120 monthly premiums is a lifetime member.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "no one else pays for her"
+    },
+    {
+     "key": "C",
+     "rationale": "she is not identified as indigent"
+    },
+    {
+     "key": "D",
+     "rationale": "every Filipino stays included"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10606, National Health Insurance Act of 2013",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1137",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a DOH program orientation, a new nurse says the Philippines still reports on the Millennium Development Goals. Which correction is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The MDGs ended in 2015 and the 17 SDGs replaced them"
+    },
+    {
+     "key": "B",
+     "text": "The MDGs run until 2030 beside the SDGs"
+    },
+    {
+     "key": "C",
+     "text": "The SDGs are eight goals that end in 2015"
+    },
+    {
+     "key": "D",
+     "text": "The MDGs apply only to developing countries now"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The eight MDGs ran to 2015; the 17 SDGs, adopted in 2015, run to 2030.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the MDGs ended in 2015"
+    },
+    {
+     "key": "C",
+     "rationale": "eight goals to 2015 describes the MDGs"
+    },
+    {
+     "key": "D",
+     "rationale": "the MDGs have ended for everyone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The 17 Sustainable Development Goals, United Nations",
+     "page": "p.4",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-1138",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which Sustainable Development Goal is the health goal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Goal 1"
+    },
+    {
+     "key": "B",
+     "text": "Goal 2"
+    },
+    {
+     "key": "C",
+     "text": "Goal 3"
+    },
+    {
+     "key": "D",
+     "text": "Goal 6"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Goal 3 is to ensure healthy lives and promote well-being for all at all ages.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Goal 1 is ending poverty"
+    },
+    {
+     "key": "B",
+     "rationale": "Goal 2 is ending hunger and nutrition"
+    },
+    {
+     "key": "D",
+     "rationale": "Goal 6 is water and sanitation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.117",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-1139",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A municipal health officer reports that more families now get prenatal care, but many still borrow money to pay hospital bills. Which part of universal health coverage is still weak?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Financial risk protection"
+    },
+    {
+     "key": "B",
+     "text": "Coverage of essential health services"
+    },
+    {
+     "key": "C",
+     "text": "The number of SDG goals adopted"
+    },
+    {
+     "key": "D",
+     "text": "The health information system"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Families still borrowing to pay bills shows weak financial risk protection, even with good coverage.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "coverage is improving here"
+    },
+    {
+     "key": "C",
+     "rationale": "the goals are not the issue"
+    },
+    {
+     "key": "D",
+     "rationale": "the report itself shows data exist"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.3",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1140",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which SDG target is universal health coverage?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Target 3.1"
+    },
+    {
+     "key": "B",
+     "text": "Target 3.4"
+    },
+    {
+     "key": "C",
+     "text": "Target 3.8"
+    },
+    {
+     "key": "D",
+     "text": "Target 3.9"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Target 3.8 is to achieve universal health coverage, including financial risk protection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "3.1 is about maternal deaths"
+    },
+    {
+     "key": "B",
+     "rationale": "3.4 is about non-communicable diseases"
+    },
+    {
+     "key": "D",
+     "rationale": "3.9 is about pollution deaths"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.3",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1143",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which of these is a population-based health service under the UHC Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An inpatient hospital stay"
+    },
+    {
+     "key": "B",
+     "text": "A laboratory test for one patient"
+    },
+    {
+     "key": "C",
+     "text": "Disease surveillance"
+    },
+    {
+     "key": "D",
+     "text": "A dental filling"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Act lists health promotion, disease surveillance and vector control as population-based services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it traces back to one patient"
+    },
+    {
+     "key": "B",
+     "rationale": "it traces back to one patient"
+    },
+    {
+     "key": "D",
+     "rationale": "it traces back to one patient"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1144",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse working in a hospital abroad visits her mother's health station while on leave. She asks how she counts under PhilHealth now. What kind of member is she under the UHC Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An indirect contributor"
+    },
+    {
+     "key": "B",
+     "text": "A direct contributor"
+    },
+    {
+     "key": "C",
+     "text": "A lifetime member"
+    },
+    {
+     "key": "D",
+     "text": "A sponsored member"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Migrant workers are named among direct contributors, who have the capacity to pay premiums.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she can pay her own premium"
+    },
+    {
+     "key": "C",
+     "rationale": "she has not retired"
+    },
+    {
+     "key": "D",
+     "rationale": "no one pays for her"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1145",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does SDG target 3.8 measure what households pay out of pocket, and not only how many people get care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Universal health coverage includes protection from financial risk"
+    },
+    {
+     "key": "B",
+     "text": "Most care in the world is free"
+    },
+    {
+     "key": "C",
+     "text": "Out-of-pocket costs are easy to count"
+    },
+    {
+     "key": "D",
+     "text": "Hospitals report their earnings to the UN"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Target 3.8 asks for universal health coverage including financial risk protection, so spending is measured too.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not what the target says"
+    },
+    {
+     "key": "C",
+     "rationale": "ease is not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "not how the indicator works"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.3",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1146",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After a hospital stay, a man returns to his town with a wound to dress for two weeks. The hospital nurse prepares his referral back home. Who should coordinate his follow-up care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The hospital's surgeon"
+    },
+    {
+     "key": "B",
+     "text": "The apex hospital"
+    },
+    {
+     "key": "C",
+     "text": "Any clinic he picks later"
+    },
+    {
+     "key": "D",
+     "text": "His rural health unit"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In two-way referral, the primary care facility is the navigator and coordinator of care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the hospital refers him back"
+    },
+    {
+     "key": "B",
+     "rationale": "apex care is for specialised needs"
+    },
+    {
+     "key": "C",
+     "rationale": "care is coordinated, not left to chance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1150",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A sari-sari store owner earns enough to pay her own premium and has no employer. Her neighbour, a jobless widow, is listed by the DSWD as poor. How are the two classed under PhilHealth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The owner is direct; the widow is indirect"
+    },
+    {
+     "key": "B",
+     "text": "Both are indirect contributors"
+    },
+    {
+     "key": "C",
+     "text": "Both are direct contributors"
+    },
+    {
+     "key": "D",
+     "text": "The owner is indirect; the widow is direct"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The self-earning who can pay are direct contributors; those not among them are indirect, paid for by the government.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the owner can pay her own premium"
+    },
+    {
+     "key": "C",
+     "rationale": "the widow cannot pay"
+    },
+    {
+     "key": "D",
+     "rationale": "the rule is reversed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.1-2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1151",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How many targets do the seventeen Sustainable Development Goals have in all?",
+   "options": [
+    {
+     "key": "A",
+     "text": "8"
+    },
+    {
+     "key": "B",
+     "text": "17"
+    },
+    {
+     "key": "C",
+     "text": "100"
+    },
+    {
+     "key": "D",
+     "text": "169"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The seventeen Sustainable Development Goals carry 169 targets in all.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "eight were the old MDGs"
+    },
+    {
+     "key": "B",
+     "rationale": "seventeen is the number of goals"
+    },
+    {
+     "key": "C",
+     "rationale": "not the number of targets"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The 17 Sustainable Development Goals, United Nations",
+     "page": "p.1",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1156",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A private hospital wants PhilHealth to pay it for individual care given within a provider network. The hospital nurse asks what the UHC Act allows. What should the answer be?",
+   "options": [
+    {
+     "key": "A",
+     "text": "PhilHealth may contract public, private or mixed networks"
+    },
+    {
+     "key": "B",
+     "text": "PhilHealth may contract public networks alone"
+    },
+    {
+     "key": "C",
+     "text": "The DOH contracts all individual care itself"
+    },
+    {
+     "key": "D",
+     "text": "No contract is needed before payment"
+    }
+   ],
+   "answer": "A",
+   "rationale": "PhilHealth contracts public, private or mixed provider networks for individual-based services.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "private networks are included"
+    },
+    {
+     "key": "C",
+     "rationale": "PhilHealth contracts individual care"
+    },
+    {
+     "key": "D",
+     "rationale": "contracts are the method"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1159",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After a talk on UHC, a barangay health worker says, \"Only people with a PhilHealth card get care.\" The nurse must rate the statement. Which rating is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Right: the card is what proves membership"
+    },
+    {
+     "key": "B",
+     "text": "Wrong: everyone is included; no card needed"
+    },
+    {
+     "key": "C",
+     "text": "Right: a card is needed in the wards"
+    },
+    {
+     "key": "D",
+     "text": "Wrong: only senior citizens need cards"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Every Filipino is automatically included, and a PhilHealth ID card is not required to get care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the card is not required"
+    },
+    {
+     "key": "C",
+     "rationale": "no card is needed in wards"
+    },
+    {
+     "key": "D",
+     "rationale": "no one needs a card"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1162",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A survey finds many families spend a large share of their spare budget on health bills. Which indicator of target 3.8 does this finding measure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Coverage of essential services"
+    },
+    {
+     "key": "B",
+     "text": "The number of hospitals"
+    },
+    {
+     "key": "C",
+     "text": "Households' out-of-pocket health spending"
+    },
+    {
+     "key": "D",
+     "text": "The number of nurses"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Indicator 3.8.2 measures households whose out-of-pocket health spending is too high for their budget.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the first indicator"
+    },
+    {
+     "key": "B",
+     "rationale": "not an indicator of 3.8"
+    },
+    {
+     "key": "D",
+     "rationale": "not an indicator of 3.8"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.4",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1163",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse runs a radio talk for the whole town about handwashing. A councilor asks what kind of service this is under the UHC Act. What should she answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Population-based health promotion"
+    },
+    {
+     "key": "B",
+     "text": "Individual-based: one listener benefits"
+    },
+    {
+     "key": "C",
+     "text": "Hospital-based specialist care"
+    },
+    {
+     "key": "D",
+     "text": "Private care paid by the listeners"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Health promotion has population groups as recipients, so it is population-based.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it reaches the whole town"
+    },
+    {
+     "key": "C",
+     "rationale": "no hospital care is involved"
+    },
+    {
+     "key": "D",
+     "rationale": "it is free at the point of service"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1168",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A town wants to cut dengue next rainy season. Which plan combines both kinds of UHC service best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Care for each sick child, but only after fever appears"
+    },
+    {
+     "key": "B",
+     "text": "Vector control for all puroks plus care for each child"
+    },
+    {
+     "key": "C",
+     "text": "Fogging only after each confirmed case is reported"
+    },
+    {
+     "key": "D",
+     "text": "Hospital beds reserved for dengue patients alone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A sound plan pairs population-based vector control with individual-based care for each patient.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it lacks population services"
+    },
+    {
+     "key": "C",
+     "rationale": "it acts after the fact"
+    },
+    {
+     "key": "D",
+     "rationale": "it lacks prevention"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1170",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse prepares a poster on the global goals for a school health fair. How many Sustainable Development Goals should it show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "8"
+    },
+    {
+     "key": "B",
+     "text": "15"
+    },
+    {
+     "key": "C",
+     "text": "17"
+    },
+    {
+     "key": "D",
+     "text": "169"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The 2030 Agenda has 17 Sustainable Development Goals at its core.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the old MDGs"
+    },
+    {
+     "key": "C",
+     "rationale": "the plan's years"
+    },
+    {
+     "key": "D",
+     "rationale": "the number of targets"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The 17 Sustainable Development Goals, United Nations",
+     "page": "p.4",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1175",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A province is setting up its province-wide health system. Its health board chair asks the nurse how health money should be pooled and managed. Which plan follows the UHC Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Each barangay keeps its own health money"
+    },
+    {
+     "key": "B",
+     "text": "A Special Health Fund under the Provincial Health Board"
+    },
+    {
+     "key": "C",
+     "text": "PhilHealth manages every local health peso"
+    },
+    {
+     "key": "D",
+     "text": "The DOH central office runs the local fund"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The Act has Provincial and City Health Boards pool and manage a Special Health Fund.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Act pools funds"
+    },
+    {
+     "key": "C",
+     "rationale": "PhilHealth pays providers"
+    },
+    {
+     "key": "D",
+     "rationale": "the board manages it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1181",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health officer says the UHC Act and target 3.8 share two ideas. Which pair should the nurse name?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Free hospitals and free medicines for all"
+    },
+    {
+     "key": "B",
+     "text": "More doctors and more nurses in towns"
+    },
+    {
+     "key": "C",
+     "text": "New laws and new health buildings"
+    },
+    {
+     "key": "D",
+     "text": "Access for all and financial protection"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Both aim at access to quality care for all and protection against financial risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not what either says"
+    },
+    {
+     "key": "B",
+     "rationale": "workforce is one block"
+    },
+    {
+     "key": "C",
+     "rationale": "not the shared ideas"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    },
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.3",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1183",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A self-employed engineer with a steady income asks the nurse how she counts under PhilHealth. What should the nurse answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An indirect contributor"
+    },
+    {
+     "key": "B",
+     "text": "A sponsored member"
+    },
+    {
+     "key": "C",
+     "text": "A lifetime member"
+    },
+    {
+     "key": "D",
+     "text": "A direct contributor"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Self-earning professionals with the capacity to pay are direct contributors.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she can pay her premium"
+    },
+    {
+     "key": "B",
+     "rationale": "no one else pays for her"
+    },
+    {
+     "key": "C",
+     "rationale": "she has not retired"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1184",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man has a blood test and a consultation at the rural health unit for his diabetes. What kind of service is this under the UHC Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Population-based"
+    },
+    {
+     "key": "B",
+     "text": "Community-based only"
+    },
+    {
+     "key": "C",
+     "text": "Individual-based"
+    },
+    {
+     "key": "D",
+     "text": "Not a health service"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Laboratory tests and consultations trace back to one recipient, so they are individual-based.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it reaches one person"
+    },
+    {
+     "key": "B",
+     "rationale": "the Act sorts by recipient"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a health service"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1186",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town lists four activities: mosquito spraying, a boy's leg wound care, a school health talk and case reporting. Which one is individual-based?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The mosquito spraying of the puroks"
+    },
+    {
+     "key": "B",
+     "text": "The health talk at the school"
+    },
+    {
+     "key": "C",
+     "text": "The care of the boy's leg wound"
+    },
+    {
+     "key": "D",
+     "text": "The reporting of dengue cases"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A wound dressing traces back to one recipient, so it is individual-based; the others reach groups.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vector control reaches groups"
+    },
+    {
+     "key": "B",
+     "rationale": "promotion reaches groups"
+    },
+    {
+     "key": "D",
+     "rationale": "surveillance reaches groups"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1189",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit spends its whole month treating individual dengue patients and does no prevention. How should the municipal health officer judge this plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Complete: treating patients is enough"
+    },
+    {
+     "key": "B",
+     "text": "Incomplete: it lacks vector control"
+    },
+    {
+     "key": "C",
+     "text": "Complete: prevention belongs to hospitals"
+    },
+    {
+     "key": "D",
+     "text": "Incomplete: it needs more private rooms"
+    }
+   ],
+   "answer": "B",
+   "rationale": "UHC covers both kinds: individual care for the sick and population-based services such as vector control for the group.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "prevention is missing"
+    },
+    {
+     "key": "C",
+     "rationale": "prevention is population-based"
+    },
+    {
+     "key": "D",
+     "rationale": "rooms are not the gap"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1191",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health teacher asks the nurse how long the SDGs are meant to run. Which answer is right?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5 years, from 2015 to 2020"
+    },
+    {
+     "key": "B",
+     "text": "10 years, from 2015 to 2025"
+    },
+    {
+     "key": "C",
+     "text": "15 years, from 2015 to 2030"
+    },
+    {
+     "key": "D",
+     "text": "25 years, from 2015 to 2040"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The SDGs are a 15-year plan with 17 interlinking goals, adopted in 2015 for 2030.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the plan runs to 2030"
+    },
+    {
+     "key": "B",
+     "rationale": "the plan runs to 2030"
+    },
+    {
+     "key": "D",
+     "rationale": "the plan ends in 2030"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.116",
+     "origin": "us_open"
+    },
+    {
+     "name": "The 17 Sustainable Development Goals, United Nations",
+     "page": "p.4",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1193",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What two things does the UHC Act promise all Filipinos in its general objectives?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Free private rooms and free medicines"
+    },
+    {
+     "key": "B",
+     "text": "A doctor in every barangay and free transport"
+    },
+    {
+     "key": "C",
+     "text": "Higher salaries and shorter waiting times"
+    },
+    {
+     "key": "D",
+     "text": "Equitable access and financial protection"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Act's objectives are equitable access to quality, affordable care and protection against financial risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not promised in the Act"
+    },
+    {
+     "key": "B",
+     "rationale": "not promised in the Act"
+    },
+    {
+     "key": "C",
+     "rationale": "not the Act's objectives"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1194",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A midwife's safe motherhood work is listed in a regional DOH report under one global goal. Which goal is it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Goal 5: gender equality for all"
+    },
+    {
+     "key": "B",
+     "text": "Goal 1: no poverty in any form"
+    },
+    {
+     "key": "C",
+     "text": "Goal 3: good health and well-being"
+    },
+    {
+     "key": "D",
+     "text": "Goal 2: zero hunger for all"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH says the Safe Motherhood Program contributes to SDG 3, good health and well-being.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a different goal"
+    },
+    {
+     "key": "B",
+     "rationale": "a different goal"
+    },
+    {
+     "key": "D",
+     "rationale": "a different goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH CHD Cordillera Program Briefer, DOH, 2020",
+     "page": "p.47",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1196",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man registers at the town's rural health unit as his primary care provider. He asks what this provider will do for him. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It will do all of his surgery itself"
+    },
+    {
+     "key": "B",
+     "text": "It will pay all of his hospital bills"
+    },
+    {
+     "key": "C",
+     "text": "It is his first contact and coordinates care"
+    },
+    {
+     "key": "D",
+     "text": "It will see him in emergencies alone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The primary care provider is the navigator, coordinator and first and continuing point of contact.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "surgery is higher-level care"
+    },
+    {
+     "key": "B",
+     "rationale": "PhilHealth pays bills"
+    },
+    {
+     "key": "D",
+     "rationale": "it gives continuing care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1197",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A patient's records show care at a barangay station, a rural health unit and a provincial hospital, all linked by referral. What does the UHC Act call this linked group?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A local health board of the province"
+    },
+    {
+     "key": "B",
+     "text": "A health care provider network"
+    },
+    {
+     "key": "C",
+     "text": "A barangay health system"
+    },
+    {
+     "key": "D",
+     "text": "An apex or end-referral hospital"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Primary to tertiary providers, public or private, with primary care as navigator form a health care provider network.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the board does not deliver care"
+    },
+    {
+     "key": "C",
+     "rationale": "it spans more than a barangay"
+    },
+    {
+     "key": "D",
+     "rationale": "the apex is one facility"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1200",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A provincial nurse wants a health plan that also counts toward the global goals. Which plan links best to SDG 3?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Track the number of roads paved this year"
+    },
+    {
+     "key": "B",
+     "text": "Track the number of cell towers built"
+    },
+    {
+     "key": "C",
+     "text": "Track the number of tourists who visit"
+    },
+    {
+     "key": "D",
+     "text": "Track maternal and child health outcomes"
+    }
+   ],
+   "answer": "D",
+   "rationale": "SDG 3 is about healthy lives and well-being, so health outcomes such as maternal and child health link to it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "roads are another goal"
+    },
+    {
+     "key": "B",
+     "rationale": "towers are another goal"
+    },
+    {
+     "key": "C",
+     "rationale": "tourism is another goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH CHD Cordillera Program Briefer, DOH, 2020",
+     "page": "p.47",
+     "origin": "philippine"
+    },
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.1",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1201",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A province's health officer wants to know whether its health system meets national targets. She asks the nurse which DOH tool measures this. Which tool should the nurse name?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The LGU Health Scorecard"
+    },
+    {
+     "key": "B",
+     "text": "The Malasakit patient experience form"
+    },
+    {
+     "key": "C",
+     "text": "The PhilHealth member ID card"
+    },
+    {
+     "key": "D",
+     "text": "The barangay household census"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The LGU Health Scorecard uses key performance indicators to monitor and evaluate the local health system.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that records patient experience"
+    },
+    {
+     "key": "C",
+     "rationale": "that identifies members"
+    },
+    {
+     "key": "D",
+     "rationale": "a census counts people"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.50",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1206",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A company clerk with a regular contract asks the nurse who pays his PhilHealth premium. He is a member in the formal economy. What does the 2013 Act say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He pays the whole premium himself"
+    },
+    {
+     "key": "B",
+     "text": "The government pays the whole premium"
+    },
+    {
+     "key": "C",
+     "text": "His employer pays the whole premium"
+    },
+    {
+     "key": "D",
+     "text": "He and his employer share it equally"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Formal economy members' premiums are shared equally by the employee and the employer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the employer shares it"
+    },
+    {
+     "key": "B",
+     "rationale": "he can pay"
+    },
+    {
+     "key": "C",
+     "rationale": "the employer shares it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10606, National Health Insurance Act of 2013",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1207",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A father asks who pays for the dengue surveillance the town is doing. What does the UHC Act say about paying for this kind of service?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The national government; free to families"
+    },
+    {
+     "key": "B",
+     "text": "Each family pays a fee for every visit"
+    },
+    {
+     "key": "C",
+     "text": "PhilHealth pays for each person reached"
+    },
+    {
+     "key": "D",
+     "text": "The barangay must raise the money itself"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Population-based services are financed by the national government through the DOH and are free at the point of service.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "population services are free"
+    },
+    {
+     "key": "C",
+     "rationale": "PhilHealth pays individual care"
+    },
+    {
+     "key": "D",
+     "rationale": "the national government funds it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3, p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1211",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the UHC Act, who is automatically included in the National Health Insurance Program?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only employed workers"
+    },
+    {
+     "key": "B",
+     "text": "Every Filipino citizen"
+    },
+    {
+     "key": "C",
+     "text": "Only senior citizens"
+    },
+    {
+     "key": "D",
+     "text": "Only indigents"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The UHC Act automatically includes every Filipino citizen in the National Health Insurance Program.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Act covers everyone"
+    },
+    {
+     "key": "C",
+     "rationale": "the Act covers everyone"
+    },
+    {
+     "key": "D",
+     "rationale": "the Act covers everyone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1212",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town's rural health unit, two private clinics and a lying-in centre agree to work together for the first level of care. What does the DOH call this group?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A local health board of the town"
+    },
+    {
+     "key": "B",
+     "text": "A Malasakit Center for the town"
+    },
+    {
+     "key": "C",
+     "text": "A DOH regional office"
+    },
+    {
+     "key": "D",
+     "text": "A primary care provider network"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A coordinated group of public, private or mixed primary care providers is a primary care provider network.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the board advises on budgets"
+    },
+    {
+     "key": "B",
+     "rationale": "that helps with hospital bills"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a DOH office"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1214",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman with a sudden severe injury is brought to the nearest hospital without seeing her primary care provider first. Is this allowed under the UHC Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No: she must see her provider first"
+    },
+    {
+     "key": "B",
+     "text": "No: she must wait for a referral form"
+    },
+    {
+     "key": "C",
+     "text": "Yes: emergencies may go straight to higher care"
+    },
+    {
+     "key": "D",
+     "text": "Yes, but she loses PhilHealth benefits"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Except in emergencies or serious cases, access to higher care is coordinated by the primary care provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "emergencies are the exception"
+    },
+    {
+     "key": "B",
+     "rationale": "emergencies need no form"
+    },
+    {
+     "key": "D",
+     "rationale": "benefits are not lost"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1215",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A trainee in the health office says, \"The Millennium Development Goals still guide our 2030 plans.\" The nurse must correct her. Which correction is right?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The eight MDGs ended in 2015; SDGs replaced them"
+    },
+    {
+     "key": "B",
+     "text": "She is right; the MDGs run to 2030"
+    },
+    {
+     "key": "C",
+     "text": "The MDGs grew into 169 separate goals"
+    },
+    {
+     "key": "D",
+     "text": "The MDGs were for rich countries alone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The eight MDGs aimed at 2015; the 2030 Agenda with seventeen SDGs followed them.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the MDGs ended in 2015"
+    },
+    {
+     "key": "C",
+     "rationale": "169 is the number of targets"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason they ended"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The 17 Sustainable Development Goals, United Nations",
+     "page": "p.3, p.4",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1219",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A planning nurse must name the SDG target that the UHC Act answers for her report. Which target should she name?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.1"
+    },
+    {
+     "key": "B",
+     "text": "3.4"
+    },
+    {
+     "key": "C",
+     "text": "3.8"
+    },
+    {
+     "key": "D",
+     "text": "3.9"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Target 3.8 is to achieve universal health coverage, including financial risk protection.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "about maternal deaths"
+    },
+    {
+     "key": "C",
+     "rationale": "about non-communicable diseases"
+    },
+    {
+     "key": "D",
+     "rationale": "about pollution deaths"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.3",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1220",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is vector control called a population-based health service?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is given inside a hospital"
+    },
+    {
+     "key": "B",
+     "text": "Its recipients are whole population groups"
+    },
+    {
+     "key": "C",
+     "text": "It is paid by each household"
+    },
+    {
+     "key": "D",
+     "text": "It treats one sick person at a time"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Population-based services such as vector control have population groups, not single persons, as recipients.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "setting does not define it"
+    },
+    {
+     "key": "C",
+     "rationale": "it is government-funded"
+    },
+    {
+     "key": "D",
+     "rationale": "that describes individual care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 2: population-based and individual-based services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1224",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A provincial health officer wants one program that serves both the UHC Act and the health SDGs. She asks the nurse to draft it. Which plan does WHO's view of first-contact care support best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Build one large hospital in the capital"
+    },
+    {
+     "key": "B",
+     "text": "Strengthen primary health care in every town"
+    },
+    {
+     "key": "C",
+     "text": "Fund overseas training for specialists"
+    },
+    {
+     "key": "D",
+     "text": "Buy new ambulances for the capitol"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO calls primary health care the programmatic engine for UHC and the health-related SDGs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one hospital misses most towns"
+    },
+    {
+     "key": "C",
+     "rationale": "specialists are one input"
+    },
+    {
+     "key": "D",
+     "rationale": "transport is one input"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1226",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay official pays the PhilHealth premium of a poor fisherman through a local program. What kind of member is the fisherman under the 2013 Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A lifetime member"
+    },
+    {
+     "key": "B",
+     "text": "A sponsored member"
+    },
+    {
+     "key": "C",
+     "text": "A formal economy member"
+    },
+    {
+     "key": "D",
+     "text": "A migrant worker member"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A sponsored member's contribution is paid by another individual, agency or private entity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he has not retired"
+    },
+    {
+     "key": "C",
+     "rationale": "he has no employer contract"
+    },
+    {
+     "key": "D",
+     "rationale": "he works at home"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10606, National Health Insurance Act of 2013",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1228",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 70-year-old father with low income lives with his son, a paying member. How can the father be covered under the 2013 Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "As his son's legal dependent"
+    },
+    {
+     "key": "B",
+     "text": "As a migrant worker"
+    },
+    {
+     "key": "C",
+     "text": "As a formal economy member"
+    },
+    {
+     "key": "D",
+     "text": "Not at all, at his age"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Parents sixty and above with low income are legal dependents of a member.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "he does not work abroad"
+    },
+    {
+     "key": "C",
+     "rationale": "he has no employer"
+    },
+    {
+     "key": "D",
+     "rationale": "age does not end coverage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10606, National Health Insurance Act of 2013",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1231",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOH MNCHN manual, what is the default catchment area for integrated services?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay where the family lives"
+    },
+    {
+     "key": "B",
+     "text": "The municipality and its health unit"
+    },
+    {
+     "key": "C",
+     "text": "The province-wide or city-wide system"
+    },
+    {
+     "key": "D",
+     "text": "The whole administrative region"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The province-wide or city-wide health system is the default catchment area for integrated services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too small to give every service"
+    },
+    {
+     "key": "B",
+     "rationale": "one town cannot give every service"
+    },
+    {
+     "key": "D",
+     "rationale": "the region is not the default"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1234",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A province asks who will contract its province-wide health system to deliver population-based services under the UHC Act. What should the nurse answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "PhilHealth's regional office"
+    },
+    {
+     "key": "B",
+     "text": "The Department of Health"
+    },
+    {
+     "key": "C",
+     "text": "The barangay council"
+    },
+    {
+     "key": "D",
+     "text": "Each private clinic in the area"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH contracts province-wide and city-wide health systems for population-based services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "PhilHealth contracts networks for individual care"
+    },
+    {
+     "key": "C",
+     "rationale": "barangays do not contract systems"
+    },
+    {
+     "key": "D",
+     "rationale": "clinics are contracted, they do not contract"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.5",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 3: province-wide and city-wide health systems and primary care networks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1235",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A student sorts the SDGs into groups for a report. Which set of five categories does the OpenStax text use?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Health, wealth, water, work, women"
+    },
+    {
+     "key": "B",
+     "text": "Rich, poor, urban, rural, global"
+    },
+    {
+     "key": "C",
+     "text": "People, planet, prosperity, peace, partnerships"
+    },
+    {
+     "key": "D",
+     "text": "Past, present, future, local, national"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The SDGs are organised into five categories: people, planet, prosperity, peace and partnerships.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the categories used"
+    },
+    {
+     "key": "B",
+     "rationale": "not the categories used"
+    },
+    {
+     "key": "D",
+     "rationale": "not the categories used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.117",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The Sustainable Development Goals: seventeen goals and the health goal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1237",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family with no money asks the nurse whether they can use dental and mental health services under UHC. What should she answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yes: medical, dental, mental and emergency care"
+    },
+    {
+     "key": "B",
+     "text": "No: dental care is not part of the Act"
+    },
+    {
+     "key": "C",
+     "text": "No: mental health is not part of the Act"
+    },
+    {
+     "key": "D",
+     "text": "Only after they pay their premiums"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Every Filipino has immediate eligibility for medical, dental, mental and emergency services.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dental care is covered"
+    },
+    {
+     "key": "C",
+     "rationale": "mental health is covered"
+    },
+    {
+     "key": "D",
+     "rationale": "eligibility is immediate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1238",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A new mayor wants a plan that moves his town toward the UHC Act's promise. Which plan fits the Act best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Register every resident with a primary care provider"
+    },
+    {
+     "key": "B",
+     "text": "Build a large private hospital in town first"
+    },
+    {
+     "key": "C",
+     "text": "Charge fees to fund the town's health centre"
+    },
+    {
+     "key": "D",
+     "text": "Send all patients straight to the city hospital"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The Act gives every Filipino a primary care provider who navigates and coordinates care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the Act starts with primary care"
+    },
+    {
+     "key": "C",
+     "rationale": "fees work against the Act"
+    },
+    {
+     "key": "D",
+     "rationale": "higher care goes through primary care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Universal Health Care 1: what the Act promises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1240",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town counts how many residents received the basic health services they needed this year. Which part of target 3.8 does this count measure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Household out-of-pocket spending on health"
+    },
+    {
+     "key": "B",
+     "text": "The number of SDG goals adopted"
+    },
+    {
+     "key": "C",
+     "text": "Coverage of essential health services"
+    },
+    {
+     "key": "D",
+     "text": "The salaries of the town's health workers"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Indicator 3.8.1 is the coverage of essential health services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the second indicator"
+    },
+    {
+     "key": "B",
+     "rationale": "not an indicator of 3.8"
+    },
+    {
+     "key": "D",
+     "rationale": "not an indicator of 3.8"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.4",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1241",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the UHC Act, how many types of PhilHealth membership are there?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The UHC Act simplifies membership into two types: direct and indirect contributors.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a slip in counting"
+    },
+    {
+     "key": "C",
+     "rationale": "a slip in counting"
+    },
+    {
+     "key": "D",
+     "rationale": "the 2013 Act's categories"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1243",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are some Filipinos called indirect contributors to PhilHealth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They pay double premiums every month"
+    },
+    {
+     "key": "B",
+     "text": "The national government pays their premium"
+    },
+    {
+     "key": "C",
+     "text": "They are not members of PhilHealth"
+    },
+    {
+     "key": "D",
+     "text": "Their employer pays everything for them"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Indirect contributors' premiums are subsidised by the national government.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they pay nothing directly"
+    },
+    {
+     "key": "C",
+     "rationale": "every Filipino is a member"
+    },
+    {
+     "key": "D",
+     "rationale": "employees are direct contributors"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1245",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A city reports full service coverage but many families still borrow to pay hospital bills. How should the nurse judge its progress on target 3.8?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Met: coverage is all that the target counts"
+    },
+    {
+     "key": "B",
+     "text": "Met: borrowing is a private family matter"
+    },
+    {
+     "key": "C",
+     "text": "Not yet met: financial protection is weak"
+    },
+    {
+     "key": "D",
+     "text": "Not yet met: it needs more hospitals"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Target 3.8 includes financial risk protection, so heavy family spending means the target is not yet met.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "protection is part of 3.8"
+    },
+    {
+     "key": "B",
+     "rationale": "spending is measured"
+    },
+    {
+     "key": "D",
+     "rationale": "beds are not the gap"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SDG Goal 3 targets and indicators, United Nations",
+     "page": "p.3, p.4",
+     "origin": "other"
+    }
+   ],
+   "lesson_title": "How Universal Health Care and the SDGs fit together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1249",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family asks what PhilHealth covers under the 2013 Act if their child needs care. Which list matches the Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Inpatient care in a hospital alone"
+    },
+    {
+     "key": "B",
+     "text": "Inpatient, outpatient, emergency and transfer care"
+    },
+    {
+     "key": "C",
+     "text": "Outpatient medicines from a pharmacy alone"
+    },
+    {
+     "key": "D",
+     "text": "Private rooms and their amenities"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The Act lists inpatient care, outpatient care, and emergency and transfer services among the benefits.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "outpatient care is included"
+    },
+    {
+     "key": "C",
+     "rationale": "inpatient care is included"
+    },
+    {
+     "key": "D",
+     "rationale": "amenities are not listed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10606, National Health Insurance Act of 2013",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "PhilHealth: membership and benefits under the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

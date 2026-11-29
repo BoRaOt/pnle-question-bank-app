@@ -1,0 +1,816 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-III-2-d",
+ "questions": [
+  {
+   "id": "Q-NP2-0019",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lani on combined pills calls the barangay health station. She forgot one pill yesterday and remembered today. What should the nurse tell her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the pack and wait for her period"
+    },
+    {
+     "key": "B",
+     "text": "Take the missed pill now and continue as usual"
+    },
+    {
+     "key": "C",
+     "text": "Skip the missed pill and start a new pack"
+    },
+    {
+     "key": "D",
+     "text": "Take three pills now to catch up"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO: missed 1 or 2 pills, take a hormonal pill as soon as possible and keep taking pills as usual; little or no risk of pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping raises pregnancy risk"
+    },
+    {
+     "key": "C",
+     "rationale": "a new pack is not needed"
+    },
+    {
+     "key": "D",
+     "rationale": "three pills are not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Family Planning: A Global Handbook for Providers, WHO, 2018",
+     "page": "p.35",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Temporary methods 2: combined and progestin-only pills",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0022",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ana, 30, comes to the barangay health station for her DMPA injection six weeks late. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the injection as if nothing happened and book the next one"
+    },
+    {
+     "key": "B",
+     "text": "Assess her and refer her to a provider, as she is past the grace period"
+    },
+    {
+     "key": "C",
+     "text": "Send her home to return next month for the injection"
+    },
+    {
+     "key": "D",
+     "text": "Double the dose today to make up for the late injection"
+    }
+   ],
+   "answer": "B",
+   "rationale": "DMPA can be given up to 4 weeks late; if more than 4 weeks late, another method is used and she sees a health provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "beyond 4 weeks needs assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "delay leaves her unprotected"
+    },
+    {
+     "key": "D",
+     "rationale": "doubling is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.106",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 3: injectables and implants",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0117",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Up to when after childbirth can a copper IUD be inserted before the woman leaves the facility?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Within 48 hours after childbirth"
+    },
+    {
+     "key": "B",
+     "text": "Within 2 weeks after childbirth"
+    },
+    {
+     "key": "C",
+     "text": "At 3 weeks after childbirth"
+    },
+    {
+     "key": "D",
+     "text": "Only after 6 months"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Copper IUD postpartum: post-placental within 10 minutes or immediate postpartum within 48 hours; from 48 hours to 4 weeks it is not recommended.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "2 weeks falls in the delay window"
+    },
+    {
+     "key": "C",
+     "rationale": "3 weeks falls in the delay window"
+    },
+    {
+     "key": "D",
+     "rationale": "six months is not the limit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.155",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 4: the intrauterine device",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0120",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman calls three days after a condom broke. She asks if anything can still prevent pregnancy. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nothing can be done for her once the first hour has passed"
+    },
+    {
+     "key": "B",
+     "text": "She must wait for a missed period first, then ask again"
+    },
+    {
+     "key": "C",
+     "text": "Emergency contraception works within 5 days, best if used soon"
+    },
+    {
+     "key": "D",
+     "text": "Emergency pills are taken every day as her regular method"
+    }
+   ],
+   "answer": "C",
+   "rationale": "EC is recommended within 5 days after unprotected sex and is more effective the sooner it is used; it is not a regular method.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the window is 5 days"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting loses the window"
+    },
+    {
+     "key": "D",
+     "rationale": "EC is not a regular method"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.139",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Emergency contraception: what the WHO handbook says",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0220",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man at a health centre asks how to use condoms. The nurse has checked he knows how to open the pack. What should she teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wash and reuse a condom up to three times"
+    },
+    {
+     "key": "B",
+     "text": "Use a new condom for every act of sex"
+    },
+    {
+     "key": "C",
+     "text": "Use two condoms at once for more protection"
+    },
+    {
+     "key": "D",
+     "text": "Use a condom past its expiry date if unopened"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Use a new condom for each act of sex; check the pack and expiry date.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "reuse is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "doubling is not the teaching"
+    },
+    {
+     "key": "D",
+     "rationale": "expired condoms are not used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.209",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 1: condoms and other barriers",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0223",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Joy, 24, chose combined pills at the rural health unit and was taught how to start them. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I can start the pills on any day with no backup needed"
+    },
+    {
+     "key": "B",
+     "text": "I must wait three months after my period ends to start the pills"
+    },
+    {
+     "key": "C",
+     "text": "I will take the pills on the days before we have sex"
+    },
+    {
+     "key": "D",
+     "text": "If I start after day 5 of my period, I will use a backup for 7 days"
+    }
+   ],
+   "answer": "D",
+   "rationale": "COCs are best started within the first five days of menses; starting after day 5 needs abstinence or a backup for 7 days.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a backup is needed after day 5"
+    },
+    {
+     "key": "B",
+     "rationale": "no waiting is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "pills are taken daily"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.60",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 2: combined and progestin-only pills",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0642",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are condoms advised for a couple at risk of infection even if the woman uses another method?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Condoms protect against both pregnancy and STIs, including HIV"
+    },
+    {
+     "key": "B",
+     "text": "Condoms make other methods unnecessary"
+    },
+    {
+     "key": "C",
+     "text": "Condoms stop all the side effects of the other methods"
+    },
+    {
+     "key": "D",
+     "text": "Condoms are the most effective method of all"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The condom is the only method in the Philippine FP Program with dual protection against pregnancy and STIs including HIV.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "other methods may still be used"
+    },
+    {
+     "key": "C",
+     "rationale": "side effects are not the point"
+    },
+    {
+     "key": "D",
+     "rationale": "implants and IUDs are more effective"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.223",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 1: condoms and other barriers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0643",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How often should a woman take her combined pills?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only on days she has sex"
+    },
+    {
+     "key": "B",
+     "text": "Once a week"
+    },
+    {
+     "key": "C",
+     "text": "Every day at the same time"
+    },
+    {
+     "key": "D",
+     "text": "Only during her period"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pills should be taken daily at the same time each day.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pills are taken daily"
+    },
+    {
+     "key": "B",
+     "rationale": "weekly is not the method"
+    },
+    {
+     "key": "D",
+     "rationale": "they are taken all cycle"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.59",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 2: combined and progestin-only pills",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0645",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lisa is due for her DMPA injection but will be away for three weeks. She asks if being late is safe. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DMPA may be given up to 4 weeks late, but come on time"
+    },
+    {
+     "key": "B",
+     "text": "Any delay at all makes her DMPA useless from then on"
+    },
+    {
+     "key": "C",
+     "text": "She can take two injections at once when she returns home"
+    },
+    {
+     "key": "D",
+     "text": "She should stop DMPA and wait for her period to return"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Injection of DMPA can be given up to 4 weeks late; she should try to come on time but come back no matter how late.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a short delay is allowed"
+    },
+    {
+     "key": "C",
+     "rationale": "doubling is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping is not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.107",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 3: injectables and implants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0646",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four IUD users call the rural health unit clinic this morning. Which one should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A user with abdominal pain and unusual discharge"
+    },
+    {
+     "key": "B",
+     "text": "A user asking how to check her strings"
+    },
+    {
+     "key": "C",
+     "text": "A user with slightly heavier periods"
+    },
+    {
+     "key": "D",
+     "text": "A user asking when her IUD expires"
+    }
+   ],
+   "answer": "A",
+   "rationale": "PAINS warning signs include abdominal pain, infection or unusual discharge and need an immediate visit.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "string checks are teaching"
+    },
+    {
+     "key": "C",
+     "rationale": "heavier periods are a common change"
+    },
+    {
+     "key": "D",
+     "rationale": "expiry is a routine question"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.152",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 4: the intrauterine device",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0647",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn taught a client at the health centre about emergency contraception. Which statement shows the client understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is for emergencies, so I will choose a regular method too"
+    },
+    {
+     "key": "B",
+     "text": "I will use it as my main method every month from now on"
+    },
+    {
+     "key": "C",
+     "text": "It protects me from STIs as well as from pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "It works even if I take it a month after sex"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Repeated ECP use as the main method calls for counselling on regular, more effective methods; EC does not protect against STIs and must be used within 5 days.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "regular methods are advised"
+    },
+    {
+     "key": "C",
+     "rationale": "it does not prevent STIs"
+    },
+    {
+     "key": "D",
+     "rationale": "the window is 5 days"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.140",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Emergency contraception: what the WHO handbook says",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0648",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman with an implant has a new severe headache with blurred vision. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her headaches are a normal side effect"
+    },
+    {
+     "key": "B",
+     "text": "Remove the implant herself"
+    },
+    {
+     "key": "C",
+     "text": "Measure her BP and refer her for evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Give her pain medicine and send her home"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If headaches change after implant insertion, with blurred vision or other signs, the client is examined, BP is measured, and the implant may be removed by a trained provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "changed headaches need evaluation"
+    },
+    {
+     "key": "B",
+     "rationale": "removal needs a trained provider"
+    },
+    {
+     "key": "D",
+     "rationale": "she needs assessment, not only pills"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.138, p.139",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 3: injectables and implants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0660",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Rhea is planning follow-up teaching for women on combined pills. Which plan best fits the handbook?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach that pills cause birth defects if a woman gets pregnant on them"
+    },
+    {
+     "key": "B",
+     "text": "Teach them to change pill brands each time they get a headache"
+    },
+    {
+     "key": "C",
+     "text": "Teach that pills cause lasting infertility after long use"
+    },
+    {
+     "key": "D",
+     "text": "Teach daily use, missed-pill steps, and to report leg swelling or chest pain"
+    }
+   ],
+   "answer": "D",
+   "rationale": "COC users take pills daily and learn missed-pill rules; estrogen may cause clots, stroke or heart attack. COCs do not cause birth defects or infertility, and brands are not changed for minor effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "COCs do not cause birth defects"
+    },
+    {
+     "key": "B",
+     "rationale": "minor effects do not need a new brand"
+    },
+    {
+     "key": "C",
+     "rationale": "COCs do not cause infertility"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.58, p.60",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 2: combined and progestin-only pills",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0661",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After an IUD insertion at the rural health unit, the client asks for antibiotics to prevent infection. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Every client needs a week of antibiotics"
+    },
+    {
+     "key": "B",
+     "text": "Routine antibiotics are not given after IUD insertion"
+    },
+    {
+     "key": "C",
+     "text": "She should take her friend's antibiotics"
+    },
+    {
+     "key": "D",
+     "text": "She should take antibiotics before every monthly period"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The handbook says not to provide routine antibiotics after IUD insertion; infection risk is low with proper infection prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are not routine"
+    },
+    {
+     "key": "C",
+     "rationale": "sharing medicine is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.159",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 4: the intrauterine device",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0810",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-d",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At an FP clinic in a rural health unit, four method users return today. Who needs the nurse's attention first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A DMPA user with no monthly bleeding"
+    },
+    {
+     "key": "B",
+     "text": "An implant user with irregular spotting"
+    },
+    {
+     "key": "C",
+     "text": "A pill user with mild nausea in the first month"
+    },
+    {
+     "key": "D",
+     "text": "An implant user with a new headache and blurred vision"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Bleeding changes with implants and DMPA, and mild nausea early on COCs, are common and not harmful; a new headache with blurred vision needs evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no bleeding is common with DMPA"
+    },
+    {
+     "key": "B",
+     "rationale": "irregular bleeding is common with implants"
+    },
+    {
+     "key": "C",
+     "rationale": "early nausea usually passes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.139, p.112",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Temporary methods 3: injectables and implants",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

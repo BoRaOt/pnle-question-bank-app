@@ -1,0 +1,330 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-C-8",
+ "questions": [
+  {
+   "id": "Q-NP5-0062",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is breathing deep and laboured in diabetic ketoacidosis but not typically in the hyperosmolar state?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sodium is very high only in ketoacidosis, not in the other"
+    },
+    {
+     "key": "B",
+     "text": "Dehydration is worse in ketoacidosis"
+    },
+    {
+     "key": "C",
+     "text": "Sugar is higher in ketoacidosis"
+    },
+    {
+     "key": "D",
+     "text": "Ketones make the blood acidic only in ketoacidosis"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Ketoacidosis makes ketones that cause metabolic acidosis and deep Kussmaul breathing, while in the hyperosmolar state the blood pH stays normal and no ketones form.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "high sodium marks the other state"
+    },
+    {
+     "key": "B",
+     "rationale": "dehydration is often worse in the other state"
+    },
+    {
+     "key": "C",
+     "rationale": "sugar is usually higher in the other state"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ketoacidosis and the hyperosmolar emergency side by side",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0162",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does diabetic ketoacidosis usually not occur in the hyperosmolar hyperglycaemic state?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The sugar is too low to cause ketones"
+    },
+    {
+     "key": "B",
+     "text": "The kidneys remove all ketones at once"
+    },
+    {
+     "key": "C",
+     "text": "Some insulin is still made, so fat is not broken into ketones"
+    },
+    {
+     "key": "D",
+     "text": "No insulin at all is made by the pancreas in this state"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In type 2 diabetes the pancreas still makes some insulin that moves glucose into cells, so fatty acids are not broken into ketones, yet blood sugar climbs so high that severe dehydration follows.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sugar is extremely high"
+    },
+    {
+     "key": "B",
+     "rationale": "ketones are not formed"
+    },
+    {
+     "key": "D",
+     "rationale": "some insulin is still produced"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.876",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The hyperosmolar emergency",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0689",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ben, 78, with type 2 diabetes, is recovering from the hyperosmolar hyperglycaemic state. His daughter asks what caused it. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It cannot happen again once treated"
+    },
+    {
+     "key": "B",
+     "text": "Illness or infection can trigger very high sugar over days"
+    },
+    {
+     "key": "C",
+     "text": "It happens suddenly within an hour of a big meal"
+    },
+    {
+     "key": "D",
+     "text": "It is caused by too much insulin"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The hyperosmolar hyperglycaemic state develops slowly over days to weeks and is usually triggered by illness, infection or poor diabetes control, so teaching covers early action during sick days.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it can recur with illness"
+    },
+    {
+     "key": "C",
+     "rationale": "it develops over days to weeks"
+    },
+    {
+     "key": "D",
+     "rationale": "it is caused by very high sugar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.876",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The hyperosmolar emergency",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0692",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the hyperosmolar hyperglycaemic state life-threatening even without ketones?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Potassium always becomes dangerously low"
+    },
+    {
+     "key": "B",
+     "text": "The blood sugar drops too low"
+    },
+    {
+     "key": "C",
+     "text": "Extreme sugar pulls water from cells, causing severe dehydration"
+    },
+    {
+     "key": "D",
+     "text": "The blood becomes very acidic from the ketones it makes"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In this state the blood glucose becomes so high that severe cellular dehydration occurs, leading to life-threatening low blood pressure and high serum sodium.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the main danger described"
+    },
+    {
+     "key": "B",
+     "rationale": "the sugar is very high"
+    },
+    {
+     "key": "D",
+     "rationale": "ketones are absent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.876",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The hyperosmolar emergency",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0707",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Rosa, 80, with type 2 diabetes, is brought in confused and very dry after a week of fever. Her sugar is extremely high but her urine shows no ketones. What should the nurse prepare first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fluid restriction to avoid overload"
+    },
+    {
+     "key": "B",
+     "text": "IV fluids to correct severe dehydration"
+    },
+    {
+     "key": "C",
+     "text": "A high-sugar snack for the confusion"
+    },
+    {
+     "key": "D",
+     "text": "A sedative for her restlessness"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The hyperosmolar hyperglycaemic state causes extreme dehydration, high sodium, confusion and coma, and it is treated with IV fluids, insulin infusion and electrolyte correction.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she is severely dry"
+    },
+    {
+     "key": "C",
+     "rationale": "her sugar is already very high"
+    },
+    {
+     "key": "D",
+     "rationale": "this hides the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.876",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The hyperosmolar emergency",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0825",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the hyperosmolar hyperglycaemic state carry a higher risk of death than diabetic ketoacidosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It causes a very acidic blood pH"
+    },
+    {
+     "key": "B",
+     "text": "It develops slowly and leads to severe dehydration"
+    },
+    {
+     "key": "C",
+     "text": "It always occurs in young people with type 1 diabetes"
+    },
+    {
+     "key": "D",
+     "text": "It is treated in a different unit with weaker treatment"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The hyperosmolar hyperglycaemic state develops slowly, sometimes over weeks, with chronic high sugar leading to severe dehydration, weakness and confusion, and it has a much higher mortality than ketoacidosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the blood pH stays normal"
+    },
+    {
+     "key": "C",
+     "rationale": "it is more common in type 2"
+    },
+    {
+     "key": "D",
+     "rationale": "treatment is the same in the ICU"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.913",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The hyperosmolar emergency",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-I-6",
+ "questions": [
+  {
+   "id": "Q-NP2-0003",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At 22 weeks, Aling Nena reports burning on urination. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it so she can be checked for a urinary infection"
+    },
+    {
+     "key": "B",
+     "text": "Tell her frequent urination is normal and needs nothing"
+    },
+    {
+     "key": "C",
+     "text": "Advise her to drink less water so she voids less"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to wait at home until the burning goes away"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Frequency is normal, but dysuria points to a UTI, which needs evaluation and treatment because it can progress to pyelonephritis and preterm contractions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dysuria is not simple frequency"
+    },
+    {
+     "key": "C",
+     "rationale": "less water does not treat infection"
+    },
+    {
+     "key": "D",
+     "rationale": "untreated UTI can progress"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.526",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The goals of prenatal assessment and evaluation",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0008",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-6",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health centre is preparing a leaflet on danger signs for pregnant women. Which plan best matches WHO advice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until the next scheduled visit for any vaginal bleeding or headache"
+    },
+    {
+     "key": "B",
+     "text": "Go to the facility if the baby stops moving for a whole week"
+    },
+    {
+     "key": "C",
+     "text": "Go at once, day or night, for bleeding, convulsions or severe headache with blurred vision"
+    },
+    {
+     "key": "D",
+     "text": "Call the midwife if a fever lasts for several days in a row"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO advises going to the health facility immediately, without waiting, for vaginal bleeding, convulsions, severe headache with blurred vision, fever with weakness, severe abdominal pain or fast or difficult breathing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bleeding cannot wait"
+    },
+    {
+     "key": "B",
+     "rationale": "a week is far too long"
+    },
+    {
+     "key": "D",
+     "rationale": "fever with weakness needs care at once"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.58",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Danger signs in pregnancy every woman must know",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0205",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A trained barangay health worker will visit a pregnant woman at home this week. Which prenatal task can the nurse assign to her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Deciding whether her new back pain is a sign of preterm labour"
+    },
+    {
+     "key": "B",
+     "text": "Reminding the woman to bring her maternal record to every visit"
+    },
+    {
+     "key": "C",
+     "text": "Judging whether her vomiting is hyperemesis"
+    },
+    {
+     "key": "D",
+     "text": "Choosing the place of birth for her"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Reinforcing a simple instruction needs no judgment; interpreting symptoms and deciding the place of birth are clinical decisions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "interpreting symptoms needs judgment"
+    },
+    {
+     "key": "C",
+     "rationale": "diagnosis needs judgment"
+    },
+    {
+     "key": "D",
+     "rationale": "birth place is decided with the provider"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.58",
+     "origin": "who"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The goals of prenatal assessment and evaluation",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0567",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman at 30 weeks reports fluid leaking from her vagina since morning. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her this is the normal discharge of late pregnancy"
+    },
+    {
+     "key": "B",
+     "text": "Advise her to rest and wait for labour"
+    },
+    {
+     "key": "C",
+     "text": "Report it for evaluation of ruptured membranes or infection"
+    },
+    {
+     "key": "D",
+     "text": "Tell her it is only urine from pressure"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Leaking fluid from the vagina may mean vaginitis or premature rupture of membranes and needs evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "leaking fluid is not ordinary discharge"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting risks infection"
+    },
+    {
+     "key": "D",
+     "rationale": "it may not be urine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.526",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The goals of prenatal assessment and evaluation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0569",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-6",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Mila is setting up a prenatal routine for a new barangay health station. When should she have each woman prepare and review a birth and emergency plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prepared at the first visit and reviewed at each follow-up"
+    },
+    {
+     "key": "B",
+     "text": "Prepared when labour starts and the family is gathered"
+    },
+    {
+     "key": "C",
+     "text": "Prepared at the first visit and then kept the same"
+    },
+    {
+     "key": "D",
+     "text": "Prepared for women with problems, reviewed at each visit"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The birth and emergency plan is prepared at the first antenatal visit, reviewed at each follow-up and modified if complications arise.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "labour is too late"
+    },
+    {
+     "key": "C",
+     "rationale": "it is updated as needed"
+    },
+    {
+     "key": "D",
+     "rationale": "every woman needs a plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.44",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The birth plan and getting ready for labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0804",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-6",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy taught danger signs to a pregnant woman and her husband. Which statement shows they understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "We will wait for daylight before going for any problem"
+    },
+    {
+     "key": "B",
+     "text": "We will go only if the bleeding is heavy for a day"
+    },
+    {
+     "key": "C",
+     "text": "We will wait for the next visit if she has convulsions"
+    },
+    {
+     "key": "D",
+     "text": "We will go at once if she has vaginal bleeding, even at night"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For danger signs such as vaginal bleeding or convulsions, the woman goes to the facility immediately, day or night, without waiting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting for daylight delays care"
+    },
+    {
+     "key": "B",
+     "rationale": "any bleeding needs care at once"
+    },
+    {
+     "key": "C",
+     "rationale": "convulsions need care at once"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.58",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Danger signs in pregnancy every woman must know",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

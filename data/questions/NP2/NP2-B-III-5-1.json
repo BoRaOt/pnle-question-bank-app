@@ -1,0 +1,330 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-5-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0286",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four children are seen at a health centre in Cavite. Which child should the nurse assess first for diabetes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 6-year-old who drinks more water after playing outside"
+    },
+    {
+     "key": "B",
+     "text": "A 3-year-old who still wets the bed at night"
+    },
+    {
+     "key": "C",
+     "text": "A toilet-trained 6-year-old now wetting the bed, drinking a lot and losing weight"
+    },
+    {
+     "key": "D",
+     "text": "A 7-year-old who eats much more than usual during a growth spurt"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Polyuria and polydipsia are hallmark signs; new bedwetting in a previously dry child with weight loss suggests diabetes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "thirst after play is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "night wetting at 3 is common"
+    },
+    {
+     "key": "D",
+     "rationale": "eating more in a spurt is normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.222",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Type 1 diabetes in children 1: why insulin is missing and how it shows",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0287",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Cora reviews a home log for a child with type 1 diabetes. Which entry should she refer to a diabetes specialist the same day?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Glucose was a little high after a party"
+    },
+    {
+     "key": "B",
+     "text": "He had one mild low that resolved with juice"
+    },
+    {
+     "key": "C",
+     "text": "He checked his sugar before football"
+    },
+    {
+     "key": "D",
+     "text": "Blood and urine ketones are high"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Significantly raised blood or urine ketones need urgent same-day specialist referral to prevent DKA.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one high after a party needs review, not same-day referral"
+    },
+    {
+     "key": "B",
+     "rationale": "a treated mild low needs follow-up teaching"
+    },
+    {
+     "key": "C",
+     "rationale": "checking before sport is correct"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.226",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Type 1 diabetes in children 2: insulin, food, play and low blood sugar",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0445",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ben, 9, with known type 1 diabetes, is shaky, sweaty, hungry and irritable but awake and able to swallow. What should the school nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give his next insulin dose a little early"
+    },
+    {
+     "key": "B",
+     "text": "Check his blood sugar and give fast-acting sugar by mouth"
+    },
+    {
+     "key": "C",
+     "text": "Send him home so he can rest in bed"
+    },
+    {
+     "key": "D",
+     "text": "Wait to see whether the shaking stops"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Shakiness, irritability, confusion and hunger point to hypoglycaemia; check glucose and give oral glucose at once if he is conscious and can swallow.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "insulin lowers sugar further"
+    },
+    {
+     "key": "C",
+     "rationale": "sending him home delays treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting lets the low worsen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.227",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Type 1 diabetes in children 1: why insulin is missing and how it shows",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0446",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A school is preparing for a pupil with type 1 diabetes. Which school plan should the nurse help them make?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teachers know the signs of low sugar and keep fast sugar ready"
+    },
+    {
+     "key": "B",
+     "text": "The pupil skips all sports to stay safe"
+    },
+    {
+     "key": "C",
+     "text": "The pupil waits for a parent to arrive before any treatment is given"
+    },
+    {
+     "key": "D",
+     "text": "Sweets are banned from his bag at all times"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hypoglycaemia is recognised and treated immediately with oral glucose such as tablets, soda, sugar or candies when the child is conscious.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "exercise is encouraged with monitoring"
+    },
+    {
+     "key": "C",
+     "rationale": "treatment cannot wait for a parent"
+    },
+    {
+     "key": "D",
+     "rationale": "fast sugar is part of the plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.227",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Type 1 diabetes in children 2: insulin, food, play and low blood sugar",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0448",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 10-year-old with type 1 diabetes has vomiting, abdominal pain and is drowsy. The nurse has checked his blood sugar and it is very high. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Arrange immediate transfer to hospital"
+    },
+    {
+     "key": "B",
+     "text": "Give him sweets by mouth"
+    },
+    {
+     "key": "C",
+     "text": "Let him sleep and recheck in the morning"
+    },
+    {
+     "key": "D",
+     "text": "Give him a large glass of soda"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Vomiting, abdominal pain and altered sensorium with high sugar suggest a hyperglycaemic crisis such as DKA; secure IV access, give basic care and transfer at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sweets raise sugar further"
+    },
+    {
+     "key": "C",
+     "rationale": "drowsiness is a danger sign"
+    },
+    {
+     "key": "D",
+     "rationale": "soda raises sugar further"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.227, p.222",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Type 1 diabetes in children 1: why insulin is missing and how it shows",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0463",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newly diagnosed 8-year-old with type 1 diabetes is starting an afternoon sports club. The nurse has reviewed his insulin plan. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him to skip sports to avoid low sugar"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to check his sugar once each morning before he eats"
+    },
+    {
+     "key": "C",
+     "text": "Teach the family to check his sugar before, during and after exercise"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to stop insulin on sports days"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Children with type 1 diabetes check glucose often before, during and after exercise to prevent and treat low and high sugar.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "exercise is encouraged"
+    },
+    {
+     "key": "B",
+     "rationale": "morning checks miss exercise lows"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping insulin risks crisis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.226",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Type 1 diabetes in children 1: why insulin is missing and how it shows",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,708 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-E-4",
+ "questions": [
+  {
+   "id": "Q-NP3-0070",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the aim of secondary prevention in cancer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoiding risk factors before disease starts"
+    },
+    {
+     "key": "B",
+     "text": "Finding cancer early when treatment works best"
+    },
+    {
+     "key": "C",
+     "text": "Limiting disability after treatment"
+    },
+    {
+     "key": "D",
+     "text": "Treating cancer pain at the end of life"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Secondary prevention detects cancer when treatment has the best chance of a good outcome, through screening and awareness of early signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is primary prevention"
+    },
+    {
+     "key": "C",
+     "rationale": "that is tertiary prevention"
+    },
+    {
+     "key": "D",
+     "rationale": "that is palliation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1280",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Preventing cancer and finding it early",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0075",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Diño, 57, has a red, sore area of skin where he receives radiation. He wants to rub on a scented lotion. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage any lotion he likes"
+    },
+    {
+     "key": "B",
+     "text": "Advise tight clothing to protect the area"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to scrub the area daily"
+    },
+    {
+     "key": "D",
+     "text": "Advise only creams approved by the radiation team"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Radiation dermatitis needs special care: avoid constricting clothes, limit lotions to those approved by the radiation oncologist and manage pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lotions are limited"
+    },
+    {
+     "key": "B",
+     "rationale": "constricting garments are avoided"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1292",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Radiation therapy from outside the body",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0080",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Fe, 70, has advanced cancer with moderate pain. Under the DOH guideline's two-step approach, low-dose strong opioid was started. Which finding shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She still cries out with every turn"
+    },
+    {
+     "key": "B",
+     "text": "She refuses meals from pain"
+    },
+    {
+     "key": "C",
+     "text": "She cannot sleep from pain"
+    },
+    {
+     "key": "D",
+     "text": "She reports less pain and can rest and move"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH Omnibus guideline uses a two-step ladder for moderate to severe cancer pain, starting a low-dose strong opioid; less pain with better rest shows success.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain is not controlled"
+    },
+    {
+     "key": "B",
+     "rationale": "pain is not controlled"
+    },
+    {
+     "key": "C",
+     "rationale": "pain is not controlled"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.204",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Cancer pain and how it is controlled",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0268",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does hepatitis B vaccination help prevent liver cancer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The vaccine kills cancer cells"
+    },
+    {
+     "key": "B",
+     "text": "Liver cancer is caused by alcohol alone"
+    },
+    {
+     "key": "C",
+     "text": "Chronic hepatitis B raises liver cancer risk"
+    },
+    {
+     "key": "D",
+     "text": "The vaccine lowers cholesterol"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Chronic HBV or HCV infection is a risk factor for hepatocellular carcinoma, and prevention includes screening and treating hepatitis B and C.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it prevents infection"
+    },
+    {
+     "key": "B",
+     "rationale": "several causes exist"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not related"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.250",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Liver cancer",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0269",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is an early sign of colon cancer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yellow skin and eyes"
+    },
+    {
+     "key": "B",
+     "text": "A change in bowel habits"
+    },
+    {
+     "key": "C",
+     "text": "A dry cough"
+    },
+    {
+     "key": "D",
+     "text": "Swollen ankles"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Early colon cancer symptoms are changes in bowel habits or stool appearance and microscopic blood loss; later, visible bleeding, fatigue or weight loss.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not an early colon sign"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not related"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not related"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Colon and rectal cancer 1: risk, signs and screening",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0270",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does a healthy stoma look like?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Moist and pink or red"
+    },
+    {
+     "key": "B",
+     "text": "Dry and pale"
+    },
+    {
+     "key": "C",
+     "text": "Purple or black"
+    },
+    {
+     "key": "D",
+     "text": "Bluish and swollen"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A healthy, healed stoma appears moist and dark red or pink; a dry, pale, bluish, purple or black stoma is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "report this in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "report this in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "report this in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.606",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Colon and rectal cancer 2: bowel surgery and colostomy care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0277",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, 52, has never had any breast screening. Under the DOH guideline, what should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to wait for a lump to appear"
+    },
+    {
+     "key": "B",
+     "text": "Advise her to have mammography screening"
+    },
+    {
+     "key": "C",
+     "text": "Tell her screening starts at age 70"
+    },
+    {
+     "key": "D",
+     "text": "Advise only a yearly chest X-ray"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH Omnibus guideline screens all women aged 50 to 69 with mammography every 1 to 2 years.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "screening finds early disease"
+    },
+    {
+     "key": "C",
+     "rationale": "the DOH range starts earlier"
+    },
+    {
+     "key": "D",
+     "rationale": "not the breast screening test"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.83",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Preventing cancer and finding it early",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0600",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Basa, 62, has nausea from chemotherapy and wants to take an unlabelled herbal remedy from a neighbour. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take the prescribed antiemetic and ask before any remedy"
+    },
+    {
+     "key": "B",
+     "text": "Use the remedy instead of his medicine"
+    },
+    {
+     "key": "C",
+     "text": "Take both at double strength"
+    },
+    {
+     "key": "D",
+     "text": "Stop eating to prevent nausea"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nausea from chemotherapy is managed with prescribed antiemetics and other measures; unknown remedies are checked with the team.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not a substitute"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not safe"
+    },
+    {
+     "key": "D",
+     "rationale": "nutrition is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1284",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eating problems and nutrition during cancer treatment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0628",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Edgar, 55, has chronic hepatitis B and drinks heavily. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alcohol is safe if he eats well"
+    },
+    {
+     "key": "B",
+     "text": "Stop seeing the doctor if he feels fine"
+    },
+    {
+     "key": "C",
+     "text": "Take herbal liver cleansers"
+    },
+    {
+     "key": "D",
+     "text": "Avoid heavy drinking; keep liver checks"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH lists excessive alcohol as an HCC risk factor, advises avoiding it and screens high-risk people with liver ultrasound.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "alcohol is a risk"
+    },
+    {
+     "key": "B",
+     "rationale": "surveillance matters in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.250",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Liver cancer",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0629",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tess, 52, asks how to lower her colon cancer risk. She eats lots of grilled meat and processed food. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat more processed meat for protein"
+    },
+    {
+     "key": "B",
+     "text": "Less red and processed meat; stay active"
+    },
+    {
+     "key": "C",
+     "text": "Avoid all vegetables"
+    },
+    {
+     "key": "D",
+     "text": "Screening is not needed if she diets"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Colon cancer risk can often be reduced by addressing activity, alcohol, smoking and intake of red meats and processed foods.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "raises risk in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "vegetables protect in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "screening still helps"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Colon and rectal cancer 1: risk, signs and screening",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0631",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why might a colostomy pouch fill with air?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barrier is too tight"
+    },
+    {
+     "key": "B",
+     "text": "Air enters from the skin"
+    },
+    {
+     "key": "C",
+     "text": "Gas from the bowel collects"
+    },
+    {
+     "key": "D",
+     "text": "The stoma is infected"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The ostomy bag may fill with gas from the intestine and can be burped; diet changes can reduce gas.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.608",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Colon and rectal cancer 2: bowel surgery and colostomy care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0634",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is it important that a patient can empty the pouch before going home?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So the patient manages safely at home"
+    },
+    {
+     "key": "B",
+     "text": "So the nurse can stop all teaching"
+    },
+    {
+     "key": "C",
+     "text": "So the pouch is never changed"
+    },
+    {
+     "key": "D",
+     "text": "So supplies are not needed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Before discharge with a new ostomy, the nurse ensures the patient or caregiver can empty the pouch and knows signs of complications.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "teaching continues in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "pouches are changed"
+    },
+    {
+     "key": "D",
+     "rationale": "supplies are needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.608",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Colon and rectal cancer 2: bowel surgery and colostomy care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0782",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Uy, 45, is starting external beam radiation. She asks what the treatment schedule will be like. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One single dose ends all treatment"
+    },
+    {
+     "key": "B",
+     "text": "Radiation is given only when she feels pain"
+    },
+    {
+     "key": "C",
+     "text": "She will be radioactive at home"
+    },
+    {
+     "key": "D",
+     "text": "Treatment is given on most days for a set period"
+    }
+   ],
+   "answer": "D",
+   "rationale": "External beam radiation, the most common type, uses a machine outside the body and typically occurs on most days of the week for a set number of days.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is usually a series"
+    },
+    {
+     "key": "B",
+     "rationale": "it follows a plan"
+    },
+    {
+     "key": "C",
+     "rationale": "external beam does not make her radioactive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1291",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Radiation therapy from outside the body",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

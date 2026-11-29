@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-V-2",
+ "questions": [
+  {
+   "id": "Q-NP2-0137",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ana, 6 weeks pregnant, reports light spotting about the time her period would be due, with no pain. How should the nurse interpret this first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It may be implantation bleeding, but she still needs a check"
+    },
+    {
+     "key": "B",
+     "text": "It proves that she is having a miscarriage right now at home"
+    },
+    {
+     "key": "C",
+     "text": "It means that she is not pregnant after all"
+    },
+    {
+     "key": "D",
+     "text": "It means that she has a vaginal infection"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Implantation can cause slight breakdown of vessels, sometimes causing spotting known as implantation bleeding; bleeding in pregnancy is still assessed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "light spotting does not prove loss"
+    },
+    {
+     "key": "C",
+     "rationale": "spotting does not rule out pregnancy"
+    },
+    {
+     "key": "D",
+     "rationale": "infection is not suggested"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.169",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertilization and implantation",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0774",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A couple asks why timing of sex matters for pregnancy. Which fact should the nurse explain first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sperm live only a few minutes inside the woman's body after sex"
+    },
+    {
+     "key": "B",
+     "text": "Sperm can live up to about 5 days; the egg lives much less"
+    },
+    {
+     "key": "C",
+     "text": "The egg lives for about two weeks after ovulation"
+    },
+    {
+     "key": "D",
+     "text": "Timing does not matter at all for getting pregnant"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Sperm can live up to about 5 days in the female tract; without viable sperm and egg at the same time, conception cannot occur.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sperm live much longer"
+    },
+    {
+     "key": "C",
+     "rationale": "the egg disintegrates sooner"
+    },
+    {
+     "key": "D",
+     "rationale": "timing matters a great deal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.165",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertilization and implantation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0797",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A student asks the nurse where a fertilized egg usually implants. The nurse has explained fertilization. What should she teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It implants in the cervix on the same day as fertilization"
+    },
+    {
+     "key": "B",
+     "text": "It implants in the fallopian tube as a normal part of every pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "It implants in the ovary about a month after fertilization"
+    },
+    {
+     "key": "D",
+     "text": "It implants most often in the upper uterus about 5 to 6 days later"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Implantation occurs most often in the fundus of the uterus around 5 to 6 days after fertilization; implantation outside the uterus is ectopic.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the cervix is not the usual site"
+    },
+    {
+     "key": "B",
+     "rationale": "tubal implantation is ectopic"
+    },
+    {
+     "key": "C",
+     "rationale": "the ovary is not the site"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.168",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fertilization and implantation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

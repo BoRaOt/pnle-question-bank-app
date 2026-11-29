@@ -1,0 +1,1828 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-B-1-1",
+ "questions": [
+  {
+   "id": "Q-NP4-0026",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a job of the liver?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Making bile to help digest fat"
+    },
+    {
+     "key": "B",
+     "text": "Making insulin to lower blood sugar"
+    },
+    {
+     "key": "C",
+     "text": "Filtering urine from the blood"
+    },
+    {
+     "key": "D",
+     "text": "Storing water-soluble vitamins"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The liver handles metabolism, stores fat-soluble vitamins, makes proteins, detoxifies the blood and produces bile, which helps digest fats.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "insulin is made by the pancreas"
+    },
+    {
+     "key": "C",
+     "rationale": "the kidneys filter urine"
+    },
+    {
+     "key": "D",
+     "rationale": "the liver stores fat-soluble vitamins"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.817",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the liver does, and what fails when it is sick",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0033",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 60, has cirrhosis and itching. He asks to take extra pain tablets he bought for headaches. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let him take them, since they are sold without a prescription"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to double the dose for better effect"
+    },
+    {
+     "key": "C",
+     "text": "Give them with alcohol to help him sleep"
+    },
+    {
+     "key": "D",
+     "text": "Check with the provider before he takes any new medicine"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Long use of certain medicines can cause toxic liver damage, so in cirrhosis any new medicine is checked with the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "over-the-counter medicines can still harm the liver"
+    },
+    {
+     "key": "B",
+     "rationale": "higher doses add liver strain"
+    },
+    {
+     "key": "C",
+     "rationale": "alcohol harms the liver"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.823, p.825",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 1: scarring and its signs",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0040",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 62, has cirrhosis. His wife says he is sleeping more, is irritable, and his hands flap when he holds them out. Which should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal tiredness in liver disease"
+    },
+    {
+     "key": "B",
+     "text": "Side effects of a low-salt diet"
+    },
+    {
+     "key": "C",
+     "text": "These signs of possible hepatic encephalopathy"
+    },
+    {
+     "key": "D",
+     "text": "Signs of a mild cold"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Asterixis, irritability and mental changes with liver disease suggest hepatic encephalopathy, often with raised ammonia, and are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are not ordinary tiredness"
+    },
+    {
+     "key": "B",
+     "rationale": "a low-salt diet does not cause these"
+    },
+    {
+     "key": "D",
+     "rationale": "a cold does not cause flapping hands"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 3: confusion from liver failure",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0047",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 62, has cirrhosis and ascites. After three days of care, which finding best shows the care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her girth has grown by 3 cm"
+    },
+    {
+     "key": "B",
+     "text": "Her girth is falling and breathing is easier"
+    },
+    {
+     "key": "C",
+     "text": "She is more confused today than yesterday"
+    },
+    {
+     "key": "D",
+     "text": "Her urine output has dropped since morning"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Effective ascites care shows a smaller abdomen, less pain, better oxygenation and stable vital signs, followed through weight and girth trends.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a growing girth shows more fluid"
+    },
+    {
+     "key": "C",
+     "rationale": "new confusion suggests encephalopathy"
+    },
+    {
+     "key": "D",
+     "rationale": "less urine may mean kidney problems"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.820",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care in chronic liver disease: diet, skin, bleeding, medicines",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0128",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can a fatty liver from diabetes and high blood fats turn into cirrhosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fat blocks the bile duct and causes stones"
+    },
+    {
+     "key": "B",
+     "text": "Fat makes the liver produce too much albumin"
+    },
+    {
+     "key": "C",
+     "text": "Fat stops the kidneys from filtering"
+    },
+    {
+     "key": "D",
+     "text": "Stored fat inflames the liver until it scars"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Excess fat stored in the liver keeps it inflamed, which can trigger hepatitis and, over time, cirrhosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "gallstones are a separate problem"
+    },
+    {
+     "key": "B",
+     "rationale": "albumin falls, not rises, in liver disease"
+    },
+    {
+     "key": "C",
+     "rationale": "kidney filtering is not the link described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.863",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.823",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fatty liver and alcohol-related liver disease",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0135",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Velasco, 55, has ascites from cirrhosis. What should the nurse teach him about his diet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat salty food to raise his blood pressure"
+    },
+    {
+     "key": "B",
+     "text": "Drink more fluids to flush the fluid out"
+    },
+    {
+     "key": "C",
+     "text": "Limit salt to help control fluid build-up"
+    },
+    {
+     "key": "D",
+     "text": "Avoid all protein"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A sodium-restricted diet helps control fluid retention in ascites, together with diuretics and periodic paracentesis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "salt worsens fluid retention"
+    },
+    {
+     "key": "B",
+     "rationale": "more fluids do not remove ascites"
+    },
+    {
+     "key": "D",
+     "rationale": "protein is not stopped in the teaching described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.820",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 2: fluid in the abdomen and swollen veins",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0142",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 55, had a liver biopsy this morning. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Site bleeding with a rising pulse"
+    },
+    {
+     "key": "B",
+     "text": "Mild soreness at the site"
+    },
+    {
+     "key": "C",
+     "text": "Asking for her lunch"
+    },
+    {
+     "key": "D",
+     "text": "Normal blood pressure and breathing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Liver disease raises prothrombin time and bleeding risk, so bleeding at the site with a rising pulse after biopsy is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "mild soreness is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "a lunch request is not urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "normal blood pressure is reassuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1648",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.823",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Draining abdominal fluid and taking a liver sample",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0148",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 58, has cirrhosis. After a week of treatment, which result best shows the liver's protein-making function is improving?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His bilirubin is going up"
+    },
+    {
+     "key": "B",
+     "text": "His prothrombin time is longer"
+    },
+    {
+     "key": "C",
+     "text": "His albumin level is rising"
+    },
+    {
+     "key": "D",
+     "text": "His ammonia level is higher"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The liver makes albumin, which falls in cirrhosis; a rising albumin suggests better protein production, while rising bilirubin, prothrombin time or ammonia show worsening.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rising bilirubin shows worsening"
+    },
+    {
+     "key": "B",
+     "rationale": "a longer prothrombin time shows worsening"
+    },
+    {
+     "key": "D",
+     "rationale": "rising ammonia shows worsening"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.823",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1648",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the liver does, and what fails when it is sick",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0149",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Tan, 45, a fish vendor in Navotas, was taught about his jaundice at the health centre. Which statement shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yellow skin is from eating too many carrots"
+    },
+    {
+     "key": "B",
+     "text": "Yellow skin means my kidneys are failing"
+    },
+    {
+     "key": "C",
+     "text": "Yellow skin is normal and needs no follow-up"
+    },
+    {
+     "key": "D",
+     "text": "Too much bilirubin turns skin yellow; I will report it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Jaundice is yellow skin and sclera from too much bilirubin, and new onset of jaundice is always reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a bilirubin problem"
+    },
+    {
+     "key": "B",
+     "rationale": "the kidneys are not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "new jaundice is reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.817, p.818",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Jaundice: three causes",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0230",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 62, has early cirrhosis and feels tired with poor appetite. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiredness means the cirrhosis has gone away"
+    },
+    {
+     "key": "B",
+     "text": "Report yellow skin, confusion, bleeding or swelling"
+    },
+    {
+     "key": "C",
+     "text": "Alcohol in small amounts helps appetite"
+    },
+    {
+     "key": "D",
+     "text": "Skip meals when she does not feel hungry"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Early cirrhosis has vague signs such as fatigue and poor appetite; later signs include jaundice, bleeding, ascites and confusion, which are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fatigue is an early sign, not recovery"
+    },
+    {
+     "key": "C",
+     "rationale": "any alcohol harms the liver"
+    },
+    {
+     "key": "D",
+     "rationale": "nutrition is important in liver disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1648",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 1: scarring and its signs",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0237",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 65, has hepatic encephalopathy with rising ammonia. Lactulose is ordered. After giving it, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Monitor her stools and mental status"
+    },
+    {
+     "key": "B",
+     "text": "Stop it once she has one stool"
+    },
+    {
+     "key": "C",
+     "text": "Give a sedative so she rests"
+    },
+    {
+     "key": "D",
+     "text": "Lower the head of her bed flat"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Lactulose is a treatment for hepatic encephalopathy; the nurse follows mental status and stools, keeps the head of the bed raised and avoids masking changes.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "one stool does not end treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "sedation can hide mental changes"
+    },
+    {
+     "key": "D",
+     "rationale": "the head of the bed is kept raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.817",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 3: confusion from liver failure",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0244",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 57, with cirrhosis, has a drop in urine output today. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage him to drink alcohol to pass urine"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it, as low urine is normal in cirrhosis"
+    },
+    {
+     "key": "C",
+     "text": "Give him a salty snack to make him thirsty"
+    },
+    {
+     "key": "D",
+     "text": "Report it, as his kidneys may be failing"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In liver failure, a drop in urine output may mean kidney function is compromised and is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "alcohol harms the liver"
+    },
+    {
+     "key": "B",
+     "rationale": "a drop is a warning, not normal"
+    },
+    {
+     "key": "C",
+     "rationale": "salt worsens fluid retention"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824, p.825",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care in chronic liver disease: diet, skin, bleeding, medicines",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0250",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Rudy, 50, a tricycle driver in Cavite, drinks daily and has early alcohol-related liver disease. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cut drinking down to weekends only"
+    },
+    {
+     "key": "B",
+     "text": "Stop alcohol fully and keep follow-up visits"
+    },
+    {
+     "key": "C",
+     "text": "Switch from gin to beer"
+    },
+    {
+     "key": "D",
+     "text": "Wait for symptoms before changing habits"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Treating the cause, such as alcohol abstinence, slows or prevents progression of liver disease; healthy diet and follow-up support recovery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "any continued drinking harms the liver"
+    },
+    {
+     "key": "C",
+     "rationale": "all alcohol harms the liver"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting allows scarring to progress"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.825",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fatty liver and alcohol-related liver disease",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0513",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught Mrs. Cruz, 50, who has liver disease, why she bruises easily. Which statement shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "My bruises come from eating too much protein"
+    },
+    {
+     "key": "B",
+     "text": "Bruising means my kidneys are failing"
+    },
+    {
+     "key": "C",
+     "text": "My liver makes fewer clotting proteins"
+    },
+    {
+     "key": "D",
+     "text": "Bruises show my liver is healing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In liver disease, prothrombin time rises because the liver makes fewer clotting proteins, so bleeding and bruising come more easily.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "protein intake does not cause bruising"
+    },
+    {
+     "key": "B",
+     "rationale": "kidney failure shows as less urine"
+    },
+    {
+     "key": "D",
+     "rationale": "bruising is not a healing sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.823, p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the liver does, and what fails when it is sick",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0514",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 55, has fatty liver disease. She takes several herbal and over-the-counter products daily. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take more herbal supplements to cleanse the liver"
+    },
+    {
+     "key": "B",
+     "text": "Double her pain reliever when she feels tired"
+    },
+    {
+     "key": "C",
+     "text": "Stop her diabetes medicine to protect the liver"
+    },
+    {
+     "key": "D",
+     "text": "Review them all with the provider first"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Long use of some medicines or toxins can cause toxic hepatitis, so all medicines are reviewed with the provider in liver disease.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more supplements add to liver strain"
+    },
+    {
+     "key": "B",
+     "rationale": "higher doses add to liver strain"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping diabetes medicine worsens a cause of fatty liver"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.823",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fatty liver and alcohol-related liver disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0515",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nursing aide is helping on a Pampanga ward today. For Mr. Cruz, 59, who has cirrhosis and itchy skin, what can she safely do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keeping his skin clean and applying lotion"
+    },
+    {
+     "key": "B",
+     "text": "Assessing his mental status every four hours"
+    },
+    {
+     "key": "C",
+     "text": "Measuring and judging his abdominal girth trend"
+    },
+    {
+     "key": "D",
+     "text": "Deciding whether his bruising needs a report"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Skin care with lotion may go to an aide; mental status checks, judging trends and deciding on reports need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "mental status checks are assessments"
+    },
+    {
+     "key": "C",
+     "rationale": "judging trends needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "deciding on reports needs judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 1: scarring and its signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0516",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Morning handover on an Iloilo liver ward lists four clients. Which one does the nurse go to first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with itchy skin who asks for lotion"
+    },
+    {
+     "key": "B",
+     "text": "A client whose IV site and gums are oozing"
+    },
+    {
+     "key": "C",
+     "text": "A client with mild jaundice since admission"
+    },
+    {
+     "key": "D",
+     "text": "A client asking about a healthy diet"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In liver failure, oozing from old needle sites and body openings may mean a clotting disorder and needs prompt action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "itching needs comfort care but is not urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "known, stable jaundice is not new"
+    },
+    {
+     "key": "D",
+     "rationale": "diet teaching can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the liver does, and what fails when it is sick",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0517",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What two measures are recorded each day for a client with ascites?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Height and arm length"
+    },
+    {
+     "key": "B",
+     "text": "Pupil size and grip"
+    },
+    {
+     "key": "C",
+     "text": "Weight and abdominal girth"
+    },
+    {
+     "key": "D",
+     "text": "Head size and chest width"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Ascites care includes daily weights and abdominal girth measurement, with sodium levels, vital signs and intake and output.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "height is not a daily measure"
+    },
+    {
+     "key": "B",
+     "rationale": "pupils and grip are neuro checks"
+    },
+    {
+     "key": "D",
+     "rationale": "head size is checked in infants"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.819",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 2: fluid in the abdomen and swollen veins",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0518",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is asterixis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yellowing of the whites of the eyes"
+    },
+    {
+     "key": "B",
+     "text": "Swelling of the belly with fluid"
+    },
+    {
+     "key": "C",
+     "text": "Bruising of the skin around the navel"
+    },
+    {
+     "key": "D",
+     "text": "Flapping hands when the arms are held out"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Asterixis is a flapping movement of the hands when the arms are held out, a sign of hepatic encephalopathy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "yellow eyes are jaundice"
+    },
+    {
+     "key": "B",
+     "rationale": "fluid in the belly is ascites"
+    },
+    {
+     "key": "C",
+     "rationale": "bruising around the navel is Cullen's sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824, p.817, p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 3: confusion from liver failure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0519",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 60, has tense ascites and is scheduled for paracentesis. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record his weight, girth and vital signs"
+    },
+    {
+     "key": "B",
+     "text": "Give him a large meal before the test"
+    },
+    {
+     "key": "C",
+     "text": "Have him lie flat for an hour"
+    },
+    {
+     "key": "D",
+     "text": "Give him extra fluids by mouth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Ascites care includes daily weights, girth, vital signs and intake and output, which give baselines before paracentesis removes fluid.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "food is not part of preparation"
+    },
+    {
+     "key": "C",
+     "rationale": "lying flat may worsen breathing"
+    },
+    {
+     "key": "D",
+     "rationale": "extra fluids do not prepare for the test"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.819, p.820",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Draining abdominal fluid and taking a liver sample",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0520",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 60, has ascites and is short of breath when lying flat. After raising the head of the bed, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lay her flat again to rest"
+    },
+    {
+     "key": "B",
+     "text": "Give oxygen and help her breathe deeply"
+    },
+    {
+     "key": "C",
+     "text": "Give her a large glass of water"
+    },
+    {
+     "key": "D",
+     "text": "Measure her height and arm span"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Ascites can limit deep breaths, so breathing problems are a high priority: oxygen as ordered, incentive spirometry and deep breathing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat worsens breathing"
+    },
+    {
+     "key": "C",
+     "rationale": "extra fluid does not help breathing"
+    },
+    {
+     "key": "D",
+     "rationale": "height does not help breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.820",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 2: fluid in the abdomen and swollen veins",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0521",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 50, has chronic liver disease and itchy skin at home in Marikina. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Scrub the skin hard to stop the itch"
+    },
+    {
+     "key": "B",
+     "text": "Use hot baths several times a day"
+    },
+    {
+     "key": "C",
+     "text": "Keep skin clean and dry and use lotion"
+    },
+    {
+     "key": "D",
+     "text": "Stop eating for a while to rest the liver"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Care in liver disease keeps the skin clean and dry, applies lotion to prevent itching and teaches a healthy diet.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "scrubbing damages skin"
+    },
+    {
+     "key": "B",
+     "rationale": "frequent hot baths dry the skin"
+    },
+    {
+     "key": "D",
+     "rationale": "nutrition is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care in chronic liver disease: diet, skin, bleeding, medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0522",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 40, received a blood transfusion and now has yellow eyes and dark urine. Which type of jaundice should the nurse report as possible?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Obstructive jaundice from a stone"
+    },
+    {
+     "key": "B",
+     "text": "Jaundice from a fatty liver"
+    },
+    {
+     "key": "C",
+     "text": "Jaundice from a viral illness"
+    },
+    {
+     "key": "D",
+     "text": "Haemolytic jaundice"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Haemolytic jaundice occurs when red cell breakdown overwhelms the liver; transfusion complications are one cause in adults.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a gallstone causes obstructive jaundice"
+    },
+    {
+     "key": "B",
+     "rationale": "fatty liver is a liver cell cause"
+    },
+    {
+     "key": "C",
+     "rationale": "viral hepatitis is a liver cell cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.818",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Jaundice: three causes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0524",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 61, has cirrhosis. His bilirubin, ALT, AST and prothrombin time are high, and albumin is low. How should the nurse read these results?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They show the liver has healed"
+    },
+    {
+     "key": "B",
+     "text": "They fit ongoing liver damage"
+    },
+    {
+     "key": "C",
+     "text": "They show a kidney infection"
+    },
+    {
+     "key": "D",
+     "text": "They are normal for his age"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In cirrhosis, ALT, AST, bilirubin and prothrombin time rise and albumin falls, fitting ongoing liver damage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these values show damage"
+    },
+    {
+     "key": "C",
+     "rationale": "kidney infection is not shown by these tests"
+    },
+    {
+     "key": "D",
+     "rationale": "these are not age changes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.823",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care in chronic liver disease: diet, skin, bleeding, medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0529",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients are on a liver unit in Manila. Whose condition should the nurse check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with hepatitis who feels tired today"
+    },
+    {
+     "key": "B",
+     "text": "A client with ascites whose girth is unchanged"
+    },
+    {
+     "key": "C",
+     "text": "A client with cirrhosis, newly confused"
+    },
+    {
+     "key": "D",
+     "text": "A client with fatty liver asking about exercise"
+    }
+   ],
+   "answer": "C",
+   "rationale": "New confusion with asterixis in cirrhosis suggests hepatic encephalopathy, a sign of worsening that needs prompt care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fatigue is a common hepatitis symptom"
+    },
+    {
+     "key": "B",
+     "rationale": "an unchanged girth is stable"
+    },
+    {
+     "key": "D",
+     "rationale": "exercise questions can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the liver does, and what fails when it is sick",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0530",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 48, has obesity, diabetes and fatty liver disease. After assessing him, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him fatty liver needs no action"
+    },
+    {
+     "key": "B",
+     "text": "Advise a high-fat diet for energy"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to stop all exercise"
+    },
+    {
+     "key": "D",
+     "text": "Teach control of weight, sugar and blood fats"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fatty liver comes from high lipids, diabetes or hypertension; controlling these causes slows progression to inflammation and cirrhosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "untreated it can progress"
+    },
+    {
+     "key": "B",
+     "rationale": "more fat worsens the liver"
+    },
+    {
+     "key": "C",
+     "rationale": "exercise helps weight and sugar control"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.823",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.863",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fatty liver and alcohol-related liver disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0531",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ben, 70, has cirrhosis from hepatitis B. His family asks if the liver will heal. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Scarring stays, but treatment can slow it"
+    },
+    {
+     "key": "B",
+     "text": "The liver will fully heal once he rests"
+    },
+    {
+     "key": "C",
+     "text": "Cirrhosis heals in a few weeks with vitamins"
+    },
+    {
+     "key": "D",
+     "text": "Nothing can be done for cirrhosis"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Cirrhosis is not curable, but treating the underlying cause can slow or prevent progression to liver failure.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the scarring does not reverse"
+    },
+    {
+     "key": "C",
+     "rationale": "vitamins do not reverse scarring"
+    },
+    {
+     "key": "D",
+     "rationale": "treatment can slow progression"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.825",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1649",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 1: scarring and its signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0532",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 58, with ascites, is started on a diuretic. Which check is most important for medicine safety?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eye pressure each day"
+    },
+    {
+     "key": "B",
+     "text": "Daily weight and sodium"
+    },
+    {
+     "key": "C",
+     "text": "A hearing test weekly"
+    },
+    {
+     "key": "D",
+     "text": "His blood type again"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Ascites care monitors daily weight, girth, sodium, vital signs and intake and output while diuretics remove fluid.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "eye pressure is not linked to this medicine here"
+    },
+    {
+     "key": "C",
+     "rationale": "hearing is not the check described"
+    },
+    {
+     "key": "D",
+     "rationale": "blood type is not a medicine check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.819, p.820",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 2: fluid in the abdomen and swollen veins",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0533",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 58, has cirrhosis and is on a ward in Lucena. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Itchy skin relieved by lotion"
+    },
+    {
+     "key": "B",
+     "text": "Steady weight for three days"
+    },
+    {
+     "key": "C",
+     "text": "New confusion with rising ammonia"
+    },
+    {
+     "key": "D",
+     "text": "Mild ankle swelling, unchanged"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A falling mental state with a rising ammonia level may mean hepatic encephalopathy and is reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "relieved itching is not urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "a steady weight is reassuring"
+    },
+    {
+     "key": "D",
+     "rationale": "unchanged mild swelling is stable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 3: confusion from liver failure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0534",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a clotting test checked before a liver biopsy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The test shows whether the liver is fatty"
+    },
+    {
+     "key": "B",
+     "text": "Clotting tests also measure blood ammonia"
+    },
+    {
+     "key": "C",
+     "text": "The biopsy needs thick blood to work"
+    },
+    {
+     "key": "D",
+     "text": "Liver disease can slow clotting"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In liver disease prothrombin time is raised and platelets may be low, so bleeding risk is checked before an invasive test such as biopsy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clotting tests do not show fat"
+    },
+    {
+     "key": "B",
+     "rationale": "ammonia is a separate test"
+    },
+    {
+     "key": "C",
+     "rationale": "thick blood is not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1648",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.823",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Draining abdominal fluid and taking a liver sample",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0535",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Diaz, 58, with cirrhosis, was taught to keep her head of bed raised and to report confusion. Which finding at follow-up best shows the plan worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She stays alert with no confusion"
+    },
+    {
+     "key": "B",
+     "text": "She now sleeps most of the day"
+    },
+    {
+     "key": "C",
+     "text": "Her hands flap when she holds them out"
+    },
+    {
+     "key": "D",
+     "text": "She feels drowsy after meals"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Watching for mental status decline is key in liver disease; staying alert with no confusion shows no encephalopathy.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "more sleep can be an early sign"
+    },
+    {
+     "key": "C",
+     "rationale": "flapping hands are a sign of encephalopathy"
+    },
+    {
+     "key": "D",
+     "rationale": "drowsiness may signal decline"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care in chronic liver disease: diet, skin, bleeding, medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0536",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A student nurse in Davao explains the three kinds of jaundice to a client's family during rounds. Which statement is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Red cell breakdown causes jaundice inside the liver"
+    },
+    {
+     "key": "B",
+     "text": "A blocked bile duct is jaundice after the liver"
+    },
+    {
+     "key": "C",
+     "text": "Liver cell damage causes jaundice before the liver"
+    },
+    {
+     "key": "D",
+     "text": "All jaundice comes from gallstones"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Haemolytic jaundice is before the liver, hepatocellular jaundice is in the liver, and obstructive jaundice, often from a gallstone, is after the liver.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "red cell breakdown is before the liver"
+    },
+    {
+     "key": "C",
+     "rationale": "liver cell damage is in the liver"
+    },
+    {
+     "key": "D",
+     "rationale": "jaundice has several causes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.818",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Jaundice: three causes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0691",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What causes varices in a client with cirrhosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low blood sugar"
+    },
+    {
+     "key": "B",
+     "text": "Gallstones in the bile duct"
+    },
+    {
+     "key": "C",
+     "text": "Too much vitamin K"
+    },
+    {
+     "key": "D",
+     "text": "High portal vein pressure"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Cirrhosis often causes portal hypertension, raised pressure in the portal venous system, which enlarges veins into varices that can bleed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "low blood sugar does not cause varices"
+    },
+    {
+     "key": "B",
+     "rationale": "gallstones cause obstructive jaundice"
+    },
+    {
+     "key": "C",
+     "rationale": "vitamin K helps clotting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.818",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cirrhosis 2: fluid in the abdomen and swollen veins",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

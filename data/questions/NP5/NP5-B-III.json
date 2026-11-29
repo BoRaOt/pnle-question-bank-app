@@ -1,0 +1,1302 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-III",
+ "questions": [
+  {
+   "id": "Q-NP5-0091",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In psychiatric case management, who is typically the case manager?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The client's employer"
+    },
+    {
+     "key": "B",
+     "text": "The hospital cashier"
+    },
+    {
+     "key": "C",
+     "text": "A social worker or nurse"
+    },
+    {
+     "key": "D",
+     "text": "The court judge"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Case managers, usually social workers or nurses, help clients name their needs, reach services and coordinate care across providers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "employers are not case managers"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not their role"
+    },
+    {
+     "key": "D",
+     "rationale": "judges order treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.210",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental health team: who does what",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0092",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the family an important partner in mental health care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Family support helps the client recover"
+    },
+    {
+     "key": "B",
+     "text": "Families must be kept away from care"
+    },
+    {
+     "key": "C",
+     "text": "Families decide all treatment for the client"
+    },
+    {
+     "key": "D",
+     "text": "Families cause most mental illness"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Support from family and friends helps determine how quickly a client recovers, and therapeutic relationships and support are protective factors.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they are partners"
+    },
+    {
+     "key": "C",
+     "rationale": "the client is central"
+    },
+    {
+     "key": "D",
+     "rationale": "this is blame"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.183",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Working with the family as partners",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0093",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a shift hand-off, Nurse Ana starts to give a long story about Lito, 33. The next nurse looks confused. What should Ana do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Speed up the story"
+    },
+    {
+     "key": "B",
+     "text": "Skip the hand-off and leave notes only"
+    },
+    {
+     "key": "C",
+     "text": "Tell the next nurse to read the full chart alone"
+    },
+    {
+     "key": "D",
+     "text": "Use a structured hand-off and confirm the key points"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hand-off is a crucial time for accurate exchange of information; errors can harm patients, so structured strategies help timely and accurate hand-offs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "structure helps more than speed"
+    },
+    {
+     "key": "B",
+     "rationale": "verbal hand-off is crucial"
+    },
+    {
+     "key": "C",
+     "rationale": "a clear hand-off is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.140",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Team meetings, hand-offs and one consistent approach",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0095",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The court has ordered treatment for Mang Rolly, 40, who is a danger to others. Nurse Edna is planning the shift. Which task fits the nursing assistant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain the court order to him"
+    },
+    {
+     "key": "B",
+     "text": "Report his progress to the court"
+    },
+    {
+     "key": "C",
+     "text": "Decide whether he still needs treatment"
+    },
+    {
+     "key": "D",
+     "text": "Stay with him on observation and report any change"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Court-ordered treatment is for a person who is a danger to self or others; providers report progress to the court, while observation can be assigned.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this needs the nurse or provider"
+    },
+    {
+     "key": "B",
+     "rationale": "reports come from the providers"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs clinical judgement"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.354, p.355",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Working with police, social welfare and the courts",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0191",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In emergency teamwork, what is a call-out?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A phone call to the family"
+    },
+    {
+     "key": "B",
+     "text": "Calling security for help"
+    },
+    {
+     "key": "C",
+     "text": "Reading the chart silently"
+    },
+    {
+     "key": "D",
+     "text": "Telling the whole team key facts aloud"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Call-out communicates important or critical information to all team members at the same time in emergencies, helping them anticipate next steps.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not a call-out"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the term"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not shared aloud"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.140",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Collaboration in an emergency department or critical care unit",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0192",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does recovery from mental illness need an interdisciplinary team?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is required only in private hospitals"
+    },
+    {
+     "key": "B",
+     "text": "Recovery needs many kinds of support beyond one profession"
+    },
+    {
+     "key": "C",
+     "text": "Teams replace the client's role"
+    },
+    {
+     "key": "D",
+     "text": "Only doctors can help recovery"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Recovery is a complex journey needing support from nurses, physicians, social workers, therapists, peer support and others; the nurse helps plan care for the best outcomes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is used broadly"
+    },
+    {
+     "key": "C",
+     "rationale": "the client is central"
+    },
+    {
+     "key": "D",
+     "rationale": "many roles help"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.213",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental health team: who does what",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0193",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The wife of Mang Rudy, 50, who takes an antipsychotic, asks Nurse Liza how she can help with his medicines at home. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Help with doses; report side effects"
+    },
+    {
+     "key": "B",
+     "text": "Hide the pills in his food"
+    },
+    {
+     "key": "C",
+     "text": "Stop the pills when he feels well"
+    },
+    {
+     "key": "D",
+     "text": "Change his dose when he seems upset"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Family education covers medicine adherence and side effects, and involving family in care planning can improve adherence and support.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "covert giving harms trust"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping risks relapse"
+    },
+    {
+     "key": "D",
+     "rationale": "doses are set by the prescriber"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.478, p.895",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Working with the family as partners",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0194",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Clarisse, 24, with borderline personality disorder, gets different answers from each nurse about phone use. The charge nurse has noticed. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let each nurse decide on shift"
+    },
+    {
+     "key": "B",
+     "text": "Give Clarisse unlimited phone use"
+    },
+    {
+     "key": "C",
+     "text": "Agree on one rule as a team"
+    },
+    {
+     "key": "D",
+     "text": "Transfer Clarisse to another ward"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Limits should be set early and enforced consistently across team members, and clear boundaries are reinforced by the whole team.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "inconsistency invites splitting"
+    },
+    {
+     "key": "B",
+     "rationale": "limits are needed"
+    },
+    {
+     "key": "D",
+     "rationale": "the issue is team consistency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.621",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Team meetings, hand-offs and one consistent approach",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0195",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four discharged clients are on a community nurse's list in Leyte. Which client should she visit first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ben, who keeps his clinic visits"
+    },
+    {
+     "key": "B",
+     "text": "Nora, who stopped her medicine and is not sleeping"
+    },
+    {
+     "key": "C",
+     "text": "Gina, who joined a support group"
+    },
+    {
+     "key": "D",
+     "text": "Leo, who started a new job"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Not taking medicine is a leading risk factor for relapse, and follow-up care after discharge aims to prevent relapse and readmission.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is stable"
+    },
+    {
+     "key": "C",
+     "rationale": "this is stable"
+    },
+    {
+     "key": "D",
+     "rationale": "this is stable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.466",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Linking hospital, health centre and community support",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0291",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the basic reason for court-ordered mental health treatment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Danger to self or others"
+    },
+    {
+     "key": "B",
+     "text": "The person missed one appointment"
+    },
+    {
+     "key": "C",
+     "text": "The person asked for free treatment"
+    },
+    {
+     "key": "D",
+     "text": "The family wants a break"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A court orders treatment mainly when mental illness makes a person dangerous to self or others or unable to care for themselves.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not enough"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.354",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Working with police, social welfare and the courts",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0292",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is closed-loop communication used in emergency teams?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It lets only the leader speak"
+    },
+    {
+     "key": "B",
+     "text": "It saves time by not speaking"
+    },
+    {
+     "key": "C",
+     "text": "Repeating back confirms the message was understood correctly"
+    },
+    {
+     "key": "D",
+     "text": "It replaces written orders"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Closed-loop communication lets the sender hear the instruction reflected back and confirm it was received correctly, and the receiver verifies the action to take.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "both sides speak"
+    },
+    {
+     "key": "B",
+     "rationale": "it involves speaking back"
+    },
+    {
+     "key": "D",
+     "rationale": "it supports clear exchange"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.43",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Collaboration in an emergency department or critical care unit",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0293",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ben, 48, needs help with housing and disability benefits before discharge. The nurse has assessed his needs. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask his doctor to write a housing order"
+    },
+    {
+     "key": "B",
+     "text": "Delay discharge until he finds a home himself"
+    },
+    {
+     "key": "C",
+     "text": "Find him housing herself"
+    },
+    {
+     "key": "D",
+     "text": "Refer him to the social worker on the team"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Social workers help make the home setting safe and arrange support, and case managers link clients with services such as housing and benefits.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not a medical task"
+    },
+    {
+     "key": "B",
+     "rationale": "referral helps now"
+    },
+    {
+     "key": "C",
+     "rationale": "this is the social worker's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.449, p.216",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental health team: who does what",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0294",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Ising, 78, with dementia, lives with her daughter, who gives her medicines. The daughter says she is exhausted. Which action fits the care plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess the daughter's strain and link her to support"
+    },
+    {
+     "key": "B",
+     "text": "Give Lola extra sedatives to rest the daughter"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to manage on her own"
+    },
+    {
+     "key": "D",
+     "text": "Stop Lola's medicines to simplify care"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The guide asks whether the carer has difficulty coping and advises psychosocial support such as respite care and community support networks.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "carer support is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "changes need the prescriber"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.106",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Working with the family as partners",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0295",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rey leads a ward team after a difficult code. Which task should he give the nursing assistant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Inform the family of the client's condition"
+    },
+    {
+     "key": "B",
+     "text": "Restock the emergency cart after the event"
+    },
+    {
+     "key": "C",
+     "text": "Lead the team debrief"
+    },
+    {
+     "key": "D",
+     "text": "Decide the client's new care plan"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After events such as a code, the team holds a debrief on communication, roles and lessons learned; routine tasks like restocking can be assigned.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this needs the nurse or doctor"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs a leader"
+    },
+    {
+     "key": "D",
+     "rationale": "planning is the nurse's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.167",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Team meetings, hand-offs and one consistent approach",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0605",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ely is coordinating care for Jessa, 30, who sees several providers. What should he do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let each provider plan alone"
+    },
+    {
+     "key": "B",
+     "text": "Coordinate a shared plan among her providers"
+    },
+    {
+     "key": "C",
+     "text": "Ask Jessa to tell each provider everything"
+    },
+    {
+     "key": "D",
+     "text": "Stop some providers to simplify"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The case manager assesses needs, develops a plan, identifies providers, gives referrals and coordinates care among the different providers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "coordination is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "the team should coordinate"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the nurse's decision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.210",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental health team: who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0607",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy has met the parents of Ben, 20, newly diagnosed with schizophrenia. They seem confused. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Offer family education about the illness and treatment"
+    },
+    {
+     "key": "B",
+     "text": "Wait until discharge to speak with them"
+    },
+    {
+     "key": "C",
+     "text": "Tell them not to visit"
+    },
+    {
+     "key": "D",
+     "text": "Give them his full record"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Family education groups for schizophrenia assist clients and their loved ones, and education covers the illness, symptoms, treatment and relapse prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "early education helps"
+    },
+    {
+     "key": "C",
+     "rationale": "family support helps"
+    },
+    {
+     "key": "D",
+     "rationale": "consent is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.473",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Working with the family as partners",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0608",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the weekly meeting of a psychiatric ward team, four concerns are raised. Which should the team address first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lunch break schedules"
+    },
+    {
+     "key": "B",
+     "text": "A new staff birthday list"
+    },
+    {
+     "key": "C",
+     "text": "Mixed rules given to one client"
+    },
+    {
+     "key": "D",
+     "text": "The colour of the new ward posters"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Huddles, briefings and debriefs promote information sharing, and consistent limits across the team are vital for safety and care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "not a care issue"
+    },
+    {
+     "key": "D",
+     "rationale": "this is minor"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.156",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Team meetings, hand-offs and one consistent approach",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0609",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do assertive community treatment programmes serve people with severe mental illness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They work only in prisons"
+    },
+    {
+     "key": "B",
+     "text": "They cut reliance on hospital care"
+    },
+    {
+     "key": "C",
+     "text": "They are only for mild illness"
+    },
+    {
+     "key": "D",
+     "text": "They replace hospitals for most clients"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Assertive community treatment brings individual services to people where they live, aiming to cut reliance on hospital care, especially in severe illness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they work in the community"
+    },
+    {
+     "key": "C",
+     "rationale": "they suit severe illness"
+    },
+    {
+     "key": "D",
+     "rationale": "they reduce dependence on hospital"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.867",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Linking hospital, health centre and community support",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0610",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is family systems therapy in mental health?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Therapy that works with the whole family unit"
+    },
+    {
+     "key": "B",
+     "text": "A support group for strangers"
+    },
+    {
+     "key": "C",
+     "text": "Medicine for the whole family"
+    },
+    {
+     "key": "D",
+     "text": "Therapy for the client alone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In family systems therapy the therapist treats the household as one unit, helping members settle issues and talk more effectively.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is group therapy"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not medicine"
+    },
+    {
+     "key": "D",
+     "rationale": "the family is involved"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.175",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Working with the family as partners",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0611",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Police bring Jomar, 26, to the ER after he was found agitated and hallucinating on the street. A doctor orders a sedating medicine. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the medicine at once without questions"
+    },
+    {
+     "key": "B",
+     "text": "Ask the police to give the medicine"
+    },
+    {
+     "key": "C",
+     "text": "Ask about any drugs or alcohol he has taken"
+    },
+    {
+     "key": "D",
+     "text": "Release him to the police without care"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For agitation from substances, sedatives may be used, but ingestion of opioids, benzodiazepines or street drugs raises overdose risk, so substance use is checked first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "substances change risk"
+    },
+    {
+     "key": "B",
+     "rationale": "they are not health workers"
+    },
+    {
+     "key": "D",
+     "rationale": "he needs assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.347",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Working with police, social welfare and the courts",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0612",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man is being resuscitated in a district hospital ER. The team leader tells Nurse Jen to give an IV medicine now. What should Jen do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask another nurse to give it"
+    },
+    {
+     "key": "B",
+     "text": "Wait until the code ends"
+    },
+    {
+     "key": "C",
+     "text": "Give it without speaking"
+    },
+    {
+     "key": "D",
+     "text": "Repeat the order back first"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With check-back, the receiver repeats the message and the sender confirms it was understood, which closes the communication loop.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the task was assigned to her"
+    },
+    {
+     "key": "B",
+     "rationale": "this delays care"
+    },
+    {
+     "key": "C",
+     "rationale": "the loop is not closed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.140",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Collaboration in an emergency department or critical care unit",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0613",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gil works with the police and DSWD in the case of a child victim of abuse. Which task can he assign to the nursing assistant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decide whether the child goes home"
+    },
+    {
+     "key": "B",
+     "text": "Stay with the child in a quiet room"
+    },
+    {
+     "key": "C",
+     "text": "Interview the child about the abuse"
+    },
+    {
+     "key": "D",
+     "text": "File the report to DSWD"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The attending physician and nurse must report child abuse to DSWD; staying with the child for comfort can be assigned while reporting and interviews stay with trained staff.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the assistant's role"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs trained staff"
+    },
+    {
+     "key": "D",
+     "rationale": "the attending staff report"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOJ Rules and Regulations on the Reporting and Investigation of Child Abuse Cases, 1993",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Working with police, social welfare and the courts",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0614",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a team hold a debrief after an emergency?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To review communication, roles and lessons learned"
+    },
+    {
+     "key": "B",
+     "text": "To blame the person who made errors"
+    },
+    {
+     "key": "C",
+     "text": "Only when the patient dies"
+    },
+    {
+     "key": "D",
+     "text": "To replace documentation"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A debrief is an informal information exchange after an event such as a code to improve team performance by reinforcing positive behaviours and reflecting on lessons learned.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is for learning"
+    },
+    {
+     "key": "C",
+     "rationale": "it is used after events generally"
+    },
+    {
+     "key": "D",
+     "rationale": "records are still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.167",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Collaboration in an emergency department or critical care unit",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0838",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rio learns that a client on his ward is a victim of violence and wants to file a case. The nurse has given first aid. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Charge her for the certificate"
+    },
+    {
+     "key": "B",
+     "text": "Keep no record of the injuries"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to settle it with the barangay"
+    },
+    {
+     "key": "D",
+     "text": "Give a free certificate and explain rights"
+    }
+   ],
+   "answer": "D",
+   "rationale": "RA 9262 requires health care providers to document injuries, give a free medical certificate, safeguard records and tell the victim of her rights and services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is free"
+    },
+    {
+     "key": "B",
+     "rationale": "injuries are documented"
+    },
+    {
+     "key": "C",
+     "rationale": "she has legal remedies"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 9262, Anti-Violence Against Women and Their Children Act of 2004",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Working with police, social welfare and the courts",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

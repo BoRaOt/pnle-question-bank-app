@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-D-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0070",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Joel Ong, 28, with a spinal cord injury, had low blood pressure and a slow pulse. Which finding shows his treatment is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His pulse stays slow and his skin turns cool and clammy"
+    },
+    {
+     "key": "B",
+     "text": "His pressure stays low after fluids"
+    },
+    {
+     "key": "C",
+     "text": "His breathing becomes slower and shallower"
+    },
+    {
+     "key": "D",
+     "text": "His pressure and pulse return toward his normal range"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Low blood pressure with a slow heart rate is the hallmark of neurogenic shock after spinal cord injury, so a return of pressure and pulse toward normal shows that care is working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this shows worsening"
+    },
+    {
+     "key": "B",
+     "rationale": "this shows the problem persists"
+    },
+    {
+     "key": "C",
+     "rationale": "this shows worsening"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1014",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0170",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy teaches a student about spinal cord injury and shock. Which statement by the student shows correct understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"He can control his body temperature normally.\""
+    },
+    {
+     "key": "B",
+     "text": "\"His slow pulse means he is calm and resting.\""
+    },
+    {
+     "key": "C",
+     "text": "\"His low pressure is from wide vessels, so I watch the lungs during fluids.\""
+    },
+    {
+     "key": "D",
+     "text": "\"His low pressure is from blood loss, so he needs large fluid boluses without checks.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "In neurogenic shock the low pressure is from loss of blood vessel tone, not volume, so the nurse watches for fluid overload and listens to the lungs for signs of pulmonary oedema while giving fluids.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "temperature control is lost"
+    },
+    {
+     "key": "B",
+     "rationale": "it is from unopposed vagal action"
+    },
+    {
+     "key": "D",
+     "rationale": "vessel tone, not volume, is lost"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1017",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0270",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Edgar, 45, had a neck injury from a fall. The nurse checks him after the airway was opened with a jaw thrust while his neck was kept still. Which finding shows this was done well?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His head was tilted back with the chin lifted to open the airway"
+    },
+    {
+     "key": "B",
+     "text": "He was sat up quickly to help him breathe"
+    },
+    {
+     "key": "C",
+     "text": "His airway is open and his neck stayed in line"
+    },
+    {
+     "key": "D",
+     "text": "His collar was removed to check his neck"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When trauma is suspected, the cervical spine is kept immobilized and the airway is opened with a jaw thrust rather than a head tilt, so an open airway with the neck kept still shows success.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is avoided when trauma is suspected"
+    },
+    {
+     "key": "B",
+     "rationale": "the spine must stay still"
+    },
+    {
+     "key": "D",
+     "rationale": "immobilization is kept"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.26",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0697",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse teaches a carer about a spinal cord injury that causes neurogenic shock. Which statement shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"He will shiver to warm up like anyone else, so a blanket is enough.\""
+    },
+    {
+     "key": "B",
+     "text": "\"His temperature does not need checking.\""
+    },
+    {
+     "key": "C",
+     "text": "\"His body may not control temperature, so I watch for cold and heat.\""
+    },
+    {
+     "key": "D",
+     "text": "\"A fast pulse is what I should expect.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "In neurogenic shock the loss of sympathetic stimulation stops the body from regulating temperature, so the person may swing between hypothermia and hyperthermia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "shivering may be lost"
+    },
+    {
+     "key": "B",
+     "rationale": "temperature regulation is altered"
+    },
+    {
+     "key": "D",
+     "rationale": "a slow pulse is typical"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1015",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0699",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Miko, 20, is brought in after a diving accident and cannot move his legs. What should the nurse check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His skin for pressure areas"
+    },
+    {
+     "key": "B",
+     "text": "His bladder for retention"
+    },
+    {
+     "key": "C",
+     "text": "His airway and breathing"
+    },
+    {
+     "key": "D",
+     "text": "His sensation to pinprick"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In suspected neurogenic shock from spinal injury, the nurse first checks that the person has an effective airway and can breathe, then continues with circulation and other checks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is later care"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not first"
+    },
+    {
+     "key": "D",
+     "rationale": "this comes after the airway"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1016",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

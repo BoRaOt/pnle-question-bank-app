@@ -1,0 +1,870 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-C-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0036",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does mhGAP stand for in the WHO programme for mental health?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mental Health General Assessment Plan"
+    },
+    {
+     "key": "B",
+     "text": "Mental Hospital Grouped Admission Process"
+    },
+    {
+     "key": "C",
+     "text": "Medical Help for Global Psychiatric Care"
+    },
+    {
+     "key": "D",
+     "text": "Mental Health Gap Action Programme"
+    }
+   ],
+   "answer": "D",
+   "rationale": "mhGAP is the WHO Mental Health Gap Action Programme, developed to scale up care for mental, neurological and substance use disorders.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the name"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the name"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the name"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.10",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is mhGAP and who is it for?",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0039",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nora, 45, feels tense and cannot sleep since losing her job. No mental disorder is found. The nurse has listened. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach her a slow breathing relaxation exercise"
+    },
+    {
+     "key": "B",
+     "text": "Tell her there is nothing wrong"
+    },
+    {
+     "key": "C",
+     "text": "Prescribe a sleeping pill at once"
+    },
+    {
+     "key": "D",
+     "text": "Order many lab tests"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For significant distress without a disorder, the guide advises addressing stressors, strengthening supports and teaching stress management such as relaxation and breathing.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "her distress is real"
+    },
+    {
+     "key": "C",
+     "rationale": "psychosocial steps come first"
+    },
+    {
+     "key": "D",
+     "rationale": "tests are not needed without a medical sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.153",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial interventions in mhGAP",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0136",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the mhGAP guide, what does the master chart do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Records each client's progress notes"
+    },
+    {
+     "key": "B",
+     "text": "Lists the doses for every medicine"
+    },
+    {
+     "key": "C",
+     "text": "Replaces the need for assessment"
+    },
+    {
+     "key": "D",
+     "text": "Points to the right module"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The master chart lists how the priority conditions usually present and points the worker to the right module; the most serious conditions are handled first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a guide, not a chart for notes"
+    },
+    {
+     "key": "B",
+     "rationale": "doses are in modules"
+    },
+    {
+     "key": "C",
+     "rationale": "it guides assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.11",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Using the master chart to decide which module applies",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0139",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Olive is seeing Mang Ador, 58, with long-term schizophrenia, at a health centre in Leyte. What should she make sure happens as part of his care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only a review of his voices"
+    },
+    {
+     "key": "B",
+     "text": "A new antipsychotic each visit"
+    },
+    {
+     "key": "C",
+     "text": "A physical health check as well"
+    },
+    {
+     "key": "D",
+     "text": "Skipping the history since it is known"
+    }
+   ],
+   "answer": "C",
+   "rationale": "People with mental, neurological and substance use conditions have a higher risk of early death from preventable disease and must always get a physical health assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "physical health is also assessed"
+    },
+    {
+     "key": "B",
+     "rationale": "changes need review, not routine"
+    },
+    {
+     "key": "D",
+     "rationale": "history is part of each assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.16",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Essential care and practice: the general principles",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0237",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why was the mhGAP Intervention Guide designed for non-specialist health workers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Non-specialists are better than psychiatrists"
+    },
+    {
+     "key": "B",
+     "text": "Specialists are not allowed to use it"
+    },
+    {
+     "key": "C",
+     "text": "It replaces the need for any referral"
+    },
+    {
+     "key": "D",
+     "text": "Too few specialists exist to reach everyone who needs care"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Many people live where there are very few psychiatrists, so relying only on specialists would keep millions from care; the guide supports non-specialised settings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "specialists may also use it"
+    },
+    {
+     "key": "C",
+     "rationale": "it shows when to refer"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.10",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is mhGAP and who is it for?",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0240",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Pia taught slow breathing to Mang Ben, 50, who was stressed. A week later, which finding shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He breathes faster when stressed"
+    },
+    {
+     "key": "B",
+     "text": "He asks for more lab tests"
+    },
+    {
+     "key": "C",
+     "text": "He stopped because it took practice"
+    },
+    {
+     "key": "D",
+     "text": "He practises daily and feels calmer"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The guide explains that stress makes breathing fast and shallow; relaxed breathing takes practice and self-practice is encouraged to gain benefit.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fast shallow breathing raises tension"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not a result of the teaching"
+    },
+    {
+     "key": "C",
+     "rationale": "this shows no benefit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.157",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial interventions in mhGAP",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0527",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does WHO say the mhGAP guide must be adapted to each country?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The guide is wrong in most countries"
+    },
+    {
+     "key": "B",
+     "text": "Local conditions, languages and resources differ"
+    },
+    {
+     "key": "C",
+     "text": "Each country must write a new guide from nothing"
+    },
+    {
+     "key": "D",
+     "text": "Only rich countries can use it as written"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The mhGAP-IG is a model guide that must be adapted to the national or local situation, including language translation and fit with the sociocultural context and health system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a model guide"
+    },
+    {
+     "key": "C",
+     "rationale": "it adapts, not rewrites"
+    },
+    {
+     "key": "D",
+     "rationale": "it targets low- and middle-income settings too"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.11",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is mhGAP and who is it for?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0528",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben is teaching barangay health workers in Bohol how mhGAP says to talk with clients. Which teaching point fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Interrupt to keep the history short"
+    },
+    {
+     "key": "B",
+     "text": "Speak only to the family to save time"
+    },
+    {
+     "key": "C",
+     "text": "Meet in a private space and involve the person in every decision"
+    },
+    {
+     "key": "D",
+     "text": "Hold the talk in a busy hall so others can help"
+    }
+   ],
+   "answer": "C",
+   "rationale": "mhGAP communication tips include meeting in a private space, involving the person and, with consent, carers in all aspects of care, and listening without interruption.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "listen without interrupting"
+    },
+    {
+     "key": "B",
+     "rationale": "the person is included"
+    },
+    {
+     "key": "D",
+     "rationale": "privacy is advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.14",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Essential care and practice: the general principles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0529",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rogelio, 45, has low mood and also drinks heavily. A doctor wants to start an antidepressant at once. Using the master chart, what should the nurse point out first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat the depression only"
+    },
+    {
+     "key": "B",
+     "text": "Stop all medicines until he stops drinking"
+    },
+    {
+     "key": "C",
+     "text": "Double the antidepressant dose to overcome alcohol"
+    },
+    {
+     "key": "D",
+     "text": "All conditions present need assessing"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The master chart notes that if a person has features of more than one condition, all relevant conditions need assessment before management.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "all relevant conditions are assessed"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the guidance"
+    },
+    {
+     "key": "C",
+     "rationale": "this is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.24",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Using the master chart to decide which module applies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0530",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Who is the target user group of the mhGAP Intervention Guide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Non-specialist workers in first-level care"
+    },
+    {
+     "key": "B",
+     "text": "Only family members at home"
+    },
+    {
+     "key": "C",
+     "text": "Psychiatrists working in large mental hospitals"
+    },
+    {
+     "key": "D",
+     "text": "Only teachers in schools"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The guide targets non-specialised providers at first- and second-level facilities, such as primary care doctors and nurses, while specialists train, support and receive referrals.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "carers are not the target users"
+    },
+    {
+     "key": "C",
+     "rationale": "specialists are not the main users"
+    },
+    {
+     "key": "D",
+     "rationale": "health workers are the users"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.11",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is mhGAP and who is it for?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0540",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In mhGAP, which is one brief psychological treatment that may be offered for depression?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vitamin injections"
+    },
+    {
+     "key": "B",
+     "text": "Electroconvulsive therapy at a health centre"
+    },
+    {
+     "key": "C",
+     "text": "Problem-solving counselling"
+    },
+    {
+     "key": "D",
+     "text": "Long-term benzodiazepines"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The guide lists brief psychological treatments for depression such as interpersonal therapy, CBT, behaviour activation and problem-solving counselling, and warns against vitamin injections.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is ineffective treatment"
+    },
+    {
+     "key": "B",
+     "rationale": "not a brief psychological treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "not a psychological treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.34",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial interventions in mhGAP",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0542",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does mhGAP psychoeducation tell families that depression is not a sign of weakness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Depression is always caused by weakness"
+    },
+    {
+     "key": "B",
+     "text": "Families cannot help in care"
+    },
+    {
+     "key": "C",
+     "text": "It means the person needs no treatment"
+    },
+    {
+     "key": "D",
+     "text": "Stigma and blame make recovery harder"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Families are told depression is common, can affect anyone and is not weakness or laziness; harsh attitudes arise because, unlike a wound, it cannot be seen.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is untrue"
+    },
+    {
+     "key": "B",
+     "rationale": "families support recovery"
+    },
+    {
+     "key": "C",
+     "rationale": "treatment is still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.35",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial interventions in mhGAP",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0543",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jane at a rural health unit in Samar wants to start using the mhGAP guide with her team. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for a psychiatrist to visit"
+    },
+    {
+     "key": "B",
+     "text": "Read the essential care and practice module"
+    },
+    {
+     "key": "C",
+     "text": "Start prescribing from the depression module"
+    },
+    {
+     "key": "D",
+     "text": "Use the master chart without training"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The guide opens with essential care and practice, good clinical habits that every user should learn and apply before using the condition modules.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the guide is for non-specialists"
+    },
+    {
+     "key": "C",
+     "rationale": "ECP principles come first"
+    },
+    {
+     "key": "D",
+     "rationale": "training and principles come first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.11",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is mhGAP and who is it for?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0544",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Liza, 30, is seen at a health centre for depression. The nurse has completed the mhGAP assessment. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Make a written plan with Liza"
+    },
+    {
+     "key": "B",
+     "text": "Give medicine only, without psychosocial care"
+    },
+    {
+     "key": "C",
+     "text": "Send her home with no plan"
+    },
+    {
+     "key": "D",
+     "text": "Refer every client to a hospital"
+    }
+   ],
+   "answer": "A",
+   "rationale": "mhGAP management steps include a treatment plan with the person and carer, psychosocial interventions, medicines when indicated, referral when needed and a follow-up plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "psychosocial care is always offered"
+    },
+    {
+     "key": "C",
+     "rationale": "a plan and follow-up are needed"
+    },
+    {
+     "key": "D",
+     "rationale": "refer when indicated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.19",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Essential care and practice: the general principles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0545",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which section was added to the master chart in mhGAP version 2.0?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hospital billing codes"
+    },
+    {
+     "key": "B",
+     "text": "A section on surgery"
+    },
+    {
+     "key": "C",
+     "text": "Emergency presentations of priority conditions"
+    },
+    {
+     "key": "D",
+     "text": "A list of herbal remedies"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Version 2.0 added emergency presentations of priority conditions to the master chart to help identify emergencies and direct to management.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not part of the guide"
+    },
+    {
+     "key": "B",
+     "rationale": "not in the guide"
+    },
+    {
+     "key": "D",
+     "rationale": "not part of the chart"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.11",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Using the master chart to decide which module applies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0816",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tess, 40, has low mood, sleeplessness and a wish to die. The nurse finds she also has unexplained aches. Using mhGAP, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess for self-harm risk along with depression"
+    },
+    {
+     "key": "B",
+     "text": "Wait to see if the mood lifts"
+    },
+    {
+     "key": "C",
+     "text": "Treat only the aches with pain medicine"
+    },
+    {
+     "key": "D",
+     "text": "Tell her the aches are imagined"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Once an MNS disorder is suspected, the nurse always assesses for self-harm or suicide; depression often comes with unexplained physical symptoms.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a wish to die needs assessment now"
+    },
+    {
+     "key": "C",
+     "rationale": "mood and risk come first"
+    },
+    {
+     "key": "D",
+     "rationale": "somatic symptoms are real to her"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.18",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Using the master chart to decide which module applies",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

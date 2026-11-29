@@ -1,0 +1,183 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-b-4",
+ "questions": [
+  {
+   "id": "Q-NP2-0180",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Baby Luis has just had his first cast applied for clubfoot. What should the nurse check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Colour and warmth of the toes below the cast"
+    },
+    {
+     "key": "B",
+     "text": "Whether the foot now looks fully straight inside the new cast"
+    },
+    {
+     "key": "C",
+     "text": "How soon the next cast can go on"
+    },
+    {
+     "key": "D",
+     "text": "Whether he can kick the casted leg hard"
+    }
+   ],
+   "answer": "A",
+   "rationale": "While a limb is cast, the nurse assesses perfusion distal to the cast and looks for skin breakdown.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "correction happens slowly over many casts"
+    },
+    {
+     "key": "C",
+     "rationale": "scheduling is not the first check"
+    },
+    {
+     "key": "D",
+     "rationale": "kicking strength is not the safety check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1137",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1679",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clubfoot",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0405",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the usual first treatment for clubfoot in an infant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Immediate surgery"
+    },
+    {
+     "key": "B",
+     "text": "Bed rest with the foot raised"
+    },
+    {
+     "key": "C",
+     "text": "A boot-and-bar brace alone"
+    },
+    {
+     "key": "D",
+     "text": "Serial casting"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Serial casting, with casts changed regularly to gradually realign the foot, is the standard first treatment; a boot-and-bar brace follows.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "surgery is for severe or late cases"
+    },
+    {
+     "key": "B",
+     "rationale": "rest does not reshape the foot"
+    },
+    {
+     "key": "C",
+     "rationale": "the brace follows casting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1137",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.292",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Clubfoot",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0424",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An infant with a clubfoot cast is on the ward. Which task can the nurse assign to the nursing attendant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Recording the infant's fluid intake and output"
+    },
+    {
+     "key": "B",
+     "text": "Checking the toes for colour and warmth"
+    },
+    {
+     "key": "C",
+     "text": "Judging whether the cast is too tight"
+    },
+    {
+     "key": "D",
+     "text": "Deciding when to call the orthopaedic doctor"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Measuring intake and output is routine data collection; assessing perfusion, judging the cast and calling the doctor need nursing judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "perfusion checks need assessment skill"
+    },
+    {
+     "key": "C",
+     "rationale": "judging tightness is assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "calling for help is a clinical decision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.47",
+     "origin": "us_open"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1137",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clubfoot",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

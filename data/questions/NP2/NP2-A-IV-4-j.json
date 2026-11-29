@@ -1,0 +1,173 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-4-j",
+ "questions": [
+  {
+   "id": "Q-NP2-0229",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-j",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A cord prolapse happens on a busy ward. The nurse is holding the presenting part off the cord. Which task can she give to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Calling the team and bringing the stretcher"
+    },
+    {
+     "key": "B",
+     "text": "Taking over the vaginal hand position for her"
+    },
+    {
+     "key": "C",
+     "text": "Judging if the cord still pulses"
+    },
+    {
+     "key": "D",
+     "text": "Deciding on the type of birth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The nurse keeps the presenting part elevated until birth; calling for help can be done by others; judging the cord and deciding the birth need clinical reasoning.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the hand stays with the skilled person"
+    },
+    {
+     "key": "C",
+     "rationale": "judging needs reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "deciding needs reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.865",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cord prolapse",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0721",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-j",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After the waters break, the nurse sees the cord at the vaginal opening and feels it pulsing. What should she report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A normal finding after the waters break"
+    },
+    {
+     "key": "B",
+     "text": "A prolapsed cord with a living baby needing emergency birth"
+    },
+    {
+     "key": "C",
+     "text": "A cord that should be gently pushed back inside"
+    },
+    {
+     "key": "D",
+     "text": "A finding to recheck in an hour"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A cord in the birth canal below the presenting part is a prolapsed cord; a pulsating cord means the fetus is alive and urgent birth is needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not normal"
+    },
+    {
+     "key": "C",
+     "rationale": "the cord is not pushed back"
+    },
+    {
+     "key": "D",
+     "rationale": "delay is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.255",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Cord prolapse",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0724",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-j",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse finds a prolapsed cord and has lifted the presenting part off it. Compression is not relieved. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pull gently on the cord to free it from the head"
+    },
+    {
+     "key": "B",
+     "text": "Ask the woman to push hard with the next contraction"
+    },
+    {
+     "key": "C",
+     "text": "Place her on hands and knees with the buttocks raised"
+    },
+    {
+     "key": "D",
+     "text": "Remove her hand from the vagina to check the cord"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If lifting the presenting part does not relieve compression, turn the woman to hands and knees with the upper body lowered and buttocks high; avoid touching the cord.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "touching the cord can cause spasm"
+    },
+    {
+     "key": "B",
+     "rationale": "pushing worsens compression"
+    },
+    {
+     "key": "D",
+     "rationale": "the hand stays until birth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.866",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cord prolapse",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

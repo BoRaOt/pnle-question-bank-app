@@ -1,0 +1,281 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-2-3",
+ "questions": [
+  {
+   "id": "Q-NP2-0278",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should a nurse suspect abuse when a child's injury does not match the story given?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Children often hurt themselves at play without ever knowing how"
+    },
+    {
+     "key": "B",
+     "text": "Unexplained injuries or ones that do not fit the story are cues of abuse"
+    },
+    {
+     "key": "C",
+     "text": "Parents usually forget exactly how, where and when their young child got hurt"
+    },
+    {
+     "key": "D",
+     "text": "Every injury seen in a young child is caused by abuse"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Abuse is suspected when injuries are unexplained or do not match the described situation, and such cues are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "children usually can say how they got hurt"
+    },
+    {
+     "key": "C",
+     "rationale": "a mismatch is a cue, not forgetfulness"
+    },
+    {
+     "key": "D",
+     "rationale": "most injuries are accidents"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1350",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Child abuse 1: recognising physical, sexual and emotional abuse and neglect",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0279",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must a nurse who treats a child with suspected abuse report it, even if the parents object?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reporting is needed only if the child asks"
+    },
+    {
+     "key": "B",
+     "text": "Reporting is the doctor's duty alone"
+    },
+    {
+     "key": "C",
+     "text": "The rules make the attending nurse a mandatory reporter"
+    },
+    {
+     "key": "D",
+     "text": "Reporting is optional if the parents seem loving and caring"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Under the DOJ rules on child abuse cases, the head of the facility and the attending physician and nurse shall report a child who appears to have suffered abuse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the duty does not depend on the child asking"
+    },
+    {
+     "key": "B",
+     "rationale": "nurses are named in the duty"
+    },
+    {
+     "key": "D",
+     "rationale": "the duty is not optional"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOJ Rules and Regulations on the Reporting and Investigation of Child Abuse Cases, 1993",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Child abuse 2: the nurse's duty and the law",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0434",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 7610, which of the following is included in the meaning of child abuse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Physical harm that leaves visible marks on the child's body"
+    },
+    {
+     "key": "B",
+     "text": "Harm done by a stranger outside the child's home"
+    },
+    {
+     "key": "C",
+     "text": "Harm repeated many times by the same adult"
+    },
+    {
+     "key": "D",
+     "text": "Words or acts that demean a child's worth and dignity"
+    }
+   ],
+   "answer": "D",
+   "rationale": "RA 7610 defines child abuse as maltreatment, habitual or not, including psychological and physical abuse, neglect, and any act by deeds or words that debases or demeans the child's dignity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "abuse need not leave marks"
+    },
+    {
+     "key": "B",
+     "rationale": "abuse includes harm by family members"
+    },
+    {
+     "key": "C",
+     "rationale": "a single act counts, habitual or not"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7610, Special Protection of Children Against Abuse, Exploitation and Discrimination Act, 1992",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Child abuse 1: recognising physical, sexual and emotional abuse and neglect",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0435",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOJ rules on child abuse cases, within how many hours must the attending nurse report a child who appears abused?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12 hours"
+    },
+    {
+     "key": "B",
+     "text": "24 hours"
+    },
+    {
+     "key": "C",
+     "text": "48 hours"
+    },
+    {
+     "key": "D",
+     "text": "72 hours"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The attending physician and nurse report, orally or in writing, to the DSWD within forty-eight hours of learning of the case.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too short a period for the rule"
+    },
+    {
+     "key": "B",
+     "rationale": "the rule sets a longer period"
+    },
+    {
+     "key": "D",
+     "rationale": "the rule sets a shorter period"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOJ Rules and Regulations on the Reporting and Investigation of Child Abuse Cases, 1993",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Child abuse 2: the nurse's duty and the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0459",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is leaving a child without food, shelter or needed medical care counted as abuse under Philippine law?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Unreasonable deprivation of basic needs is part of the law's meaning of abuse"
+    },
+    {
+     "key": "B",
+     "text": "Under the law, abuse means hitting or in some way physically hurting a child"
+    },
+    {
+     "key": "C",
+     "text": "Neglect is a private family matter under the law"
+    },
+    {
+     "key": "D",
+     "text": "Poor families are exempt from the law"
+    }
+   ],
+   "answer": "A",
+   "rationale": "RA 7610 includes neglect and unreasonable deprivation of basic needs for survival within child abuse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the law covers more than physical harm"
+    },
+    {
+     "key": "C",
+     "rationale": "the law treats neglect as abuse"
+    },
+    {
+     "key": "D",
+     "rationale": "the law does not exempt families"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7610, Special Protection of Children Against Abuse, Exploitation and Discrimination Act, 1992",
+     "page": "p.1",
+     "origin": "philippine"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1350",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Child abuse 1: recognising physical, sexual and emotional abuse and neglect",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

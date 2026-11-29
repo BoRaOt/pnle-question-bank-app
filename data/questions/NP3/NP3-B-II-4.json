@@ -1,0 +1,173 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-B-II-4",
+ "questions": [
+  {
+   "id": "Q-NP3-0097",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Faye wonders why her ward still does a routine that often leads to poor outcomes. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Look for current evidence on that practice"
+    },
+    {
+     "key": "B",
+     "text": "Keep the routine because it is familiar"
+    },
+    {
+     "key": "C",
+     "text": "Change it on her own that day"
+    },
+    {
+     "key": "D",
+     "text": "Ask a patient to decide"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses question the rationale for routine approaches that lead to poor outcomes and locate evidence related to practice.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not evidence-based"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not evidence-based"
+    },
+    {
+     "key": "D",
+     "rationale": "not the first step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.231",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Using research to improve care on the ward",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0293",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does quality improvement differ from nursing research?",
+   "options": [
+    {
+     "key": "A",
+     "text": "QI is done only by doctors"
+    },
+    {
+     "key": "B",
+     "text": "Research needs no ethics review"
+    },
+    {
+     "key": "C",
+     "text": "They are the same thing"
+    },
+    {
+     "key": "D",
+     "text": "QI checks current processes; research seeks new ideas"
+    }
+   ],
+   "answer": "D",
+   "rationale": "QI evaluates processes in place and decides whether changes are needed, while research aims to find new innovations in practice.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "C",
+     "rationale": "they differ in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.228",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Using research to improve care on the ward",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0734",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Hans reads a new study on preventing pressure injuries. Under RA 9173, nurses have a duty to take part in research. What should he do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Judge whether the evidence fits his patients"
+    },
+    {
+     "key": "B",
+     "text": "Change all care on the ward that day"
+    },
+    {
+     "key": "C",
+     "text": "Ignore it, since the ward has a policy"
+    },
+    {
+     "key": "D",
+     "text": "Copy the study to all staff and stop"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Under RA 9173 the nurse undertakes research; evidence-based practice joins research evidence with clinical expertise and patient values.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "too soon in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "evidence matters in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not enough"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 9173, Philippine Nursing Act of 2002",
+     "page": "p.12",
+     "origin": "philippine"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.230",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Using research to improve care on the ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

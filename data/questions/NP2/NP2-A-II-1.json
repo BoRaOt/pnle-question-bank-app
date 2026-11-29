@@ -1,0 +1,276 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0009",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which hormone change is thought to prime the uterus to respond to oxytocin at the start of labour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A rise in progesterone with a fall in estrogen"
+    },
+    {
+     "key": "B",
+     "text": "A fall in both estrogen and oxytocin"
+    },
+    {
+     "key": "C",
+     "text": "A rise in insulin with a fall in cortisol"
+    },
+    {
+     "key": "D",
+     "text": "A fall in progesterone with a rise in estrogen"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A decrease in circulating progesterone and an increase in estrogen are suggested factors; once progesterone drops, the uterus is primed to respond to oxytocin.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "progesterone quiets the uterus, so it falls"
+    },
+    {
+     "key": "B",
+     "rationale": "oxytocin is what the uterus responds to"
+    },
+    {
+     "key": "C",
+     "rationale": "insulin and cortisol are not the change named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.672",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What starts labor? The theories",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0583",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is uterine stretch thought to help start labour near term?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stretch makes the cervix close more tightly until the due date"
+    },
+    {
+     "key": "B",
+     "text": "Stretch raises progesterone so the uterus stays calm until term"
+    },
+    {
+     "key": "C",
+     "text": "The growing fetus and fluid stretch the uterus, one of the suggested triggers"
+    },
+    {
+     "key": "D",
+     "text": "Stretch stops the placenta from making any hormones near term"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Suggested factors from the pregnant person include uterine stretch from the growing fetus and amniotic fluid, with lower progesterone and higher estrogen.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the cervix softens and opens"
+    },
+    {
+     "key": "B",
+     "rationale": "progesterone falls near labour"
+    },
+    {
+     "key": "D",
+     "rationale": "the placenta still releases CRH"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.672",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What starts labor? The theories",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0586",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tess, 39 weeks, is at 3 cm with reassuring checks of mother and baby. Her mother asks the nurse to start a drip to speed up the labour. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A drip will be started now to make labour faster"
+    },
+    {
+     "key": "B",
+     "text": "Medicines to speed labour are not advised this early when all is well"
+    },
+    {
+     "key": "C",
+     "text": "Oxytocin is given to every woman as soon as she arrives at the ward"
+    },
+    {
+     "key": "D",
+     "text": "Fluids by drip are given to shorten every labour"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO: labour may not accelerate until about 5 cm; interventions to accelerate labour before this are not recommended when mother and baby are well, and IV fluids to shorten labour are not recommended.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "augmentation is not advised when progress is normal"
+    },
+    {
+     "key": "C",
+     "rationale": "oxytocin is not routine on arrival"
+    },
+    {
+     "key": "D",
+     "rationale": "IV fluids do not shorten labour"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations: Intrapartum Care for a Positive…, 2018",
+     "page": "p.12, p.14",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What starts labor? The theories",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0615",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What role is the placenta thought to play in starting labour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It releases a hormone that peaks at term and may trigger contractions"
+    },
+    {
+     "key": "B",
+     "text": "It blocks oxytocin until after the birth"
+    },
+    {
+     "key": "C",
+     "text": "It stops making all of its hormones about a month before labour"
+    },
+    {
+     "key": "D",
+     "text": "It pushes on the cervix to open it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Placental corticotropin-releasing hormone peaks at term and is thought to stimulate the fetal brain and help start contractions through cortisol and estrogen balance.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the uterus responds to oxytocin in labour"
+    },
+    {
+     "key": "C",
+     "rationale": "the placenta still works at term"
+    },
+    {
+     "key": "D",
+     "rationale": "the fetus, not the placenta, presses the cervix"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.672",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What starts labor? The theories",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0806",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ana, 38 weeks, calls the birthing home in her barangay. She says her waters broke an hour ago but she has no contractions. What should the nurse tell her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stay home until her contractions are five minutes apart"
+    },
+    {
+     "key": "B",
+     "text": "Take a long bath at home and wait for the pains"
+    },
+    {
+     "key": "C",
+     "text": "Come in to be checked, since labour can begin this way"
+    },
+    {
+     "key": "D",
+     "text": "Rest until morning, since her waters breaking is not labour"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In some pregnancies the membranes rupture before regular contractions; the nurse identifies whether labour is present and checks for rupture, so the woman comes in for assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting delays the check"
+    },
+    {
+     "key": "B",
+     "rationale": "a bath does not assess her"
+    },
+    {
+     "key": "D",
+     "rationale": "rupture can be the start of labour"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.672, p.673",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What starts labor? The theories",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

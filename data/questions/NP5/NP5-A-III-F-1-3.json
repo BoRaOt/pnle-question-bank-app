@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-F-1-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0278",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ate Joy, 29, has a sucking chest wound after a stabbing. Nurse Ryan explains care to a student. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pack the wound tightly with gauze"
+    },
+    {
+     "key": "B",
+     "text": "Place a three-sided dressing over the wound"
+    },
+    {
+     "key": "C",
+     "text": "Leave the wound open to the air"
+    },
+    {
+     "key": "D",
+     "text": "Seal all four sides with tape"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The WHO basic emergency care guide says a sucking chest wound is covered with a three-sided dressing, while tension pneumothorax needs needle decompression; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "it needs a dressing"
+    },
+    {
+     "key": "D",
+     "rationale": "a three-sided dressing is used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.49",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Chest emergencies: tension pneumothorax, open chest wound, flail chest, blood in the chest, pressure around the heart",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0742",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the first action for tension pneumothorax in the WHO basic emergency care guide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A three-sided dressing over the chest wound"
+    },
+    {
+     "key": "B",
+     "text": "Pericardiocentesis"
+    },
+    {
+     "key": "C",
+     "text": "Pelvic binding"
+    },
+    {
+     "key": "D",
+     "text": "Needle decompression, with oxygen and IV fluids"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For tension pneumothorax, the WHO basic emergency care guide calls for needle decompression straight away, plus oxygen and IV fluids; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is for a sucking wound"
+    },
+    {
+     "key": "B",
+     "rationale": "this drains fluid around the heart"
+    },
+    {
+     "key": "C",
+     "rationale": "this is for pelvic fractures"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.49",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Chest emergencies: tension pneumothorax, open chest wound, flail chest, blood in the chest, pressure around the heart",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0769",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a flail chest make breathing hard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The ribs press on the heart and stop it beating"
+    },
+    {
+     "key": "B",
+     "text": "Air leaks into the abdomen and pushes the lungs up"
+    },
+    {
+     "key": "C",
+     "text": "Blood fills both lungs at once and blocks the airways"
+    },
+    {
+     "key": "D",
+     "text": "A loose rib section moves the wrong way and limits the lung"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A flail chest occurs when ribs break in several places, freeing a section that moves abnormally with breathing and prevents part of the lung from expanding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the mechanism"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the mechanism"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.53",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Chest emergencies: tension pneumothorax, open chest wound, flail chest, blood in the chest, pressure around the heart",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

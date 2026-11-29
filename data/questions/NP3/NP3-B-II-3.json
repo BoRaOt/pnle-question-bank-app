@@ -1,0 +1,546 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-B-II-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0099",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ely is in charge of the ward. A new admission, Lolo Ben, 82, fell at home last month and uses a walker. To whom should Ely assign his care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The newest aide alone without a plan"
+    },
+    {
+     "key": "B",
+     "text": "His grandson, who will stay the night"
+    },
+    {
+     "key": "C",
+     "text": "No one, as he can call when needed"
+    },
+    {
+     "key": "D",
+     "text": "A registered nurse, with fall precautions in his plan"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A recent fall and use of a walker are key fall risk factors in hospital, and a care plan addresses the client's specific risks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "risk needs a plan"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not staff"
+    },
+    {
+     "key": "C",
+     "rationale": "needs a plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.175",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Falls 1: who is at risk",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0196",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Tina finds Lolo Pedro, 80, on the floor beside his bed. He is awake. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lift him back to bed at once"
+    },
+    {
+     "key": "B",
+     "text": "Check him for injuries before moving him"
+    },
+    {
+     "key": "C",
+     "text": "Fill in the incident report first"
+    },
+    {
+     "key": "D",
+     "text": "Ask him to stand up on his own"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After a fall, the nurse assesses the patient for injuries before moving them, stays and gets help, then reports as policy says.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "injury not checked"
+    },
+    {
+     "key": "C",
+     "rationale": "the patient first"
+    },
+    {
+     "key": "D",
+     "rationale": "unsafe in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Falls 2: prevention, and what to do after a fall",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0295",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Nita, 79, started a sedative for sleep. She wakes at night to use the toilet. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a second sedative to help her sleep"
+    },
+    {
+     "key": "B",
+     "text": "Remove her walker to keep her in bed"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to hold her urine until morning"
+    },
+    {
+     "key": "D",
+     "text": "Plan toileting help and review the drug's fall risk"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Sedatives raise fall risk; nurses consult the provider and pharmacist about such medicines and create a regular toileting schedule.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more fall risk"
+    },
+    {
+     "key": "B",
+     "rationale": "unsafe in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not appropriate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1836",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Falls 1: who is at risk",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0731",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rudy, 70, takes an antihypertensive and an antidepressant. He feels dizzy when he stands. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him to stand up quickly to test it"
+    },
+    {
+     "key": "B",
+     "text": "Stop both medicines on her own"
+    },
+    {
+     "key": "C",
+     "text": "Check his standing blood pressure and report it"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it, since he is used to it"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Medicines such as antihypertensives and antidepressants contribute to falls, and orthostatic blood pressure is checked routinely for clients on high-risk medicines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "unsafe in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "not her role"
+    },
+    {
+     "key": "D",
+     "rationale": "a fall risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.175",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Falls 1: who is at risk",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0733",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lea is in charge. A client at high risk for falls needs help walking to the toilet. To whom should she assign it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The client alone, using the call light later"
+    },
+    {
+     "key": "B",
+     "text": "A trained aide who uses a gait belt"
+    },
+    {
+     "key": "C",
+     "text": "A kind visitor who offers to walk with her"
+    },
+    {
+     "key": "D",
+     "text": "A student with no training in transfers"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Direct help with mobility is given as the patient's condition needs, and a gait belt is applied when any assistance is required.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "unsafe in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not trained"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not prepared"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.440",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Falls 2: prevention, and what to do after a fall",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0736",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a universal fall precaution for every patient?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use bed rails up on all four sides"
+    },
+    {
+     "key": "B",
+     "text": "Keep the call light within reach"
+    },
+    {
+     "key": "C",
+     "text": "Keep the bed at its highest level"
+    },
+    {
+     "key": "D",
+     "text": "Keep the room dark at night"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Universal fall precautions apply to all patients and include keeping the call light within reach and the bed low when resting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a universal precaution"
+    },
+    {
+     "key": "C",
+     "rationale": "raises risk in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "raises risk in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.176",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Falls 2: prevention, and what to do after a fall",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0753",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana assigns four new admissions. Which client has the highest fall risk and needs the most careful plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 30-year-old after a minor procedure on her hand"
+    },
+    {
+     "key": "B",
+     "text": "A 45-year-old admitted for a skin rash on his arms"
+    },
+    {
+     "key": "C",
+     "text": "An 85-year-old with a recent fall and a walker"
+    },
+    {
+     "key": "D",
+     "text": "A 25-year-old with a sore throat and mild fever"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The more risk factors, the higher the chance of falling; older age, recent falls, assistive devices and equipment such as IV poles all add risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lower risk in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "lower risk in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "lower risk in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.175",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Falls 1: who is at risk",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0754",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joel sees Aling Sita, 76, become dizzy while walking to the bathroom. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hurry her back to bed before she falls"
+    },
+    {
+     "key": "B",
+     "text": "Let go of her and call out for help"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to walk faster to the bathroom"
+    },
+    {
+     "key": "D",
+     "text": "Help her sit on a chair or the floor"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If a patient becomes dizzy while walking, the nurse helps them sit on a chair or the floor to avoid a fall, protecting the head.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "may fall in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "she may fall"
+    },
+    {
+     "key": "C",
+     "rationale": "unsafe in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Falls 2: prevention, and what to do after a fall",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0792",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "If a patient starts to fall while walking, what should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Try to catch and stop the fall"
+    },
+    {
+     "key": "B",
+     "text": "Step away to avoid injury"
+    },
+    {
+     "key": "C",
+     "text": "Pull the patient upright by the arms"
+    },
+    {
+     "key": "D",
+     "text": "Lower the patient to the floor, guarding the head"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The nurse does not try to stop or catch the fall but controls it by lowering the patient to the floor, protecting the head first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "risks back injury"
+    },
+    {
+     "key": "B",
+     "rationale": "leaves the patient"
+    },
+    {
+     "key": "C",
+     "rationale": "causes injury in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Falls 2: prevention, and what to do after a fall",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0793",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The DOH and PhilHealth both have roles in health care quality under the Universal Health Care Act. Nurse Abby is asked how PhilHealth rewards good facilities. What should she answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It closes any facility with one complaint"
+    },
+    {
+     "key": "B",
+     "text": "It pays every facility the same regardless"
+    },
+    {
+     "key": "C",
+     "text": "It rates facilities and gives incentives for better quality"
+    },
+    {
+     "key": "D",
+     "text": "It lets each facility rate its own quality alone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Under the UHC Act, PhilHealth sets up a rating system with incentives to reward facilities that give better service quality, efficiency and equity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not in the law"
+    },
+    {
+     "key": "B",
+     "rationale": "not in the law"
+    },
+    {
+     "key": "D",
+     "rationale": "not in the law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.7",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is quality in health care, and how is it measured?",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

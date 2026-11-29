@@ -1,0 +1,60 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-4-i",
+ "questions": [
+  {
+   "id": "Q-NP2-0719",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-i",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman in labour has bright bleeding, more than a show. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do a vaginal exam to find where the bleeding is coming from"
+    },
+    {
+     "key": "B",
+     "text": "Tell her that bleeding is normal in labour and continue"
+    },
+    {
+     "key": "C",
+     "text": "Give an enema and prepare her for the vaginal exam"
+    },
+    {
+     "key": "D",
+     "text": "Call for help; assess her and the baby without a vaginal exam"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Any bleeding other than show is antepartum haemorrhage: shout for help, evaluate rapidly, check FHR, and do not do a vaginal examination.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a vaginal exam may worsen bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "only show is normal"
+    },
+    {
+     "key": "C",
+     "rationale": "an enema is not indicated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.165",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Bleeding during labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

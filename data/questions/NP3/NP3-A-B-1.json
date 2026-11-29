@@ -1,0 +1,276 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-B-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0011",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which finding is a late sign of low oxygen in an adult?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Restlessness and new anxiety"
+    },
+    {
+     "key": "B",
+     "text": "Heart rate rising above 100 per minute"
+    },
+    {
+     "key": "C",
+     "text": "Breathing rate above 20 per minute"
+    },
+    {
+     "key": "D",
+     "text": "Bluish lips and nail beds"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Cyanosis, a bluish colour of skin and mucous membranes, appears late in hypoxia; restlessness, tachycardia and tachypnea come earlier.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "restlessness is an early sign of hypoxia"
+    },
+    {
+     "key": "B",
+     "rationale": "tachycardia is an early compensating sign"
+    },
+    {
+     "key": "C",
+     "rationale": "tachypnea is an early distress sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.698, p.697",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing breathing: what to ask, look for and listen to",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0229",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Danilo, 57, is on the ward with pneumonia. He sits leaning forward with his arms on his knees, speaks two or three words between breaths, and his saturation on room air is 89 percent. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Expected tiredness of a patient with pneumonia"
+    },
+    {
+     "key": "B",
+     "text": "Anxiety that will settle once he is reassured"
+    },
+    {
+     "key": "C",
+     "text": "Respiratory distress that needs prompt reporting and action"
+    },
+    {
+     "key": "D",
+     "text": "A comfortable resting position for lung expansion"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The tripod position, being unable to speak in full sentences and a saturation below 92 percent on room air are signs of respiratory distress that the nurse must report early.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are listed distress signs, not tiredness"
+    },
+    {
+     "key": "B",
+     "rationale": "anxiety may come from dyspnea, but the signs point to distress"
+    },
+    {
+     "key": "D",
+     "rationale": "the tripod position is a sign of dyspnea"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.698",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing breathing: what to ask, look for and listen to",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0301",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 66, is admitted with shortness of breath. Before using the stethoscope, the nurse is planning the first look at her breathing. What should the nurse note first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breath sounds over each lobe in a set order"
+    },
+    {
+     "key": "B",
+     "text": "The colour and amount of her sputum only"
+    },
+    {
+     "key": "C",
+     "text": "Rate, rhythm, effort and use of accessory muscles"
+    },
+    {
+     "key": "D",
+     "text": "Her oxygen saturation trend over the past week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Inspection comes before auscultation: the nurse notes the breathing rate, rhythm, effort and any accessory muscle use, and whether breathing is audible.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "listening comes after looking"
+    },
+    {
+     "key": "B",
+     "rationale": "sputum is one part, not the first look"
+    },
+    {
+     "key": "D",
+     "rationale": "a past trend does not replace the bedside look"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.360",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing breathing: what to ask, look for and listen to",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0302",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 48, is scheduled for a thoracentesis to drain a pleural effusion and has an order for a local anaesthetic. His wife asks how he will be placed. What should the nurse tell them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lying flat on his back with both arms at his sides"
+    },
+    {
+     "key": "B",
+     "text": "Lying on the side where the fluid has collected"
+    },
+    {
+     "key": "C",
+     "text": "Lying face down with a pillow under the hips"
+    },
+    {
+     "key": "D",
+     "text": "Sitting up at the bed's edge, or on the unaffected side"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For thoracentesis the patient sits on the edge of the bed or lies on the unaffected side; the skin is cleaned and a local anaesthetic is injected before the needle goes in through the back.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that position does not give access to the back"
+    },
+    {
+     "key": "B",
+     "rationale": "he lies on the unaffected side"
+    },
+    {
+     "key": "C",
+     "rationale": "prone is not used for thoracentesis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.709",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tests of the lungs: sputum, chest X-ray, bronchoscopy, lung function, thoracentesis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0337",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the tripod position tell the nurse about a patient?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The patient is in pain and is guarding the abdomen"
+    },
+    {
+     "key": "B",
+     "text": "The patient is dizzy and is trying not to fall"
+    },
+    {
+     "key": "C",
+     "text": "The patient is resting comfortably after a meal"
+    },
+    {
+     "key": "D",
+     "text": "The patient is short of breath and aiding lung expansion"
+    }
+   ],
+   "answer": "D",
+   "rationale": "People with dyspnea sit up and lean forward with their arms resting on their legs to help the lungs expand; they usually feel worse lying flat.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "guarding is a pain sign, not a breathing sign"
+    },
+    {
+     "key": "B",
+     "rationale": "dizziness is not what the posture signals"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a sign of dyspnea, not comfort"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.698",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing breathing: what to ask, look for and listen to",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

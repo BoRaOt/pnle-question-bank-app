@@ -1,0 +1,173 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-A-7",
+ "questions": [
+  {
+   "id": "Q-NP5-0154",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Abner, 60, with pulmonary hypertension, now has neck vein distension, swollen ankles and an enlarged liver. The nurse has reported this. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Watch closely for worsening right-sided heart failure"
+    },
+    {
+     "key": "B",
+     "text": "Assume the swelling is from salty food only"
+    },
+    {
+     "key": "C",
+     "text": "Restrict his oxygen to test tolerance"
+    },
+    {
+     "key": "D",
+     "text": "Encourage him to lie flat to rest his heart"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pulmonary hypertension is a cause of right-sided heart failure, whose signs include peripheral oedema, ascites, hepatomegaly and jugular venous distension.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it fits right heart failure"
+    },
+    {
+     "key": "C",
+     "rationale": "oxygen is part of treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "this may worsen breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.594",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary hypertension in critical illness",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0635",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-7",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does pulmonary hypertension strain the right side of the heart?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It pumps against high lung pressure"
+    },
+    {
+     "key": "B",
+     "text": "It lowers the pressure the heart pumps against"
+    },
+    {
+     "key": "C",
+     "text": "It makes the heart beat too slowly"
+    },
+    {
+     "key": "D",
+     "text": "It affects only the left ventricle"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The right ventricle pumps into the pulmonary arteries; when their pressure is raised, as in pulmonary hypertension, the right heart is strained, and pulmonary hypertension is a cause of right-sided failure.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it raises pressure"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the mechanism"
+    },
+    {
+     "key": "D",
+     "rationale": "the right side pumps to the lungs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.637",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary hypertension in critical illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0649",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Lita, 58, with pulmonary hypertension and right-sided heart failure, is started on a diuretic and oxygen therapy. Which nursing action fits this treatment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Skip weights since she is bedbound"
+    },
+    {
+     "key": "B",
+     "text": "Give extra IV fluids to protect the kidneys"
+    },
+    {
+     "key": "C",
+     "text": "Monitor daily weights and intake and output"
+    },
+    {
+     "key": "D",
+     "text": "Stop the oxygen once she is comfortable"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Heart failure treatment often includes diuretics, vasodilators and oxygen; the response to diuretics is monitored by daily weights and strict intake and output.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weights guide diuretic therapy"
+    },
+    {
+     "key": "B",
+     "rationale": "fluid overload is the problem"
+    },
+    {
+     "key": "D",
+     "rationale": "oxygen is part of therapy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.594",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.451",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary hypertension in critical illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

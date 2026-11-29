@@ -1,0 +1,222 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-9",
+ "questions": [
+  {
+   "id": "Q-NP2-0015",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-9",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A couple attended childbirth classes that follow Lamaze teaching. Which statement shows they took in the main ideas?",
+   "options": [
+    {
+     "key": "A",
+     "text": "We will plan the earliest induction we can"
+    },
+    {
+     "key": "B",
+     "text": "We will let labour begin on its own and keep moving during labour"
+    },
+    {
+     "key": "C",
+     "text": "We will stay flat on our back on the bed for the whole birth"
+    },
+    {
+     "key": "D",
+     "text": "We will ask for every intervention to be safe"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Lamaze healthy birth practices: let labour begin on its own, move and change position, bring continuous support, avoid unnecessary interventions, avoid birth on the back, keep mother and baby together.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "induction is avoided unless needed"
+    },
+    {
+     "key": "C",
+     "rationale": "birth on the back is avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "unneeded interventions are avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.649",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Natural childbirth and psychoprophylaxis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0605",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-9",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lorna, in active labour at a lying-in clinic, is panting fast and shallow. She says her fingers and lips are tingling. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Coach her to slow down and breathe out slowly"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to pant even faster through the pain"
+    },
+    {
+     "key": "C",
+     "text": "Leave her alone to finish the pattern she learned"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to hold her breath until it passes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO advises teaching the woman to breathe out more slowly than usual and relax with each breath; fast shallow breathing is changed to slower, controlled breathing.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "faster worsens it"
+    },
+    {
+     "key": "C",
+     "rationale": "she needs coaching now"
+    },
+    {
+     "key": "D",
+     "rationale": "breath-holding is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.111",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Comfort without medicine: breathing, position, touch, companion",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0607",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-9",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does childbirth education such as Lamaze help women in labour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It removes all pain from labour"
+    },
+    {
+     "key": "B",
+     "text": "It replaces the need for a skilled attendant"
+    },
+    {
+     "key": "C",
+     "text": "It builds knowledge and confidence for birth"
+    },
+    {
+     "key": "D",
+     "text": "It makes every labour shorter by days"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Childbirth education can improve birth outcomes and experience; Lamaze aims to build confidence in the ability to give birth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain is managed, not removed"
+    },
+    {
+     "key": "B",
+     "rationale": "a skilled attendant is still needed"
+    },
+    {
+     "key": "D",
+     "rationale": "the change is not days"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.646",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Natural childbirth and psychoprophylaxis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0624",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-9",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A woman who used imagery and a focal point in labour is evaluated by the nurse. Which finding shows the methods helped?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She asked for the methods to be stopped"
+    },
+    {
+     "key": "B",
+     "text": "She cried out with every contraction and could not relax"
+    },
+    {
+     "key": "C",
+     "text": "She stayed focused and coped through contractions"
+    },
+    {
+     "key": "D",
+     "text": "She held her breath in each contraction"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Imagery refocuses the mind and reduces fear and pain; focal points direct attention away from the contraction while breathing through it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping shows they did not help"
+    },
+    {
+     "key": "B",
+     "rationale": "inability to relax shows they did not help"
+    },
+    {
+     "key": "D",
+     "rationale": "breath-holding is not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.757",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Natural childbirth and psychoprophylaxis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

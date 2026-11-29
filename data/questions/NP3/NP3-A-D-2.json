@@ -1,0 +1,222 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0255",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can an inflammatory response that is helpful at first become harmful?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It never helps the body at any stage"
+    },
+    {
+     "key": "B",
+     "text": "It only acts on the skin and stays there"
+    },
+    {
+     "key": "C",
+     "text": "When it lasts long, it drains the body"
+    },
+    {
+     "key": "D",
+     "text": "It stops white cells reaching the area"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An acute inflammatory response fights a pathogen or antigen, but when it continues for days, weeks or years it becomes a stressor that depletes nutrients and energy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is helpful at first"
+    },
+    {
+     "key": "B",
+     "rationale": "it can become systemic"
+    },
+    {
+     "key": "D",
+     "rationale": "it brings white cells in"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.255",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Inflammation in disease: when the alarm does not switch off",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0539",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Rose asks a student about systemic inflammatory response syndrome (SIRS). Which statement shows the student understands?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"It stays in one small part of the skin.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Widespread vasodilation can drop the blood pressure.\""
+    },
+    {
+     "key": "C",
+     "text": "\"It always gets better without treatment.\""
+    },
+    {
+     "key": "D",
+     "text": "\"It slows the heart and the breathing rate.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "In SIRS, massive vasodilation, hypotension, tachycardia and tachypnea occur in response to infection, autoimmune disease or burns, and it can be fatal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "SIRS is systemic"
+    },
+    {
+     "key": "C",
+     "rationale": "it can be fatal"
+    },
+    {
+     "key": "D",
+     "rationale": "it causes tachycardia and tachypnea"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.256",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Inflammation in disease: when the alarm does not switch off",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0542",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 40, sprained his ankle playing basketball and it is swollen and painful. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach rest, ice, compression and elevation with pain relief"
+    },
+    {
+     "key": "B",
+     "text": "Teach him to massage the ankle hard each hour"
+    },
+    {
+     "key": "C",
+     "text": "Teach him to soak the ankle in hot water at once"
+    },
+    {
+     "key": "D",
+     "text": "Teach him to walk on it to keep it strong"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Cellular injury after a physical stressor is managed with PRICE: pain reduction, rest, ice, compression and elevation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "massage is not part of PRICE"
+    },
+    {
+     "key": "C",
+     "rationale": "ice, not heat, is used early"
+    },
+    {
+     "key": "D",
+     "rationale": "rest is advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.257",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Inflammation in disease: when the alarm does not switch off",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0567",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Bea, 50, has rheumatoid arthritis and asks how her own body can attack itself. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her joints are infected with bacteria"
+    },
+    {
+     "key": "B",
+     "text": "An overactive immune response attacks the body"
+    },
+    {
+     "key": "C",
+     "text": "Her joints are wearing out from age alone"
+    },
+    {
+     "key": "D",
+     "text": "Her diet is the only cause"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Inflammation is usually helpful, but when the body overreacts and attacks itself, autoimmune hypersensitivity causes diseases such as lupus and type 1 diabetes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is an autoimmune process"
+    },
+    {
+     "key": "C",
+     "rationale": "that is osteoarthritis"
+    },
+    {
+     "key": "D",
+     "rationale": "not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.255",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Inflammation in disease: when the alarm does not switch off",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

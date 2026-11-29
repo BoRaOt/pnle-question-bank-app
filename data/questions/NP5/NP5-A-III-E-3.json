@@ -1,0 +1,546 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-E-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0173",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ruth Go, 55, in septic shock, has developed a clotting disorder and petechiae. Nurse Mae teaches her husband. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use a stiff toothbrush to keep her gums clean"
+    },
+    {
+     "key": "B",
+     "text": "Bleeding means her clotting is now normal"
+    },
+    {
+     "key": "C",
+     "text": "Help her avoid bumps, as she bleeds easily"
+    },
+    {
+     "key": "D",
+     "text": "Massage the bruises to make them fade"
+    }
+   ],
+   "answer": "C",
+   "rationale": "With petechiae from low platelets or disseminated intravascular coagulation, the nurse ensures safety, teaches the person to avoid injury and checks lab values.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this can cause bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "it shows the disorder"
+    },
+    {
+     "key": "D",
+     "rationale": "this can cause more bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1288",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clotting failure in critical illness",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0174",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tony Lim, 52, in septic shock, is on several IV medicines. His urine output falls and his creatinine rises. Which nursing point is most important for his medicines?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep all doses the same without telling anyone"
+    },
+    {
+     "key": "B",
+     "text": "Report it, as kidney-cleared drug doses may need review"
+    },
+    {
+     "key": "C",
+     "text": "Give extra doses to make up for losses"
+    },
+    {
+     "key": "D",
+     "text": "Stop all medicines on your own"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Kidney injury care includes stopping possibly nephrotoxic drugs and adjusting the dose of drugs excreted by the kidneys to kidney function, so the nurse reports falling function.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "doses may need review"
+    },
+    {
+     "key": "C",
+     "rationale": "this risks harm"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs an order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "KDIGO Acute Kidney Injury Guideline, KDIGO",
+     "page": "p.45",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Failure of several organs",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0719",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pilar, 68, recovering from septic shock, now has rising breathlessness, falling urine and new confusion. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat each sign on its own and wait for the next round"
+    },
+    {
+     "key": "B",
+     "text": "Give a sleeping tablet for the confusion"
+    },
+    {
+     "key": "C",
+     "text": "Report it as possible failure of several organs"
+    },
+    {
+     "key": "D",
+     "text": "Encourage oral fluids only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Multiple organ dysfunction syndrome results from prolonged poor cell perfusion and most often follows hypovolaemic and septic shock, so failure in several systems is reported promptly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they may be linked"
+    },
+    {
+     "key": "B",
+     "rationale": "this hides a sign"
+    },
+    {
+     "key": "D",
+     "rationale": "this does not address the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.995",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Failure of several organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0722",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza is given four clients in septic shock at the start of her ICU shift. Whom should she assess first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The 80-year-old with diabetes, heart disease and new low urine output"
+    },
+    {
+     "key": "B",
+     "text": "The 50-year-old whose pressure is now stable"
+    },
+    {
+     "key": "C",
+     "text": "The 45-year-old asking for a warm blanket"
+    },
+    {
+     "key": "D",
+     "text": "The 30-year-old who wants to call his family about his job"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Older people and those with many illnesses are at higher risk of multiple organ dysfunction, and falling urine output signals organ trouble, so this client is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this client is improving"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a comfort need"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.995",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Failure of several organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0723",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do people with disseminated intravascular coagulation bleed even though clots are forming?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The clots dissolve at once"
+    },
+    {
+     "key": "B",
+     "text": "They take far too much vitamin K each day"
+    },
+    {
+     "key": "C",
+     "text": "Tiny clots use up the clotting factors"
+    },
+    {
+     "key": "D",
+     "text": "They have too many platelets"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In disseminated intravascular coagulation, microclots form inside vessels and use up the clotting factors, so massive bleeding follows, giving a mix of clotting and bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the mechanism"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "platelets are used up"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1005",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clotting failure in critical illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0724",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Cris, 49, has DIC after trauma and needs an injection. Which nursing point is most important for medicines in this client?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Limit needle sticks and watch sites for oozing"
+    },
+    {
+     "key": "B",
+     "text": "Ignore oozing at needle sites"
+    },
+    {
+     "key": "C",
+     "text": "Give aspirin for pain"
+    },
+    {
+     "key": "D",
+     "text": "Give every medicine by intramuscular injection to act fast"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In disseminated intravascular coagulation the clotting factors are used up and bleeding can occur from every site, so the nurse limits trauma such as needle sticks and watches for oozing.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is a warning sign"
+    },
+    {
+     "key": "C",
+     "rationale": "it adds to bleeding risk"
+    },
+    {
+     "key": "D",
+     "rationale": "this raises bleeding risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clotting failure in critical illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0725",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which conditions can trigger disseminated intravascular coagulation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A balanced diet"
+    },
+    {
+     "key": "B",
+     "text": "Sepsis and trauma"
+    },
+    {
+     "key": "C",
+     "text": "Healthy pregnancy and exercise"
+    },
+    {
+     "key": "D",
+     "text": "Mild colds and allergies"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Disseminated intravascular coagulation is an acquired disorder that uses up all the clotting factors, giving a mix of clotting and bleeding, and sepsis, trauma and other diseases can trigger it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diet is not a trigger"
+    },
+    {
+     "key": "C",
+     "rationale": "these are not named triggers"
+    },
+    {
+     "key": "D",
+     "rationale": "these are not named triggers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.635",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clotting failure in critical illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0726",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Vilma, 61, in septic shock, starts oozing from her IV site and develops new bruises. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her aspirin for the pain of the bruises"
+    },
+    {
+     "key": "B",
+     "text": "Apply a new dressing and wait for the morning"
+    },
+    {
+     "key": "C",
+     "text": "Massage the bruises to spread the blood"
+    },
+    {
+     "key": "D",
+     "text": "Report it now as a possible clotting disorder"
+    }
+   ],
+   "answer": "D",
+   "rationale": "People in septic shock are at high risk of disseminated intravascular coagulation, in which microclots use up clotting factors and massive bleeding follows, so new oozing is reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it adds to bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "this needs urgent action"
+    },
+    {
+     "key": "C",
+     "rationale": "this worsens bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1005",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clotting failure in critical illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0733",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the outlook in multiple organ dysfunction depend on how many organs fail?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only the heart decides the outlook"
+    },
+    {
+     "key": "B",
+     "text": "The number of organs has no effect on survival"
+    },
+    {
+     "key": "C",
+     "text": "Organs always recover in the order they failed"
+    },
+    {
+     "key": "D",
+     "text": "Each failing organ makes recovery harder"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The prognosis of multiple organ dysfunction depends on how many organs are involved and how well the body responds to care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "many organs matter"
+    },
+    {
+     "key": "B",
+     "rationale": "it affects prognosis"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not stated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.995",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Failure of several organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0736",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dennis Uy, 44, after major trauma, has low platelets, long clotting times and bleeding gums. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report the findings and protect him from injury"
+    },
+    {
+     "key": "B",
+     "text": "Give an IM injection for pain"
+    },
+    {
+     "key": "C",
+     "text": "Wait for a repeat test tomorrow"
+    },
+    {
+     "key": "D",
+     "text": "Brush his teeth hard to clean the gums"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Trauma can trigger disseminated intravascular coagulation, which uses up clotting factors and causes bleeding, so the nurse reports the results and protects the person from injury.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "injections raise bleeding risk"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs action now"
+    },
+    {
+     "key": "D",
+     "rationale": "this causes more bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.649",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clotting failure in critical illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

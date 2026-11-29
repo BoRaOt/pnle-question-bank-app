@@ -1,0 +1,551 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-I-5",
+ "questions": [
+  {
+   "id": "Q-NP2-0005",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At first prenatal visits in a rural health unit, Nurse Ana reviews four women's histories. Which woman needs closer follow-up first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 25-year-old in her first pregnancy"
+    },
+    {
+     "key": "B",
+     "text": "A 28-year-old with two healthy children"
+    },
+    {
+     "key": "C",
+     "text": "A 30-year-old with no medical or pregnancy problems"
+    },
+    {
+     "key": "D",
+     "text": "A 17-year-old who had a preterm birth before"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Age under 19 and a previous preterm birth are listed risk factors in the prenatal history.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a first pregnancy alone is not a listed risk"
+    },
+    {
+     "key": "B",
+     "rationale": "healthy past births are reassuring"
+    },
+    {
+     "key": "C",
+     "rationale": "no problems is reassuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The first prenatal visit: history, examination and tests",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0105",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a prenatal visit, a woman says she stopped her iron and folic acid tablets because they upset her stomach. What is the nurse's priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Agree that she can stop them for the rest of the pregnancy"
+    },
+    {
+     "key": "B",
+     "text": "Explain why daily iron and folic acid matter and help her continue"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to take a double dose next week to catch up"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to replace them with coffee for more energy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO recommends daily oral iron and folic acid in pregnancy to prevent maternal anaemia, puerperal sepsis, low birth weight and preterm birth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping removes the protection"
+    },
+    {
+     "key": "C",
+     "rationale": "doubling up is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "coffee is not a substitute"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Antenatal Care for a Positive…, 2016",
+     "page": "p.13",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Eating, weight gain and supplements in pregnancy",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0202",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the fundal height measured at follow-up prenatal visits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To learn early whether it is a boy or a girl"
+    },
+    {
+     "key": "B",
+     "text": "To check the mother's blood pressure"
+    },
+    {
+     "key": "C",
+     "text": "To count the baby's movements"
+    },
+    {
+     "key": "D",
+     "text": "To follow the growth of the uterus and baby"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The second-trimester exam includes measuring fundal height, assessing oedema and listening to the fetal heart, to follow growth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sex is not shown by fundal height"
+    },
+    {
+     "key": "B",
+     "rationale": "BP is measured separately"
+    },
+    {
+     "key": "C",
+     "rationale": "movement is counted by the mother"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.531",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Follow-up visits: what is checked each time",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0207",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "At the end of a first prenatal visit, the supervising nurse reviews the record. Which shows the visit was complete?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her weight and height were recorded, and then she was sent home"
+    },
+    {
+     "key": "B",
+     "text": "She was told to come back when labour pains start"
+    },
+    {
+     "key": "C",
+     "text": "Risk factors, history and checks for pre-eclampsia, anaemia, syphilis and HIV were done"
+    },
+    {
+     "key": "D",
+     "text": "Her due date was computed and written on her card"
+    }
+   ],
+   "answer": "C",
+   "rationale": "All women are checked for pre-eclampsia, anaemia, syphilis and HIV status, and a full history with risk factors and an EDD is taken.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weight alone is incomplete"
+    },
+    {
+     "key": "B",
+     "rationale": "return visits are planned"
+    },
+    {
+     "key": "D",
+     "rationale": "the EDD alone is incomplete"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.43",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The first prenatal visit: history, examination and tests",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0562",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "At a first prenatal visit, what does the term gravida count?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The number of pregnancies, including this one"
+    },
+    {
+     "key": "B",
+     "text": "The number of babies born alive"
+    },
+    {
+     "key": "C",
+     "text": "The number of births at 37 weeks or later"
+    },
+    {
+     "key": "D",
+     "text": "The number of pregnancies lost before 20 weeks"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In G/TPAL, gravida is the number of pregnancies, including the current one; T counts term births, A counts abortions and L counts living children.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "living children are L"
+    },
+    {
+     "key": "C",
+     "rationale": "term births are T"
+    },
+    {
+     "key": "D",
+     "rationale": "losses before 20 weeks are A"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The first prenatal visit: history, examination and tests",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0563",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a follow-up visit, a woman's diastolic blood pressure is 92 mmHg. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her this reading is normal in pregnancy and needs nothing"
+    },
+    {
+     "key": "B",
+     "text": "Send her home and check it again next month"
+    },
+    {
+     "key": "C",
+     "text": "Repeat it after an hour's rest and ask about headache and vision"
+    },
+    {
+     "key": "D",
+     "text": "Give her salty food to raise her energy and pressure"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO: if diastolic BP is 90 mmHg or more, repeat after 1 hour of rest; if still raised, ask about severe headache, blurred vision and epigastric pain and check urine protein.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a raised reading is not normal"
+    },
+    {
+     "key": "B",
+     "rationale": "next month is too late"
+    },
+    {
+     "key": "D",
+     "rationale": "salt is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.44",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Follow-up visits: what is checked each time",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0565",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does WHO recommend daily iron and folic acid for pregnant women?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To make labour pains shorter"
+    },
+    {
+     "key": "B",
+     "text": "To speed up the baby's growth well beyond normal size"
+    },
+    {
+     "key": "C",
+     "text": "To prevent morning sickness"
+    },
+    {
+     "key": "D",
+     "text": "To prevent anaemia, low birth weight and preterm birth"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Daily iron and folic acid supplementation prevents maternal anaemia, puerperal sepsis, low birth weight and preterm birth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "labour pain is not the aim"
+    },
+    {
+     "key": "B",
+     "rationale": "normal growth is the aim"
+    },
+    {
+     "key": "C",
+     "rationale": "nausea is not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Antenatal Care for a Positive…, 2016",
+     "page": "p.13",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Eating, weight gain and supplements in pregnancy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0566",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four pregnant women call the health centre. Which woman should the nurse tell to come in at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with severe headache and blurred vision"
+    },
+    {
+     "key": "B",
+     "text": "A woman with mild ankle swelling at night"
+    },
+    {
+     "key": "C",
+     "text": "A woman with heartburn after meals"
+    },
+    {
+     "key": "D",
+     "text": "A woman with leg cramps at night"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Severe headache with blurred vision is a danger sign needing immediate care; the others are common discomforts.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "mild swelling needs a visit soon, not emergency"
+    },
+    {
+     "key": "C",
+     "rationale": "heartburn is a common discomfort"
+    },
+    {
+     "key": "D",
+     "rationale": "leg cramps are a common discomfort"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.58",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Danger signs in pregnancy every woman must know",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0568",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea gave Ana, 14 weeks pregnant, iron and folic acid tablets at the health centre and taught her how to use them. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will take the tablets only when I feel weak"
+    },
+    {
+     "key": "B",
+     "text": "I will take my iron and folic acid every day"
+    },
+    {
+     "key": "C",
+     "text": "I will stop them once I feel the baby move"
+    },
+    {
+     "key": "D",
+     "text": "I will share my tablets with my sister"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO recommends daily oral iron and folic acid throughout pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are taken daily, not as needed"
+    },
+    {
+     "key": "C",
+     "rationale": "they continue after quickening"
+    },
+    {
+     "key": "D",
+     "rationale": "they are for her use"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Antenatal Care for a Positive…, 2016",
+     "page": "p.13",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Eating, weight gain and supplements in pregnancy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0571",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a prenatal visit in an area with many worm infections, a woman in her second trimester asks about deworming. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "WHO advises deworming after the first trimester in such areas"
+    },
+    {
+     "key": "B",
+     "text": "Deworming is not given at any time in pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "Deworming should be done in the first weeks of the first trimester"
+    },
+    {
+     "key": "D",
+     "text": "Deworming replaces iron supplements in the second trimester"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In endemic areas, WHO recommends preventive anthelminthic treatment for pregnant women after the first trimester.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is recommended in endemic areas"
+    },
+    {
+     "key": "C",
+     "rationale": "it is given after, not in, the first trimester"
+    },
+    {
+     "key": "D",
+     "rationale": "iron is still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Antenatal Care for a Positive…, 2016",
+     "page": "p.16",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Protecting the pregnant woman: tetanus vaccine and other preventive care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

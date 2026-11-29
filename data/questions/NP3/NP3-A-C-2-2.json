@@ -1,0 +1,816 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-C-2-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0034",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the pH looked at first when reading a blood gas?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It shows the oxygen level"
+    },
+    {
+     "key": "B",
+     "text": "It shows the cause directly"
+    },
+    {
+     "key": "C",
+     "text": "It shows how much fluid is in the blood"
+    },
+    {
+     "key": "D",
+     "text": "It shows whether there is acidosis or alkalosis"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The first step is the pH: below 7.35 is acidosis and above 7.45 is alkalosis; the PaCO2 and bicarbonate then show the cause.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the PaO2"
+    },
+    {
+     "key": "B",
+     "rationale": "the PaCO2 and HCO3 show the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "not what pH shows"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.520",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading a blood gas in steps",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0040",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ramirez, 50, has been given repeated IV sodium bicarbonate. Her new blood gas shows a high pH and a high bicarbonate. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give another dose to keep the pH high"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it since bicarbonate is harmless"
+    },
+    {
+     "key": "C",
+     "text": "Give oxygen to lower the pH"
+    },
+    {
+     "key": "D",
+     "text": "Report it, as the bicarbonate may need to be stopped"
+    }
+   ],
+   "answer": "D",
+   "rationale": "IV sodium bicarbonate can cause metabolic alkalosis by adding base; if bicarbonate is being given, it should be stopped.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this worsens alkalosis"
+    },
+    {
+     "key": "B",
+     "rationale": "it can cause alkalosis"
+    },
+    {
+     "key": "C",
+     "rationale": "not the treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The blood gas report: what each value measures",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0041",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A blood gas for Mr. Sison, 69, with long-standing COPD shows pH 7.37, PaCO2 55 and HCO3 32. He feels at his usual. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Note it as compensated and compare with his usual"
+    },
+    {
+     "key": "B",
+     "text": "Call a code for high carbon dioxide"
+    },
+    {
+     "key": "C",
+     "text": "Give bicarbonate to lower the PaCO2"
+    },
+    {
+     "key": "D",
+     "text": "Start high-flow oxygen at once"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Fully compensated means the pH is back within 7.35 to 7.45 while both PaCO2 and HCO3 are out of range; in COPD the kidneys retain HCO3 over time.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "his pH is normal"
+    },
+    {
+     "key": "C",
+     "rationale": "not the treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "not indicated by this result"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.521",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Compensation: how the other system helps",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0231",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which artery is used most often for an arterial blood gas sample?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The radial artery"
+    },
+    {
+     "key": "B",
+     "text": "The femoral artery"
+    },
+    {
+     "key": "C",
+     "text": "The ulnar artery"
+    },
+    {
+     "key": "D",
+     "text": "The carotid artery"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The radial artery is the most common site because it is easy to reach and has a low risk of complications; the femoral is used in emergencies.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is used mainly in emergencies"
+    },
+    {
+     "key": "C",
+     "rationale": "it is less commonly used"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not a sampling site"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.406",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Drawing an arterial sample and caring for the site",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0237",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Diño, 58, a patient on the ward, is drowsy after a COPD flare, and his new blood gas shows pH 7.30, PaCO2 52 and HCO3 24. Which action comes first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give IV bicarbonate from the ward stock"
+    },
+    {
+     "key": "B",
+     "text": "Encourage him to sleep it off for now"
+    },
+    {
+     "key": "C",
+     "text": "Check airway and breathing; get urgent help"
+    },
+    {
+     "key": "D",
+     "text": "Repeat the blood gas test tomorrow"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A low pH with a high PaCO2 is respiratory acidosis; with signs of hypercapnia, the nurse assesses airway, breathing and circulation and seeks urgent assistance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "needs an order and is not the first step"
+    },
+    {
+     "key": "B",
+     "rationale": "hypercapnia needs action"
+    },
+    {
+     "key": "D",
+     "rationale": "he needs attention now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.342",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading a blood gas in steps",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0243",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Tonio, 66, asks the nurse why he needs an arterial blood test when his finger oxygen clip already reads well. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The finger clip measures carbon dioxide too"
+    },
+    {
+     "key": "B",
+     "text": "The arterial test is more specific for oxygen and carbon dioxide"
+    },
+    {
+     "key": "C",
+     "text": "The arterial test checks only blood sugar"
+    },
+    {
+     "key": "D",
+     "text": "The finger clip is always the more accurate test"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An arterial blood gas gives a more specific measure of oxygen and carbon dioxide than the oximeter, along with pH and bicarbonate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it measures saturation only"
+    },
+    {
+     "key": "C",
+     "rationale": "it checks gases and pH"
+    },
+    {
+     "key": "D",
+     "rationale": "the ABG is more specific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.322",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The blood gas report: what each value measures",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0451",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Baltazar, 72, takes a diuretic and had several days of vomiting. His blood gas shows metabolic alkalosis. Which order should the nurse expect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the diuretic and treat the vomiting"
+    },
+    {
+     "key": "B",
+     "text": "Give more diuretic to remove the base"
+    },
+    {
+     "key": "C",
+     "text": "Give IV sodium bicarbonate"
+    },
+    {
+     "key": "D",
+     "text": "Give an antacid with every meal"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Excess urinary loss from diuretics and loss of stomach acid from vomiting cause metabolic alkalosis; treatment targets the cause, such as stopping the diuretic.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "diuretics can cause alkalosis"
+    },
+    {
+     "key": "C",
+     "rationale": "it adds base"
+    },
+    {
+     "key": "D",
+     "rationale": "antacids add base"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The blood gas report: what each value measures",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0453",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the acronym ROME stand for in blood gas reading?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Renal Output, Metabolic Exchange"
+    },
+    {
+     "key": "B",
+     "text": "Respiratory Only, Metabolic Excess"
+    },
+    {
+     "key": "C",
+     "text": "Rate Of Metabolic Elimination"
+    },
+    {
+     "key": "D",
+     "text": "Respiratory Opposite, Metabolic Equal"
+    }
+   ],
+   "answer": "D",
+   "rationale": "ROME means the PaCO2 moves opposite to the pH in respiratory problems, while the bicarbonate moves in the same direction as the pH in metabolic problems.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the meaning"
+    },
+    {
+     "key": "B",
+     "rationale": "not the meaning"
+    },
+    {
+     "key": "C",
+     "rationale": "not the meaning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading a blood gas in steps",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0454",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before a radial arterial sample is drawn from Mrs. Luna, 67, the nurse does a modified Allen test. Her hand stays pale after the ulnar artery is released. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Proceed with the radial puncture"
+    },
+    {
+     "key": "B",
+     "text": "Repeat the test until the hand flushes"
+    },
+    {
+     "key": "C",
+     "text": "Report that a different site is needed"
+    },
+    {
+     "key": "D",
+     "text": "Warm the hand and draw at once"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If the hand stays blanched after the ulnar artery is released, collateral circulation is inadequate and a different site should be used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "circulation is inadequate"
+    },
+    {
+     "key": "B",
+     "rationale": "the result stands"
+    },
+    {
+     "key": "D",
+     "rationale": "the radial artery is not used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.406",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Drawing an arterial sample and caring for the site",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0456",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In respiratory alkalosis, how do pH and PaCO2 move?",
+   "options": [
+    {
+     "key": "A",
+     "text": "pH rises as PaCO2 falls"
+    },
+    {
+     "key": "B",
+     "text": "pH and PaCO2 both rise"
+    },
+    {
+     "key": "C",
+     "text": "pH falls as PaCO2 rises"
+    },
+    {
+     "key": "D",
+     "text": "pH rises as bicarbonate rises"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In respiratory alkalosis the pH is above 7.45 and the PaCO2 below 35; as PaCO2 falls, the pH rises.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is not respiratory alkalosis"
+    },
+    {
+     "key": "C",
+     "rationale": "that is respiratory acidosis"
+    },
+    {
+     "key": "D",
+     "rationale": "that is metabolic alkalosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading a blood gas in steps",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0461",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Leon, 58, has a blood gas with a low pH and high PaCO2, while his bicarbonate is normal. How should the nurse describe this result next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Uncompensated respiratory acidosis"
+    },
+    {
+     "key": "B",
+     "text": "Fully compensated respiratory acidosis"
+    },
+    {
+     "key": "C",
+     "text": "Partially compensated metabolic acidosis"
+    },
+    {
+     "key": "D",
+     "text": "Uncompensated metabolic alkalosis"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Uncompensated means the pH is abnormal and only the cause value is out of range; a low pH with high PaCO2 and normal HCO3 is uncompensated respiratory acidosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pH is abnormal"
+    },
+    {
+     "key": "C",
+     "rationale": "the cause is respiratory"
+    },
+    {
+     "key": "D",
+     "rationale": "the pH is low"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.521",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Compensation: how the other system helps",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0467",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Nena, 79, received a sedative and now has a high PaCO2 on her blood gas. Her breathing is slow. Which medicine effect explains this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The sedative is making her breathe too fast"
+    },
+    {
+     "key": "B",
+     "text": "The sedative is slowing her breathing"
+    },
+    {
+     "key": "C",
+     "text": "The sedative is raising her bicarbonate"
+    },
+    {
+     "key": "D",
+     "text": "The sedative is lowering her oxygen only"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Respiratory acidosis can result from decreased ventilation caused by sedatives or opioids; less CO2 is breathed out, so PaCO2 rises.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it slows breathing"
+    },
+    {
+     "key": "C",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "D",
+     "rationale": "CO2 rises with slow breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.342",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The blood gas report: what each value measures",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0468",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does \"partially compensated\" mean on a blood gas?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The pH has already returned to normal"
+    },
+    {
+     "key": "B",
+     "text": "Only one of the values is out of range"
+    },
+    {
+     "key": "C",
+     "text": "All values are normal"
+    },
+    {
+     "key": "D",
+     "text": "Compensation has begun, but pH is still abnormal"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Partially compensated means the pH is still abnormal, the cause value is out of range and the other value is moving out of range as compensation begins.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is fully compensated"
+    },
+    {
+     "key": "B",
+     "rationale": "that is uncompensated"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a normal gas"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.521",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading a blood gas in steps",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0469",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What should be applied to the puncture site after an arterial blood sample?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A warm compress only"
+    },
+    {
+     "key": "B",
+     "text": "Nothing, as it seals itself"
+    },
+    {
+     "key": "C",
+     "text": "Adequate pressure and a dressing"
+    },
+    {
+     "key": "D",
+     "text": "A tight tourniquet above the site"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After the procedure, adequate pressure and a dressing on the puncture site help minimise bleeding and promote healing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pressure limits bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "pressure is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "not the step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.406",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Drawing an arterial sample and caring for the site",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0474",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cabral, 65, has chronic compensated respiratory acidosis from COPD. He is given a diuretic that also causes bicarbonate to rise further. What should the nurse watch for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A shift toward alkalosis, reported early"
+    },
+    {
+     "key": "B",
+     "text": "A sudden drop in blood sugar"
+    },
+    {
+     "key": "C",
+     "text": "Improved breathing with no added risk"
+    },
+    {
+     "key": "D",
+     "text": "A rise in his hemoglobin"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Excessive urinary loss from diuretics can cause metabolic alkalosis; in a patient whose kidneys already retain bicarbonate, the nurse watches for and reports this shift.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not linked"
+    },
+    {
+     "key": "C",
+     "rationale": "the gas may become alkalotic"
+    },
+    {
+     "key": "D",
+     "rationale": "not the key concern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Compensation: how the other system helps",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

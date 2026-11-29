@@ -1,0 +1,178 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-4-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0709",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-b",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A baby was born quickly before the doctor arrived. Which finding shows the nurse handled the birth well?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nurse pulled the cord to deliver the placenta"
+    },
+    {
+     "key": "B",
+     "text": "The baby is dry and skin-to-skin, and the placenta was left to come on its own"
+    },
+    {
+     "key": "C",
+     "text": "The baby was bathed before being given to the mother"
+    },
+    {
+     "key": "D",
+     "text": "The nurse held the baby's head back firmly until the doctor finally came"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In precipitous birth, the nurse dries the baby, places it skin-to-skin, keeps it warm and does not pull the cord, allowing the placenta to deliver spontaneously.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pulling the cord is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "bathing chills the baby"
+    },
+    {
+     "key": "D",
+     "rationale": "the birth is not held back"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.850",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Precipitate labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0712",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Maricel's labour went from start to birth very fast. What should the nurse check for first after the birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby's weight and length"
+    },
+    {
+     "key": "B",
+     "text": "The mother's appetite and thirst"
+    },
+    {
+     "key": "C",
+     "text": "Tears and bleeding in the mother"
+    },
+    {
+     "key": "D",
+     "text": "The exact time of the birth"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Precipitous labour is very rapid; the nurse prepares for postpartum haemorrhage and checks the mother for tears and bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weight can wait"
+    },
+    {
+     "key": "B",
+     "rationale": "appetite is not first"
+    },
+    {
+     "key": "D",
+     "rationale": "timing is recorded but not first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.850",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.76",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Precipitate labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0736",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Joy is about to give birth very fast before the doctor arrives. The nurse calls for help. What can the student aide on duty do at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Judging if the baby is breathing well"
+    },
+    {
+     "key": "B",
+     "text": "Deciding whether the woman needs oxytocin"
+    },
+    {
+     "key": "C",
+     "text": "Assessing the mother for bleeding"
+    },
+    {
+     "key": "D",
+     "text": "Bringing warm blankets to the room"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Gathering warm blankets is a step anyone trained can do; judging breathing, deciding on drugs and assessing bleeding need clinical reasoning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "breathing assessment needs reasoning"
+    },
+    {
+     "key": "B",
+     "rationale": "drug decisions need reasoning"
+    },
+    {
+     "key": "C",
+     "rationale": "bleeding assessment needs reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.850",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Precipitate labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

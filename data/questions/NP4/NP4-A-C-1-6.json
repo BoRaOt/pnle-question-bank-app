@@ -1,0 +1,983 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-1-6",
+ "questions": [
+  {
+   "id": "Q-NP4-0074",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cabrera, 34, has paraplegia from a spinal cord injury. His left calf is now swollen, warm and larger than the right. How should the nurse read this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Autonomic dysreflexia from a full bladder"
+    },
+    {
+     "key": "B",
+     "text": "Muscle stiffness from exaggerated reflexes in the legs"
+    },
+    {
+     "key": "C",
+     "text": "Nerve pain from the injured cord"
+    },
+    {
+     "key": "D",
+     "text": "A possible blood clot in a leg vein"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After spinal cord injury, slowed blood flow in the large leg veins can form clots, and a swollen, warm calf points to one.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dysreflexia shows headache and very high blood pressure"
+    },
+    {
+     "key": "B",
+     "rationale": "stiffness does not make one calf swollen and warm"
+    },
+    {
+     "key": "C",
+     "rationale": "nerve pain is felt as burning, not swelling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Spinal cord injury 2: long-term care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0075",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 31, has a T4 spinal cord injury and suddenly has a pounding headache, flushing and a very high blood pressure. The nurse raises the head of the bed. Which task may the nurse give the nursing aide at this moment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Loosening his tight clothing and leg bag straps"
+    },
+    {
+     "key": "B",
+     "text": "Checking his bladder and deciding whether to catheterise"
+    },
+    {
+     "key": "C",
+     "text": "Judging his blood pressure readings over the next hour"
+    },
+    {
+     "key": "D",
+     "text": "Giving the provider a report on his condition"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Removing a simple trigger such as tight clothing may be handed to an aide, while assessing the bladder, judging readings and reporting need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "deciding on catheterisation needs nursing judgment"
+    },
+    {
+     "key": "C",
+     "rationale": "interpreting readings needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "reporting the client's condition is the nurse's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1260, p.1258",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Autonomic dysreflexia",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0078",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught Mr. Torres, 48, about his low back pain from a herniated disc. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I can use opioid tablets for many months without concern"
+    },
+    {
+     "key": "B",
+     "text": "Lifting heavy sacks is fine as long as I do it quickly"
+    },
+    {
+     "key": "C",
+     "text": "Numb legs are expected, so I will not mention them"
+    },
+    {
+     "key": "D",
+     "text": "I will report new leg numbness or trouble with my bladder"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Low back pain may bring leg weakness, numbness and bladder or bowel problems, which the nurse assesses; opioids are helpful only if their use is limited.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "opioid use is to be limited"
+    },
+    {
+     "key": "B",
+     "rationale": "lifting makes low back pain worse"
+    },
+    {
+     "key": "C",
+     "rationale": "numb legs are a sign to report"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.717, p.718",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Slipped disc, sciatica and low back pain",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0079",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Alonzo, 50, had a spinal tumour removed two days ago. Which finding best shows his care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Feeling in his legs is the same as before surgery and his wound is clean"
+    },
+    {
+     "key": "B",
+     "text": "He bends forward to pick up things from the floor"
+    },
+    {
+     "key": "C",
+     "text": "He has new numbness in his feet but less pain"
+    },
+    {
+     "key": "D",
+     "text": "He has a fever but says his back feels better"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After spinal tumour surgery, care prevents infection, keeps the spine from bending or twisting, and watches for any change in sensation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "bending is to be avoided after surgery"
+    },
+    {
+     "key": "C",
+     "rationale": "new numbness is a warning change"
+    },
+    {
+     "key": "D",
+     "rationale": "fever may mean infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.720, p.721",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tumours and narrowing that press on the spinal cord",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0080",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Serrano, 51, had surgery on his spine this morning. Which plan of care is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let him sit up and twist to reach his things whenever he wants"
+    },
+    {
+     "key": "B",
+     "text": "Log roll him in steps, keep his spine straight, check limb feeling and movement, and watch the wound"
+    },
+    {
+     "key": "C",
+     "text": "Have him bend forward when getting up to protect the wound"
+    },
+    {
+     "key": "D",
+     "text": "Turn him by pulling on his shoulders while his hips stay still"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After spinal surgery the client is moved with the log roll, avoids bending, lifting and twisting, has sensation checked, and is protected from infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "twisting strains the healed spine"
+    },
+    {
+     "key": "C",
+     "rationale": "bending strains the healing spine"
+    },
+    {
+     "key": "D",
+     "rationale": "turning the shoulders alone twists the spine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.720",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care after spinal surgery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0345",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Autonomic dysreflexia occurs in clients with a spinal cord injury at which level?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Below T12"
+    },
+    {
+     "key": "B",
+     "text": "Below L1"
+    },
+    {
+     "key": "C",
+     "text": "Above T6"
+    },
+    {
+     "key": "D",
+     "text": "At the sacral level"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Autonomic dysreflexia is a medical emergency in clients whose spinal cord injury is above the sixth thoracic level.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "injuries below T12 do not cause it"
+    },
+    {
+     "key": "B",
+     "rationale": "lumbar injuries do not cause it"
+    },
+    {
+     "key": "D",
+     "rationale": "sacral injuries do not cause it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1258",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Autonomic dysreflexia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0349",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Medina, 44, has low back pain that runs down her left leg from a herniated disc. The nurse has given her ordered pain reliever. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Have her bend forward to touch her toes"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to sit in a chair for the rest of the day"
+    },
+    {
+     "key": "C",
+     "text": "Check the strength, reflexes and feeling in her legs"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to lift her bag to test her back"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The exam for low back pain checks muscle strength and reflexes; bending, long sitting and lifting make the pain worse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bending makes this pain worse"
+    },
+    {
+     "key": "B",
+     "rationale": "long sitting makes this pain worse"
+    },
+    {
+     "key": "D",
+     "rationale": "lifting makes this pain worse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Slipped disc, sciatica and low back pain",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0351",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Rivera, 63, has cancer and new back pain. Today she has trouble passing urine and her legs feel numb. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report these signs urgently, as cord compression can lead to paralysis"
+    },
+    {
+     "key": "B",
+     "text": "Give her pain reliever and recheck tomorrow"
+    },
+    {
+     "key": "C",
+     "text": "Insert a catheter and continue routine care"
+    },
+    {
+     "key": "D",
+     "text": "Encourage her to walk to keep her legs strong"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Spinal cord compression starts with back pain and progresses to trouble urinating, constipation and changed leg feeling; if not treated quickly it causes paralysis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "waiting risks permanent paralysis"
+    },
+    {
+     "key": "C",
+     "rationale": "catheterising treats a sign but not the emergency"
+    },
+    {
+     "key": "D",
+     "rationale": "walking does not treat cord compression"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tumours and narrowing that press on the spinal cord",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0352",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Navarro, 49, is on her first day after spinal surgery. Which finding shows that turning her has been done correctly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She twists at the waist easily when turned"
+    },
+    {
+     "key": "B",
+     "text": "Her spine stays straight during turns and limb feeling is unchanged"
+    },
+    {
+     "key": "C",
+     "text": "Her shoulders turn first and her hips follow later"
+    },
+    {
+     "key": "D",
+     "text": "She bends her knees to her chest when on her side"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The log roll turns the whole body together so the spine stays straight; checking sensation shows no new nerve change.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "twisting means the spine was not kept straight"
+    },
+    {
+     "key": "C",
+     "rationale": "turning in parts twists the spine"
+    },
+    {
+     "key": "D",
+     "rationale": "bending the spine is to be avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.720, p.721",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care after spinal surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0354",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Abrenica, 46, is going home after surgery to remove a spinal tumour. What should the nurse teach him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bend and twist often to keep the back flexible"
+    },
+    {
+     "key": "B",
+     "text": "Lift heavy things now to strengthen the back"
+    },
+    {
+     "key": "C",
+     "text": "Stay in bed and avoid all walking at home for weeks"
+    },
+    {
+     "key": "D",
+     "text": "Avoid bending, lifting and twisting the back while it heals"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After spinal tumour surgery the client avoids bending, lifting and twisting the spine, and infection is prevented.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bending and twisting strain the healing spine"
+    },
+    {
+     "key": "B",
+     "rationale": "lifting strains the healing spine"
+    },
+    {
+     "key": "C",
+     "rationale": "the advice is to avoid strain, not all movement"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.720",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tumours and narrowing that press on the spinal cord",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0360",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Aguilar, 27, has a T3 spinal cord injury and is going home to Laguna. What should the nurse teach to help prevent autonomic dysreflexia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink less water so the bladder fills less often"
+    },
+    {
+     "key": "B",
+     "text": "Keep the bladder from getting full and avoid tight clothing or straps"
+    },
+    {
+     "key": "C",
+     "text": "Lie flat whenever a pounding headache starts"
+    },
+    {
+     "key": "D",
+     "text": "Wear a snug elastic belt to support the trunk"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Autonomic dysreflexia is most often set off by a full bowel or bladder or tight clothing; keeping the bladder empty and urine dilute, and sitting up when it starts, are taught.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "urine is kept dilute, which needs good fluid intake"
+    },
+    {
+     "key": "C",
+     "rationale": "sitting up, not lying flat, helps lower the pressure"
+    },
+    {
+     "key": "D",
+     "rationale": "tight clothing is a known trigger"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1258, p.1260, p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Autonomic dysreflexia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0363",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacsamana, 55, has had low back pain for a month. Today he also has a fever and has lost weight without trying. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report these new signs so a serious cause can be looked for"
+    },
+    {
+     "key": "B",
+     "text": "Give his pain reliever and advise rest at home"
+    },
+    {
+     "key": "C",
+     "text": "Apply a warm pack to his back and recheck next week"
+    },
+    {
+     "key": "D",
+     "text": "Teach him exercises to improve his posture"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Fever and unexplained weight loss with back pain point to a serious cause such as infection or a tumour, which blood tests and scans look for.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pain relief alone may miss a serious cause"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting a week delays finding the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "posture teaching helps simple back pain only after danger is ruled out"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Slipped disc, sciatica and low back pain",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0364",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Gomez, 58, was admitted last night with cancer and spinal cord compression. This morning she has not improved. While checking her chart, the nurse finds no steroid doses were given. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for the radiation to start before raising it"
+    },
+    {
+     "key": "B",
+     "text": "Review the orders and alert the provider about the missed steroid"
+    },
+    {
+     "key": "C",
+     "text": "Give her a double steroid dose to catch up"
+    },
+    {
+     "key": "D",
+     "text": "Record her lack of improvement and continue routine care"
+    }
+   ],
+   "answer": "B",
+   "rationale": "High-dose steroids are a standard treatment for spinal cord compression, an emergency treated quickly; a missed order is checked and reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting delays standard emergency treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "dose changes are for the provider to order"
+    },
+    {
+     "key": "D",
+     "rationale": "recording alone does not fix the error"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1290",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tumours and narrowing that press on the spinal cord",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0698",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 37, has a spinal cord injury and takes an anticoagulant. He refuses his compression stockings, saying the tablet is enough. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The stockings are only for comfort and can be left off"
+    },
+    {
+     "key": "B",
+     "text": "He may stop the tablet if he wears the stockings"
+    },
+    {
+     "key": "C",
+     "text": "Both work together to lower his risk of a blood clot"
+    },
+    {
+     "key": "D",
+     "text": "Clots are rare after spinal injury, so neither is needed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Slowed blood flow after spinal cord injury raises clot risk; anticoagulants and compression stockings both help reduce it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stockings lower clot risk, not just discomfort"
+    },
+    {
+     "key": "B",
+     "rationale": "medicine changes are for the provider to decide"
+    },
+    {
+     "key": "D",
+     "rationale": "clots are a known risk after this injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Spinal cord injury 2: long-term care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0699",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Del Rosario, 35, has a T2 spinal cord injury. He develops a pounding headache, sweating above the injury and a blood pressure of 200/110. Which plan of care is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lay him flat with his legs raised and recheck his blood pressure again in an hour"
+    },
+    {
+     "key": "B",
+     "text": "Give fluids by vein and recheck his blood pressure in one hour"
+    },
+    {
+     "key": "C",
+     "text": "Give a sleeping medicine and dim the lights so he can rest"
+    },
+    {
+     "key": "D",
+     "text": "Sit him up, loosen clothing, check bladder and bowel for the trigger, and watch blood pressure"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Autonomic dysreflexia care sits the client up, removes the trigger by loosening clothing and emptying the bladder or bowel, and monitors blood pressure closely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat keeps the pressure high"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting an hour delays treatment of an emergency"
+    },
+    {
+     "key": "C",
+     "rationale": "rest does not remove the trigger"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1260, p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Autonomic dysreflexia",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0702",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Pascual, 39, an office worker in Makati, has low back pain with sciatica. After assessing him, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise him to sit at his desk all day to rest his back"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to bend and lift often to loosen his back"
+    },
+    {
+     "key": "C",
+     "text": "Teach him to avoid long sitting, bending and heavy lifting"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to stop all walking until the pain is gone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Low back pain becomes worse with sitting too long, bending and lifting, so these are avoided while physical therapy builds strength.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "long sitting makes this pain worse"
+    },
+    {
+     "key": "B",
+     "rationale": "bending and lifting make this pain worse"
+    },
+    {
+     "key": "D",
+     "rationale": "therapy aims to keep him moving"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.717, p.718",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Slipped disc, sciatica and low back pain",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0703",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a cancer clinic in Davao, the nurse teaches clients about spinal tumours. Which point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Spinal tumours are common, so most back pain is a tumour"
+    },
+    {
+     "key": "B",
+     "text": "Loss of feeling to heat and cold is a normal part of ageing"
+    },
+    {
+     "key": "C",
+     "text": "Bladder changes are not linked with the spine"
+    },
+    {
+     "key": "D",
+     "text": "Back pain with new leg weakness or bladder changes needs prompt checking"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Spinal tumour signs can look like ordinary back pain but include leg weakness, lost feeling to heat and cold, and bladder or bowel loss.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "spinal tumours are uncommon"
+    },
+    {
+     "key": "B",
+     "rationale": "lost feeling to heat and cold is a tumour sign"
+    },
+    {
+     "key": "C",
+     "rationale": "bladder loss is a spinal tumour sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.720",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tumours and narrowing that press on the spinal cord",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0704",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Villareal, 44, had back surgery for a herniated disc. A week later he asks the nurse whether he can keep taking his opioid tablets for the next few months. What should the nurse tell him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Opioids help severe pain, but their use is kept limited"
+    },
+    {
+     "key": "B",
+     "text": "Opioids are safe to use for many months after surgery"
+    },
+    {
+     "key": "C",
+     "text": "He can take extra tablets whenever the pain returns"
+    },
+    {
+     "key": "D",
+     "text": "He should stop all pain medicine at once today"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For low back pain, opioids may help severe pain if their use is limited; other medicines and physical therapy are used for longer relief.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "long opioid use is what the limit warns against"
+    },
+    {
+     "key": "C",
+     "rationale": "extra doses are not his to choose"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping all pain relief at once is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.718",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care after spinal surgery",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

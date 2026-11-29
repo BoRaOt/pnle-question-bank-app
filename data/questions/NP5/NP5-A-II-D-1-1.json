@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-D-1-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0044",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy is preparing Lorna, 45, for ECT. Consent is signed and she has fasted. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her a light snack to prevent low sugar"
+    },
+    {
+     "key": "B",
+     "text": "Remove her jewellery and glasses"
+    },
+    {
+     "key": "C",
+     "text": "Start an IV antidepressant"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to sign the consent again"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Pre-ECT care includes signed informed consent, fasting, removing dentures, jewellery, eyewear and hearing aids, voiding before the procedure and giving perioperative medicines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fasting must continue"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not part of preparation"
+    },
+    {
+     "key": "D",
+     "rationale": "consent is already signed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Electroconvulsive therapy 2: nursing care before, during and after",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0554",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse place a mouth guard for a client receiving ECT?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To keep the client from speaking"
+    },
+    {
+     "key": "B",
+     "text": "To measure the length of the seizure"
+    },
+    {
+     "key": "C",
+     "text": "To give oxygen through the mouth"
+    },
+    {
+     "key": "D",
+     "text": "To protect the teeth and mouth during the induced seizure"
+    }
+   ],
+   "answer": "D",
+   "rationale": "During ECT the nurse monitors vital signs, places an oral or dental protection device, gives procedural medicines and assesses the client, since a seizure is induced.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "speech is not the concern"
+    },
+    {
+     "key": "B",
+     "rationale": "it does not measure anything"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a protective device"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Electroconvulsive therapy 2: nursing care before, during and after",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0556",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Gloria, 62, is scheduled for ECT in the morning. The nurse is giving her evening medicines. Which nursing action fits the pre-ECT plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave her dentures in for comfort"
+    },
+    {
+     "key": "B",
+     "text": "Skip her perioperative medicines"
+    },
+    {
+     "key": "C",
+     "text": "Keep her fasting from midnight"
+    },
+    {
+     "key": "D",
+     "text": "Give a large breakfast before the procedure"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Before ECT the nurse confirms signed consent, keeps the client fasting for eight hours or more, removes dentures, jewellery and eyewear, has the client void and gives perioperative medicines; the timing is from a US textbook.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dentures are removed"
+    },
+    {
+     "key": "B",
+     "rationale": "ordered perioperative medicines are given"
+    },
+    {
+     "key": "D",
+     "rationale": "fasting is required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Electroconvulsive therapy 1: what it is and who it is for",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

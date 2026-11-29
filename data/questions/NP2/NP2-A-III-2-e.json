@@ -1,0 +1,222 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-III-2-e",
+ "questions": [
+  {
+   "id": "Q-NP2-0123",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-e",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After counselling at the rural health unit, Mario, 35, chose a vasectomy. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I am protected from pregnancy from today onward"
+    },
+    {
+     "key": "B",
+     "text": "We will use another method for the first 3 months"
+    },
+    {
+     "key": "C",
+     "text": "It can be easily reversed later if we want a baby"
+    },
+    {
+     "key": "D",
+     "text": "It protects both of us from STIs from now on"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After vasectomy, another method is used for the first 3 months; it is permanent and does not protect against STIs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "protection is not immediate"
+    },
+    {
+     "key": "C",
+     "rationale": "it is considered permanent"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not prevent STIs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Permanent methods: tubal ligation and vasectomy",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0649",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-e",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 28-year-old mother of two asks for tubal ligation at a family planning clinic. She is unsure if she may want more children later. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Schedule the surgery for today since she asked for it"
+    },
+    {
+     "key": "B",
+     "text": "Tell her she is too young to choose a permanent method"
+    },
+    {
+     "key": "C",
+     "text": "Counsel her that it is permanent and review reversible options"
+    },
+    {
+     "key": "D",
+     "text": "Tell her that it can be reversed easily if she changes her mind"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Female sterilization is permanent and reversal is difficult; informed choice requires full information, including reversible methods such as implants and IUDs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "counselling comes first"
+    },
+    {
+     "key": "B",
+     "rationale": "the choice is hers after full information"
+    },
+    {
+     "key": "D",
+     "rationale": "reversal is difficult"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.194, p.32",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Permanent methods: tubal ligation and vasectomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0651",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-e",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "After childbirth, when can female sterilization be done?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At about 3 weeks after birth, when the bleeding stops"
+    },
+    {
+     "key": "B",
+     "text": "At one year after birth, once breastfeeding ends"
+    },
+    {
+     "key": "C",
+     "text": "During the next pregnancy, at the time of the next birth"
+    },
+    {
+     "key": "D",
+     "text": "Immediately or within 7 days, or from 6 weeks after"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After childbirth, female sterilization can be done immediately or within 7 days, or any time from 6 weeks postpartum if not pregnant.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "3 weeks is in the waiting window"
+    },
+    {
+     "key": "B",
+     "rationale": "a year is not required"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not timed to a pregnancy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.195",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Permanent methods: tubal ligation and vasectomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0662",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-e",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit is preparing clients for female sterilization this month. Which task can the nurse give to the barangay health worker?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Following up with the women after the procedure"
+    },
+    {
+     "key": "B",
+     "text": "Getting the client's written consent for the surgery"
+    },
+    {
+     "key": "C",
+     "text": "Screening the client for medical eligibility"
+    },
+    {
+     "key": "D",
+     "text": "Counselling the client on all available methods"
+    }
+   ],
+   "answer": "A",
+   "rationale": "BHWs are authorized to follow up clients, resupply and do IEC; consent, screening and counselling are done by trained providers.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "consent is with the provider"
+    },
+    {
+     "key": "C",
+     "rationale": "screening needs reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "counselling is for trained counsellors"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.31",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Permanent methods: tubal ligation and vasectomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,1052 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-A-3",
+ "questions": [
+  {
+   "id": "Q-NP4-0009",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 45, has a duodenal ulcer. He wakes at 2 a.m. with burning pain in his upper abdomen. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess the pain fully and check his vital signs"
+    },
+    {
+     "key": "B",
+     "text": "Give him an aspirin for the pain"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to drink a cup of coffee"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to wait until morning"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Duodenal ulcer pain often wakes the client at night; a full pain assessment and vital signs come first, since pain changes may mean complications.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "aspirin causes ulcers"
+    },
+    {
+     "key": "C",
+     "rationale": "coffee raises stomach acid"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting may miss a complication"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1574, p.1580",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peptic ulcer disease 1: stomach and duodenal ulcers",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0014",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients have had gut procedures today on a ward in Bacolod. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client after endoscopy who wants a drink of water"
+    },
+    {
+     "key": "B",
+     "text": "A client after colonoscopy with new, rigid abdominal pain"
+    },
+    {
+     "key": "C",
+     "text": "A client after a barium test who has pale stools"
+    },
+    {
+     "key": "D",
+     "text": "A client waiting for a CT scan who feels anxious"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After colonoscopy the nurse watches for signs of perforation and rectal bleeding, so new severe pain with a rigid abdomen is checked first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a drink request can wait for the gag reflex check"
+    },
+    {
+     "key": "C",
+     "rationale": "pale stools after barium are expected"
+    },
+    {
+     "key": "D",
+     "rationale": "anxiety needs support but is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1514",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.813",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the abdomen and the tests of the gut",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0025",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 55, had a partial gastrectomy. After meals he has cramps, nausea and diarrhoea. Which teaching plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Smaller meals and diet changes with a dietitian"
+    },
+    {
+     "key": "B",
+     "text": "Larger meals so that he eats less often in the day"
+    },
+    {
+     "key": "C",
+     "text": "Lying flat right after meals"
+    },
+    {
+     "key": "D",
+     "text": "Stopping food for a full day"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Dumping syndrome after stomach surgery causes nausea, vomiting, cramps and diarrhoea as food passes too fast into the small intestine; nurses teach diet changes.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "large meals worsen rapid emptying"
+    },
+    {
+     "key": "C",
+     "rationale": "lying flat is not the teaching described"
+    },
+    {
+     "key": "D",
+     "rationale": "fasting risks poor nutrition"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1418",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peptic ulcer disease 2: bleeding, perforation and surgery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0105",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 52, has gastritis. He takes ibuprofen daily for knee pain and drinks heavily on weekends. After assessing him, what should the nurse do next about these habits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise him to take the ibuprofen with drinks to ease pain"
+    },
+    {
+     "key": "B",
+     "text": "Teach him to avoid alcohol and the irritating medicine"
+    },
+    {
+     "key": "C",
+     "text": "Tell him gastritis will not return once the pain stops"
+    },
+    {
+     "key": "D",
+     "text": "Advise spicy food to help digestion"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Acute gastritis is often caused by NSAIDs and heavy alcohol; teaching covers avoiding irritating foods, drinks and medicines and stopping smoking.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "alcohol and NSAIDs both irritate the stomach"
+    },
+    {
+     "key": "C",
+     "rationale": "untreated causes bring it back"
+    },
+    {
+     "key": "D",
+     "rationale": "spicy foods may worsen symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.801, p.802",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gastritis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0121",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a medical ward in Davao has four clients with peptic ulcers. Which client should be seen first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with pain two hours after lunch"
+    },
+    {
+     "key": "B",
+     "text": "A client with sudden severe abdominal pain and a fast pulse"
+    },
+    {
+     "key": "C",
+     "text": "A client who asks for decaffeinated coffee"
+    },
+    {
+     "key": "D",
+     "text": "A client starting antibiotics for H. pylori"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A sudden change in ulcer pain with vital sign changes may mean perforation or bleeding and needs immediate assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain after meals is typical of ulcers"
+    },
+    {
+     "key": "C",
+     "rationale": "a drink request is not urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "starting treatment is routine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1580",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peptic ulcer disease 1: stomach and duodenal ulcers",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0201",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In what order is the abdomen examined?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Palpation, inspection, percussion, auscultation"
+    },
+    {
+     "key": "B",
+     "text": "Percussion, palpation, auscultation, inspection"
+    },
+    {
+     "key": "C",
+     "text": "Inspection, palpation, percussion, auscultation"
+    },
+    {
+     "key": "D",
+     "text": "Inspection, auscultation, palpation, percussion"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The abdomen is inspected and listened to before it is touched, because palpation can change bowel sounds.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "touching first disturbs bowel sounds"
+    },
+    {
+     "key": "B",
+     "rationale": "listening comes before touching"
+    },
+    {
+     "key": "C",
+     "rationale": "this is the order for other body systems"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1499",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the abdomen and the tests of the gut",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0209",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan, 55, has taken a PPI for many years for reflux at home in Laguna. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take double doses when heartburn is bad"
+    },
+    {
+     "key": "B",
+     "text": "Stop it suddenly whenever she feels well"
+    },
+    {
+     "key": "C",
+     "text": "Take it with coffee to work faster"
+    },
+    {
+     "key": "D",
+     "text": "Ask the provider about calcium for her bones"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Long-term PPI use is linked with fractures and low magnesium, so calcium supplements may be recommended and doses are not changed without advice.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dose changes are for the provider"
+    },
+    {
+     "key": "B",
+     "rationale": "medicine changes are made with the provider"
+    },
+    {
+     "key": "C",
+     "rationale": "coffee raises stomach acid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1578",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.803",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stomach and bowel medicines: nursing points",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0212",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 60, has a peptic ulcer. She vomits dark material like coffee grounds, and her pulse is rising. After calling for help, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her an antacid and a light meal"
+    },
+    {
+     "key": "B",
+     "text": "Help her walk to the bathroom to wash"
+    },
+    {
+     "key": "C",
+     "text": "Monitor vital signs closely and keep her nothing by mouth"
+    },
+    {
+     "key": "D",
+     "text": "Give her aspirin for the pain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Blood in vomit and vital sign changes suggest a bleeding ulcer; GI bleeding is a high priority, and the nurse monitors closely while the team treats it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "food is not given with active bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "walking is unsafe if she is bleeding"
+    },
+    {
+     "key": "D",
+     "rationale": "aspirin worsens ulcer bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1580",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.802",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peptic ulcer disease 2: bleeding, perforation and surgery",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0217",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 66, is admitted with gastritis. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Checking her stool for blood and deciding if it is serious"
+    },
+    {
+     "key": "B",
+     "text": "Teaching her which medicines irritate the stomach"
+    },
+    {
+     "key": "C",
+     "text": "Assessing her pain after each meal"
+    },
+    {
+     "key": "D",
+     "text": "Recording how much of each meal she eats"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Recording intake may go to an aide; judging blood in stool, teaching and assessing pain need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "judging findings needs clinical reasoning"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "pain assessment is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.802",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gastritis",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0475",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught Mrs. Garcia, 55, who had a colonoscopy today. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bleeding from my rectum is normal for a week"
+    },
+    {
+     "key": "B",
+     "text": "I can drive myself home right after the sedative"
+    },
+    {
+     "key": "C",
+     "text": "I will report severe belly pain or bleeding from my rectum"
+    },
+    {
+     "key": "D",
+     "text": "Severe belly pain after the test is expected"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After colonoscopy, the nurse monitors for perforation and rectal bleeding, so the client reports severe abdominal pain or bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rectal bleeding is a warning sign"
+    },
+    {
+     "key": "B",
+     "rationale": "sedation is given for the procedure"
+    },
+    {
+     "key": "D",
+     "rationale": "severe pain may mean perforation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1514, p.1513",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the abdomen and the tests of the gut",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0476",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 58, has gastritis and takes a proton pump inhibitor. He asks how it works. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It coats the stomach like an antacid"
+    },
+    {
+     "key": "B",
+     "text": "It kills the bacteria in the stomach"
+    },
+    {
+     "key": "C",
+     "text": "It speeds up stomach emptying"
+    },
+    {
+     "key": "D",
+     "text": "It lowers the acid the stomach makes"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Proton pump inhibitors block the proton pump of the stomach's parietal cells, lowering acid secretion for more than 24 hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "coating is not how this medicine works"
+    },
+    {
+     "key": "B",
+     "rationale": "antibiotics kill H. pylori"
+    },
+    {
+     "key": "C",
+     "rationale": "prokinetics speed emptying"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.802",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gastritis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0477",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a duodenal ulcer usually hurt two to three hours after a meal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Acid reaches the duodenum after the stomach empties"
+    },
+    {
+     "key": "B",
+     "text": "Food rubs directly on the ulcer as it is swallowed"
+    },
+    {
+     "key": "C",
+     "text": "The ulcer heals during the meal and opens after"
+    },
+    {
+     "key": "D",
+     "text": "Gastric ulcers and duodenal ulcers hurt at the same time"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Gastric ulcer pain comes soon after a meal, but duodenal ulcer pain comes two to three hours later and may wake the client at night.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "food does not pass over a duodenal ulcer at swallowing"
+    },
+    {
+     "key": "C",
+     "rationale": "ulcers do not heal and reopen with meals"
+    },
+    {
+     "key": "D",
+     "rationale": "gastric ulcer pain comes sooner"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1574",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peptic ulcer disease 1: stomach and duodenal ulcers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0478",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 60, is about to have a colonoscopy at a hospital in Laguna. The bowel preparation is done. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him breakfast before the test"
+    },
+    {
+     "key": "B",
+     "text": "Make sure the informed consent is completed"
+    },
+    {
+     "key": "C",
+     "text": "Take him for a walk around the ward"
+    },
+    {
+     "key": "D",
+     "text": "Give him a laxative to finish the preparation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Before a colonoscopy the nurse ensures the informed consent is completed, then supports positioning and monitoring during the procedure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "food is not given before the test"
+    },
+    {
+     "key": "C",
+     "rationale": "walking is not the first task"
+    },
+    {
+     "key": "D",
+     "rationale": "the preparation is already done"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1514",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the abdomen and the tests of the gut",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0479",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 58, is on the ward with a bleeding ulcer. An NG tube has been ordered. After inserting it as ordered, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start a regular diet through the tube"
+    },
+    {
+     "key": "B",
+     "text": "Give him ibuprofen for comfort"
+    },
+    {
+     "key": "C",
+     "text": "Check his vital signs and his haemoglobin results"
+    },
+    {
+     "key": "D",
+     "text": "Remove the tube once he says the pain is better"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In a bleeding ulcer the nurse monitors vital signs and haemoglobin and haematocrit for drops, and an NG tube may be ordered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "feeding is not the purpose here"
+    },
+    {
+     "key": "B",
+     "rationale": "NSAIDs worsen ulcers"
+    },
+    {
+     "key": "D",
+     "rationale": "removal is ordered by the provider"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1580, p.1581",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peptic ulcer disease 2: bleeding, perforation and surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0482",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which surgery for peptic ulcer cuts part of the nerve supply to the stomach to reduce acid?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Partial gastrectomy"
+    },
+    {
+     "key": "B",
+     "text": "Vagotomy"
+    },
+    {
+     "key": "C",
+     "text": "Fundoplication"
+    },
+    {
+     "key": "D",
+     "text": "Appendectomy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A vagotomy cuts part of the nerve supply to the stomach, which lowers acid production; a partial gastrectomy removes the ulcerated part.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "partial gastrectomy removes part of the stomach"
+    },
+    {
+     "key": "C",
+     "rationale": "fundoplication treats reflux"
+    },
+    {
+     "key": "D",
+     "rationale": "appendectomy removes the appendix"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1580",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peptic ulcer disease 2: bleeding, perforation and surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0500",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 45, started loperamide for diarrhoea causing dehydration. Which finding best shows it is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "More watery stools than yesterday"
+    },
+    {
+     "key": "B",
+     "text": "No stool for five days with bloating"
+    },
+    {
+     "key": "C",
+     "text": "Dizziness when standing up"
+    },
+    {
+     "key": "D",
+     "text": "Fewer, firmer stools and better urine output"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Diarrhoea treatment aims for fewer, more formed stools and a return to normal fluid balance; constipation and dizziness show problems.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more watery stools show no effect"
+    },
+    {
+     "key": "B",
+     "rationale": "no stool with bloating shows too strong an effect"
+    },
+    {
+     "key": "C",
+     "rationale": "dizziness suggests dehydration persists"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.807",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stomach and bowel medicines: nursing points",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0503",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 45, is having her abdomen examined at a clinic in Pasig. The nurse has asked her to empty her bladder and has inspected the abdomen. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Press on each quadrant"
+    },
+    {
+     "key": "B",
+     "text": "Percuss over the liver"
+    },
+    {
+     "key": "C",
+     "text": "Listen for bowel sounds"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to cough hard"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After inspection the nurse auscultates bowel sounds, because touching the abdomen first with palpation or percussion can disturb them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pressing first disturbs bowel sounds"
+    },
+    {
+     "key": "B",
+     "rationale": "percussion comes after listening"
+    },
+    {
+     "key": "D",
+     "rationale": "coughing is used for hernia checks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1499",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the abdomen and the tests of the gut",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0504",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Navarro, 50, has an ulcer from H. pylori and starts a PPI with antibiotics. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the antibiotics when the pain eases"
+    },
+    {
+     "key": "B",
+     "text": "Take ibuprofen for the stomach pain"
+    },
+    {
+     "key": "C",
+     "text": "Drink decaffeinated coffee freely instead of regular"
+    },
+    {
+     "key": "D",
+     "text": "Take every dose and avoid NSAIDs, spicy foods and coffee"
+    }
+   ],
+   "answer": "D",
+   "rationale": "H. pylori ulcers are treated with a PPI and antibiotics; teaching includes avoiding NSAIDs, acidic or spicy foods and both regular and decaffeinated coffee.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping early may leave the infection"
+    },
+    {
+     "key": "B",
+     "rationale": "NSAIDs cause and worsen ulcers"
+    },
+    {
+     "key": "C",
+     "rationale": "decaffeinated coffee also raises acid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1579, p.1581",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peptic ulcer disease 1: stomach and duodenal ulcers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0682",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 62, takes naproxen for arthritis. He has upper abdominal pain soon after meals, and his stool tests positive for blood. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A duodenal ulcer with typical night pain"
+    },
+    {
+     "key": "B",
+     "text": "Normal side effects of arthritis"
+    },
+    {
+     "key": "C",
+     "text": "Constipation from his medicine"
+    },
+    {
+     "key": "D",
+     "text": "A possible bleeding stomach ulcer"
+    }
+   ],
+   "answer": "D",
+   "rationale": "NSAIDs are a main cause of peptic ulcers; pain soon after meals fits a gastric ulcer, and blood in the stool suggests bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "duodenal pain comes two to three hours after meals"
+    },
+    {
+     "key": "B",
+     "rationale": "blood in the stool is not an arthritis effect"
+    },
+    {
+     "key": "C",
+     "rationale": "constipation does not cause blood with meal pain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1573, p.1574",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peptic ulcer disease 1: stomach and duodenal ulcers",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

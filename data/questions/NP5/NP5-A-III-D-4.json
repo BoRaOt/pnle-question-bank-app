@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-D-4",
+ "questions": [
+  {
+   "id": "Q-NP5-0068",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Andy, 30, has a convulsion in the ER waiting area. After calling for help and clearing hard objects away, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hold his arms and legs down firmly"
+    },
+    {
+     "key": "B",
+     "text": "Place a spoon between his teeth"
+    },
+    {
+     "key": "C",
+     "text": "Give oxygen and check his blood sugar"
+    },
+    {
+     "key": "D",
+     "text": "Give him water to drink"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The WHO basic emergency care guide aims to prevent hypoxia and injury in seizures: protect from falls and sharp objects, put nothing in the mouth, give oxygen and check blood glucose; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "restraint can injure"
+    },
+    {
+     "key": "B",
+     "rationale": "nothing goes in the mouth"
+    },
+    {
+     "key": "D",
+     "rationale": "he cannot swallow safely"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.33",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Seizures and prolonged seizures",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0168",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ate Lani, 34, is given a benzodiazepine for an active seizure. Which nursing point is most important after the dose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Watch closely for slow or difficult breathing"
+    },
+    {
+     "key": "B",
+     "text": "Give a second dose at once without checking"
+    },
+    {
+     "key": "C",
+     "text": "Stop watching once the jerking ends"
+    },
+    {
+     "key": "D",
+     "text": "Expect her to wake up fully within one minute"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The WHO basic emergency care guide says to treat active seizures with a benzodiazepine and to monitor closely for slowing or difficult breathing afterwards; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "repeat doses need assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "this is monitoring continues"
+    },
+    {
+     "key": "D",
+     "rationale": "drowsiness may continue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.33",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Seizures and prolonged seizures",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0268",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Carlo, 17, has just stopped having a convulsion and is drowsy. There is no sign of injury. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave him alone to sleep"
+    },
+    {
+     "key": "B",
+     "text": "Give him food to regain energy"
+    },
+    {
+     "key": "C",
+     "text": "Sit him upright in a chair"
+    },
+    {
+     "key": "D",
+     "text": "Place him in the recovery position"
+    }
+   ],
+   "answer": "D",
+   "rationale": "When no trauma is suspected, the person is placed in the recovery position after a seizure, and someone stays until they wake while breathing is checked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he must be watched"
+    },
+    {
+     "key": "B",
+     "rationale": "he cannot swallow safely yet"
+    },
+    {
+     "key": "C",
+     "rationale": "he may fall or choke"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.33",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Seizures and prolonged seizures",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0698",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the WHO mental health guide tell carers to seek urgent help if a convulsion lasts longer than 5 minutes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is a normal length for any convulsion"
+    },
+    {
+     "key": "B",
+     "text": "It may be status epilepticus, an emergency"
+    },
+    {
+     "key": "C",
+     "text": "It shows the person is faking"
+    },
+    {
+     "key": "D",
+     "text": "It means the medicine has fully worked"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The WHO mhGAP guide defines status epilepticus as 5 minutes or more of continuous seizure activity, or repeated seizures without recovery between them, and says a convulsion over 5 minutes outside a facility needs transfer; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is too long"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "it suggests the opposite"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.172",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Seizures and prolonged seizures",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0700",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nursing aide is helping with a client who is having a convulsion. Which task should the nurse ask the aide to do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put a padded stick in the client's mouth to protect the tongue"
+    },
+    {
+     "key": "B",
+     "text": "Give the client a benzodiazepine injection"
+    },
+    {
+     "key": "C",
+     "text": "Decide whether the seizure needs a doctor"
+    },
+    {
+     "key": "D",
+     "text": "Move hard objects away and stay with the client"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Carers and helpers can keep the person safe by moving hard objects, not putting anything in the mouth and staying until the convulsion stops, while medicine and assessment remain nursing tasks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nothing goes in the mouth"
+    },
+    {
+     "key": "B",
+     "rationale": "this needs a nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs nurse judgement"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.72",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Seizures and prolonged seizures",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

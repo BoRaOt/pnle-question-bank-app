@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-D-9-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0570",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which class of medicines for depression is most dangerous in overdose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bupropion"
+    },
+    {
+     "key": "B",
+     "text": "Tricyclic antidepressants"
+    },
+    {
+     "key": "C",
+     "text": "Mirtazapine"
+    },
+    {
+     "key": "D",
+     "text": "Selective serotonin reuptake inhibitors"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Tricyclic antidepressants have high lethality in overdose because of low blood pressure, heart rhythm problems, seizures and coma; SSRIs are rarely lethal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is rarely lethal in overdose"
+    },
+    {
+     "key": "C",
+     "rationale": "it is rarely lethal in overdose"
+    },
+    {
+     "key": "D",
+     "rationale": "SSRIs are rarely lethal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.137",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Antidepressants 1: the commonly used newer medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0571",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Romy, 60, on an MAO inhibitor, has a cold and asks if he can take a decongestant syrup from the pharmacy. The nurse has checked his medicines. What should she tell him next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is safe because it is sold without a prescription"
+    },
+    {
+     "key": "B",
+     "text": "Stop his antidepressant while he has a cold"
+    },
+    {
+     "key": "C",
+     "text": "Take a double dose to clear the cold faster"
+    },
+    {
+     "key": "D",
+     "text": "Avoid it because of the interaction"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients on MAO inhibitors are taught to avoid tyramine-rich foods and certain medicines, including dextromethorphan and other decongestants, which can cause a hypertensive crisis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "over-the-counter does not mean safe"
+    },
+    {
+     "key": "B",
+     "rationale": "changes need the prescriber"
+    },
+    {
+     "key": "C",
+     "rationale": "this is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.139, p.140",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Antidepressants 2: the older families and their food and heart cautions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0588",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Dely, 55, on an MAO inhibitor, ate aged cheese and soy sauce at a party. She now has a sudden severe headache, sweating and vomiting. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a pain pill and let her rest"
+    },
+    {
+     "key": "B",
+     "text": "Check her blood pressure now"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to drink more water"
+    },
+    {
+     "key": "D",
+     "text": "Wait to see if it passes by morning"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Tyramine-rich foods such as aged cheese and soy sauce can trigger a hypertensive crisis on MAOIs, shown by a sudden rise in blood pressure, sweating, anxiety, headache, nausea and vomiting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this may miss a crisis"
+    },
+    {
+     "key": "C",
+     "rationale": "this does not treat a crisis"
+    },
+    {
+     "key": "D",
+     "rationale": "a crisis needs prompt action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.139",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Antidepressants 2: the older families and their food and heart cautions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0818",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Kevin, 20, started an SSRI four weeks ago. Which finding should the nurse treat as the most important to evaluate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mild nausea in the first days"
+    },
+    {
+     "key": "B",
+     "text": "New thoughts of harming himself"
+    },
+    {
+     "key": "C",
+     "text": "A slight change in appetite"
+    },
+    {
+     "key": "D",
+     "text": "Mild trouble sleeping"
+    }
+   ],
+   "answer": "B",
+   "rationale": "There is a warning of increased suicide risk in people under 24 taking most antidepressants, so new suicidal thoughts are evaluated urgently.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "common and often passes"
+    },
+    {
+     "key": "C",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.138",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Antidepressants 1: the commonly used newer medicines",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

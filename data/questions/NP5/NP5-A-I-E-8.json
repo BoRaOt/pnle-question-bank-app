@@ -1,0 +1,1469 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-E-8",
+ "questions": [
+  {
+   "id": "Q-NP5-0016",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ramil, 24, is found unresponsive in a boarding house with pinpoint pupils and slow, shallow breathing. Opioid use is suspected and emergency help has been called. What should the responder do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give naloxone"
+    },
+    {
+     "key": "B",
+     "text": "Wait for him to wake on his own"
+    },
+    {
+     "key": "C",
+     "text": "Give strong coffee by mouth"
+    },
+    {
+     "key": "D",
+     "text": "Give a benzodiazepine to calm him"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pinpoint pupils, respiratory depression and decreased consciousness form the opioid overdose triad; after calling for help, naloxone should be given to anyone suspected of opioid overdose.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "slow breathing can lead to arrest"
+    },
+    {
+     "key": "C",
+     "rationale": "nothing should be given by mouth to an unresponsive person"
+    },
+    {
+     "key": "D",
+     "rationale": "this deepens breathing depression"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.347, p.348",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Opioids: overdose and withdrawal",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0113",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which vitamin deficiency causes Wernicke encephalopathy in alcohol use disorder?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Folic acid"
+    },
+    {
+     "key": "B",
+     "text": "Vitamin C"
+    },
+    {
+     "key": "C",
+     "text": "Thiamine (vitamin B1)"
+    },
+    {
+     "key": "D",
+     "text": "Vitamin B12"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Wernicke encephalopathy is a sudden, dangerous brain condition, with jerking eyes, unsteady gait and confusion, that comes from a lack of thiamine (B1) in heavy drinkers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "folate lack causes anaemia"
+    },
+    {
+     "key": "B",
+     "rationale": "vitamin C lack causes scurvy"
+    },
+    {
+     "key": "D",
+     "rationale": "B12 lack causes other nerve problems"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.647",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Alcohol 3: vitamin lack and the brain",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0120",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On day three of alcohol withdrawal, Mang Celestino, 55, suddenly cannot keep his attention on anything, is disoriented and sees things that are not there. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His complaint of a poor appetite"
+    },
+    {
+     "key": "B",
+     "text": "His request for more blankets"
+    },
+    {
+     "key": "C",
+     "text": "His sudden confusion and hallucinations"
+    },
+    {
+     "key": "D",
+     "text": "His mild hand tremor this morning"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Delirium tremens is a fast-starting, shifting disturbance of attention with hallucinations; benzodiazepines aim to stop progression from minor symptoms to seizures, hallucinations or delirium tremens.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is common and not urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "this is minor"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a minor withdrawal sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.647",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Alcohol 2: withdrawal and the severe confused state",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0217",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jomar, 21, is brought to the ER after a drinking contest. He is hard to wake, breathing slowly, and his skin is cold and clammy. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let him sleep it off in a quiet corner"
+    },
+    {
+     "key": "B",
+     "text": "Protect his airway first"
+    },
+    {
+     "key": "C",
+     "text": "Give strong coffee to wake him"
+    },
+    {
+     "key": "D",
+     "text": "Start counselling on safe drinking"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Alcohol overdose can cause trouble breathing, slow heart rate, clammy skin, a dulled gag reflex and very low body temperature and may cause brain damage or death, so airway and breathing come first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "slow breathing can be fatal"
+    },
+    {
+     "key": "C",
+     "rationale": "coffee does not reverse alcohol poisoning"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching waits until he is stable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.644",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Alcohol 1: intoxication and the effects of long use",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0218",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rodel, 40, tells the clinic nurse he is dependent on shabu and wants help, but fears arrest. The nurse has listened. What should the nurse tell him next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He has to surrender to the police before any help"
+    },
+    {
+     "key": "B",
+     "text": "His barangay captain is the one to apply for him"
+    },
+    {
+     "key": "C",
+     "text": "He may apply himself for treatment under the voluntary submission program"
+    },
+    {
+     "key": "D",
+     "text": "Treatment is only possible after a court order"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Under RA 9165, a drug dependent may, personally or through a parent, spouse, guardian or relative, apply to the Dangerous Drugs Board for treatment and rehabilitation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the law allows voluntary application for treatment"
+    },
+    {
+     "key": "B",
+     "rationale": "he or his relative may apply"
+    },
+    {
+     "key": "D",
+     "rationale": "voluntary submission does not need one"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 9165, Comprehensive Dangerous Drugs Act of 2002",
+     "page": "p.16",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The dangerous drugs law and the nurse",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0365",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rhea is teaching Mang Pido, 46, who drinks heavily and now needs more beer than before to feel relaxed. Which teaching point explains this change?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is intoxicated after every drink he takes"
+    },
+    {
+     "key": "B",
+     "text": "He is going through withdrawal now"
+    },
+    {
+     "key": "C",
+     "text": "His liver has healed and clears alcohol faster"
+    },
+    {
+     "key": "D",
+     "text": "His body has built tolerance to alcohol"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Tolerance is a reduced response to a substance so that more of it is needed to feel the same effect; it develops with continued use.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "intoxication does not explain needing more"
+    },
+    {
+     "key": "B",
+     "rationale": "withdrawal follows stopping or cutting down"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not why more is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.634",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Use, misuse, dependence, tolerance and withdrawal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0366",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is drinking alcohol while taking a benzodiazepine dangerous?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alcohol makes the pill dissolve too slowly"
+    },
+    {
+     "key": "B",
+     "text": "Together they raise the risk of overdose"
+    },
+    {
+     "key": "C",
+     "text": "The benzodiazepine stops the alcohol from working"
+    },
+    {
+     "key": "D",
+     "text": "It is dangerous only for older adults"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Being drunk while on opioids or sedatives such as benzodiazepines or sleeping pills makes an overdose more likely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the risk described"
+    },
+    {
+     "key": "C",
+     "rationale": "they add to each other"
+    },
+    {
+     "key": "D",
+     "rationale": "the risk applies to anyone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.644",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Alcohol 1: intoxication and the effects of long use",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0367",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Abner, 49, is admitted for alcohol withdrawal. The provider orders a benzodiazepine on a withdrawal scale protocol. What is the purpose of this medicine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To ease agitation and prevent seizures and delirium tremens"
+    },
+    {
+     "key": "B",
+     "text": "To make him dislike the taste of alcohol"
+    },
+    {
+     "key": "C",
+     "text": "To replace his thiamine"
+    },
+    {
+     "key": "D",
+     "text": "To cure the alcohol use disorder"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In alcohol withdrawal, benzodiazepines settle restless agitation and keep mild symptoms from moving on to seizures, hallucinations or delirium tremens.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that describes an aversive drug"
+    },
+    {
+     "key": "C",
+     "rationale": "thiamine is given separately"
+    },
+    {
+     "key": "D",
+     "rationale": "it treats withdrawal, not the disorder"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.355",
+     "origin": "us_open"
+    },
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.647",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Alcohol 2: withdrawal and the severe confused state",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0368",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does dependence on a substance mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The substance has been prescribed by a doctor"
+    },
+    {
+     "key": "B",
+     "text": "The person uses it only at parties"
+    },
+    {
+     "key": "C",
+     "text": "Stopping it suddenly brings physical and mental withdrawal symptoms"
+    },
+    {
+     "key": "D",
+     "text": "The person needs a smaller dose over time"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In dependence, abrupt stopping leads to withdrawal, a set of body and mind symptoms that can be mild or can threaten life.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "prescription does not define dependence"
+    },
+    {
+     "key": "B",
+     "rationale": "occasional use is not dependence"
+    },
+    {
+     "key": "D",
+     "rationale": "a larger dose is needed with tolerance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.345",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Use, misuse, dependence, tolerance and withdrawal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0369",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Totoy, 58, a heavy drinker, arrives confused, unsteady on his feet and with jerking eye movements. A dextrose drip is ordered. What should the nurse make sure is given with it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A sedative only"
+    },
+    {
+     "key": "B",
+     "text": "Intravenous thiamine"
+    },
+    {
+     "key": "C",
+     "text": "Extra potassium only"
+    },
+    {
+     "key": "D",
+     "text": "Oral iron tablets"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Thiamine is given by vein together with dextrose during alcohol withdrawal care to prevent Wernicke encephalopathy, which shows jerking eyes, unsteady gait and confusion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sedation does not treat the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "electrolytes do not replace thiamine"
+    },
+    {
+     "key": "D",
+     "rationale": "iron does not prevent this brain injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.355",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Alcohol 3: vitamin lack and the brain",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0370",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Hector, 38, dependent on opioids, is in withdrawal on the ward with diarrhoea, vomiting and heavy sweating. The nurse has provided a calm, quiet room. What is the next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Restrict fluids to reduce vomiting"
+    },
+    {
+     "key": "B",
+     "text": "Tell him the symptoms are imagined and will pass"
+    },
+    {
+     "key": "C",
+     "text": "Give an opioid from the stock cabinet"
+    },
+    {
+     "key": "D",
+     "text": "Monitor for dehydration and keep up fluid intake"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A calm, quiet setting helps most acute opioid withdrawal symptoms; clients with diarrhoea, vomiting or sweating are monitored for dehydration and given oral or IV fluids.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluid loss needs replacing"
+    },
+    {
+     "key": "B",
+     "rationale": "they are real withdrawal effects"
+    },
+    {
+     "key": "C",
+     "rationale": "medicines need an order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.355",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Opioids: overdose and withdrawal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0371",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which neurotransmitter release explains why stimulants such as methamphetamine are highly addictive?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dopamine"
+    },
+    {
+     "key": "B",
+     "text": "Histamine"
+    },
+    {
+     "key": "C",
+     "text": "GABA"
+    },
+    {
+     "key": "D",
+     "text": "Acetylcholine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Stimulants cause dopamine release in the brain; the flood of dopamine in the reward circuit strongly reinforces drug-taking, which makes them highly addictive.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is not the reward chemical described"
+    },
+    {
+     "key": "C",
+     "rationale": "GABA is linked to benzodiazepines and alcohol"
+    },
+    {
+     "key": "D",
+     "rationale": "it is linked to memory and muscles"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.350",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stimulants, including methamphetamine",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0372",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Grace teaches the wife of Mang Rolly, 60, who has Korsakoff syndrome after years of drinking. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is caused by too much vitamin B1"
+    },
+    {
+     "key": "B",
+     "text": "It always clears in a week with rest"
+    },
+    {
+     "key": "C",
+     "text": "It is a sudden infection of the brain"
+    },
+    {
+     "key": "D",
+     "text": "It is a lasting memory disorder from thiamine lack"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Untreated Wernicke encephalopathy can lead on to Korsakoff syndrome, a long-lasting memory disorder from thiamine lack that does not reverse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is caused by too little"
+    },
+    {
+     "key": "B",
+     "rationale": "it is chronic and irreversible"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a deficiency disorder"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.355",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Alcohol 3: vitamin lack and the brain",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0373",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients have arrived at a provincial ER. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ruel, 45, who wants help to stop drinking"
+    },
+    {
+     "key": "B",
+     "text": "Mila, 30, who smoked cannabis and feels hungry"
+    },
+    {
+     "key": "C",
+     "text": "Kiko, 15, who collapsed after sniffing a spray can"
+    },
+    {
+     "key": "D",
+     "text": "Gina, 28, who is craving a cigarette"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Sniffing solvents or aerosols can stop the heart within minutes, known as sudden sniffing death, and acute inhalant intoxication can cause seizures and coma.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "his request is important but stable"
+    },
+    {
+     "key": "B",
+     "rationale": "increased appetite is not an emergency"
+    },
+    {
+     "key": "D",
+     "rationale": "craving is not life-threatening"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.351",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cannabis, sedatives, inhalants and other substances",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0374",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In addiction care, what does relapse mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A return to substance use after a period of abstinence"
+    },
+    {
+     "key": "B",
+     "text": "The first time a person uses a drug"
+    },
+    {
+     "key": "C",
+     "text": "The need for a higher dose"
+    },
+    {
+     "key": "D",
+     "text": "The withdrawal symptoms after stopping"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Addiction is a chronic illness in which relapse and recovery are both possible; relapse means going back to using after a long stretch without it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is initiation"
+    },
+    {
+     "key": "C",
+     "rationale": "that is tolerance"
+    },
+    {
+     "key": "D",
+     "rationale": "that is withdrawal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.359",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Treatment and recovery: detoxification, rehabilitation, relapse, family",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0375",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse in a Philippine hospital sees a colleague write a prescription for a dangerous drug for a friend. Under RA 9165, why is this a serious offence?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is allowed if the friend has severe pain"
+    },
+    {
+     "key": "B",
+     "text": "Only those authorised by law may issue such prescriptions"
+    },
+    {
+     "key": "C",
+     "text": "Nurses may prescribe dangerous drugs only at night"
+    },
+    {
+     "key": "D",
+     "text": "It is only a minor breach of hospital policy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 9165 Section 19 punishes anyone not authorised by law who writes or issues a prescription, or a paper made to look like one, for a dangerous drug.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain does not authorise a nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "there is no such rule"
+    },
+    {
+     "key": "D",
+     "rationale": "the law sets heavy penalties"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 9165, Comprehensive Dangerous Drugs Act of 2002",
+     "page": "p.8",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The dangerous drugs law and the nurse",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0376",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are inhalants a special concern among young people?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are sold only in pharmacies"
+    },
+    {
+     "key": "B",
+     "text": "They have no effect on the heart or breathing"
+    },
+    {
+     "key": "C",
+     "text": "They are found at home and used most by teens"
+    },
+    {
+     "key": "D",
+     "text": "Their effects last several days"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Unlike other illicit drugs, inhalant use is highest among adolescents aged 12 to 17, and inhalants are products easily bought or found at home such as glue and paint.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are bought or found at home"
+    },
+    {
+     "key": "B",
+     "rationale": "they can stop the heart"
+    },
+    {
+     "key": "D",
+     "rationale": "the high lasts minutes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.351",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cannabis, sedatives, inhalants and other substances",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0393",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lito, 33, admitted for pneumonia, did not mention his drinking. On day two he is shaky, sweaty and agitated. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Restrain him to prevent a fall"
+    },
+    {
+     "key": "B",
+     "text": "Ask the family to bring him a drink"
+    },
+    {
+     "key": "C",
+     "text": "Suspect alcohol withdrawal and notify the provider"
+    },
+    {
+     "key": "D",
+     "text": "Treat it as fever from pneumonia only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clients often underreport alcohol and drug use, so nurses must recognise signs of withdrawal in clients admitted for other problems and notify the health care provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "restraint is not the first step"
+    },
+    {
+     "key": "B",
+     "rationale": "this is unsafe and not treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "the pattern suggests withdrawal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.354",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Use, misuse, dependence, tolerance and withdrawal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0394",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a long-term health effect of alcohol misuse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nasal septum damage"
+    },
+    {
+     "key": "B",
+     "text": "Cirrhosis of the liver"
+    },
+    {
+     "key": "C",
+     "text": "Lanugo hair"
+    },
+    {
+     "key": "D",
+     "text": "Pinpoint pupils"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Misuse of alcohol harms many organs, causing problems such as high blood pressure, inflamed stomach and pancreas, cirrhosis, cancer and mental illness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is linked to snorted stimulants"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a sign of starvation in anorexia"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a sign of opioid overdose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.642",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Alcohol 1: intoxication and the effects of long use",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0395",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joan has just scored Mang Elmer's alcohol withdrawal on the CIWA-Ar scale on a medical ward in Davao. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Discharge him if the score is low once"
+    },
+    {
+     "key": "B",
+     "text": "File the score and repeat it next week"
+    },
+    {
+     "key": "C",
+     "text": "Stop all fluids until the score falls"
+    },
+    {
+     "key": "D",
+     "text": "Use the score to guide the medicine ordered on the protocol"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The CIWA-Ar scale is the most widely used scale to decide the need for medically supervised withdrawal management and guides treatment in many settings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one score does not end monitoring"
+    },
+    {
+     "key": "B",
+     "rationale": "it is used often during withdrawal"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not part of the protocol"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.647",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Alcohol 2: withdrawal and the severe confused state",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0396",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are thiamine and magnesium low in many people with long-term alcohol use?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chronic drinking depletes these nutrients"
+    },
+    {
+     "key": "B",
+     "text": "Alcohol contains a chemical that destroys only magnesium"
+    },
+    {
+     "key": "C",
+     "text": "Benzodiazepines used in withdrawal remove them"
+    },
+    {
+     "key": "D",
+     "text": "They are lost only through vomiting during withdrawal"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Long-term drinking is linked with low stores of thiamine and magnesium, so other deficits may also be treated during withdrawal care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "both are depleted"
+    },
+    {
+     "key": "C",
+     "rationale": "the drinking, not the medicine, causes it"
+    },
+    {
+     "key": "D",
+     "rationale": "depletion is linked to chronic use"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.355",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Alcohol 3: vitamin lack and the brain",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0397",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Kaye is teaching the family of Jolo, 27, who is starting opioid detoxification at a treatment centre in Cebu. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "After detoxification he can safely use his old dose"
+    },
+    {
+     "key": "B",
+     "text": "Detoxification cures opioid use disorder in a few days"
+    },
+    {
+     "key": "C",
+     "text": "Detoxification is the same as rehabilitation"
+    },
+    {
+     "key": "D",
+     "text": "Detoxification alone seldom keeps a person off opioids"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Supervised withdrawal reduces symptoms when an opioid-dependent client stops, but alone it does not generally lead to lasting abstinence or address why the client became dependent.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the old dose can now be fatal"
+    },
+    {
+     "key": "B",
+     "rationale": "it does not address the reasons for use"
+    },
+    {
+     "key": "C",
+     "rationale": "rehabilitation is the longer treatment that follows"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.355",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Opioids: overdose and withdrawal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0398",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In acute methamphetamine intoxication, which two problems receive top priority in treatment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dental decay and skin sores"
+    },
+    {
+     "key": "B",
+     "text": "Low mood and fatigue"
+    },
+    {
+     "key": "C",
+     "text": "Agitation and very high body temperature"
+    },
+    {
+     "key": "D",
+     "text": "Poor appetite and weight loss"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Control of agitation and hyperthermia receives top priority in acute methamphetamine intoxication, because severe agitation and violence can occur without warning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are long-term effects"
+    },
+    {
+     "key": "B",
+     "rationale": "these follow withdrawal, not intoxication"
+    },
+    {
+     "key": "D",
+     "rationale": "these are not the acute priorities"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.351",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stimulants, including methamphetamine",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0399",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rico cares for Bea, 30, who took too many benzodiazepine pills with alcohol. The doctor considers flumazenil. Which caution applies?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It reverses the alcohol as well as the pills"
+    },
+    {
+     "key": "B",
+     "text": "It may cause withdrawal seizures in a person tolerant to benzodiazepines"
+    },
+    {
+     "key": "C",
+     "text": "It must be avoided because it worsens breathing"
+    },
+    {
+     "key": "D",
+     "text": "It is safe to give in any dose with no risk"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Flumazenil reverses benzodiazepine sedation, but in overdose it is used with care since it can bring on withdrawal seizures in people who have grown tolerant.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a benzodiazepine antidote"
+    },
+    {
+     "key": "C",
+     "rationale": "it reverses sedation"
+    },
+    {
+     "key": "D",
+     "rationale": "seizures are a known risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.350",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cannabis, sedatives, inhalants and other substances",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0400",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mila is preparing Arnold, 35, for discharge after alcohol withdrawal treatment in Baguio. What should she teach first about relapse prevention?",
+   "options": [
+    {
+     "key": "A",
+     "text": "How to remove triggers and plan for cravings"
+    },
+    {
+     "key": "B",
+     "text": "That relapse means treatment has failed"
+    },
+    {
+     "key": "C",
+     "text": "That support groups are only for severe cases"
+    },
+    {
+     "key": "D",
+     "text": "That he can drink the same amount as before"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Relapse prevention teaching includes removing triggers, a plan for cravings, a nonjudgmental approach and warning about using again at the same amount as before withdrawal.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "relapse is part of a chronic illness"
+    },
+    {
+     "key": "C",
+     "rationale": "groups help anyone in recovery"
+    },
+    {
+     "key": "D",
+     "rationale": "using again at the old amount is dangerous"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.660, p.657",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Treatment and recovery: detoxification, rehabilitation, relapse, family",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0401",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 9165, which body is the policy-making and strategy-formulating body on drug prevention and control?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Department of Health"
+    },
+    {
+     "key": "B",
+     "text": "The Dangerous Drugs Board"
+    },
+    {
+     "key": "C",
+     "text": "The Professional Regulation Commission"
+    },
+    {
+     "key": "D",
+     "text": "The Philippine National Police"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 9165 makes the Dangerous Drugs Board the policy-making and strategy-formulating body for planning drug prevention and control policies and programs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the DOH accredits and runs centres"
+    },
+    {
+     "key": "C",
+     "rationale": "it licenses professionals"
+    },
+    {
+     "key": "D",
+     "rationale": "it enforces laws"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 9165, Comprehensive Dangerous Drugs Act of 2002",
+     "page": "p.21",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The dangerous drugs law and the nurse",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0808",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do professionals now avoid the term \"substance abuse\"?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is shorter and easier to write"
+    },
+    {
+     "key": "B",
+     "text": "It does not fit what is now known about the brain"
+    },
+    {
+     "key": "C",
+     "text": "It means the person chose to misuse the drug"
+    },
+    {
+     "key": "D",
+     "text": "It applies only to illegal drugs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The term substance abuse is now avoided because it does not reflect the neurobiological knowledge of addictive disorders; substance use disorder is preferred.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the change is not about length"
+    },
+    {
+     "key": "C",
+     "rationale": "the change moves away from blame"
+    },
+    {
+     "key": "D",
+     "rationale": "it covers alcohol and medicines too"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.345",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Use, misuse, dependence, tolerance and withdrawal",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

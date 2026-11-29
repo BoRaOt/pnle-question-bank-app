@@ -1,0 +1,330 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-C-2-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0035",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can low potassium lead to metabolic alkalosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hydrogen ions move into the cells as potassium moves out"
+    },
+    {
+     "key": "B",
+     "text": "Potassium pushes acid out of the body"
+    },
+    {
+     "key": "C",
+     "text": "Low potassium makes the lungs breathe faster"
+    },
+    {
+     "key": "D",
+     "text": "Potassium is a strong base"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In hypokalemia, potassium shifts out of cells and hydrogen ions move in to keep electrical balance, so the blood pH rises.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "C",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Mixed disorders and the potassium link",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0238",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 50, has metabolic alkalosis and her potassium is also low. What should the nurse expect next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Holding all potassium until the pH is normal"
+    },
+    {
+     "key": "B",
+     "text": "Prompt treatment of the low potassium"
+    },
+    {
+     "key": "C",
+     "text": "A diet with no fruit"
+    },
+    {
+     "key": "D",
+     "text": "More diuretic to fix the pH"
+    }
+   ],
+   "answer": "B",
+   "rationale": "If hypokalemia is present with metabolic alkalosis, it should be promptly treated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is treated promptly"
+    },
+    {
+     "key": "C",
+     "rationale": "potassium is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "diuretics worsen both"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Mixed disorders and the potassium link",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0244",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Pineda, 61, has severe metabolic acidosis with a pH far below normal. The physician considers IV sodium bicarbonate. When is this medicine often prescribed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "For any acidosis, however mild it is"
+    },
+    {
+     "key": "B",
+     "text": "For metabolic alkalosis after vomiting"
+    },
+    {
+     "key": "C",
+     "text": "For respiratory alkalosis from anxiety"
+    },
+    {
+     "key": "D",
+     "text": "When the pH falls very low"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Treatment of metabolic acidosis includes fluids, glucose control and circulatory support; when the pH drops below 7.1, IV sodium bicarbonate is often prescribed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is reserved for very low pH"
+    },
+    {
+     "key": "B",
+     "rationale": "it worsens alkalosis"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not used for this"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Compensation: how the other system helps",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0462",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which acid-base imbalance can raise the serum potassium?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Metabolic alkalosis"
+    },
+    {
+     "key": "B",
+     "text": "Respiratory alkalosis"
+    },
+    {
+     "key": "C",
+     "text": "A normal blood gas"
+    },
+    {
+     "key": "D",
+     "text": "Metabolic acidosis"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hyperkalemia can be caused by kidney failure, metabolic acidosis, potassium-sparing diuretics and potassium supplements.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it lowers potassium"
+    },
+    {
+     "key": "B",
+     "rationale": "not the listed cause"
+    },
+    {
+     "key": "C",
+     "rationale": "there is no imbalance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.509",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Mixed disorders and the potassium link",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0463",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A student asks Nurse Fe why the lungs compensate faster than the kidneys. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breathing changes within minutes; kidneys take longer"
+    },
+    {
+     "key": "B",
+     "text": "The kidneys act within seconds"
+    },
+    {
+     "key": "C",
+     "text": "The lungs act only during sleep"
+    },
+    {
+     "key": "D",
+     "text": "Both act at exactly the same speed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The respiratory rate quickly compensates for metabolic disorders, while the kidneys take longer to compensate for respiratory disorders.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they take hours to days"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "they differ in speed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.521",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Compensation: how the other system helps",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0464",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can prolonged vomiting cause alkalosis while prolonged diarrhoea causes acidosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vomiting adds base and diarrhoea adds acid"
+    },
+    {
+     "key": "B",
+     "text": "Acid is lost from above the stomach, base below"
+    },
+    {
+     "key": "C",
+     "text": "Both remove only water from the body"
+    },
+    {
+     "key": "D",
+     "text": "Vomiting affects the lungs and diarrhoea the kidneys"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Fluid loss from the stomach and above loses acid and causes alkalosis; fluid loss below the stomach loses base and causes acidosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they remove, not add"
+    },
+    {
+     "key": "C",
+     "rationale": "they remove acid or base"
+    },
+    {
+     "key": "D",
+     "rationale": "not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Mixed disorders and the potassium link",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

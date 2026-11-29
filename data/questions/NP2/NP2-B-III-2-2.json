@@ -1,0 +1,345 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-2-2",
+ "questions": [
+  {
+   "id": "Q-NP2-0276",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is cerebral palsy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A muscle disease that slowly gets worse with each year"
+    },
+    {
+     "key": "B",
+     "text": "A spinal cord defect that is present from birth"
+    },
+    {
+     "key": "C",
+     "text": "An infection of the thin coverings of the brain and spinal cord"
+    },
+    {
+     "key": "D",
+     "text": "A group of disorders of movement, balance and posture from brain damage"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Cerebral palsy is a group of disorders affecting movement, balance and posture, caused by abnormal development of or damage to the developing brain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a brain, not muscle, disorder"
+    },
+    {
+     "key": "B",
+     "rationale": "spinal defects are spina bifida"
+    },
+    {
+     "key": "C",
+     "rationale": "brain-covering infection is meningitis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2295",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cerebral palsy 1: what it is and its types",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0277",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In cerebral palsy, what does the term spasticity describe?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Uncontrolled movements"
+    },
+    {
+     "key": "B",
+     "text": "Stiff muscles"
+    },
+    {
+     "key": "C",
+     "text": "Poor balance and coordination"
+    },
+    {
+     "key": "D",
+     "text": "Loss of feeling in the legs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "CP movement types are spasticity (stiff muscles), dyskinesia (uncontrollable movements) and ataxia (poor balance and coordination).",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is dyskinesia"
+    },
+    {
+     "key": "C",
+     "rationale": "that is ataxia"
+    },
+    {
+     "key": "D",
+     "rationale": "CP is a movement, not sensory, disorder"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2295",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cerebral palsy 2: feeding, mobility, safety and family support",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0431",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Toto, 3, has cerebral palsy with stiff legs and walks with difficulty. Which plan should the nurse help the family make?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bed rest so the stiff muscles can relax"
+    },
+    {
+     "key": "B",
+     "text": "Therapy with a team and mobility aids such as braces"
+    },
+    {
+     "key": "C",
+     "text": "Waiting until school age before any therapy"
+    },
+    {
+     "key": "D",
+     "text": "Surgery, as the one treatment that works for all children"
+    }
+   ],
+   "answer": "B",
+   "rationale": "There is no cure, but a team plan with physical, occupational and speech therapy, braces or other mobility aids, and family support improves function.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rest does not build function"
+    },
+    {
+     "key": "C",
+     "rationale": "early support is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "treatment is individual, not surgery for all"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2295",
+     "origin": "us_open"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.169",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Cerebral palsy 1: what it is and its types",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0433",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben has assessed Lito, 4, who has cerebral palsy, and found him healthy but stiff. His mother asks what she can do at home. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage daily physical activity and refer him to the therapy team"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to keep him sitting quietly to save his energy"
+    },
+    {
+     "key": "C",
+     "text": "Advise her to wait for him to outgrow the stiffness"
+    },
+    {
+     "key": "D",
+     "text": "Tell her that therapy will cure his condition"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Physical activity and ergonomic practice help prevent disability, and children with CP are referred to a multidisciplinary team; there is no cure.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "inactivity adds to disability"
+    },
+    {
+     "key": "C",
+     "rationale": "CP is not outgrown"
+    },
+    {
+     "key": "D",
+     "rationale": "therapy improves function but does not cure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.168",
+     "origin": "philippine"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2295",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cerebral palsy 2: feeding, mobility, safety and family support",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0436",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The parents of a child just diagnosed with cerebral palsy ask what to expect. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He will need lifelong bed care in the same way every child with it does"
+    },
+    {
+     "key": "B",
+     "text": "He will walk normally once he takes the right medicine"
+    },
+    {
+     "key": "C",
+     "text": "Nothing can be done until he is older"
+    },
+    {
+     "key": "D",
+     "text": "A team will work with them on a plan to help him reach his potential"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Symptoms vary widely; after diagnosis, a team works with the child and family on a plan to reach optimal potential.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "severity varies; many children walk"
+    },
+    {
+     "key": "B",
+     "rationale": "medicine does not cure CP"
+    },
+    {
+     "key": "C",
+     "rationale": "treatment starts after diagnosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2295",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cerebral palsy 2: feeding, mobility, safety and family support",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0458",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse in a rural health unit reviews four children at a developmental check. Which child should she refer first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 12-month-old who walks holding the furniture"
+    },
+    {
+     "key": "B",
+     "text": "A 9-month-old who sits alone and claps"
+    },
+    {
+     "key": "C",
+     "text": "A 15-month-old with stiff legs who cannot sit without support"
+    },
+    {
+     "key": "D",
+     "text": "A 2-year-old who runs fast and kicks a ball hard"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Stiff muscles with delayed motor milestones suggest a movement disorder such as cerebral palsy; early identification and stimulation programs help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cruising at 1 year is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "sitting and clapping fit 9 months"
+    },
+    {
+     "key": "D",
+     "rationale": "running and kicking fit 2 years"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2295, p.1792",
+     "origin": "us_open"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.168",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Cerebral palsy 1: what it is and its types",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

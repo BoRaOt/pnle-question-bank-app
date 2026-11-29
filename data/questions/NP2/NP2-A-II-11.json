@@ -1,0 +1,281 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-11",
+ "questions": [
+  {
+   "id": "Q-NP2-0114",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-11",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Right after a vaginal birth, the baby is crying and placed on the mother's abdomen. Which first step matches the WHO pocket guide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dry the baby thoroughly, starting within seconds of birth"
+    },
+    {
+     "key": "B",
+     "text": "Suction the mouth and nose of every baby right away"
+    },
+    {
+     "key": "C",
+     "text": "Bathe the baby to remove the vernix"
+    },
+    {
+     "key": "D",
+     "text": "Weigh the baby before skin-to-skin"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The baby is dried starting within the first 5 seconds and for about 30 seconds; routine suction is not done, bathing waits 24 hours and weighing is postponed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "routine suction is not done"
+    },
+    {
+     "key": "C",
+     "rationale": "bathing is delayed"
+    },
+    {
+     "key": "D",
+     "rationale": "weighing is postponed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Early Essential Newborn Care, WHO, 2022",
+     "page": "p.42",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Essential newborn care 1: the first minutes",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0213",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-11",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A busy birthing clinic has one nurse and a nursing aide. Which newborn task can the nurse give to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Examining the baby for danger signs"
+    },
+    {
+     "key": "B",
+     "text": "Keeping the room warm and the baby's blanket dry"
+    },
+    {
+     "key": "C",
+     "text": "Deciding if the baby can breastfeed"
+    },
+    {
+     "key": "D",
+     "text": "Judging whether the baby's breathing is normal or not"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Keeping the room warm and blankets dry needs no clinical judgment; examining the baby, judging feeding and breathing need assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "examination needs judgment"
+    },
+    {
+     "key": "C",
+     "rationale": "feeding assessment needs judgment"
+    },
+    {
+     "key": "D",
+     "rationale": "breathing assessment needs judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.690",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Essential newborn care 2: the first hours and the first feed",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0608",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-11",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "In the delivery room, Nurse Lea did essential newborn care for a crying baby. Which finding shows she followed the guide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby was suctioned at once and taken to the warmer to be examined"
+    },
+    {
+     "key": "B",
+     "text": "The cord was clamped at once, then the baby was weighed and measured"
+    },
+    {
+     "key": "C",
+     "text": "The baby was bathed and dressed before going to the mother"
+    },
+    {
+     "key": "D",
+     "text": "The baby is skin-to-skin, covered, with the cord clamped after pulsations stopped"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After drying, the baby is placed in skin-to-skin contact, covered with a dry cloth and hat, and the cord is clamped after pulsations stop, between 1 and 3 minutes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stable babies are not separated"
+    },
+    {
+     "key": "B",
+     "rationale": "clamping is delayed and weighing postponed"
+    },
+    {
+     "key": "C",
+     "rationale": "bathing waits beyond 24 hours"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Early Essential Newborn Care, WHO, 2022",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Essential newborn care 1: the first minutes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0609",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-11",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A stable newborn has been skin-to-skin for 30 minutes. A relative asks the nurse to weigh and bathe the baby now. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weigh and bathe the baby now as asked"
+    },
+    {
+     "key": "B",
+     "text": "Bathe the baby and bring it back"
+    },
+    {
+     "key": "C",
+     "text": "Keep the baby on the mother until the first breastfeed is done"
+    },
+    {
+     "key": "D",
+     "text": "Take the baby to the nursery now for the full exam"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Uninterrupted skin-to-skin is kept for at least 90 minutes; examination and weighing come after the baby detaches from the breast, and bathing waits beyond 24 hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weighing waits until after the feed"
+    },
+    {
+     "key": "B",
+     "rationale": "bathing waits beyond 24 hours"
+    },
+    {
+     "key": "D",
+     "rationale": "stable babies are not separated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Early Essential Newborn Care, WHO, 2022",
+     "page": "p.39",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Essential newborn care 2: the first hours and the first feed",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0611",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-11",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newborn at 1 minute has a heart rate below 100, slow weak breathing, some flexion, a grimace and blue hands and feet. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for the 5-minute score before acting"
+    },
+    {
+     "key": "B",
+     "text": "Escalate care to help the baby breathe"
+    },
+    {
+     "key": "C",
+     "text": "Give the baby to the mother to breastfeed"
+    },
+    {
+     "key": "D",
+     "text": "Bathe and dress the baby"
+    }
+   ],
+   "answer": "B",
+   "rationale": "These findings give a low score; a 1-minute score of 6 or below calls for escalated care, and lack of good respiratory effort needs immediate intervention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting delays help"
+    },
+    {
+     "key": "C",
+     "rationale": "feeding does not help breathing"
+    },
+    {
+     "key": "D",
+     "rationale": "bathing chills the baby"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.980",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Scoring the newborn at one and five minutes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

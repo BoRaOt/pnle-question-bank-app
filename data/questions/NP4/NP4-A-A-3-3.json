@@ -1,0 +1,2083 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-A-3-3",
+ "questions": [
+  {
+   "id": "Q-NP4-0005",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 50, has a groin hernia. Today the bulge is tender, cannot be pushed back, and he is vomiting. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it urgently, as the hernia may be strangulated"
+    },
+    {
+     "key": "B",
+     "text": "Push the bulge back in firmly"
+    },
+    {
+     "key": "C",
+     "text": "Apply a hot pack and wait"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to lift weights to strengthen the muscle"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A hernia that cannot be reduced is incarcerated and can become strangulated with its blood supply cut off; tenderness and vomiting suggest blockage and need urgent care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "forcing it may harm the bowel"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting delays emergency care"
+    },
+    {
+     "key": "D",
+     "rationale": "lifting raises abdominal pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1625, p.1635",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hernias",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0006",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 60, is the day after bowel surgery. Bowel sounds have returned and he passed gas. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a full regular meal"
+    },
+    {
+     "key": "B",
+     "text": "Start clear liquids as ordered"
+    },
+    {
+     "key": "C",
+     "text": "Keep him in bed to protect the incision"
+    },
+    {
+     "key": "D",
+     "text": "Remove the dressing to let air dry it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After abdominal surgery, oral intake starts once bowel sounds return, beginning with clear liquids and progressing; walking is encouraged.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a full meal comes later"
+    },
+    {
+     "key": "C",
+     "rationale": "walking helps recovery"
+    },
+    {
+     "key": "D",
+     "rationale": "wound care follows orders"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1527",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.805",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care before and after bowel surgery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0011",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 40, a tricycle driver in Pasay, has painful haemorrhoids from constipation. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Strain harder to empty the bowel"
+    },
+    {
+     "key": "B",
+     "text": "Avoid fluids to keep stools firm"
+    },
+    {
+     "key": "C",
+     "text": "Eat more fibre, drink fluids and avoid straining"
+    },
+    {
+     "key": "D",
+     "text": "Delay going to the toilet when the urge comes"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Straining from constipation causes haemorrhoids; fibre and fluids soften stools, and the urge to go is not ignored.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "straining causes haemorrhoids"
+    },
+    {
+     "key": "B",
+     "rationale": "firm stools worsen straining"
+    },
+    {
+     "key": "D",
+     "rationale": "ignoring the urge worsens constipation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1212, p.1216",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piles, anal tears and fistulas",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0016",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jomar, 19, has right lower abdominal pain from suspected appendicitis. He asks for a hot pack and a laxative. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give both to ease his discomfort"
+    },
+    {
+     "key": "B",
+     "text": "Give the laxative but not the hot pack"
+    },
+    {
+     "key": "C",
+     "text": "Give the hot pack but not the laxative"
+    },
+    {
+     "key": "D",
+     "text": "Avoid heat and laxatives, which raise the risk of rupture"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Heat and laxatives or enemas raise the risk of appendix rupture, so they are avoided; ice may be used and surgery is planned.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "both raise the rupture risk"
+    },
+    {
+     "key": "B",
+     "rationale": "laxatives raise abdominal pressure"
+    },
+    {
+     "key": "C",
+     "rationale": "heat raises the rupture risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1527, p.1528",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Appendicitis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0021",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tan, 68, has had abdominal surgery before. He now has sudden severe cramping pain, a swollen belly and no stool or gas. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Possible bowel obstruction needing urgent assessment"
+    },
+    {
+     "key": "B",
+     "text": "Constipation that needs a laxative"
+    },
+    {
+     "key": "C",
+     "text": "Gas pain that will pass"
+    },
+    {
+     "key": "D",
+     "text": "Indigestion from his last meal"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Previous abdominal surgery is a risk for obstruction from adhesions or twisting; sudden pain, distension and no stool or gas suggest obstruction.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a laxative is unsafe in possible obstruction"
+    },
+    {
+     "key": "C",
+     "rationale": "these signs are more than gas"
+    },
+    {
+     "key": "D",
+     "rationale": "indigestion does not stop stool and gas"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1608, p.1611, p.1613",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Twisted and telescoped bowel",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0101",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which finding may be seen in a bowel obstruction?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bright yellow urine"
+    },
+    {
+     "key": "B",
+     "text": "Vomit that smells like stool"
+    },
+    {
+     "key": "C",
+     "text": "A slow, regular pulse"
+    },
+    {
+     "key": "D",
+     "text": "Frequent passing of gas"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Bowel obstruction signs include pain, nausea, vomiting that may smell like stool, distension, and inability to pass stool or gas.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "urine colour is not an obstruction sign"
+    },
+    {
+     "key": "C",
+     "rationale": "a slow pulse is not a typical sign"
+    },
+    {
+     "key": "D",
+     "rationale": "inability to pass gas is the sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1613",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bowel obstruction",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0102",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When should an ostomy pouch be emptied?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only when it is completely full"
+    },
+    {
+     "key": "B",
+     "text": "Once a week on a set day"
+    },
+    {
+     "key": "C",
+     "text": "When it is one-third to one-half full"
+    },
+    {
+     "key": "D",
+     "text": "Every hour, even if empty"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The pouch is emptied when it is one-third to one-half full to prevent leakage and irritation of the skin around the stoma.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a full pouch can leak and irritate skin"
+    },
+    {
+     "key": "B",
+     "rationale": "a weekly schedule lets the pouch overfill"
+    },
+    {
+     "key": "D",
+     "rationale": "hourly emptying is not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.834",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Colostomy and ileostomy care",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0107",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 50, has peritonitis. IV antibiotics are ordered. Which safety point is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give them only if the fever rises"
+    },
+    {
+     "key": "B",
+     "text": "Stop them once the pain eases"
+    },
+    {
+     "key": "C",
+     "text": "Give them by mouth with food"
+    },
+    {
+     "key": "D",
+     "text": "Give them on time and watch for signs of sepsis"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Peritonitis is treated with IV antibiotics and fluids; untreated it can cause sepsis and septic shock, so doses are given on time and the client is monitored.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are given as ordered, not only with fever"
+    },
+    {
+     "key": "B",
+     "rationale": "stopping early risks sepsis"
+    },
+    {
+     "key": "C",
+     "rationale": "they are ordered by vein"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.813, p.812",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peritonitis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0112",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 65, is admitted to a ward in Dagupan with acute diverticulitis. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her nothing by mouth with IV fluids and antibiotics"
+    },
+    {
+     "key": "B",
+     "text": "Give her a high-fibre breakfast to prevent more pouches"
+    },
+    {
+     "key": "C",
+     "text": "Give her a laxative to clear the bowel"
+    },
+    {
+     "key": "D",
+     "text": "Encourage her to lift weights to strengthen her abdomen"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Acute diverticulitis is treated with bowel rest, fluids and antibiotics; hospitalised clients are nothing by mouth with IV fluids.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fibre is avoided during the acute phase"
+    },
+    {
+     "key": "C",
+     "rationale": "straining and bowel stimulation are avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "lifting raises abdominal pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1555, p.1557",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diverticular disease",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0117",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 55, had a hernia repair yesterday at a hospital in Iloilo. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mild pain eased by her medicine"
+    },
+    {
+     "key": "B",
+     "text": "Swelling and bleeding at the incision"
+    },
+    {
+     "key": "C",
+     "text": "Passing a soft stool after a softener"
+    },
+    {
+     "key": "D",
+     "text": "Using ice on the site as taught"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After hernia repair, the site is checked for oedema, redness and bleeding, which are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild, relieved pain is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "a soft stool shows the softener works"
+    },
+    {
+     "key": "D",
+     "rationale": "ice is part of the care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1635",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hernias",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0118",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 55, is a day after bowel surgery and has shallow breathing because of incision pain. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to avoid coughing until the pain is gone"
+    },
+    {
+     "key": "B",
+     "text": "Keep her lying flat and still"
+    },
+    {
+     "key": "C",
+     "text": "Help her cough and breathe deeply, splinting with a pillow"
+    },
+    {
+     "key": "D",
+     "text": "Give her a large meal for strength"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Coughing and deep breathing, with the incision splinted by a pillow and incentive spirometry, prevent breathing complications after surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "avoiding coughing risks lung problems"
+    },
+    {
+     "key": "B",
+     "rationale": "lying still raises lung and clot risks"
+    },
+    {
+     "key": "D",
+     "rationale": "food is advanced slowly"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1528",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care before and after bowel surgery",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0123",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan, 35, has an anal fissure and was taught about warm sitz baths and stool softening. Which finding best shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "More bleeding with each stool"
+    },
+    {
+     "key": "B",
+     "text": "Harder stools than before"
+    },
+    {
+     "key": "C",
+     "text": "Avoiding the toilet because of pain"
+    },
+    {
+     "key": "D",
+     "text": "Less pain and bleeding with bowel movements"
+    }
+   ],
+   "answer": "D",
+   "rationale": "An anal fissure causes pain and bleeding with bowel movements; less pain and bleeding show healing, and warm sitz baths soothe discomfort.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more bleeding shows worsening"
+    },
+    {
+     "key": "B",
+     "rationale": "harder stools worsen the tear"
+    },
+    {
+     "key": "C",
+     "rationale": "avoiding the toilet worsens constipation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1212, p.1213",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piles, anal tears and fistulas",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0203",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is surgery, rather than waiting, the treatment for appendicitis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Antibiotics never reach the appendix"
+    },
+    {
+     "key": "B",
+     "text": "The appendix may burst and cause peritonitis"
+    },
+    {
+     "key": "C",
+     "text": "Pain medicine cannot be given before surgery"
+    },
+    {
+     "key": "D",
+     "text": "The appendix grows back if not removed"
+    }
+   ],
+   "answer": "B",
+   "rationale": "There is no conservative treatment for appendicitis because of the risk of rupture, which can cause peritonitis; rupture risk rises sharply within 24 to 36 hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "antibiotics are given before surgery"
+    },
+    {
+     "key": "C",
+     "rationale": "pain medicine is given"
+    },
+    {
+     "key": "D",
+     "rationale": "the appendix does not regrow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1526, p.1523",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Appendicitis",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0208",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A client is found to have a volvulus. After placing him on nothing by mouth, what should the nurse expect next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A large meal to push the bowel"
+    },
+    {
+     "key": "B",
+     "text": "A laxative and an enema at once"
+    },
+    {
+     "key": "C",
+     "text": "Decompression with an NG or rectal tube as ordered"
+    },
+    {
+     "key": "D",
+     "text": "Discharge home with rest"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A volvulus is a twisting of the intestine; care includes decompression with an NG tube, or a rectal tube for a sigmoid volvulus, nothing by mouth and IV fluids.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "eating worsens obstruction"
+    },
+    {
+     "key": "B",
+     "rationale": "laxatives are unsafe in obstruction"
+    },
+    {
+     "key": "D",
+     "rationale": "a volvulus needs hospital care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1608, p.1616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Twisted and telescoped bowel",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0213",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 62, has a small bowel obstruction. An NG tube to suction and nothing by mouth are ordered. He asks why. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The tube feeds him while the bowel heals"
+    },
+    {
+     "key": "B",
+     "text": "Nothing by mouth is a punishment for vomiting"
+    },
+    {
+     "key": "C",
+     "text": "The tube pushes the blockage through"
+    },
+    {
+     "key": "D",
+     "text": "It drains the bowel so vomiting stops"
+    }
+   ],
+   "answer": "D",
+   "rationale": "An NG tube decompresses the bowel to prevent vomiting and measures output; care also includes nothing by mouth and IV fluids.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a suction tube does not feed"
+    },
+    {
+     "key": "B",
+     "rationale": "the order protects the bowel"
+    },
+    {
+     "key": "C",
+     "rationale": "the tube drains, it does not push"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bowel obstruction",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0214",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 65, has a new colostomy after cancer surgery in Manila. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A dark purple stoma"
+    },
+    {
+     "key": "B",
+     "text": "A moist red stoma"
+    },
+    {
+     "key": "C",
+     "text": "Some swelling on the first day"
+    },
+    {
+     "key": "D",
+     "text": "Stool starting on day 3"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A bluish, purple, black or pale stoma suggests poor blood supply and is reported; swelling early on is expected and stool usually starts in 2 to 3 days.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "moist red is healthy"
+    },
+    {
+     "key": "C",
+     "rationale": "early swelling is expected and shrinks"
+    },
+    {
+     "key": "D",
+     "rationale": "stool by day 3 is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.833",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Colostomy and ileostomy care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0219",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 60, had abdominal surgery two days ago in Batangas. Which finding should the nurse report urgently?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mild incision pain on coughing"
+    },
+    {
+     "key": "B",
+     "text": "A rigid abdomen with fever"
+    },
+    {
+     "key": "C",
+     "text": "Hunger after clear liquids"
+    },
+    {
+     "key": "D",
+     "text": "Passing gas this morning"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Guarding, rebound tenderness and a rigid abdomen with fever are signs of peritonitis, which can lead to sepsis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild pain on coughing is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "hunger is not a warning"
+    },
+    {
+     "key": "D",
+     "rationale": "passing gas is a good sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.813, p.812",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peritonitis",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0224",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 70, recovered from diverticulitis. Which finding at follow-up best shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He eats mostly red meat and fried food"
+    },
+    {
+     "key": "B",
+     "text": "He strains at stool most days"
+    },
+    {
+     "key": "C",
+     "text": "He eats high-fibre foods and drinks plenty of fluids daily"
+    },
+    {
+     "key": "D",
+     "text": "He avoids water to prevent loose stools"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After an attack, a high-fibre diet and 2.5 to 3 litres of fluid a day prevent constipation; red meat, fat and straining raise risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "red meat and fat raise risk"
+    },
+    {
+     "key": "B",
+     "rationale": "straining forms more diverticula"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids prevent hard stools"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1557, p.1549",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diverticular disease",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0488",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a bowel obstruction cause low blood volume?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The client drinks too much water"
+    },
+    {
+     "key": "B",
+     "text": "The kidneys make too little urine"
+    },
+    {
+     "key": "C",
+     "text": "Blood is lost through the stool"
+    },
+    {
+     "key": "D",
+     "text": "Fluid is trapped in the bowel and not absorbed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In obstruction, fluid builds up and leaks into the bowel and peritoneal cavity and is not absorbed, causing hypovolaemia and electrolyte imbalance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "drinking too much is not the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "low urine is a result, not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "bleeding is not the main cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1612",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bowel obstruction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0489",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 48, had an inguinal hernia repair. A stool softener is ordered. He asks why. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It prevents straining that could strain the repair"
+    },
+    {
+     "key": "B",
+     "text": "It treats an infection in the bowel"
+    },
+    {
+     "key": "C",
+     "text": "It shrinks the hernia"
+    },
+    {
+     "key": "D",
+     "text": "It lowers his pain directly"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Stool softeners prevent straining at stool after hernia repair, along with ice, avoiding heavy lifting and treating persistent cough.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it does not treat infection"
+    },
+    {
+     "key": "C",
+     "rationale": "the hernia was repaired, not shrunk"
+    },
+    {
+     "key": "D",
+     "rationale": "pain medicines treat pain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1636",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hernias",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0491",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Baby Paolo's doctor says part of his bowel has slid into itself. The mother asks the nurse at a hospital in Tacloban what this condition is. Which describes intussusception?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The bowel twists around itself"
+    },
+    {
+     "key": "B",
+     "text": "The bowel stops moving after surgery"
+    },
+    {
+     "key": "C",
+     "text": "Part of the bowel slides into itself like a telescope"
+    },
+    {
+     "key": "D",
+     "text": "Part of the stomach bulges into the chest"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Intussusception is when part of the bowel telescopes into itself; a volvulus is a twist, an ileus is lost peristalsis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a twist is a volvulus"
+    },
+    {
+     "key": "B",
+     "rationale": "lost peristalsis is an ileus"
+    },
+    {
+     "key": "D",
+     "rationale": "this describes a hiatal hernia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1608",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Twisted and telescoped bowel",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0492",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 62, has had diverticulitis and is now well. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid fibre for the rest of her life"
+    },
+    {
+     "key": "B",
+     "text": "Strain hard to empty the bowel fully"
+    },
+    {
+     "key": "C",
+     "text": "Lift heavy loads to build abdominal strength"
+    },
+    {
+     "key": "D",
+     "text": "Eat high-fibre foods and drink plenty of fluids"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Between attacks, a fibre-rich diet and 2.5 to 3 litres of fluid a day prevent constipation and new diverticula; straining and heavy lifting are avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fibre is avoided only during attacks"
+    },
+    {
+     "key": "B",
+     "rationale": "straining forms more diverticula"
+    },
+    {
+     "key": "C",
+     "rationale": "heavy lifting raises abdominal pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1557",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diverticular disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0493",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Liza, 16, is admitted to a hospital in Antique with suspected appendicitis and is waiting for surgery. Which plan of care is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nothing by mouth, IV fluids, antibiotics, ice if needed, and close pain checks"
+    },
+    {
+     "key": "B",
+     "text": "A regular diet with a laxative to clear the bowel"
+    },
+    {
+     "key": "C",
+     "text": "A hot pack and a walk to ease the cramps"
+    },
+    {
+     "key": "D",
+     "text": "Discharge home with pain medicine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Before appendectomy: nothing by mouth, IV fluids, antibiotics, ice but no heat or laxatives, and monitoring for pain changes that may signal rupture.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "food and laxatives are unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "heat raises rupture risk"
+    },
+    {
+     "key": "D",
+     "rationale": "appendicitis needs surgery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1526, p.1527, p.1528",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Appendicitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0494",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Diaz, 66, takes a strong opioid for pain and is at risk for bowel obstruction. Which medicine safety point should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take extra opioid when the bowel cramps"
+    },
+    {
+     "key": "B",
+     "text": "Report severe constipation, bloating or no gas promptly"
+    },
+    {
+     "key": "C",
+     "text": "Stop drinking fluids while on the opioid"
+    },
+    {
+     "key": "D",
+     "text": "Use enemas daily without asking"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Opioids and severe constipation are risk factors for bowel obstruction, so warning signs such as bloating and no gas are reported promptly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more opioid worsens slowing of the bowel"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids help prevent constipation"
+    },
+    {
+     "key": "D",
+     "rationale": "enemas are used only as ordered"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1611, p.1613",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Twisted and telescoped bowel",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0495",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During rounds on a Cebu surgical floor, four clients call for the nurse at once. Who needs her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with mild nausea after anaesthesia"
+    },
+    {
+     "key": "B",
+     "text": "A client asking for help to walk"
+    },
+    {
+     "key": "C",
+     "text": "A client with a rigid abdomen and low blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "A client whose incision itches"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A rigid abdomen with fever and low blood pressure suggests peritonitis progressing to septic shock and is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild nausea is common after anaesthesia"
+    },
+    {
+     "key": "B",
+     "rationale": "walking help can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "itching is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.813, p.812",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peritonitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0496",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 55, has Crohn's disease and attends a clinic in Davao. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Two soft stools a day"
+    },
+    {
+     "key": "B",
+     "text": "Mild cramps before a stool"
+    },
+    {
+     "key": "C",
+     "text": "A good appetite this week"
+    },
+    {
+     "key": "D",
+     "text": "Stool passing from an opening near the anus"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A fistula is an abnormal connection between two organs; Crohn's disease can cause fistulas, so stool or gas from an abnormal opening is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "two soft stools is not a warning"
+    },
+    {
+     "key": "B",
+     "rationale": "mild cramps are common"
+    },
+    {
+     "key": "C",
+     "rationale": "a good appetite is reassuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1549, p.1588",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piles, anal tears and fistulas",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0497",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 58, goes home from a Quezon City hospital with a new ileostomy. Which of her statements shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "My output will be watery, so I will drink enough fluid"
+    },
+    {
+     "key": "B",
+     "text": "My output will be firm like normal stool"
+    },
+    {
+     "key": "C",
+     "text": "I will empty the pouch only when it is completely full"
+    },
+    {
+     "key": "D",
+     "text": "I will clean the skin with alcohol"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Ileostomy output is watery, so fluid intake matters; the pouch is emptied when one-third to one-half full and the skin is cleaned with warm water and mild soap.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "firm stool comes from a descending colon stoma"
+    },
+    {
+     "key": "C",
+     "rationale": "a full pouch can leak"
+    },
+    {
+     "key": "D",
+     "rationale": "alcohol irritates the skin"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.832, p.834",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Colostomy and ileostomy care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0498",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 45, has peritonitis with fever, a fast pulse and low blood pressure. What is the priority problem?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Risk of constipation"
+    },
+    {
+     "key": "B",
+     "text": "Risk of septic shock"
+    },
+    {
+     "key": "C",
+     "text": "Knowledge deficit about diet"
+    },
+    {
+     "key": "D",
+     "text": "Disturbed sleep"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Untreated peritonitis can lead to sepsis and septic shock, so circulation and infection are the priority.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "constipation is less urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching follows stabilisation"
+    },
+    {
+     "key": "D",
+     "rationale": "sleep is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.812",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peritonitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0499",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 62, is two days after bowel surgery with a new colostomy. His stoma is moist and red, there is no stool yet, and bowel sounds are faint. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of stoma death"
+    },
+    {
+     "key": "B",
+     "text": "Signs of peritonitis"
+    },
+    {
+     "key": "C",
+     "text": "Expected early findings after surgery"
+    },
+    {
+     "key": "D",
+     "text": "A blocked stoma needing surgery"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A moist red stoma is healthy, and stool usually starts in 2 to 3 days; bowel sounds are checked often in the first days.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a red moist stoma is healthy"
+    },
+    {
+     "key": "B",
+     "rationale": "peritonitis brings a rigid abdomen and fever"
+    },
+    {
+     "key": "D",
+     "rationale": "stool may not start until day 3"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.833, p.836",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care before and after bowel surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0501",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 50, returns to the ward in Iloilo after bowel surgery. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check her airway, vital signs and wound"
+    },
+    {
+     "key": "B",
+     "text": "Give her a regular lunch"
+    },
+    {
+     "key": "C",
+     "text": "Remove her IV line"
+    },
+    {
+     "key": "D",
+     "text": "Teach her ostomy care in detail"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After surgery, vital signs and the surgical site are checked first; oral intake waits for bowel sounds and teaching comes later.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "food waits until bowel sounds return"
+    },
+    {
+     "key": "C",
+     "rationale": "the IV is still needed"
+    },
+    {
+     "key": "D",
+     "rationale": "detailed teaching comes later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1527",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care before and after bowel surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0508",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 70, has a bowel obstruction with an NG tube. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Greenish drainage in the suction canister"
+    },
+    {
+     "key": "B",
+     "text": "A dry mouth that eases with mouth care"
+    },
+    {
+     "key": "C",
+     "text": "Asking when she can eat"
+    },
+    {
+     "key": "D",
+     "text": "A rigid abdomen with fever and a fast pulse"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Unrelieved obstruction can cause bowel necrosis, perforation and peritonitis, shown by a rigid abdomen, fever and fast pulse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "drainage is expected with decompression"
+    },
+    {
+     "key": "B",
+     "rationale": "a dry mouth is expected when nothing is by mouth"
+    },
+    {
+     "key": "C",
+     "rationale": "a question is not a warning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1612",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.813",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bowel obstruction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0509",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 50, takes a GLP-1 medicine for weight loss and has new vomiting, bloating and no stool for days. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it, as these may be signs of bowel obstruction"
+    },
+    {
+     "key": "B",
+     "text": "Tell him these are normal weight-loss effects"
+    },
+    {
+     "key": "C",
+     "text": "Advise him to double his dose"
+    },
+    {
+     "key": "D",
+     "text": "Give him a stimulant laxative and wait"
+    }
+   ],
+   "answer": "A",
+   "rationale": "GLP-1 receptor agonist medicines are listed as a risk factor for bowel obstruction, and vomiting, bloating and no stool are its signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "these signs need assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "dose changes are not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "a laxative is unsafe if obstruction is possible"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1611, p.1613",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Twisted and telescoped bowel",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0510",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 22, had severe right lower pain from appendicitis. Suddenly the pain eases, but he now has fever and his abdomen is rigid. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Note that the appendicitis is improving"
+    },
+    {
+     "key": "B",
+     "text": "Report a possible rupture with peritonitis at once"
+    },
+    {
+     "key": "C",
+     "text": "Give him a meal since the pain has eased"
+    },
+    {
+     "key": "D",
+     "text": "Stop his antibiotics"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A change in pain followed by fever and a rigid abdomen may mean rupture and peritonitis, which is reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "eased pain with these signs is not improvement"
+    },
+    {
+     "key": "C",
+     "rationale": "food is unsafe before surgery"
+    },
+    {
+     "key": "D",
+     "rationale": "antibiotics are needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1527",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.813",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Appendicitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0511",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is an anal fissure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A swollen vein in the rectum"
+    },
+    {
+     "key": "B",
+     "text": "An abnormal tunnel between two organs"
+    },
+    {
+     "key": "C",
+     "text": "A small tear in the lining of the anus"
+    },
+    {
+     "key": "D",
+     "text": "A pouch in the colon wall"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An anal fissure is a small tear in the anal lining that causes pain and bleeding with bowel movements.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a swollen vein is a haemorrhoid"
+    },
+    {
+     "key": "B",
+     "rationale": "an abnormal connection is a fistula"
+    },
+    {
+     "key": "D",
+     "rationale": "a colon pouch is a diverticulum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1212",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1549",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piles, anal tears and fistulas",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0512",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught Mr. Lacson, 58, before discharge after bowel surgery. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will stay in bed most of the day at home"
+    },
+    {
+     "key": "B",
+     "text": "Redness and drainage at the wound are normal"
+    },
+    {
+     "key": "C",
+     "text": "I can lift heavy boxes next week"
+    },
+    {
+     "key": "D",
+     "text": "I will hold a pillow over my incision when I cough"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Discharge teaching after abdominal surgery includes splinting the incision when coughing, walking, reporting signs of infection and avoiding heavy lifting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "walking is encouraged"
+    },
+    {
+     "key": "B",
+     "rationale": "redness and drainage may mean infection"
+    },
+    {
+     "key": "C",
+     "rationale": "heavy lifting is restricted"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1528",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care before and after bowel surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0678",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 52, a market porter in Divisoria, is going home after a hernia repair. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lift sacks as usual from tomorrow"
+    },
+    {
+     "key": "B",
+     "text": "Strain at stool to test the repair"
+    },
+    {
+     "key": "C",
+     "text": "Ignore a persistent cough"
+    },
+    {
+     "key": "D",
+     "text": "Avoid heavy lifting and eat high-fibre foods"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Preventing recurrence includes avoiding heavy lifting, eating high-fibre foods to prevent constipation, healthy weight and treating persistent coughing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "heavy lifting risks recurrence"
+    },
+    {
+     "key": "B",
+     "rationale": "straining risks recurrence"
+    },
+    {
+     "key": "C",
+     "rationale": "persistent cough should be treated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1636",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hernias",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0679",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 60, is constipated after bowel surgery while taking opioids. Which teaching about her medicines is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink more fluids, since pain medicine can cause constipation"
+    },
+    {
+     "key": "B",
+     "text": "Stop the pain medicine without telling anyone"
+    },
+    {
+     "key": "C",
+     "text": "Take an enema daily on her own"
+    },
+    {
+     "key": "D",
+     "text": "Limit fluids so she needs the toilet less"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Clients are encouraged to increase fluids to prevent constipation from pain medicines, immobility and abdominal surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stopping without advice leaves pain untreated"
+    },
+    {
+     "key": "C",
+     "rationale": "enemas are not taken without orders"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids help prevent constipation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1528",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care before and after bowel surgery",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0684",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 60, had haemorrhoids treated and was taught about fibre and fluids. Which finding at follow-up best shows success?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hard stools every four days"
+    },
+    {
+     "key": "B",
+     "text": "Soft stools without straining and no bleeding"
+    },
+    {
+     "key": "C",
+     "text": "Itching and bleeding after each stool"
+    },
+    {
+     "key": "D",
+     "text": "Avoiding fluids to prevent loose stools"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Haemorrhoids itch, hurt and bleed and are made worse by straining; soft stools without straining or bleeding show success.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hard, infrequent stools mean constipation"
+    },
+    {
+     "key": "C",
+     "rationale": "itching and bleeding show ongoing haemorrhoids"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids keep stools soft"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1212",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.805",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piles, anal tears and fistulas",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

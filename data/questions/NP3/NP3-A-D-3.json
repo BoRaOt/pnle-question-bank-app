@@ -1,0 +1,168 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0161",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 40, has a bee sting allergy. She asks why her body reacts so strongly. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her immune system overreacts to a harmless trigger"
+    },
+    {
+     "key": "B",
+     "text": "Her immune system is too weak to react"
+    },
+    {
+     "key": "C",
+     "text": "The bee venom is an infection"
+    },
+    {
+     "key": "D",
+     "text": "It is a reaction that never repeats"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In type 1 hypersensitivity, the immune system makes IgE to a harmless allergen, and later exposure releases histamine, which can lead to anaphylaxis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it overreacts in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "it is an allergen"
+    },
+    {
+     "key": "D",
+     "rationale": "it can recur"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The immune system in disease: too much, misdirected, too little",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0549",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Diaz, 35, had a blood transfusion and now has signs that his red cells are being destroyed. Which hypersensitivity type should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Type 1, an immediate allergy"
+    },
+    {
+     "key": "B",
+     "text": "Type 3, immune complexes in tissues"
+    },
+    {
+     "key": "C",
+     "text": "Type 2, antibodies against cells"
+    },
+    {
+     "key": "D",
+     "text": "Type 4, delayed T-cell response"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Type 2 hypersensitivity involves antibodies against cell surface antigens, as in hemolytic transfusion reactions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not this mechanism"
+    },
+    {
+     "key": "B",
+     "rationale": "not this example"
+    },
+    {
+     "key": "D",
+     "rationale": "not this example"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The immune system in disease: too much, misdirected, too little",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0571",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A student says lupus and post-streptococcal glomerulonephritis share a hypersensitivity type. Which statement shows she understands?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Both are immediate IgE allergies.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Both are delayed T-cell reactions.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Both deposit immune complexes in tissues.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Both are caused by low immunity.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Type 3 hypersensitivity, with immune complexes depositing in tissues, includes post-streptococcal glomerulonephritis, serum sickness, lupus and rheumatoid arthritis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is type 1"
+    },
+    {
+     "key": "B",
+     "rationale": "that is type 4"
+    },
+    {
+     "key": "D",
+     "rationale": "they are overactive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The immune system in disease: too much, misdirected, too little",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

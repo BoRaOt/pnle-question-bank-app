@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-A-6",
+ "questions": [
+  {
+   "id": "Q-NP5-0052",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a respiratory pandemic, a coughing man arrives at a crowded district hospital waiting area. What should the triage nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mask him and seat him apart"
+    },
+    {
+     "key": "B",
+     "text": "Let him wait in line with everyone"
+    },
+    {
+     "key": "C",
+     "text": "Ask him to remove his mask to talk"
+    },
+    {
+     "key": "D",
+     "text": "Send him home without assessment"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO standard precautions advise source control for people with respiratory symptoms: a mask or tissue to cover coughs and placing them at least 1 metre from others in waiting areas.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this spreads infection"
+    },
+    {
+     "key": "C",
+     "rationale": "source control is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "he needs assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Standard Precautions for the Prevention and Control…, WHO, 2022",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Respiratory pandemics: caring for many very sick patients safely",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0254",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A ward in Manila receives several patients, some only possibly and some surely infected with COVID-19, during a surge. What should the nurse in charge do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Place all patients together to save space"
+    },
+    {
+     "key": "B",
+     "text": "Wait for test results before any isolation"
+    },
+    {
+     "key": "C",
+     "text": "Admit them to the general ward with others"
+    },
+    {
+     "key": "D",
+     "text": "Isolate and group cases by status"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO guidance says suspected or confirmed SARS-CoV-2 cases are isolated at once, with suspected, probable and confirmed cases cohorted separately.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "suspected and confirmed are separated"
+    },
+    {
+     "key": "B",
+     "rationale": "isolate on suspicion"
+    },
+    {
+     "key": "C",
+     "rationale": "isolation is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Management of COVID-19: Living Guideline, WHO, 2023",
+     "page": "p.18",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Respiratory pandemics: caring for many very sick patients safely",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0634",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy teaches barangay health workers about protecting themselves during a respiratory outbreak in Quezon City. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hand hygiene is not needed if gloves are worn"
+    },
+    {
+     "key": "B",
+     "text": "Masks are needed only by health workers"
+    },
+    {
+     "key": "C",
+     "text": "Sit coughing people close together"
+    },
+    {
+     "key": "D",
+     "text": "Ask coughers to mask and cover"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Respiratory hygiene and cough etiquette include posting alerts, asking symptomatic people to wear masks or cover coughs, and placing hand hygiene supplies and masks in waiting areas.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hand hygiene is still needed"
+    },
+    {
+     "key": "B",
+     "rationale": "patients also wear masks"
+    },
+    {
+     "key": "C",
+     "rationale": "distance is advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Standard Precautions for the Prevention and Control…, WHO, 2022",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Respiratory pandemics: caring for many very sick patients safely",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0648",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben teaches families of patients in a COVID-19 ward in Cebu about infection control. Which teaching point fits WHO guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Visitors may share the patient's bed"
+    },
+    {
+     "key": "B",
+     "text": "Cleaning is not needed in isolation rooms"
+    },
+    {
+     "key": "C",
+     "text": "Patients should share rooms to keep company"
+    },
+    {
+     "key": "D",
+     "text": "Contagious patients get a room alone"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO standard precautions give a room of their own to patients who could pass on infection, in a clean, hygienic setting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this spreads infection"
+    },
+    {
+     "key": "B",
+     "rationale": "a clean environment is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "single rooms are advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Standard Precautions for the Prevention and Control…, WHO, 2022",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Respiratory pandemics: caring for many very sick patients safely",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

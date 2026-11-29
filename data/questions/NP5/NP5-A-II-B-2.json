@@ -1,0 +1,340 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-B-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0027",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A student nurse asks Nurse Rose whether she should copy the DSM criteria for schizophrenia into Ramil's care plan. What should the nurse advise first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the client which criteria he meets"
+    },
+    {
+     "key": "B",
+     "text": "Use it to guide assessment only"
+    },
+    {
+     "key": "C",
+     "text": "Ignore the DSM entirely"
+    },
+    {
+     "key": "D",
+     "text": "Copy the full criteria list into the plan as the nursing diagnosis"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DSM can guide a nurse's assessment and care plan through its presentations and risks, while the nurse's own diagnoses name the client's responses.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diagnosis is made by trained clinicians"
+    },
+    {
+     "key": "C",
+     "rationale": "nurses can use it to inform care"
+    },
+    {
+     "key": "D",
+     "rationale": "nursing diagnoses name responses"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.413",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What 'DSM IV/V' means in the outline",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0127",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jay reviews Ditas, 36, newly diagnosed with major depression and started on an SSRI. Which nursing focus fits beside the DSM diagnosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Re-diagnosing her disorder using the DSM"
+    },
+    {
+     "key": "B",
+     "text": "Only her billing code"
+    },
+    {
+     "key": "C",
+     "text": "Her response and self-harm risk"
+    },
+    {
+     "key": "D",
+     "text": "Changing her medicine on his own"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nurses use the DSM to inform assessment and care plans; nursing care monitors the client's response to medicine, as antidepressants can raise suicidal thinking early.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diagnosis is made by trained clinicians"
+    },
+    {
+     "key": "B",
+     "rationale": "codes are not the nursing focus"
+    },
+    {
+     "key": "D",
+     "rationale": "this is the prescriber's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.413",
+     "origin": "us_open"
+    },
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.36",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What 'DSM IV/V' means in the outline",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0130",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Hazel writes \"risk for suicide\" for Paulo, 22, whose DSM diagnosis is bipolar disorder. Which finding should she report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He wrote a goodbye note"
+    },
+    {
+     "key": "B",
+     "text": "He has a mild headache"
+    },
+    {
+     "key": "C",
+     "text": "He wants to call his sister"
+    },
+    {
+     "key": "D",
+     "text": "He slept six hours last night"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Behavioural warning signs such as giving things away and goodbye notes point to imminent risk; risk level after screening is documented and communicated to the team.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a headache is less urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not a warning sign"
+    },
+    {
+     "key": "D",
+     "rationale": "six hours of sleep is not alarming"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.25",
+     "origin": "us_open"
+    },
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.511",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing diagnosis versus psychiatric diagnosis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0227",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana teaches student nurses at a hospital in Tacloban about the DSM. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It classifies mental disorders"
+    },
+    {
+     "key": "B",
+     "text": "It is a law on mental health in the Philippines"
+    },
+    {
+     "key": "C",
+     "text": "It is a medicine reference for doses"
+    },
+    {
+     "key": "D",
+     "text": "It is a list of nursing diagnoses"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DSM-5 is a classification of mental disorders and their diagnoses, which the APA describes as the best account of how trained clinicians recognise these disorders.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is RA 11036"
+    },
+    {
+     "key": "C",
+     "rationale": "it does not list doses"
+    },
+    {
+     "key": "D",
+     "rationale": "it classifies mental disorders"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.411",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What 'DSM IV/V' means in the outline",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0476",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bel is explaining to a new nurse why the team shares a DSM diagnosis. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is used only for billing"
+    },
+    {
+     "key": "B",
+     "text": "It means every client with the label is the same"
+    },
+    {
+     "key": "C",
+     "text": "It replaces the nursing care plan"
+    },
+    {
+     "key": "D",
+     "text": "It gives a common language"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DSM helps clinicians assess and diagnose and gives those doing research a common language for communication and collaboration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it has wider uses"
+    },
+    {
+     "key": "B",
+     "rationale": "client responses still differ"
+    },
+    {
+     "key": "C",
+     "rationale": "nurses still plan care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.413",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What 'DSM IV/V' means in the outline",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0812",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A clinic chart for Aling Pina, 47, lists a DSM diagnosis of generalised anxiety disorder. She now reports chest tightness. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess the chest tightness"
+    },
+    {
+     "key": "B",
+     "text": "Give her an extra anti-anxiety pill"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to breathe slowly and leave"
+    },
+    {
+     "key": "D",
+     "text": "Assume it is part of her anxiety disorder"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A diagnosis label does not replace assessment; signs of distress such as chest pain need quick focused assessment and help, since physical causes may be present.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this needs an order and assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "assessment comes first"
+    },
+    {
+     "key": "D",
+     "rationale": "a physical cause must be checked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What 'DSM IV/V' means in the outline",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

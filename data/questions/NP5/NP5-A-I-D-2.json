@@ -1,0 +1,114 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-D-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0206",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-D-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best describes the stage of resistance in Selye's general adaptation syndrome?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The body stops responding to stress completely"
+    },
+    {
+     "key": "B",
+     "text": "The body can no longer adapt, and illness or disease may follow"
+    },
+    {
+     "key": "C",
+     "text": "The body first reacts with fight or flight"
+    },
+    {
+     "key": "D",
+     "text": "The body adjusts but stays alert"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Selye's syndrome has three stages: alarm reaction, resistance and exhaustion; in resistance the shock has passed and the body has adapted, yet it stays on alert at lower intensity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it remains prepared"
+    },
+    {
+     "key": "B",
+     "rationale": "this is exhaustion"
+    },
+    {
+     "key": "C",
+     "rationale": "this is the alarm reaction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.503, p.504",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The general adaptation syndrome",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0446",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-D-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nita, 55, has lived in an evacuation centre for months after a flood. She is now exhausted, often ill and cannot cope. The nurse has assessed her. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assure her the body adapts forever"
+    },
+    {
+     "key": "B",
+     "text": "Wait until she adapts again on her own"
+    },
+    {
+     "key": "C",
+     "text": "Tell her she is in the alarm stage"
+    },
+    {
+     "key": "D",
+     "text": "Arrange care, since illness may follow"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In Selye's stage of exhaustion the person can no longer adapt, the body's resistance is depleted, and illness, disease or even death may follow, so care is arranged.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "adaptation can be depleted"
+    },
+    {
+     "key": "B",
+     "rationale": "she can no longer adapt"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the first reaction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.504",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The general adaptation syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

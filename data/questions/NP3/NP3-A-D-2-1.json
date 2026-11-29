@@ -1,0 +1,330 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-2-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0065",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Myrna, 45, has Guillain-Barré syndrome. Over the last hour her voice has weakened, she coughs when sipping water and her saturation is dropping. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal fatigue at the end of the day"
+    },
+    {
+     "key": "B",
+     "text": "Anxiety about being in hospital"
+    },
+    {
+     "key": "C",
+     "text": "A mild sore throat from dry air"
+    },
+    {
+     "key": "D",
+     "text": "Rising weakness reaching the swallowing and breathing muscles"
+    }
+   ],
+   "answer": "D",
+   "rationale": "GBS can cause difficulty speaking and swallowing and breathing difficulty; it needs emergency care, and aspiration and oxygenation are watched closely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the signs point to worsening"
+    },
+    {
+     "key": "B",
+     "rationale": "the findings are physical"
+    },
+    {
+     "key": "C",
+     "rationale": "not the picture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.674",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Guillain-Barre syndrome 2: nursing care from admission to recovery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0160",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 35, had diarrhoea two weeks ago. Now his legs are weak and tingling, and the weakness is moving up to his arms. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage him to walk to build strength"
+    },
+    {
+     "key": "B",
+     "text": "Give him a high-protein drink by mouth"
+    },
+    {
+     "key": "C",
+     "text": "Schedule physical therapy for next week"
+    },
+    {
+     "key": "D",
+     "text": "Check his breathing and swallowing closely"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Guillain-Barré syndrome causes rising weakness after infections such as Campylobacter; it can be fatal if the breathing muscles are affected.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weakness can worsen to paralysis"
+    },
+    {
+     "key": "B",
+     "rationale": "swallowing may be unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "breathing is the urgent risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1262",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Guillain-Barre syndrome 1: rising weakness",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0540",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which infection often comes before Guillain-Barré syndrome?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Group A streptococcus of the throat"
+    },
+    {
+     "key": "B",
+     "text": "Hepatitis A from contaminated food"
+    },
+    {
+     "key": "C",
+     "text": "Human papillomavirus from sexual contact"
+    },
+    {
+     "key": "D",
+     "text": "Campylobacter jejuni from the gut"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Campylobacter jejuni infection is a common cause of GBS; influenza, cytomegalovirus and Epstein-Barr virus can also trigger it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it triggers rheumatic fever"
+    },
+    {
+     "key": "B",
+     "rationale": "not a named trigger"
+    },
+    {
+     "key": "C",
+     "rationale": "not a named trigger"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1262",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Guillain-Barre syndrome 1: rising weakness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0541",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Navarro, 50, has GBS and has trouble swallowing. His lunch tray has arrived. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let him eat lying flat to save energy"
+    },
+    {
+     "key": "B",
+     "text": "Give him thin liquids to swallow easily"
+    },
+    {
+     "key": "C",
+     "text": "Sit him upright and watch for aspiration"
+    },
+    {
+     "key": "D",
+     "text": "Leave him to eat alone for privacy"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nursing care for GBS includes preventing and monitoring for aspiration and positioning the patient upright during meals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "upright position prevents aspiration"
+    },
+    {
+     "key": "B",
+     "rationale": "not the first step"
+    },
+    {
+     "key": "D",
+     "rationale": "he needs monitoring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.675",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Guillain-Barre syndrome 2: nursing care from admission to recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0568",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ernie, 42, with GBS, is to receive immunoglobulin therapy. He asks what it does and whether he can take herbal teas too. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is a vitamin that can be replaced by herbs"
+    },
+    {
+     "key": "B",
+     "text": "It cures the syndrome in one day"
+    },
+    {
+     "key": "C",
+     "text": "It is a main treatment; ask before herbs"
+    },
+    {
+     "key": "D",
+     "text": "It is given only for pain relief"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Treatment of GBS includes plasma exchange and high-dose immunoglobulin therapy; other remedies should be checked with the team.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is an immune therapy"
+    },
+    {
+     "key": "B",
+     "rationale": "recovery takes weeks or longer"
+    },
+    {
+     "key": "D",
+     "rationale": "it treats the immune attack"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1262",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Guillain-Barre syndrome 2: nursing care from admission to recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0780",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Most people with Guillain-Barré syndrome begin to recover about when?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Within the first day of symptoms"
+    },
+    {
+     "key": "B",
+     "text": "Two to three weeks after onset"
+    },
+    {
+     "key": "C",
+     "text": "Only after ten years"
+    },
+    {
+     "key": "D",
+     "text": "Never, as it is permanent"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Most people with GBS start to recover two to three weeks after symptoms begin, though full recovery may take weeks to years.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "recovery takes longer"
+    },
+    {
+     "key": "C",
+     "rationale": "most recover much sooner"
+    },
+    {
+     "key": "D",
+     "rationale": "many recover fully"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1262",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Guillain-Barre syndrome 2: nursing care from admission to recovery",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

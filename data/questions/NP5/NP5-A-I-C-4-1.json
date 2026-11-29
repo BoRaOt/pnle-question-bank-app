@@ -1,0 +1,60 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-C-4-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0106",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-4-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Piaget's sensorimotor stage, what does a child master around nine months?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Understanding that quantity stays the same when shape changes"
+    },
+    {
+     "key": "B",
+     "text": "Knowing a hidden toy still exists"
+    },
+    {
+     "key": "C",
+     "text": "Seeing things only from one's own point of view"
+    },
+    {
+     "key": "D",
+     "text": "Solving abstract problems like an adult"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In the sensorimotor stage, from birth to 2 years, object permanence is mastered around nine months: the child believes an object exists even when it is no longer seen.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is conservation"
+    },
+    {
+     "key": "C",
+     "rationale": "this is egocentrism"
+    },
+    {
+     "key": "D",
+     "rationale": "this is formal operations"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.77",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget's cognitive model",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-2-3",
+ "questions": [
+  {
+   "id": "Q-NP4-0164",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Mendoza, 58, has diabetes and a foot ulcer that has not healed for weeks. Today his foot is swollen and painful and he has a fever. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Soak the foot in warm water to clean the ulcer"
+    },
+    {
+     "key": "B",
+     "text": "Teach him to wear open slippers to air the foot"
+    },
+    {
+     "key": "C",
+     "text": "Report it promptly, as the infection may have reached the bone"
+    },
+    {
+     "key": "D",
+     "text": "Book a routine clinic visit for next month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "People with diabetes can develop bone infection in the feet from foot ulcers; it is treated with surgery and long courses of IV antibiotics, so it is reported promptly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "soaking does not treat a deep infection"
+    },
+    {
+     "key": "B",
+     "rationale": "proper footwear protects the feet"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting a month delays treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1425, p.904",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bone infection",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0165",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Anne, 67, has arthritis of the knees. At a home visit in Laguna she says her right knee is now warm and red. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Apply a warm pack and continue her usual exercises"
+    },
+    {
+     "key": "B",
+     "text": "Tell her this is usual arthritis and needs no change"
+    },
+    {
+     "key": "C",
+     "text": "Increase her stretching exercises to loosen the knee"
+    },
+    {
+     "key": "D",
+     "text": "Report it, as warmth and redness may mean the joint is infected"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Warmth or redness of the skin around an arthritic knee could indicate septic arthritis, so it is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "heat and exercise do not treat infection"
+    },
+    {
+     "key": "B",
+     "rationale": "warmth and redness are a warning, not usual"
+    },
+    {
+     "key": "C",
+     "rationale": "more exercise does not treat infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.403",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Joint infection",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0381",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cabrera, 41, had surgery for an open leg fracture five days ago. He now has a fever, more pain, redness and swelling at the incision, and yellow drainage. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal healing in the first week"
+    },
+    {
+     "key": "B",
+     "text": "An infection at the surgical site"
+    },
+    {
+     "key": "C",
+     "text": "A fat embolism from the fracture"
+    },
+    {
+     "key": "D",
+     "text": "A deep vein clot in the leg"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After an open fracture or surgery, more pain, redness, swelling, fever and pus point to infection, which needs prompt antibiotics.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pus and fever are not normal healing"
+    },
+    {
+     "key": "C",
+     "rationale": "fat embolism shows breathing and mental changes"
+    },
+    {
+     "key": "D",
+     "rationale": "a clot does not cause pus at the wound"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1365",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bone infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0382",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught Mr. Santos, 72, who has knee arthritis, about joint infection. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A red, warm knee just means my arthritis is acting up"
+    },
+    {
+     "key": "B",
+     "text": "I will wait for the redness to fade before calling"
+    },
+    {
+     "key": "C",
+     "text": "I will report it if the skin around my knee becomes warm or red"
+    },
+    {
+     "key": "D",
+     "text": "I can treat a hot knee by exercising it more"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Warmth or redness around an arthritic knee may mean septic arthritis and should be reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "redness and warmth are a warning sign"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting delays care"
+    },
+    {
+     "key": "D",
+     "rationale": "exercise does not treat infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.403",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Joint infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0384",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Flores, 52, has a bone infection and is on intravenous antibiotics. After one week she feels better and asks to stop them. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain the course usually lasts weeks and check with the provider"
+    },
+    {
+     "key": "B",
+     "text": "Stop the antibiotic since her symptoms are better"
+    },
+    {
+     "key": "C",
+     "text": "Switch her to half doses until she goes home"
+    },
+    {
+     "key": "D",
+     "text": "Tell her antibiotics are not needed for bone infection"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bone infection is treated with intravenous antibiotics over a long period, such as four to six weeks, and sometimes surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "feeling better does not mean the bone is clear"
+    },
+    {
+     "key": "C",
+     "rationale": "dose changes are for the provider"
+    },
+    {
+     "key": "D",
+     "rationale": "antibiotics are the main treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1425",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bone infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0399",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 62, smokes and has diabetes with a new foot sore. He lives alone in a fishing village in Leyte. What is the priority teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Walk barefoot on the sand to toughen the skin"
+    },
+    {
+     "key": "B",
+     "text": "Smoke less only on days the foot hurts"
+    },
+    {
+     "key": "C",
+     "text": "Treat the sore with home remedies first for a month"
+    },
+    {
+     "key": "D",
+     "text": "Check the feet every day and report sores that do not heal"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Smoking and diabetes raise the risk of bone infection, and foot ulcers can lead to it; daily foot checks and prompt reporting of non-healing sores prevent it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "going barefoot is to be avoided"
+    },
+    {
+     "key": "B",
+     "rationale": "smoking raises risk whatever the day"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting a month delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1425, p.904",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bone infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

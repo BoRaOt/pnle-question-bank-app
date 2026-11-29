@@ -1,0 +1,870 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-A-4",
+ "questions": [
+  {
+   "id": "Q-NP5-0051",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are changes in breathing rate and effort watched closely in a critically ill person?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breathing rate matters only for clients with lung disease"
+    },
+    {
+     "key": "B",
+     "text": "Effort of breathing cannot be seen and must be measured by machines"
+    },
+    {
+     "key": "C",
+     "text": "They change early, before saturation falls"
+    },
+    {
+     "key": "D",
+     "text": "Oxygen saturation usually drops first, before other signs appear"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Breathing rate, capnography and effort tend to change early when the body is in trouble, while oxygen saturation often falls only later.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it reflects many systemic problems"
+    },
+    {
+     "key": "B",
+     "rationale": "effort is observed at the bedside"
+    },
+    {
+     "key": "D",
+     "rationale": "saturation drops tend to come later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.359",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the critically ill person's breathing",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0054",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joel teaches a student how to insert an oropharyngeal airway in an ER in Laguna. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use it in an awake person to protect the airway"
+    },
+    {
+     "key": "B",
+     "text": "Size it from the nose to the chin"
+    },
+    {
+     "key": "C",
+     "text": "Use it only if unconscious with no gag"
+    },
+    {
+     "key": "D",
+     "text": "Keep it in even if the person gags"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An OPA goes in only when the person is unconscious; it is measured from earlobe to mouth corner and taken out if the person gags or vomits.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a conscious person will not tolerate it"
+    },
+    {
+     "key": "B",
+     "rationale": "size from earlobe to corner of mouth"
+    },
+    {
+     "key": "D",
+     "rationale": "remove it if they gag"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.157",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Airway support: adjuncts, bag-mask, and assisting with a breathing tube",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0151",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is an arterial blood gas a key test in respiratory emergencies?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It counts white blood cells"
+    },
+    {
+     "key": "B",
+     "text": "It measures blood sugar"
+    },
+    {
+     "key": "C",
+     "text": "It shows the heart rhythm"
+    },
+    {
+     "key": "D",
+     "text": "It shows oxygen, CO2 and acid-base"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The ABG is a frequently used bedside test for gas exchange; its components include PaO2, pH, PaCO2 and bicarbonate, which reflect oxygenation and acid-base status.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a blood count"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not its purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the ECG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1419",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blood gases in respiratory emergencies",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0153",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lando, 70, with COPD, is drowsy and his blood gas shows a high carbon dioxide level. The nurse has called the provider. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a sedative to calm his breathing"
+    },
+    {
+     "key": "B",
+     "text": "Support his breathing as ordered"
+    },
+    {
+     "key": "C",
+     "text": "Ask him to walk to improve his breathing"
+    },
+    {
+     "key": "D",
+     "text": "Let him sleep since drowsiness is restful"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hypercapnic respiratory failure is failure of the lungs to remove carbon dioxide; maintaining the airway and adequate ventilation is essential to protect life.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sedation worsens hypoventilation"
+    },
+    {
+     "key": "C",
+     "rationale": "he needs support, not exertion"
+    },
+    {
+     "key": "D",
+     "rationale": "drowsiness with high CO2 is dangerous"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1416",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Respiratory failure: low oxygen type and high carbon dioxide type",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0251",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a ventilated patient often need IV pain medicine even when sedated?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pain medicine is needed only after extubation"
+    },
+    {
+     "key": "B",
+     "text": "The tube causes pain he cannot voice"
+    },
+    {
+     "key": "C",
+     "text": "Ventilated patients feel no pain"
+    },
+    {
+     "key": "D",
+     "text": "Sedatives always relieve pain fully"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A breathing tube left for long periods with immobility causes pain, and ventilated patients cannot speak, so nurses assess nonverbal signs and give opioids as ordered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain occurs during ventilation"
+    },
+    {
+     "key": "C",
+     "rationale": "they do feel pain"
+    },
+    {
+     "key": "D",
+     "rationale": "pain must still be treated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1420",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Caring for a person on a breathing machine",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0253",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 66, in the ICU with severe lung inflammation, is started on an IV corticosteroid. Which nursing point is most important with this medicine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it only by mouth to avoid side effects of the vein route"
+    },
+    {
+     "key": "B",
+     "text": "Stop all other medicines while it is given"
+    },
+    {
+     "key": "C",
+     "text": "Watch for infection and high blood sugar"
+    },
+    {
+     "key": "D",
+     "text": "Expect it to cure the lung injury in one dose given by vein"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Corticosteroids reduce airway inflammation but raise the risk of infection through immunosuppression and can cause hyperglycaemia, so the nurse watches for these effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it may be given IV or inhaled"
+    },
+    {
+     "key": "B",
+     "rationale": "other treatment continues"
+    },
+    {
+     "key": "D",
+     "rationale": "it reduces inflammation over time"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1420",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the critically ill person's breathing",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0625",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a patient's position a useful clue in respiratory assessment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Position shows only the person's comfort, not breathing"
+    },
+    {
+     "key": "B",
+     "text": "Many breathe better sitting up"
+    },
+    {
+     "key": "C",
+     "text": "Position is checked only after an X-ray"
+    },
+    {
+     "key": "D",
+     "text": "Lying flat comfortably means breathing is normal"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Observing the patient's position gives important cues; some breathe easily in any position, while others struggle unless upright, and the tripod position eases breathing work.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it gives breathing cues"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a bedside cue"
+    },
+    {
+     "key": "D",
+     "rationale": "some struggle when not upright"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.360",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the critically ill person's breathing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0626",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rey's blood gas shows his oxygen is low while his CO2 stays within range. What type of respiratory failure is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hypoxaemic respiratory failure"
+    },
+    {
+     "key": "B",
+     "text": "Hypercapnic respiratory failure"
+    },
+    {
+     "key": "C",
+     "text": "Metabolic acidosis"
+    },
+    {
+     "key": "D",
+     "text": "Respiratory alkalosis"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hypoxaemic respiratory failure is failure to provide enough oxygen without a rise in CO2, while hypercapnic failure is failure to eliminate CO2.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that involves high CO2"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a bicarbonate problem"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the label for low oxygen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1416",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Respiratory failure: low oxygen type and high carbon dioxide type",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0628",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ely teaches a student how to assess breathing in an ER in Cavite. Which teaching point fits the WHO basic emergency care approach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Listen only to the right side of the chest"
+    },
+    {
+     "key": "B",
+     "text": "Count the pulse only, since breathing follows heart rate"
+    },
+    {
+     "key": "C",
+     "text": "Look for signs of hard breathing"
+    },
+    {
+     "key": "D",
+     "text": "Wait for blood gas results before looking at breathing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The ABCDE approach checks for breathing that is too fast, slow or shallow, for hard breathing such as accessory muscle use, indrawing and nasal flaring, and for unequal breath sounds.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "compare both sides"
+    },
+    {
+     "key": "B",
+     "rationale": "breathing is assessed directly"
+    },
+    {
+     "key": "D",
+     "rationale": "bedside signs come first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.27",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Assessing the critically ill person's breathing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0637",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ted, 45, was just intubated in the ER. Sedatives are ordered to keep the tube in place. Which safety step should the nurse plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep him deeply sedated without breaks"
+    },
+    {
+     "key": "B",
+     "text": "Pause sedation once a day"
+    },
+    {
+     "key": "C",
+     "text": "Give pain medicine only if he complains aloud"
+    },
+    {
+     "key": "D",
+     "text": "Stop all sedation now"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Sedatives and paralytics prevent tube dislodgement, but they are paused at least daily to assess neurological status and the need for ventilation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "daily pauses are advised"
+    },
+    {
+     "key": "C",
+     "rationale": "he cannot speak"
+    },
+    {
+     "key": "D",
+     "rationale": "sedation is needed to protect the tube"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1420",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Airway support: adjuncts, bag-mask, and assisting with a breathing tube",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0639",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rey gets an ABG on Lorna, 40, that shows a high carbon dioxide level with acidaemia. The provider has been told. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Work with respiratory therapy on ventilation"
+    },
+    {
+     "key": "B",
+     "text": "Ask her to breathe into a paper bag"
+    },
+    {
+     "key": "C",
+     "text": "Ignore it since her saturation is normal"
+    },
+    {
+     "key": "D",
+     "text": "Give bicarbonate on her own judgement"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A high PaCO2 indicates respiratory acidosis; critical care nurses understand ABG values and work with respiratory therapy to change the plan based on findings.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this worsens CO2 retention"
+    },
+    {
+     "key": "C",
+     "rationale": "CO2 retention is serious"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs an order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1420, p.1419",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blood gases in respiratory emergencies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0640",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is end-tidal carbon dioxide measured after a breathing tube is placed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It measures the client's blood sugar"
+    },
+    {
+     "key": "B",
+     "text": "It replaces the chest X-ray in every case"
+    },
+    {
+     "key": "C",
+     "text": "It helps confirm airway placement"
+    },
+    {
+     "key": "D",
+     "text": "It shows the client's heart rhythm"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Successful ETT placement is confirmed by listening for air in all lobes, a chest X-ray and end-tidal CO2 measurements showing appropriate ventilation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it measures exhaled CO2"
+    },
+    {
+     "key": "B",
+     "rationale": "an X-ray also confirms"
+    },
+    {
+     "key": "D",
+     "rationale": "that is the ECG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1418",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Airway support: adjuncts, bag-mask, and assisting with a breathing tube",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0641",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lito, 50, admitted with pneumonia, becomes restless and his breaths per minute climb over two hours, while his oxygen saturation is still unchanged. Which finding should the nurse report first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His mild cough"
+    },
+    {
+     "key": "B",
+     "text": "The rising rate and restlessness"
+    },
+    {
+     "key": "C",
+     "text": "The unchanged oxygen saturation"
+    },
+    {
+     "key": "D",
+     "text": "His request for a blanket"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Changes in respiratory rate and effort can be early signs of deterioration, whereas oxygen saturation may fall later, so the rising rate with restlessness is reported first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "expected in pneumonia"
+    },
+    {
+     "key": "C",
+     "rationale": "this may be a late sign"
+    },
+    {
+     "key": "D",
+     "rationale": "this is minor"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.359",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the critically ill person's breathing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0642",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy explains acute respiratory failure to the family of Aling Mina, 62, in an ICU in Davao. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her lungs suddenly fail at gas exchange"
+    },
+    {
+     "key": "B",
+     "text": "Only her heart is failing, not her lungs"
+    },
+    {
+     "key": "C",
+     "text": "Low oxygen does not harm other organs"
+    },
+    {
+     "key": "D",
+     "text": "Her lungs are slowly scarring over many years"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In acute respiratory failure the lungs suddenly fail at gas exchange, so oxygen falls and carbon dioxide rises, and organs may then fail.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the lungs are failing"
+    },
+    {
+     "key": "C",
+     "rationale": "organs are poorly perfused"
+    },
+    {
+     "key": "D",
+     "rationale": "ARF is sudden"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1416",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Respiratory failure: low oxygen type and high carbon dioxide type",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0650",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the jaw thrust used instead of the head-tilt for some unconscious patients?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It removes foreign bodies"
+    },
+    {
+     "key": "B",
+     "text": "It is used only in children"
+    },
+    {
+     "key": "C",
+     "text": "It is easier for untrained people"
+    },
+    {
+     "key": "D",
+     "text": "It protects an injured neck"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In an unconscious person not breathing normally, the head-tilt and chin-lift is used if no trauma; if trauma is a concern, the cervical spine is protected and the jaw thrust is used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that needs other steps"
+    },
+    {
+     "key": "B",
+     "rationale": "it is used when trauma is suspected"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.26",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Airway support: adjuncts, bag-mask, and assisting with a breathing tube",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0821",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After intubation, breath sounds are heard only on the right side, and end-tidal CO2 is present. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The tube is in the stomach"
+    },
+    {
+     "key": "B",
+     "text": "The tube is perfectly placed"
+    },
+    {
+     "key": "C",
+     "text": "It may be too deep; report it"
+    },
+    {
+     "key": "D",
+     "text": "No action is needed until morning"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Correct placement includes air heard in all lobes, a confirming chest X-ray and end-tidal CO2; if migration is suspected, the provider is told and an X-ray is likely needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "CO2 suggests airway placement"
+    },
+    {
+     "key": "B",
+     "rationale": "air should be heard in all lobes"
+    },
+    {
+     "key": "D",
+     "rationale": "placement needs prompt check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1418, p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Airway support: adjuncts, bag-mask, and assisting with a breathing tube",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

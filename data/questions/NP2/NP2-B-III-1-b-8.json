@@ -1,0 +1,232 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-b-8",
+ "questions": [
+  {
+   "id": "Q-NP2-0185",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a well-baby clinic in Albay, Nurse Mae sees four infants. Which infant does she refer first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 2-month-old whose small posterior fontanelle can no longer be felt"
+    },
+    {
+     "key": "B",
+     "text": "A 3-month-old whose head is growing fast, with eyes fixed downward"
+    },
+    {
+     "key": "C",
+     "text": "A 4-month-old whose head follows his percentile line"
+    },
+    {
+     "key": "D",
+     "text": "A 5-month-old with a soft, flat fontanelle"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A rapidly growing head, bulging fontanelle and sunset eyes are signs of hydrocephalus; the other findings are normal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "posterior fontanelle closure by 2 months is normal"
+    },
+    {
+     "key": "C",
+     "rationale": "tracking one line is normal growth"
+    },
+    {
+     "key": "D",
+     "rationale": "a soft, flat fontanelle is normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1668, p.1738",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hydrocephalus 1: signs in infants and older children",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0186",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Paolo, 8 months, has a shunt for hydrocephalus. His mother calls the health centre. Which report should the nurse act on at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is reaching for toys and babbling to himself more"
+    },
+    {
+     "key": "B",
+     "text": "He is vomiting, sleepy and his soft spot is bulging"
+    },
+    {
+     "key": "C",
+     "text": "He has gained weight since last month"
+    },
+    {
+     "key": "D",
+     "text": "He sleeps after his feeds"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A blocked or infected shunt lets CSF build up again, showing as vomiting, sleepiness and a bulging fontanelle.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "reaching and babbling are milestones"
+    },
+    {
+     "key": "C",
+     "rationale": "weight gain is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "sleeping after feeds is normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1670, p.1668",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hydrocephalus 2: living with a shunt",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0412",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A pregnant woman asks how a mother can lower her baby's risk of brain swelling from infection. Which vaccine-preventable infection is named as a cause of hydrocephalus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dengue"
+    },
+    {
+     "key": "B",
+     "text": "Typhoid"
+    },
+    {
+     "key": "C",
+     "text": "Rubella"
+    },
+    {
+     "key": "D",
+     "text": "Chickenpox"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hydrocephalus can follow brain swelling from maternal infection such as rubella, a disease covered by the mandatory immunization law.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dengue is not named as a cause"
+    },
+    {
+     "key": "B",
+     "rationale": "typhoid is not named as a cause"
+    },
+    {
+     "key": "D",
+     "rationale": "chickenpox is not named as a cause here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1669",
+     "origin": "us_open"
+    },
+    {
+     "name": "RA 10152, Mandatory Infants and Children Health Immunization Act, 2011",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Hydrocephalus 1: signs in infants and older children",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0413",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Over two weeks, the head circumference of an infant with a shunt has risen quickly and the fontanelle feels tense. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fluid may be building up again from a shunt problem"
+    },
+    {
+     "key": "B",
+     "text": "This is the normal growth expected after shunt surgery"
+    },
+    {
+     "key": "C",
+     "text": "The fontanelle is closing earlier than it should"
+    },
+    {
+     "key": "D",
+     "text": "The baby is gaining healthy weight and length"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Rapid head growth with a tense fontanelle signals rising CSF, which in a shunted child may mean blockage or infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "normal growth follows a steady line"
+    },
+    {
+     "key": "C",
+     "rationale": "early closure would not cause tension"
+    },
+    {
+     "key": "D",
+     "rationale": "head size is not body weight"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1668",
+     "origin": "us_open"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1017",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hydrocephalus 2: living with a shunt",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

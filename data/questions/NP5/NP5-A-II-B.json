@@ -1,0 +1,772 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-B",
+ "questions": [
+  {
+   "id": "Q-NP5-0026",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains how a nursing diagnosis differs from a mental health diagnosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It never changes during the stay"
+    },
+    {
+     "key": "B",
+     "text": "It is made by a psychiatrist using the DSM"
+    },
+    {
+     "key": "C",
+     "text": "It is the same as the psychiatric diagnosis"
+    },
+    {
+     "key": "D",
+     "text": "It names the client's response, not the disorder itself"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A nursing diagnosis names how the person responds to a health condition and is made by the nurse; a mental health diagnosis is made by mental health experts using the DSM.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is individual and can change"
+    },
+    {
+     "key": "B",
+     "rationale": "nurses make nursing diagnoses"
+    },
+    {
+     "key": "C",
+     "rationale": "they differ in focus"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.95, p.94",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Writing nursing diagnoses in mental health",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0028",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lito has written nursing diagnoses for Mae, 26, with anorexia. He has ranked them. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Set SMART outcomes with Mae for each diagnosis"
+    },
+    {
+     "key": "B",
+     "text": "Begin teaching without any goals"
+    },
+    {
+     "key": "C",
+     "text": "Wait until discharge to set goals"
+    },
+    {
+     "key": "D",
+     "text": "Write outcomes for the team, not the client"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After diagnoses, outcome identification sets short- and long-term goals with client-centred, SMART outcome statements developed with the client.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "outcomes come before planning"
+    },
+    {
+     "key": "C",
+     "rationale": "outcomes guide care now"
+    },
+    {
+     "key": "D",
+     "rationale": "outcomes are client-centred"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.99",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0030",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients share a diagnosis of major depression. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Liza, who has eaten half her meals"
+    },
+    {
+     "key": "B",
+     "text": "Ben, who has trouble sleeping"
+    },
+    {
+     "key": "C",
+     "text": "Ana, who feels lonely"
+    },
+    {
+     "key": "D",
+     "text": "Romy, who has a suicide plan"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients with the same mental health diagnosis respond differently; life-threatening concerns such as a suicide plan are identified and addressed immediately.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a concern but less urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "a concern but less urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "a concern but less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.95",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing diagnosis versus psychiatric diagnosis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0128",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila, 44, is admitted in mania. She has not slept for two nights, is not eating and is restless. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Meet her food, fluid and sleep needs"
+    },
+    {
+     "key": "B",
+     "text": "Plan activities for personal growth"
+    },
+    {
+     "key": "C",
+     "text": "Work on her relationships with family"
+    },
+    {
+     "key": "D",
+     "text": "Build her self-respect through praise"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For a client in mania, food, fluid and sleep needs and control of agitation for safety come before improving relationships, self-respect or personal growth.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is the highest level"
+    },
+    {
+     "key": "C",
+     "rationale": "this comes after basic needs"
+    },
+    {
+     "key": "D",
+     "rationale": "esteem needs come later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.95",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0226",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best describes a nursing diagnosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A label of the client's personality"
+    },
+    {
+     "key": "B",
+     "text": "An order for treatment written by a doctor"
+    },
+    {
+     "key": "C",
+     "text": "A list of symptoms that confirm a disorder"
+    },
+    {
+     "key": "D",
+     "text": "A judgement about a human response"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A nursing diagnosis is the nurse's clinical judgement of how a person, family, group or community responds, or may be prone to respond, to health conditions or life processes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it names a response, not a personality"
+    },
+    {
+     "key": "B",
+     "rationale": "that is a medical order"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a criteria list"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.94",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Writing nursing diagnoses in mental health",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0228",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ramil, 30, newly started on an antipsychotic, has a fever, stiff muscles and confusion. He also has a diagnosis of social isolation. Which problem should the nurse address first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His social isolation"
+    },
+    {
+     "key": "B",
+     "text": "His need for a new activity schedule"
+    },
+    {
+     "key": "C",
+     "text": "His low self-esteem"
+    },
+    {
+     "key": "D",
+     "text": "The possible neuroleptic malignant syndrome"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Life-threatening concerns are addressed immediately; fever, rigidity and confusion on an antipsychotic suggest neuroleptic malignant syndrome.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not life-threatening"
+    },
+    {
+     "key": "B",
+     "rationale": "this can wait"
+    },
+    {
+     "key": "C",
+     "rationale": "this can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.95",
+     "origin": "us_open"
+    },
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.135",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0230",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Erwin, 58, with depression, has a nursing diagnosis of risk for suicide and another of impaired nutrition. He says he is hungry but also hopeless. What should the nurse address first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His food intake"
+    },
+    {
+     "key": "B",
+     "text": "His safety from self-harm"
+    },
+    {
+     "key": "C",
+     "text": "His family visits"
+    },
+    {
+     "key": "D",
+     "text": "His job concerns"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nurses must always prioritise safety alongside physiological needs; with a risk for suicide and hopelessness, protecting the client from self-harm comes first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "safety is the higher concern"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the priority"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the priority"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.95",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing diagnosis versus psychiatric diagnosis",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0473",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Kaye has assessed a young man, 28, who is not eating because of depression. She has identified a nutrition problem. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start a plan without telling anyone"
+    },
+    {
+     "key": "B",
+     "text": "Write the DSM diagnosis as the nursing diagnosis"
+    },
+    {
+     "key": "C",
+     "text": "Verify the diagnosis with him and the team"
+    },
+    {
+     "key": "D",
+     "text": "Wait to see if he eats tomorrow"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The ANA diagnosis standard asks the nurse to verify the diagnoses, problems and issues with the client and interprofessional colleagues and to document them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diagnoses are verified"
+    },
+    {
+     "key": "B",
+     "rationale": "they are different"
+    },
+    {
+     "key": "D",
+     "rationale": "the diagnosis should be confirmed and planned"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.94",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Writing nursing diagnoses in mental health",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0477",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy reads the chart of Mang Celso, 52. It lists a disorder from the DSM and a problem of poor nutrition linked to low appetite, shown by weight loss. How should she interpret these two entries?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both are nursing diagnoses"
+    },
+    {
+     "key": "B",
+     "text": "The second is a medical order"
+    },
+    {
+     "key": "C",
+     "text": "One is psychiatric; one is a nursing diagnosis"
+    },
+    {
+     "key": "D",
+     "text": "Both are mental health diagnoses"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Mental health diagnoses come from the DSM and are made by mental health experts; nursing diagnoses name the human response, in PES format with cause and evidence.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the first is a DSM diagnosis"
+    },
+    {
+     "key": "B",
+     "rationale": "it is a diagnosis"
+    },
+    {
+     "key": "D",
+     "rationale": "the second names a response"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.94",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.135",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing diagnosis versus psychiatric diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0479",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Grace is planning care for Ben, 19, with depression, and wants to write a good outcome. Which outcome statement is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Ben will understand depression.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Ben will feel better soon.\""
+    },
+    {
+     "key": "C",
+     "text": "\"The nurse will teach Ben coping skills.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Ben will name two coping skills by Friday.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Outcome statements are client-centred, start with \"the client will\", and follow SMART: specific, measurable, attainable, relevant and with a time frame.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not measurable"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not measurable or timed"
+    },
+    {
+     "key": "C",
+     "rationale": "outcomes start with the client"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.99",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0480",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should outcome statements be developed together with the client?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It saves the nurse time in writing"
+    },
+    {
+     "key": "B",
+     "text": "The client must agree to work on it"
+    },
+    {
+     "key": "C",
+     "text": "Outcomes are optional in mental health"
+    },
+    {
+     "key": "D",
+     "text": "The client writes the nursing diagnosis"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Outcome statements are individualised and developed with the client, and the outcome must be something the client is willing to cooperate in achieving.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "they are part of the process"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse makes the diagnosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.99",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0481",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joel is planning interventions for Lara, 35, at risk for suicide in a Quezon City hospital. The diagnosis and outcomes are set. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plan only for discharge needs"
+    },
+    {
+     "key": "B",
+     "text": "Skip planning and wait for the doctor"
+    },
+    {
+     "key": "C",
+     "text": "Plan with Lara and the team, safety first"
+    },
+    {
+     "key": "D",
+     "text": "Choose all interventions alone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The ANA planning standard asks for an individualised plan made with the client, family and team, prioritised by the client's level of safety needs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "safety comes first"
+    },
+    {
+     "key": "B",
+     "rationale": "nurses plan care"
+    },
+    {
+     "key": "D",
+     "rationale": "planning is collaborative"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.101",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0482",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rina is in charge of a psychiatric ward and must assign tasks. Which task is best assigned to the nursing assistant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prompt a manic client to eat"
+    },
+    {
+     "key": "B",
+     "text": "Decide care priorities for a newly admitted client"
+    },
+    {
+     "key": "C",
+     "text": "Assess a client's suicide risk"
+    },
+    {
+     "key": "D",
+     "text": "Write SMART outcomes with a client"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Prompting a manic client to eat and recording intake supports the nutrition plan and can be assigned; setting priorities, outcomes and risk assessment stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this needs the nurse's judgement"
+    },
+    {
+     "key": "C",
+     "rationale": "assessment is the nurse's role"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a nurse's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.205",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0491",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn teaches students at a Bicol college how to word a nursing diagnosis. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A diagnosis must copy the medical diagnosis"
+    },
+    {
+     "key": "B",
+     "text": "A risk diagnosis lists signs already present"
+    },
+    {
+     "key": "C",
+     "text": "It states the problem, cause and signs"
+    },
+    {
+     "key": "D",
+     "text": "A diagnosis never names a cause"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A problem-focused nursing diagnosis uses the PES format: the problem, its etiology or related factors, and the signs and symptoms, often joined by \"as evidenced by\".",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it states a human response"
+    },
+    {
+     "key": "B",
+     "rationale": "risk means not yet present"
+    },
+    {
+     "key": "D",
+     "rationale": "problem-focused ones name the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.135",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Writing nursing diagnoses in mental health",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0025",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which maternal age is listed as a risk factor in the prenatal history?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Under 19 or over 35 years"
+    },
+    {
+     "key": "B",
+     "text": "Between 20 and 25 years"
+    },
+    {
+     "key": "C",
+     "text": "Between 25 and 30 years"
+    },
+    {
+     "key": "D",
+     "text": "Between 30 and 34 years of age"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The prenatal history lists age under 19 and over 35 among risk factors.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this range is not listed"
+    },
+    {
+     "key": "C",
+     "rationale": "this range is not listed"
+    },
+    {
+     "key": "D",
+     "rationale": "this range is not listed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What makes a pregnancy high-risk?",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0663",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lorna, 34 weeks, has chronic high blood pressure and is followed at a district hospital. The nurse has reviewed her plan. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Expect a stronger headache near term and ignore it"
+    },
+    {
+     "key": "B",
+     "text": "Report severe headache, blurred vision or upper abdominal pain at once"
+    },
+    {
+     "key": "C",
+     "text": "Stop her blood pressure medicine once she feels well"
+    },
+    {
+     "key": "D",
+     "text": "Skip her visits as long as her ankles are only a little swollen"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Headache, vision changes and epigastric pain are features of severe pre-eclampsia, which can be superimposed on chronic hypertension; women and families are counselled on danger signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "severe headache is a danger sign"
+    },
+    {
+     "key": "C",
+     "rationale": "medicine is not stopped on her own"
+    },
+    {
+     "key": "D",
+     "rationale": "visits continue as planned"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.197, p.199",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What makes a pregnancy high-risk?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0695",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a first prenatal visit, Maricel, 17, says she was pregnant twice before and lost both before 20 weeks. The nurse has recorded this. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She needs no extra care because she is young and healthy"
+    },
+    {
+     "key": "B",
+     "text": "She should wait until the third trimester before coming for her next visit"
+    },
+    {
+     "key": "C",
+     "text": "She should avoid telling the doctor about her losses"
+    },
+    {
+     "key": "D",
+     "text": "She will be followed more closely because of her age and past losses"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Age under 19 and two or more abortions are listed risk factors in the prenatal history, so closer follow-up is planned.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "youth is a risk factor here"
+    },
+    {
+     "key": "B",
+     "rationale": "visits are not delayed"
+    },
+    {
+     "key": "C",
+     "rationale": "history guides care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What makes a pregnancy high-risk?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-2-4",
+ "questions": [
+  {
+   "id": "Q-NP4-0166",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Cruz, 40, a call centre agent in Cebu, has used a night wrist splint for carpal tunnel syndrome for three months. Which finding should the nurse refer to the provider?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her thumb and first fingers are more numb and weak despite the splint"
+    },
+    {
+     "key": "B",
+     "text": "Her hands feel stiff for a few minutes after waking"
+    },
+    {
+     "key": "C",
+     "text": "She takes the splint off during the day at work"
+    },
+    {
+     "key": "D",
+     "text": "Her little finger feels normal"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When a night splint and medicines do not help carpal tunnel symptoms of numbness, weakness and pain in the thumb and first fingers, release surgery may be needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "brief morning stiffness is not the warning described"
+    },
+    {
+     "key": "C",
+     "rationale": "the splint is worn at night"
+    },
+    {
+     "key": "D",
+     "rationale": "the little finger is not served by this nerve"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1261, p.1262",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Carpal tunnel syndrome and other repeated-strain disorders",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0167",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse on a busy ward in Manila must move a heavy client who cannot help from the bed to a stretcher. A lift device is available. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lift the client alone quickly to save time"
+    },
+    {
+     "key": "B",
+     "text": "Use the device with trained staff, following safe handling"
+    },
+    {
+     "key": "C",
+     "text": "Ask the family to lift with her"
+    },
+    {
+     "key": "D",
+     "text": "Use the device even though she has not been trained"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nurses risk back injury from lifting clients; safe patient handling techniques protect staff and clients, and devices are used only after proper training.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lifting alone risks injury to both"
+    },
+    {
+     "key": "C",
+     "rationale": "untrained helpers raise injury risk"
+    },
+    {
+     "key": "D",
+     "rationale": "untrained use can injure the client and staff"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.968",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Work-related back and neck problems, and ergonomics",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0383",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 55, is admitted for another illness and has carpal tunnel syndrome. Which task related to her wrist may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Testing feeling in each of her fingers"
+    },
+    {
+     "key": "B",
+     "text": "Teaching her why the splint keeps the wrist straight"
+    },
+    {
+     "key": "C",
+     "text": "Deciding whether her finger weakness is worse"
+    },
+    {
+     "key": "D",
+     "text": "Helping her put on her wrist splint at bedtime"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Helping a client put on a splint already fitted may be handed to an aide; testing feeling, teaching and judging change need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sensation testing is an assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "judging change needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1261",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Carpal tunnel syndrome and other repeated-strain disorders",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0385",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-4",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The occupational health nurse at a factory in Laguna sees many workers with wrist and back pain from repeated tasks. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give every worker pain relievers at the start of each shift"
+    },
+    {
+     "key": "B",
+     "text": "Review workstations and tools with workers and adjust them to cut strain"
+    },
+    {
+     "key": "C",
+     "text": "Tell workers to work faster so shifts end sooner"
+    },
+    {
+     "key": "D",
+     "text": "Wait until a worker is injured before making changes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Ergonomics assesses how people interact with their work setting and arranges workspaces and tools for comfort and safety, lowering repetitive strain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain relievers do not remove the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "faster work adds strain"
+    },
+    {
+     "key": "D",
+     "rationale": "prevention comes before injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.384",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1334",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Work-related back and neck problems, and ergonomics",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0388",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Velasco, 45, broke his wrist at work in a warehouse. He has a cast and asks if he may take an anti-inflammatory tablet he bought for the pain. What should the nurse tell him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check with the provider first, as these can slow bone healing"
+    },
+    {
+     "key": "B",
+     "text": "Take it with his prescribed pain medicine for better relief"
+    },
+    {
+     "key": "C",
+     "text": "Take as many as he needs, since they are sold without a prescription"
+    },
+    {
+     "key": "D",
+     "text": "Use it only at night, when the pain is worst"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Anti-inflammatory medicines are avoided after fractures because of the risk of malunion; pain is managed with the medicines prescribed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "adding it brings the healing risk"
+    },
+    {
+     "key": "C",
+     "rationale": "over-the-counter does not mean safe here"
+    },
+    {
+     "key": "D",
+     "rationale": "timing does not remove the healing risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1376",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Work-related back and neck problems, and ergonomics",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0400",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Javier, 36, works at a garment factory in Bulacan and says his fingers go numb and tingle at night. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask which fingers are affected and about repeated hand work"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to take a sleeping pill so he rests"
+    },
+    {
+     "key": "C",
+     "text": "Advise him to stop working for a month"
+    },
+    {
+     "key": "D",
+     "text": "Tell him numbness in the fingers is normal"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Carpal tunnel numbness is felt in the thumb and the fingers next to it, and repeated hand work raises the risk, so the nurse first asks about both.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sleep medicine does not assess the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping work is not the first step"
+    },
+    {
+     "key": "D",
+     "rationale": "numbness is a symptom to assess"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1261, p.1334",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Carpal tunnel syndrome and other repeated-strain disorders",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

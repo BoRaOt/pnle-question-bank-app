@@ -1,0 +1,1091 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-B-I-5",
+ "questions": [
+  {
+   "id": "Q-NP3-0090",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 68, is going home on warfarin. After teaching, Nurse Ana uses teach-back. Which response shows it worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Yes, I understand everything you told me.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I can drink any herbal tea I like with it.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I get my INR checked and watch for bleeding.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I will double the dose if I miss one.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "In teach-back, the client explains the key points in their own words; INR monitoring and watching for bleeding are core warfarin teaching.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a teach-back"
+    },
+    {
+     "key": "B",
+     "rationale": "some raise bleeding"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not safe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.254",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.68",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teach-back and checking understanding",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0181",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Up to what reading level should written health materials be kept for clients with limited health literacy, as the NIH recommends?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sixth grade"
+    },
+    {
+     "key": "B",
+     "text": "Second grade"
+    },
+    {
+     "key": "C",
+     "text": "Tenth grade"
+    },
+    {
+     "key": "D",
+     "text": "College level"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Written materials should be at a reading level no higher than sixth grade, as recommended by the National Institutes of Health.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lower than advised"
+    },
+    {
+     "key": "C",
+     "rationale": "higher than advised"
+    },
+    {
+     "key": "D",
+     "rationale": "far higher in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching older adults and people with low literacy",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0182",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does discharge teaching include signs to report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So the patient never returns to clinic"
+    },
+    {
+     "key": "B",
+     "text": "So the nurse can skip follow-up"
+    },
+    {
+     "key": "C",
+     "text": "So problems are caught early at home"
+    },
+    {
+     "key": "D",
+     "text": "So the patient can self-treat everything"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Patients going home are taught signs of infection, dehiscence and poor wound healing to report to the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "follow-up continues in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Discharge teaching and planning",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0183",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are family members included in teaching a patient with a long-term illness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They make all decisions for the patient"
+    },
+    {
+     "key": "B",
+     "text": "They often help with care at home"
+    },
+    {
+     "key": "C",
+     "text": "They replace the patient as learner"
+    },
+    {
+     "key": "D",
+     "text": "They pay for the care"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Family members and caregivers are included in health teaching as appropriate, with resources for those caring for clients with chronic illness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the patient decides"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching family caregivers",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0184",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Danilo, 50, smokes and comes to the RHU for a check-up. Under the DOH guideline, what should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until he asks for help to quit"
+    },
+    {
+     "key": "B",
+     "text": "Ask about smoking only if he has a cough"
+    },
+    {
+     "key": "C",
+     "text": "Leave it to his family"
+    },
+    {
+     "key": "D",
+     "text": "Ask about tobacco use during the history"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH Omnibus guideline screens tobacco use during history taking using the PhilPEN risk factor assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "screening is routine"
+    },
+    {
+     "key": "B",
+     "rationale": "all are screened"
+    },
+    {
+     "key": "C",
+     "rationale": "not their role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.78",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Helping a patient stop smoking",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0284",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 55, was taught how to care for his chest tube site. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask \"Do you understand?\" and then leave the room"
+    },
+    {
+     "key": "B",
+     "text": "Give him a leaflet on chest tube care and leave"
+    },
+    {
+     "key": "C",
+     "text": "Have him explain the care in his own words"
+    },
+    {
+     "key": "D",
+     "text": "Assume he understood because he is well educated"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Understanding is verified using teach-back, where the client repeats or summarises the information.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "yes/no is not enough"
+    },
+    {
+     "key": "B",
+     "rationale": "not a check"
+    },
+    {
+     "key": "D",
+     "rationale": "not a check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.68",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teach-back and checking understanding",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0285",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Remy, 82, has poor eyesight and some memory loss. She needs teaching about her new medicine. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use large print and plain words; include family"
+    },
+    {
+     "key": "B",
+     "text": "Give her the usual small-print leaflets to read"
+    },
+    {
+     "key": "C",
+     "text": "Teach everything in one long session today"
+    },
+    {
+     "key": "D",
+     "text": "Teach only her grandchild, who will give the medicine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For older adults, teaching adapts to sensory and cognitive changes with large-print materials, clear language and family involvement.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "hard to read"
+    },
+    {
+     "key": "C",
+     "rationale": "overloads memory in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "she is the learner"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching older adults and people with low literacy",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0286",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 60, is going home with a new colostomy. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send him home and let him buy his own supplies"
+    },
+    {
+     "key": "B",
+     "text": "Teach the pouch care only after he gets home"
+    },
+    {
+     "key": "C",
+     "text": "Skip teaching since a home care nurse will visit"
+    },
+    {
+     "key": "D",
+     "text": "Confirm he can empty the pouch and give enough supplies"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Before discharge with a new ostomy, ensure the patient can empty the pouch and provide supplies for two or three days.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "supplies are needed"
+    },
+    {
+     "key": "B",
+     "rationale": "before discharge in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "he must manage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.608",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Discharge teaching and planning",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0287",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The daughter of Mang Pedro, 75, who had a stroke, is tired from caring for him alone. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her she must manage alone at home"
+    },
+    {
+     "key": "B",
+     "text": "Suggest she stop caring for her father altogether"
+    },
+    {
+     "key": "C",
+     "text": "Link her with community support and resources"
+    },
+    {
+     "key": "D",
+     "text": "Focus only on the patient and not on her"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nurses offer resources and community support for family members caring for clients with chronic illness and address caregiving challenges.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not supportive"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not helpful"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not supportive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching family caregivers",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0288",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Gina, 55, says she is ready to quit smoking. Using the WHO 5 As, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise her to cut down slowly with no set date"
+    },
+    {
+     "key": "B",
+     "text": "Help her make a quit plan with a quit date"
+    },
+    {
+     "key": "C",
+     "text": "Tell her that quitting is too hard at her age"
+    },
+    {
+     "key": "D",
+     "text": "Say nothing more and see her again next year"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In the 5 As, Assist means preparing a quit plan: set a quit date, inform family and friends and ask for support, then arrange follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the plan"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "follow-up is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Package of Essential Noncommunicable Disease…, 2020",
+     "page": "p.60",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Helping a patient stop smoking",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0694",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does a client's readiness to learn depend on?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nurse's grade in school"
+    },
+    {
+     "key": "B",
+     "text": "Emotional state, motivation and past learning"
+    },
+    {
+     "key": "C",
+     "text": "The size of the hospital room"
+    },
+    {
+     "key": "D",
+     "text": "The cost of the medicine only"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Readiness to learn is influenced by the client's emotional state, motivation and previous learning experiences.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the factor"
+    },
+    {
+     "key": "C",
+     "rationale": "not the factor"
+    },
+    {
+     "key": "D",
+     "rationale": "one barrier, not readiness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.59",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Patient teaching in hospital: the process",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0703",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Tess, 60, has kidney disease. After diet teaching, she says she will \"eat more nuts and cola for energy.\" What does this teach-back show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The teaching worked well"
+    },
+    {
+     "key": "B",
+     "text": "She is ready for discharge"
+    },
+    {
+     "key": "C",
+     "text": "She needs the teaching repeated"
+    },
+    {
+     "key": "D",
+     "text": "She should stop all food"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Teach-back shows whether teaching worked; nuts and colas are high in phosphorus and limited in CKD, so teaching is repeated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the plan is wrong"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not yet"
+    },
+    {
+     "key": "D",
+     "rationale": "not the issue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1031",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teach-back and checking understanding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0704",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are visual aids helpful for a patient with low health literacy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pictures let the nurse skip the spoken teaching"
+    },
+    {
+     "key": "B",
+     "text": "Pictures are meant mainly for young children"
+    },
+    {
+     "key": "C",
+     "text": "Pictures make teaching shorter"
+    },
+    {
+     "key": "D",
+     "text": "Pictures make information easier to grasp"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For limited health literacy, nurses use plain language, visual aids and teach-back.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "C",
+     "rationale": "not the main reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching older adults and people with low literacy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0705",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When should discharge teaching begin for a planned surgery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At the hospital door as she leaves"
+    },
+    {
+     "key": "B",
+     "text": "Early, before the day of going home"
+    },
+    {
+     "key": "C",
+     "text": "After the first clinic follow-up visit"
+    },
+    {
+     "key": "D",
+     "text": "It is not needed, as leaflets are enough"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Preoperative teaching already covers postoperative care such as incision care, hand hygiene and signs to report, so teaching starts before discharge.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too late in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "too late in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Discharge teaching and planning",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0706",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the teach-back method?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The patient explains or shows what was taught"
+    },
+    {
+     "key": "B",
+     "text": "The nurse repeats the whole lesson a second time"
+    },
+    {
+     "key": "C",
+     "text": "The patient reads a leaflet aloud"
+    },
+    {
+     "key": "D",
+     "text": "The family teaches the nurse"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Teach-back confirms understanding when the client explains or demonstrates what was taught.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not teach-back"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not teach-back"
+    },
+    {
+     "key": "D",
+     "rationale": "not the method"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.38",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teach-back and checking understanding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0707",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila's son will help her with insulin injections at home. What should the nurse teach him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him the steps once over the phone later"
+    },
+    {
+     "key": "B",
+     "text": "Let him learn from online videos on his own"
+    },
+    {
+     "key": "C",
+     "text": "Show the steps, then watch him do it back"
+    },
+    {
+     "key": "D",
+     "text": "Do all injections herself at the clinic"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Psychomotor skills are taught by demonstration and hands-on practice, and learning is checked by return demonstration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not enough"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not checked"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not practical"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.76",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching family caregivers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0708",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 45, smokes and has high blood pressure. He is not ready to quit. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop bringing up smoking with him at visits"
+    },
+    {
+     "key": "B",
+     "text": "Give clear personal advice to quit and keep encouraging"
+    },
+    {
+     "key": "C",
+     "text": "Scold him about his habit"
+    },
+    {
+     "key": "D",
+     "text": "Tell him smoking is harmless for someone his age"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The 5 As advise quitting in a clear, strong, personalised way and promote motivation in those not yet willing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "keep encouraging in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not helpful"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not true"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Package of Essential Noncommunicable Disease…, 2020",
+     "page": "p.60",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Helping a patient stop smoking",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0709",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The wife of Mr. Lim, 70, with dementia, will manage his medicines. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach her the medicines and check her understanding"
+    },
+    {
+     "key": "B",
+     "text": "Teach only Mr. Lim alone"
+    },
+    {
+     "key": "C",
+     "text": "Give no teaching to the family"
+    },
+    {
+     "key": "D",
+     "text": "Let a helpful neighbour decide the doses each day"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Teaching involves support persons as approved by the client when cognitive impairment makes learning difficult.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "he may not retain it"
+    },
+    {
+     "key": "C",
+     "rationale": "family help is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not appropriate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching family caregivers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0710",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy sees four smokers at the clinic. Who needs smoking cessation help most urgently?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A teenager who tried one cigarette at a party last year"
+    },
+    {
+     "key": "B",
+     "text": "A woman who quit five years ago"
+    },
+    {
+     "key": "C",
+     "text": "A man asking about vape flavours"
+    },
+    {
+     "key": "D",
+     "text": "A man with COPD who still smokes daily"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Smoking is the most important risk factor for COPD, so cessation interventions are critical in COPD care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lower risk in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not smoking"
+    },
+    {
+     "key": "C",
+     "rationale": "lower urgency in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.222",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Helping a patient stop smoking",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0720",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After inhaler teaching, Mang Tony, 70, puts the inhaler in his mouth but forgets to breathe in with the puff. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The teaching is complete and can be signed off"
+    },
+    {
+     "key": "B",
+     "text": "He cannot learn the skill"
+    },
+    {
+     "key": "C",
+     "text": "His inhaler is broken"
+    },
+    {
+     "key": "D",
+     "text": "The skill needs another demonstration and practice"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Return demonstration checks psychomotor learning; an incorrect demonstration means the teaching is repeated with hands-on practice.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the skill is not correct"
+    },
+    {
+     "key": "B",
+     "rationale": "he needs practice"
+    },
+    {
+     "key": "C",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.76",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teach-back and checking understanding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

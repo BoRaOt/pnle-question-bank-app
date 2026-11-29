@@ -1,0 +1,5750 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-B-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0015",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do many people with high blood pressure stop their treatment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The medicines cure the disease within a few weeks"
+    },
+    {
+     "key": "B",
+     "text": "High blood pressure goes away with age"
+    },
+    {
+     "key": "C",
+     "text": "Most have no symptoms, so they feel well"
+    },
+    {
+     "key": "D",
+     "text": "Treatment is only needed during stress"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Most people with hypertension have no symptoms, which leads to complacency and poor adherence; the DOH guideline asks providers to explain the consequences of untreated hypertension.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "treatment controls, not cures"
+    },
+    {
+     "key": "B",
+     "rationale": "it often rises with age"
+    },
+    {
+     "key": "D",
+     "rationale": "it is ongoing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.255",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "High blood pressure in adults 2: lifestyle, medicines and teaching",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0016",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does rheumatic heart disease damage the heart?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A virus directly infects and destroys the heart muscle"
+    },
+    {
+     "key": "B",
+     "text": "Plaque builds up in the coronary arteries"
+    },
+    {
+     "key": "C",
+     "text": "High blood pressure thickens the heart walls"
+    },
+    {
+     "key": "D",
+     "text": "An abnormal immune reaction to strep damages the valves"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Rheumatic heart disease results from valve damage caused by an abnormal immune response to Streptococcus pyogenes infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is an immune reaction to strep"
+    },
+    {
+     "key": "B",
+     "rationale": "that is coronary artery disease"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a hypertension effect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1223",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Valve disease and rheumatic heart disease",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0017",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 38, has Buerger disease and a painful sore on one toe. He smokes a pack a day. Which action should the nurse take first in his teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach him to soak the toe in hot water"
+    },
+    {
+     "key": "B",
+     "text": "Help him stop smoking, the main risk factor"
+    },
+    {
+     "key": "C",
+     "text": "Advise him to cut down to a few sticks"
+    },
+    {
+     "key": "D",
+     "text": "Tell him the toe will heal without changes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Cigarette smoking is the major risk factor for Buerger disease, which reduces perfusion and can lead to gangrene and amputation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "heat can injure poorly perfused skin"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping is the goal"
+    },
+    {
+     "key": "D",
+     "rationale": "it can progress to gangrene"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.816",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Buerger's disease and Raynaud's phenomenon",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0018",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jun, 25, has sickle cell disease and comes in with a painful crisis. He has had little to drink today. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give fluids as prescribed and manage his pain promptly"
+    },
+    {
+     "key": "B",
+     "text": "Restrict fluids to avoid overload"
+    },
+    {
+     "key": "C",
+     "text": "Apply ice packs to the painful joints"
+    },
+    {
+     "key": "D",
+     "text": "Delay pain relief until labs return"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Dehydration can trigger vaso-occlusive crises, so fluids are given as prescribed, and pain is managed promptly, with opioids for severe pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dehydration triggers crises"
+    },
+    {
+     "key": "C",
+     "rationale": "cold should be avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "pain is managed promptly"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.343, p.338",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Inherited anemias: thalassemia and sickle cell disease",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0019",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay captain asks the nurse how to get people to give blood for the local blood drive. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The law requires each family to donate yearly"
+    },
+    {
+     "key": "B",
+     "text": "The law promotes voluntary donation as a humanitarian act"
+    },
+    {
+     "key": "C",
+     "text": "Donors should be paid to give blood"
+    },
+    {
+     "key": "D",
+     "text": "Only relatives of patients may donate"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 7719, the National Blood Services Act of 1994, promotes voluntary blood donation and instils the principle that blood donation is a humanitarian act.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "donation is voluntary"
+    },
+    {
+     "key": "C",
+     "rationale": "the policy is voluntary donation"
+    },
+    {
+     "key": "D",
+     "rationale": "voluntary donors are encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH CHD Cordillera Program Briefer, DOH, 2020",
+     "page": "p.54",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Voluntary blood donation and the blood services law",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0023",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Luz, 63, had a cardiac catheterization through her groin this morning. She wants to sit up and bend her leg to get comfortable. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bend the leg often to prevent stiffness"
+    },
+    {
+     "key": "B",
+     "text": "Apply a warm pack on the site to ease pain"
+    },
+    {
+     "key": "C",
+     "text": "Walk to the toilet now to empty her bladder"
+    },
+    {
+     "key": "D",
+     "text": "Keep the leg still and report any bleeding"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After catheterization, the client limits movement of the insertion site for a set period, and the site is watched closely for recurrent bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "movement can restart bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "the site is watched for bleeding"
+    },
+    {
+     "key": "C",
+     "rationale": "movement is limited for a set period"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.552",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart tests: tracing, stress test, echo, catheterisation",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0024",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Pacing, 79, takes digoxin for heart failure. Today she has nausea, vomiting and loose stools, and she says her vision seems odd. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the dose with food to settle the stomach"
+    },
+    {
+     "key": "B",
+     "text": "Give an extra dose since she may have vomited it"
+    },
+    {
+     "key": "C",
+     "text": "Hold the dose and report possible toxicity"
+    },
+    {
+     "key": "D",
+     "text": "Give it and check her stool later"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Early signs of digoxin toxicity include nausea, vomiting and diarrhoea; older adults are at higher risk, so the nurse holds the dose and reports.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these may be toxicity signs"
+    },
+    {
+     "key": "B",
+     "rationale": "this raises toxicity risk"
+    },
+    {
+     "key": "D",
+     "rationale": "the signs need reporting now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.233, p.232",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart failure 1: left-sided and right-sided",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0025",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dumlao, 55, is three days after a long surgery. His left calf is red, warm and swollen, while the right looks normal. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Massage the calf to ease the swelling"
+    },
+    {
+     "key": "B",
+     "text": "Keep him in bed and report a possible clot"
+    },
+    {
+     "key": "C",
+     "text": "Help him walk around to improve the blood flow"
+    },
+    {
+     "key": "D",
+     "text": "Apply a tight bandage and reassess him tomorrow morning"
+    }
+   ],
+   "answer": "B",
+   "rationale": "One-sided leg swelling, redness, warmth and calf pain suggest DVT; the patient keeps bed rest, the leg is not massaged and the finding is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "massage is avoided"
+    },
+    {
+     "key": "C",
+     "rationale": "walking may move the clot"
+    },
+    {
+     "key": "D",
+     "rationale": "this delays reporting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.621",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Deep vein thrombosis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0026",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santiago, 55, has pernicious anemia. He asks whether he can just take vitamin B12 tablets instead of injections. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He lacks intrinsic factor, so he needs lifelong injections"
+    },
+    {
+     "key": "B",
+     "text": "Tablets work just as well as injections for everyone"
+    },
+    {
+     "key": "C",
+     "text": "Injections are needed only for the first few weeks"
+    },
+    {
+     "key": "D",
+     "text": "Eating more meat and eggs will replace the injections"
+    }
+   ],
+   "answer": "A",
+   "rationale": "People with pernicious anemia lack intrinsic factor and cannot absorb oral B12, so they need lifelong intramuscular B12.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "absorption needs intrinsic factor"
+    },
+    {
+     "key": "C",
+     "rationale": "they are lifelong in pernicious anemia"
+    },
+    {
+     "key": "D",
+     "rationale": "diet cannot fix absorption"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.324",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Vitamin B12 and folate deficiency anemias",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0027",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana is on a surgical ward where four patients are receiving or awaiting blood today. Whom should she check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman on her second unit for two hours with stable vital signs"
+    },
+    {
+     "key": "B",
+     "text": "A man whose transfusion ended an hour ago, resting"
+    },
+    {
+     "key": "C",
+     "text": "A man 10 minutes into his first unit"
+    },
+    {
+     "key": "D",
+     "text": "A woman waiting for her unit to arrive"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The most critical time to watch for a transfusion reaction is the first 15 minutes, so the patient just starting is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stable later on is less urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "the risk period has passed"
+    },
+    {
+     "key": "D",
+     "rationale": "no blood is running yet"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.645",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blood transfusion on the ward: the full procedure",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0112",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which blood test helps confirm that heart muscle has died in a heart attack?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Brain natriuretic peptide"
+    },
+    {
+     "key": "B",
+     "text": "Troponin"
+    },
+    {
+     "key": "C",
+     "text": "Serum digoxin level"
+    },
+    {
+     "key": "D",
+     "text": "Lipid profile"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Troponin is a protein of heart muscle cells that is released into the blood when the tissue dies, and it helps diagnose myocardial infarction.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it helps diagnose heart failure"
+    },
+    {
+     "key": "C",
+     "rationale": "it monitors a medicine"
+    },
+    {
+     "key": "D",
+     "rationale": "it shows cholesterol risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.577",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart attack on the ward: recognition and nursing care",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0113",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a person with peripheral arterial disease get calf cramps when walking that ease with rest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The leg veins cannot return the blood to the heart"
+    },
+    {
+     "key": "B",
+     "text": "A clot has formed in a deep vein"
+    },
+    {
+     "key": "C",
+     "text": "Narrowed arteries cannot meet the working muscles' oxygen needs"
+    },
+    {
+     "key": "D",
+     "text": "The muscles are short of calcium"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Intermittent claudication happens because working muscles need more oxygenated blood and arteries narrowed by atherosclerosis cannot supply it; the pain eases when activity stops.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is venous disease"
+    },
+    {
+     "key": "B",
+     "rationale": "that causes constant swelling"
+    },
+    {
+     "key": "D",
+     "rationale": "cramps here come from poor blood flow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.605",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peripheral arterial disease",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0114",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a low red cell count cause tiredness and breathlessness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fewer red cells carry less oxygen to the tissues"
+    },
+    {
+     "key": "B",
+     "text": "The lungs stop taking in air"
+    },
+    {
+     "key": "C",
+     "text": "The heart rate slows down too much"
+    },
+    {
+     "key": "D",
+     "text": "The blood becomes too thick to flow"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In anemia, fewer red cells and less hemoglobin mean the blood cannot carry enough oxygen, causing fatigue, weakness, pallor and shortness of breath.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the lungs work; the carrying is reduced"
+    },
+    {
+     "key": "C",
+     "rationale": "the heart often speeds up in anemia"
+    },
+    {
+     "key": "D",
+     "rationale": "thick blood is polycythemia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.614",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How blood problems cause poor oxygen delivery",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0115",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What happens in immune thrombocytopenia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The bone marrow makes too many platelets"
+    },
+    {
+     "key": "B",
+     "text": "The body's defences destroy its own platelets"
+    },
+    {
+     "key": "C",
+     "text": "Heparin causes clots and low platelets"
+    },
+    {
+     "key": "D",
+     "text": "Clotting factors are used up by widespread clots"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In immune thrombocytopenia, the immune system wrongly sees platelets as foreign and destroys them, so the count drops and bleeding risk rises.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the platelet count falls"
+    },
+    {
+     "key": "C",
+     "rationale": "that is HIT"
+    },
+    {
+     "key": "D",
+     "rationale": "that is DIC"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.628",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low platelets and immune platelet destruction",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0120",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ramon, 46, an office worker with high cholesterol, smokes and rarely exercises. His father had a heart attack. He asks what he can change to lower his heart risk. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach modifiable risks: smoking, diet, weight, activity"
+    },
+    {
+     "key": "B",
+     "text": "Tell him his family history makes it hopeless"
+    },
+    {
+     "key": "C",
+     "text": "Focus only on his father's history"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to start aspirin on his own"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Modifiable risk factors for coronary artery disease include high blood pressure, high cholesterol, smoking, obesity, inactivity and a diet high in saturated fat, sodium and sugar.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "family history cannot be changed, others can"
+    },
+    {
+     "key": "C",
+     "rationale": "that risk cannot be modified"
+    },
+    {
+     "key": "D",
+     "rationale": "medicine needs a prescriber"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.572",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Atherosclerosis and coronary artery disease",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0121",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Orbe, 44, is on IV antibiotics for infective endocarditis. He feels better after a week and asks to go home and stop treatment. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He can stop once the fever is gone"
+    },
+    {
+     "key": "B",
+     "text": "He can switch to herbal medicine at home"
+    },
+    {
+     "key": "C",
+     "text": "Treatment usually runs for several weeks to clear it"
+    },
+    {
+     "key": "D",
+     "text": "He only needs treatment if a rash appears"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Antibiotics are the cornerstone of endocarditis treatment and are usually given IV for several weeks to clear the organism.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "treatment continues for weeks"
+    },
+    {
+     "key": "B",
+     "rationale": "antibiotics are the treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "the infection needs full treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.642",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infection and inflammation of the heart: endocarditis, myocarditis, pericarditis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0122",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Kim is about to give digoxin to Mr. Lim, 72. She counts his apical pulse for one full minute and gets 54. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the dose, since 54 is close to normal"
+    },
+    {
+     "key": "B",
+     "text": "Give half the dose instead"
+    },
+    {
+     "key": "C",
+     "text": "Recheck the radial pulse and give it if 60"
+    },
+    {
+     "key": "D",
+     "text": "Hold the dose and notify the prescriber"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The apical pulse is counted for a full minute before digoxin; if it is below 60, the dose is withheld and the prescriber notified.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "below 60 calls for holding"
+    },
+    {
+     "key": "B",
+     "rationale": "dose changes need an order"
+    },
+    {
+     "key": "C",
+     "rationale": "the apical count decides"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.232",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart medicines on the ward: what to check before each dose",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0123",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ventura, 48, is two hours after a bowel operation. His drain output has increased, his pulse is 118 and his blood pressure is falling. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report possible bleeding and get urgent help"
+    },
+    {
+     "key": "B",
+     "text": "Record the drain output and recheck in four hours"
+    },
+    {
+     "key": "C",
+     "text": "Encourage him to walk to improve circulation"
+    },
+    {
+     "key": "D",
+     "text": "Give him a warm drink to raise his pressure"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Anemia from blood loss shows as tachycardia and hypotension; nurses monitor drain output and vital signs and act on signs of bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this may be bleeding"
+    },
+    {
+     "key": "C",
+     "rationale": "this delays care"
+    },
+    {
+     "key": "D",
+     "rationale": "this does not treat bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anemia from blood loss and from destroyed red cells",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0124",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Ramos, 26, has a blood count showing a low hemoglobin and red cells smaller than normal. The physician asks for iron studies. Which result is the nurse expecting next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "High B12, as in pernicious anemia"
+    },
+    {
+     "key": "B",
+     "text": "High platelets, as in polycythemia"
+    },
+    {
+     "key": "C",
+     "text": "Low folate, as in folate deficiency"
+    },
+    {
+     "key": "D",
+     "text": "Low iron, as in iron deficiency anemia"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Small red cells (microcytic anemia) mean the cells lack iron to form fully; common causes are iron deficiency anemia and thalassemia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "B12 lack gives large cells"
+    },
+    {
+     "key": "B",
+     "rationale": "platelets do not explain small cells"
+    },
+    {
+     "key": "C",
+     "rationale": "folate lack gives large cells"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.615",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading the blood count in anemia and bleeding",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0128",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Tina runs a hypertension clinic in a rural health unit with a trained aide. Today she has a new patient, two regular patients with stable readings, and one patient with a severe headache and very high reading. Which task fits the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain the new diagnosis to the new patient"
+    },
+    {
+     "key": "B",
+     "text": "Decide if the stable patients need fewer visits"
+    },
+    {
+     "key": "C",
+     "text": "Measure blood pressure of the two stable regular patients"
+    },
+    {
+     "key": "D",
+     "text": "Change the dose for a patient with high readings"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Routine vital signs of stable clients may be delegated, while assessment, teaching and unstable clients stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching is the nurse's task"
+    },
+    {
+     "key": "B",
+     "rationale": "this needs nursing judgment"
+    },
+    {
+     "key": "D",
+     "rationale": "dose changes need a prescriber"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.52",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "High blood pressure in adults 1: causes, damage and diagnosis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0129",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On the heart failure unit, Nurse Bea reviews the night report on her group. Whose bedside should she go to before the others?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman asking for a low-salt menu"
+    },
+    {
+     "key": "B",
+     "text": "A man more breathless than last night, with a weight gain overnight"
+    },
+    {
+     "key": "C",
+     "text": "A man with the same mild ankle swelling as yesterday"
+    },
+    {
+     "key": "D",
+     "text": "A woman due for discharge teaching on weights"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Increased breathlessness and rapid weight gain signal worsening fluid retention, so this patient is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is a teaching need"
+    },
+    {
+     "key": "C",
+     "rationale": "unchanged swelling is less urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching can follow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.601",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart failure 2: daily weight, fluid, salt and medicines",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0130",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Ferrer, 68, has a small abdominal aortic aneurysm being watched with scans. The nurse taught him how to slow its growth. Which statement shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I can skip my scans since I feel fine.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I will lift heavy sacks to keep strong.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I only need care if I feel a pulse in my belly.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I take my blood pressure medicine every day and stopped smoking.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Small aneurysms are monitored with imaging, while blood pressure control and stopping smoking slow progression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "regular imaging tracks its size"
+    },
+    {
+     "key": "B",
+     "rationale": "straining raises pressure"
+    },
+    {
+     "key": "C",
+     "rationale": "that may already be a warning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.634",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Aneurysm and aortic dissection",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0211",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which blood picture describes aplastic anemia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low red cells only, with normal others"
+    },
+    {
+     "key": "B",
+     "text": "Low red cells, white cells and platelets together"
+    },
+    {
+     "key": "C",
+     "text": "High red cells with low platelets"
+    },
+    {
+     "key": "D",
+     "text": "High white cells with normal red cells"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Aplastic anemia is a marked reduction or absence of all three major blood cell types: red cells, white cells and platelets.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "all three lines fall"
+    },
+    {
+     "key": "C",
+     "rationale": "red cells are low"
+    },
+    {
+     "key": "D",
+     "rationale": "that is not aplastic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.372",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Aplastic anemia",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0212",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is the most common type of transfusion reaction?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Acute hemolytic reaction"
+    },
+    {
+     "key": "B",
+     "text": "Anaphylaxis"
+    },
+    {
+     "key": "C",
+     "text": "Delayed hemolytic reaction"
+    },
+    {
+     "key": "D",
+     "text": "Febrile nonhemolytic reaction"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The febrile nonhemolytic reaction is the most common type, usually a temperature rise of about one degree over baseline.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is serious but less common"
+    },
+    {
+     "key": "B",
+     "rationale": "it is rare"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not the most common"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.645",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Transfusion reactions: types and what to do",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0216",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does a capillary refill time of two to three seconds tell the nurse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The heart rhythm is regular and steady"
+    },
+    {
+     "key": "B",
+     "text": "The patient has fluid overload in the legs"
+    },
+    {
+     "key": "C",
+     "text": "Blood flow to the tissue is adequate"
+    },
+    {
+     "key": "D",
+     "text": "The blood oxygen level is normal"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Capillary refill checks perfusion: after the nail bed blanches, pink colour should return within two to three seconds if blood flow is sufficient.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "refill tests perfusion, not rhythm"
+    },
+    {
+     "key": "B",
+     "rationale": "edema is checked by pressing the skin"
+    },
+    {
+     "key": "D",
+     "rationale": "saturation is measured by oximetry"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.533",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the heart and circulation",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0217",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An hour after angioplasty through the groin, Mr. Abad's dressing becomes soaked with fresh blood. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Change the dressing and recheck later"
+    },
+    {
+     "key": "B",
+     "text": "Raise the head of the bed to 90 degrees"
+    },
+    {
+     "key": "C",
+     "text": "Ask him to bend his leg to slow the flow"
+    },
+    {
+     "key": "D",
+     "text": "Apply firm pressure to the insertion site"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If bleeding recurs at a catheter insertion site, pressure is applied immediately and the site is watched closely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bleeding must be stopped first"
+    },
+    {
+     "key": "B",
+     "rationale": "this does not stop the bleeding"
+    },
+    {
+     "key": "C",
+     "rationale": "movement worsens bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.552",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care after angioplasty and after bypass surgery",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0218",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Valdez, 52, a market vendor, stands all day and has heavy, swollen legs from venous insufficiency. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Raise the legs above heart level when sitting"
+    },
+    {
+     "key": "B",
+     "text": "Keep the legs hanging down to rest them"
+    },
+    {
+     "key": "C",
+     "text": "Stand still for longer periods"
+    },
+    {
+     "key": "D",
+     "text": "Avoid walking to save her energy"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In venous insufficiency, the legs are raised above heart level to reduce swelling and improve venous return; regular calf exercise helps and prolonged standing is avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this increases pooling"
+    },
+    {
+     "key": "C",
+     "rationale": "prolonged standing worsens it"
+    },
+    {
+     "key": "D",
+     "rationale": "calf exercise helps venous return"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.617",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Venous disease: varicose veins, venous insufficiency and ulcers",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0219",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 32, starts oral iron for iron deficiency anemia. She drinks milk with every meal. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take iron only with a glass of milk"
+    },
+    {
+     "key": "B",
+     "text": "Take iron with vitamin C foods, not with milk"
+    },
+    {
+     "key": "C",
+     "text": "Take iron with tea to settle the stomach"
+    },
+    {
+     "key": "D",
+     "text": "Stop iron once the tiredness improves"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Foods high in vitamin C help iron absorption, while calcium-rich foods such as dairy can inhibit it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "calcium can block absorption"
+    },
+    {
+     "key": "C",
+     "rationale": "tea is not advised here"
+    },
+    {
+     "key": "D",
+     "rationale": "stores need rebuilding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.614",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Iron deficiency anemia",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0220",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lacsamana, 52, has sepsis and is now oozing blood from her IV sites. She has DIC. Before giving her usual medicines, which kind should the nurse question?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Medicines given by mouth"
+    },
+    {
+     "key": "B",
+     "text": "All antibiotics for her sepsis"
+    },
+    {
+     "key": "C",
+     "text": "Fluids given through the vein"
+    },
+    {
+     "key": "D",
+     "text": "Medicines that raise bleeding risk"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In DIC, clotting factors are used up and bleeding follows, so medicines that increase bleeding are questioned and bleeding precautions are kept.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the route is not the issue"
+    },
+    {
+     "key": "B",
+     "rationale": "sepsis treatment continues"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids are not the concern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.635",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.363",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Disseminated clotting and bleeding",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0225",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Alfredo, 61, has stable angina. Tonight his chest pain came at rest and did not go away after rest and his nitroglycerin. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him to sleep and recheck in the morning"
+    },
+    {
+     "key": "B",
+     "text": "Treat it as an emergency and get urgent medical help"
+    },
+    {
+     "key": "C",
+     "text": "Give a glass of warm water for possible gas pain"
+    },
+    {
+     "key": "D",
+     "text": "Record the pain and tell the physician at rounds"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Chest pain that does not resolve with rest or nitroglycerin is unstable angina, a warning of an impending heart attack that needs immediate medical attention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this pain may mean an impending heart attack"
+    },
+    {
+     "key": "C",
+     "rationale": "this delays emergency care"
+    },
+    {
+     "key": "D",
+     "rationale": "rounds are too late"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.574, p.575",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Angina: stable and unstable",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0226",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The monitor of Mr. Quiambao, 74, shows third-degree heart block. He is dizzy and his blood pressure is low. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give his scheduled beta blocker"
+    },
+    {
+     "key": "B",
+     "text": "Help him walk to see if he improves"
+    },
+    {
+     "key": "C",
+     "text": "Prepare for transcutaneous pacing and keep him on bed rest"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the next routine check"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Third-degree heart block needs quick intervention: telemetry, preparing for transcutaneous pacing, checking oxygen and electrolytes, bed rest and holding antiarrhythmics and beta blockers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these drugs are held"
+    },
+    {
+     "key": "B",
+     "rationale": "bed rest is kept"
+    },
+    {
+     "key": "D",
+     "rationale": "this rhythm needs quick action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "An introduction to abnormal heart rhythms and pacemakers",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0227",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Narciso, 69, is admitted with breathlessness and leg swelling. His brain natriuretic peptide result returns well above normal. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A result that supports heart failure"
+    },
+    {
+     "key": "B",
+     "text": "A result that confirms a heart attack"
+    },
+    {
+     "key": "C",
+     "text": "A result showing high cholesterol"
+    },
+    {
+     "key": "D",
+     "text": "A result showing dehydration"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Brain natriuretic peptide is a protein made by the heart and vessels; elevated levels commonly indicate heart failure.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "troponin is used for that"
+    },
+    {
+     "key": "C",
+     "rationale": "lipids are a separate test"
+    },
+    {
+     "key": "D",
+     "rationale": "it points to the heart"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.596",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading heart-related laboratory results",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0228",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lucio, 63, has polycythemia vera. Which problem does the nurse watch for most closely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low red cell count"
+    },
+    {
+     "key": "B",
+     "text": "Low blood sugar"
+    },
+    {
+     "key": "C",
+     "text": "Iron overload"
+    },
+    {
+     "key": "D",
+     "text": "Blood clots"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Polycythemia vera means excess abnormal red cells, raising the risk of blood clots; care focuses on preventing thrombosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the red cell count is high"
+    },
+    {
+     "key": "B",
+     "rationale": "not the main risk"
+    },
+    {
+     "key": "C",
+     "rationale": "not the main concern here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.352",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Polycythemia",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0347",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Distended neck veins with the patient at 45 degrees are linked with which condition?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Right-sided heart failure"
+    },
+    {
+     "key": "B",
+     "text": "Left-sided heart failure"
+    },
+    {
+     "key": "C",
+     "text": "Peripheral arterial disease"
+    },
+    {
+     "key": "D",
+     "text": "High blood pressure"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Jugular venous distention seen with the patient at 45 degrees points to right-sided heart failure; crackles at the lung bases point to left-sided failure.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "its sign is crackles in the lung bases"
+    },
+    {
+     "key": "C",
+     "rationale": "its signs are weak pulses and cool limbs"
+    },
+    {
+     "key": "D",
+     "rationale": "its sign is a raised reading"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.528",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the heart and circulation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0348",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Gomez, 58, is scheduled for a cardiac catheterization with dye tomorrow. He had hives after a CT scan last year. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him the dye used for the heart is different"
+    },
+    {
+     "key": "B",
+     "text": "Report his earlier contrast reaction to the team"
+    },
+    {
+     "key": "C",
+     "text": "Give him an antihistamine on her own before the test"
+    },
+    {
+     "key": "D",
+     "text": "Cancel the test and send him home"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A history of reaction to iodinated contrast must be reported, because contrast is used in catheterization and the client may need a different agent or premedication.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the nurse's call to make"
+    },
+    {
+     "key": "C",
+     "rationale": "medicines need an order"
+    },
+    {
+     "key": "D",
+     "rationale": "the team decides on changes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.550",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart tests: tracing, stress test, echo, catheterisation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0349",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a barangay health station, four adults wait for the nurse. Which one should the nurse attend to first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "BP 150/95 with no complaints, for a refill"
+    },
+    {
+     "key": "B",
+     "text": "BP 138/86 asking about home monitoring"
+    },
+    {
+     "key": "C",
+     "text": "BP 190/115 with new blurred vision this morning"
+    },
+    {
+     "key": "D",
+     "text": "BP 118/76 with a mild cough"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Severely raised BP (systolic 180 or more, or diastolic 110 or more) with new vision loss is a hypertensive emergency that the DOH guideline refers immediately.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "high but stable can wait briefly"
+    },
+    {
+     "key": "B",
+     "rationale": "this is a teaching need"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.263",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "High blood pressure in adults 1: causes, damage and diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0350",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Oscar, 67, has heart disease and is going home. The nurse wants him to notice early fluid build-up at home. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check his pulse only when he feels dizzy"
+    },
+    {
+     "key": "B",
+     "text": "Drink more water when his ankles swell"
+    },
+    {
+     "key": "C",
+     "text": "Wait for swelling before calling the clinic"
+    },
+    {
+     "key": "D",
+     "text": "Weigh himself daily and report a sudden gain"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A sudden change in weight is a probable sign of fluid volume overload, and edema can be hard to see, so daily weights help catch fluid build-up early.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pulse checks do not show fluid gain"
+    },
+    {
+     "key": "B",
+     "rationale": "more fluid worsens overload"
+    },
+    {
+     "key": "C",
+     "rationale": "a sudden weight gain shows fluid earlier"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.532",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the heart and circulation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0351",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Naty, 55, brings her home blood pressure notebook to the RHU. On her two medicines, her readings this month are mostly 142/90 to 148/94. Most of her readings are above her goal. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Readings within the DOH goal for her age"
+    },
+    {
+     "key": "B",
+     "text": "Readings above the DOH goal; doses may need review"
+    },
+    {
+     "key": "C",
+     "text": "Readings that need no action until next year"
+    },
+    {
+     "key": "D",
+     "text": "Readings that mean she should stop one medicine"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH goal for most hypertensive adults is below 130/80, and doses are titrated to the BP response, so readings above the goal are reported for review.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the goal is under 130/80 for most"
+    },
+    {
+     "key": "C",
+     "rationale": "doses are titrated to response"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping is not indicated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.254, p.255",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "High blood pressure in adults 2: lifestyle, medicines and teaching",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0352",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Javier, 62, has taken atorvastatin for two months. He calls the clinic to say his thigh muscles ache and his urine looks like tea. What should the nurse tell him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop and be seen today, since this may be muscle breakdown"
+    },
+    {
+     "key": "B",
+     "text": "Keep taking it, as muscle aches are normal"
+    },
+    {
+     "key": "C",
+     "text": "Drink less water to concentrate the urine"
+    },
+    {
+     "key": "D",
+     "text": "Double the dose to clear the cholesterol faster"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Statins can cause rhabdomyolysis, with muscle pain and weakness and tea-coloured urine, which can harm the kidneys, so it needs prompt assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "tea-coloured urine is a warning"
+    },
+    {
+     "key": "C",
+     "rationale": "this worsens kidney risk"
+    },
+    {
+     "key": "D",
+     "rationale": "this raises the risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.247",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Atherosclerosis and coronary artery disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0353",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lita, 58, has new sublingual nitroglycerin for angina. She asks how to take it when chest pain starts while she is walking. What should the nurse teach first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Swallow the tablet with water to act faster"
+    },
+    {
+     "key": "B",
+     "text": "Keep walking slowly until it starts to work"
+    },
+    {
+     "key": "C",
+     "text": "Sit down before placing a tablet under the tongue"
+    },
+    {
+     "key": "D",
+     "text": "Keep the tablets in a pill box in the sun"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The client sits down before placing a sublingual tablet under the tongue to dissolve, because nitroglycerin can cause hypotension and dizziness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is dissolved under the tongue"
+    },
+    {
+     "key": "B",
+     "rationale": "sitting is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "store them in the original container away from light"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.590",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Angina: stable and unstable",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0354",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Berto, 50, newly diagnosed with hypertension, says he loves salty dried fish and soy sauce. The physician wants lifestyle changes too. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use more soy sauce in place of table salt"
+    },
+    {
+     "key": "B",
+     "text": "Limit salt, as the DOH advises a daily sodium cap"
+    },
+    {
+     "key": "C",
+     "text": "Eat salty dried fish only on weekends and fiestas"
+    },
+    {
+     "key": "D",
+     "text": "Salt matters only if he also has kidney disease"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH guideline lists high dietary sodium as a risk factor and advises sodium intake under 1,500 mg a day with a healthy diet and exercise.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "soy sauce is also high in sodium"
+    },
+    {
+     "key": "C",
+     "rationale": "salt is limited every day"
+    },
+    {
+     "key": "D",
+     "rationale": "sodium limits apply in hypertension"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.255",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "High blood pressure in adults 2: lifestyle, medicines and teaching",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0355",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 57, is admitted to the ward with crushing chest pain and sweating. His saturation is 95 percent and he is anxious. Which action should the nurse take first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach him about cardiac rehabilitation"
+    },
+    {
+     "key": "B",
+     "text": "Start oxygen by face mask at once"
+    },
+    {
+     "key": "C",
+     "text": "Draw a lipid profile for tomorrow"
+    },
+    {
+     "key": "D",
+     "text": "Get a stat ECG"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For suspected MI, a stat ECG comes first; oxygen is given if saturation falls below 92 percent, with nitroglycerin and aspirin as ordered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching comes later"
+    },
+    {
+     "key": "B",
+     "rationale": "oxygen is given when saturation is below 92 percent"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.579",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart attack on the ward: recognition and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0356",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Fajardo, 60, is going home after coronary bypass surgery. He asks whether he will need any program after discharge. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A supervised cardiac rehabilitation program is usually advised"
+    },
+    {
+     "key": "B",
+     "text": "Strict bed rest at home for three months"
+    },
+    {
+     "key": "C",
+     "text": "No activity limits, so he can lift heavy things"
+    },
+    {
+     "key": "D",
+     "text": "Care is needed only if chest pain returns"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Cardiac rehabilitation, a supervised program of exercise, healthy lifestyle teaching and counselling, is typically prescribed after cardiac surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "activity is built up under supervision"
+    },
+    {
+     "key": "C",
+     "rationale": "activity follows guidance"
+    },
+    {
+     "key": "D",
+     "rationale": "rehabilitation is planned for recovery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.588",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care after angioplasty and after bypass surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0357",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do crackles at the lung bases point to left-sided heart failure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The right side fails, so fluid gathers in the legs"
+    },
+    {
+     "key": "B",
+     "text": "Fluid backs up into the lungs when the left side fails"
+    },
+    {
+     "key": "C",
+     "text": "An infection fills the small air sacs with pus"
+    },
+    {
+     "key": "D",
+     "text": "The airways tighten and trap air in the lungs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Crackles in the lung bases are a sign of left-sided failure, in which fluid backs up into the lungs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is right-sided failure"
+    },
+    {
+     "key": "C",
+     "rationale": "that is pneumonia"
+    },
+    {
+     "key": "D",
+     "rationale": "that is asthma or COPD"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.528",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart failure 1: left-sided and right-sided",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0358",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Simeon, 66, is having a suspected heart attack. The physician orders aspirin and nitroglycerin, and asks about pain relief. Why is aspirin given?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To relieve the chest pain within minutes"
+    },
+    {
+     "key": "B",
+     "text": "To bring down a fever from the heart attack"
+    },
+    {
+     "key": "C",
+     "text": "To widen the narrowed coronary arteries"
+    },
+    {
+     "key": "D",
+     "text": "To lower the chance of a clot forming"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In MI care, aspirin is given to reduce the chance of clot formation; nitroglycerin dilates the vessels, and morphine is no longer first-line.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nitroglycerin and analgesics relieve pain"
+    },
+    {
+     "key": "B",
+     "rationale": "fever is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "nitroglycerin dilates the vessels"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.579",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart attack on the ward: recognition and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0359",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are patients with heart failure asked to keep a daily weight record?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weight loss shows the heart muscle is growing stronger"
+    },
+    {
+     "key": "B",
+     "text": "Daily weight decides the dose of each of the medicines"
+    },
+    {
+     "key": "C",
+     "text": "A quick gain in weight shows fluid is building up"
+    },
+    {
+     "key": "D",
+     "text": "Weight shows how well the patient sleeps"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Weight gain over a day or a week indicates worsening fluid retention, so daily weights are kept in a journal and brought to follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weight does not measure muscle"
+    },
+    {
+     "key": "B",
+     "rationale": "it guides but does not set all doses"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not a sleep measure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.601",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart failure 2: daily weight, fluid, salt and medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0360",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A heart murmur on assessment most often suggests a problem with which part of the heart?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The valves"
+    },
+    {
+     "key": "B",
+     "text": "The coronary arteries"
+    },
+    {
+     "key": "C",
+     "text": "The pericardial sac"
+    },
+    {
+     "key": "D",
+     "text": "The pacemaker cells"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Abnormal heart sounds such as murmurs and gallops are linked to valve disease.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they cause chest pain when narrowed"
+    },
+    {
+     "key": "C",
+     "rationale": "it causes a rub"
+    },
+    {
+     "key": "D",
+     "rationale": "they affect rhythm"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.528",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Valve disease and rheumatic heart disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0361",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Gina, 50, is being treated for infective endocarditis. She suddenly has slurred speech and weakness of her right arm. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let her rest and check again in an hour"
+    },
+    {
+     "key": "B",
+     "text": "Give her a pain reliever and reassure her"
+    },
+    {
+     "key": "C",
+     "text": "Ask her to do arm exercises"
+    },
+    {
+     "key": "D",
+     "text": "Report it at once as a possible embolic event"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nurses watch for embolic events from vegetations in endocarditis; new slurred speech or weakness is a neurological sign to report at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this may be a stroke from an embolus"
+    },
+    {
+     "key": "B",
+     "rationale": "pain is not the issue"
+    },
+    {
+     "key": "C",
+     "rationale": "this delays urgent care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.642, p.640",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infection and inflammation of the heart: endocarditis, myocarditis, pericarditis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0362",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 70, has heart failure with leg swelling. She often eats instant noodles and canned meat. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink extra fluids to flush out the salt"
+    },
+    {
+     "key": "B",
+     "text": "Reduce sodium, which helps control fluid retention"
+    },
+    {
+     "key": "C",
+     "text": "Avoid all fruits to limit potassium"
+    },
+    {
+     "key": "D",
+     "text": "Eat processed food only twice a day"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Reducing sodium intake is crucial for managing fluid retention in heart failure; fluid may also be restricted in advanced stages.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluid may be restricted in heart failure"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the stated advice"
+    },
+    {
+     "key": "D",
+     "rationale": "sodium reduction is the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.599",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart failure 2: daily weight, fluid, salt and medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0363",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Pepe, 70, has atrial fibrillation. After starting rate-control medicine, his heart rate is checked again. Which finding shows the treatment is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His heart rate is now between 60 and 100"
+    },
+    {
+     "key": "B",
+     "text": "His heart rate is now 120 and still irregular"
+    },
+    {
+     "key": "C",
+     "text": "His rhythm shows a saw-tooth pattern"
+    },
+    {
+     "key": "D",
+     "text": "His heart rate is now 45"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Atrial fibrillation is considered rate-controlled when the rate is between 60 and 100; it is rapid when it stays above 100.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "over 100 is rapid AFib"
+    },
+    {
+     "key": "C",
+     "rationale": "that is atrial flutter"
+    },
+    {
+     "key": "D",
+     "rationale": "that is too slow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "An introduction to abnormal heart rhythms and pacemakers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0364",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a person with peripheral arterial disease told to let the legs dangle when sitting, unless there is swelling?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It helps venous blood flow back to the heart"
+    },
+    {
+     "key": "B",
+     "text": "It stretches the calf muscles"
+    },
+    {
+     "key": "C",
+     "text": "Gravity helps blood flow down to the feet"
+    },
+    {
+     "key": "D",
+     "text": "It prevents pressure sores on the heels"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Positioning that improves arterial blood flow, such as dangling the legs when sitting, is taught unless edema is present; crossing the legs is discouraged.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dangling does not help venous return"
+    },
+    {
+     "key": "B",
+     "rationale": "the aim is blood flow"
+    },
+    {
+     "key": "D",
+     "rationale": "the aim is blood flow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.611",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peripheral arterial disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0365",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What causes blood to pool in the legs in venous insufficiency?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plaque slowly narrowing the arteries of the legs"
+    },
+    {
+     "key": "B",
+     "text": "Weak or damaged valves in the leg veins"
+    },
+    {
+     "key": "C",
+     "text": "A clot blocking one of the deep leg veins"
+    },
+    {
+     "key": "D",
+     "text": "Low blood pressure coming from a weak heart"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Leg veins have one-way valves; when the valves are weakened or damaged, blood pools in the legs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is arterial disease"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a DVT"
+    },
+    {
+     "key": "D",
+     "rationale": "that is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.614",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Venous disease: varicose veins, venous insufficiency and ulcers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0366",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Fred, 78, has a new permanent pacemaker and is going home. He asks what to avoid. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep magnets off the device and never have an MRI"
+    },
+    {
+     "key": "B",
+     "text": "Avoid all electric fans and radios in the house"
+    },
+    {
+     "key": "C",
+     "text": "Avoid walking outside the house for six months"
+    },
+    {
+     "key": "D",
+     "text": "Avoid every kind of heart test from now on"
+    }
+   ],
+   "answer": "A",
+   "rationale": "People with an implanted pacemaker are cautioned about magnetic devices directly over it and should never undergo MRI imaging.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fans are not the warning given"
+    },
+    {
+     "key": "C",
+     "rationale": "activity is not banned"
+    },
+    {
+     "key": "D",
+     "rationale": "regular checks are needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.543",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "An introduction to abnormal heart rhythms and pacemakers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0367",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which three factors make up Virchow's triad?",
+   "options": [
+    {
+     "key": "A",
+     "text": "High BP, smoking and high cholesterol"
+    },
+    {
+     "key": "B",
+     "text": "Fever, tachycardia and low BP"
+    },
+    {
+     "key": "C",
+     "text": "Pain, pallor and pulselessness"
+    },
+    {
+     "key": "D",
+     "text": "Venous stasis, hypercoagulability and vein injury"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Virchow's triad, the three mechanisms behind a DVT, is venous stasis, hypercoagulability and injury to a vein.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are artery disease risks"
+    },
+    {
+     "key": "B",
+     "rationale": "these are sepsis signs"
+    },
+    {
+     "key": "C",
+     "rationale": "these are signs of arterial blockage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.620",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Deep vein thrombosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0368",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ising, 73, has an abdominal aortic aneurysm and a new order for a blood pressure medicine. He asks why he needs it if he feels fine. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It slowly dissolves the bulge in the artery wall"
+    },
+    {
+     "key": "B",
+     "text": "It prevents infection inside the artery wall"
+    },
+    {
+     "key": "C",
+     "text": "It lowers the force that can make the bulge grow"
+    },
+    {
+     "key": "D",
+     "text": "It is needed only on the day before surgery"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Medicines such as beta-blockers and ACE inhibitors control blood pressure and reduce the force on the vessels that can worsen an aneurysm.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "medicine does not remove it"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not an antibiotic"
+    },
+    {
+     "key": "D",
+     "rationale": "it is used for monitoring care too"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.634",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Aneurysm and aortic dissection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0369",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Liza, 29, has lupus. She says her fingers turn pale and then blue when she holds cold drinks or feels stressed. How should the nurse classify this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Peripheral arterial disease"
+    },
+    {
+     "key": "B",
+     "text": "Raynaud syndrome"
+    },
+    {
+     "key": "C",
+     "text": "Deep vein thrombosis"
+    },
+    {
+     "key": "D",
+     "text": "Buerger disease"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Raynaud syndrome causes the fingers to turn pale or blue with cold or stress, and it is common in people with lupus.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "PAD causes leg pain on walking"
+    },
+    {
+     "key": "C",
+     "rationale": "DVT causes leg swelling"
+    },
+    {
+     "key": "D",
+     "rationale": "that is a smoking-related disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1066",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.515",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Buerger's disease and Raynaud's phenomenon",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0370",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Bebe, 62, is on an anticoagulant for a deep vein clot. She brushes her teeth hard and her gums bleed. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her bleeding gums are expected"
+    },
+    {
+     "key": "B",
+     "text": "Give the next dose early"
+    },
+    {
+     "key": "C",
+     "text": "Teach her to massage the leg to dissolve the clot"
+    },
+    {
+     "key": "D",
+     "text": "Check her for other bleeding and report it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients on anticoagulants are kept on bleeding precautions with routine checks for signs of excessive bleeding, which are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bleeding must be watched and reported"
+    },
+    {
+     "key": "B",
+     "rationale": "this raises bleeding risk"
+    },
+    {
+     "key": "C",
+     "rationale": "massage is avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.627",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Deep vein thrombosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0371",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rey and an aide share six patients with heart disease this morning. What may the aide be asked to do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report any patient's complaint of dizziness to him"
+    },
+    {
+     "key": "B",
+     "text": "Give the oral heart medicines at 9 a.m."
+    },
+    {
+     "key": "C",
+     "text": "Titrate the heparin drip from the lab result"
+    },
+    {
+     "key": "D",
+     "text": "Teach a new patient about warfarin"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Assistive personnel cannot give medicines or provide new teaching, and titrating high-risk medicines stays with the nurse, but aides are encouraged to report concerns.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "giving medicines needs a licensed nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "titration is not delegated"
+    },
+    {
+     "key": "D",
+     "rationale": "new teaching is the nurse's task"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart medicines on the ward: what to check before each dose",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0372",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Castro, 65, with heart failure, is on furosemide. Her edema is less, and her morning labs are back. What should the nurse check next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her blood type and cross-match"
+    },
+    {
+     "key": "B",
+     "text": "Her sputum culture"
+    },
+    {
+     "key": "C",
+     "text": "Her serum potassium level"
+    },
+    {
+     "key": "D",
+     "text": "Her thyroid level"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Potent diuretics such as furosemide need strict intake and output, daily weights and serial potassium monitoring, because they deplete potassium.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not linked to the diuretic"
+    },
+    {
+     "key": "B",
+     "rationale": "not linked to the drug"
+    },
+    {
+     "key": "D",
+     "rationale": "not the key check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.452",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading heart-related laboratory results",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0373",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Datu, 54, is starting lisinopril, an ACE inhibitor. He plans to use a salt substitute to cut salt. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use the salt substitute freely"
+    },
+    {
+     "key": "B",
+     "text": "Stop the medicine if his mouth tastes odd"
+    },
+    {
+     "key": "C",
+     "text": "Take it only when his blood pressure is high"
+    },
+    {
+     "key": "D",
+     "text": "Avoid salt substitutes; report a lasting cough or swelling"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Patients on ACE inhibitors avoid salt substitutes and high-potassium foods, and report a persistent cough or angioedema.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "many contain potassium"
+    },
+    {
+     "key": "B",
+     "rationale": "taste change usually resolves"
+    },
+    {
+     "key": "C",
+     "rationale": "it is taken as directed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.244",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart medicines on the ward: what to check before each dose",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0374",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Remy, 77, takes warfarin for atrial fibrillation. Before her evening dose, the nurse sees new bruises on her arms. What should the nurse check before giving the dose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her latest INR result"
+    },
+    {
+     "key": "B",
+     "text": "Her blood sugar"
+    },
+    {
+     "key": "C",
+     "text": "Her urine colour only"
+    },
+    {
+     "key": "D",
+     "text": "Her sodium level"
+    }
+   ],
+   "answer": "A",
+   "rationale": "INR results are monitored before giving warfarin; vitamin K is its antidote, and unusual bleeding or bruising is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the key check for warfarin"
+    },
+    {
+     "key": "C",
+     "rationale": "bleeding signs and INR are checked"
+    },
+    {
+     "key": "D",
+     "rationale": "not the key check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.254",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading heart-related laboratory results",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0375",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Halfway through a busy night duty, Nurse Mae is told by the aide about several patients. Which one needs her attention most urgently?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with leg swelling that is unchanged since yesterday"
+    },
+    {
+     "key": "B",
+     "text": "A man asking about his low-salt diet before discharge"
+    },
+    {
+     "key": "C",
+     "text": "A man with new chest pain spreading to his jaw, sweating heavily"
+    },
+    {
+     "key": "D",
+     "text": "A woman due for her morning blood pressure tablet"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Chest pain that spreads to the jaw with heavy sweating is a warning sign of acute coronary syndrome and needs attention first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stable swelling can wait a little"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching can follow"
+    },
+    {
+     "key": "D",
+     "rationale": "a routine dose is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.54",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Assessing the heart and circulation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0376",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a free check-up at a mall, Rodel, 41, has a single reading of 146/92. He has no symptoms and asks if he has hypertension. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him he has hypertension and start a diet plan"
+    },
+    {
+     "key": "B",
+     "text": "Explain one reading cannot confirm it; arrange repeats"
+    },
+    {
+     "key": "C",
+     "text": "Tell him the reading is normal for his age"
+    },
+    {
+     "key": "D",
+     "text": "Refer him to the emergency room now"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH guideline says a single reading is not enough to confirm hypertension because of white coat and masked hypertension; it is confirmed with home, ambulatory or repeat office readings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one reading is not enough"
+    },
+    {
+     "key": "C",
+     "rationale": "it is above the normal range"
+    },
+    {
+     "key": "D",
+     "rationale": "he has no emergency signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.256",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "High blood pressure in adults 1: causes, damage and diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0377",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What happens in the arteries in atherosclerosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The artery walls widen and form a bulge"
+    },
+    {
+     "key": "B",
+     "text": "A clot forms in one of the deep leg veins"
+    },
+    {
+     "key": "C",
+     "text": "The vein valves weaken and blood pools there"
+    },
+    {
+     "key": "D",
+     "text": "Fatty plaque builds up in the artery lining"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In atherosclerosis, cholesterol, LDL deposits and wastes build up as plaque in the artery lining, causing inflammation and narrowing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that describes an aneurysm"
+    },
+    {
+     "key": "B",
+     "rationale": "that is a deep vein thrombosis"
+    },
+    {
+     "key": "C",
+     "rationale": "that is venous insufficiency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.564",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Atherosclerosis and coronary artery disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0378",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosing, 64, has chest pain and is being treated for a possible heart attack. Her saturation on room air drops to 89 percent. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start oxygen as ordered or by protocol"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the ECG result before any oxygen"
+    },
+    {
+     "key": "C",
+     "text": "Lay her flat to rest the heart"
+    },
+    {
+     "key": "D",
+     "text": "Give her water to calm her"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Oxygen is given when saturation falls below 92 percent, or per agency protocol, to keep oxygen supply to the heart muscle.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "low saturation calls for oxygen now"
+    },
+    {
+     "key": "C",
+     "rationale": "flat lying does not raise oxygen"
+    },
+    {
+     "key": "D",
+     "rationale": "this does not treat hypoxia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.579",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart attack on the ward: recognition and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0379",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group of findings fits right-sided heart failure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Night breathlessness and pink frothy sputum"
+    },
+    {
+     "key": "B",
+     "text": "Swollen abdomen, enlarged liver and leg swelling"
+    },
+    {
+     "key": "C",
+     "text": "Crackles in both lungs and orthopnea at night"
+    },
+    {
+     "key": "D",
+     "text": "Cool pale legs with hair loss"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Right-sided failure backs blood into the body: ascites, hepatomegaly, jugular venous distention and leg edema are its signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are left-sided signs"
+    },
+    {
+     "key": "C",
+     "rationale": "these are left-sided signs"
+    },
+    {
+     "key": "D",
+     "rationale": "these are arterial signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.528",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart failure 1: left-sided and right-sided",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0380",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Chronic rheumatic heart disease is a major cause of which valve problem in children?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Aortic aneurysm"
+    },
+    {
+     "key": "B",
+     "text": "Pulmonary embolism"
+    },
+    {
+     "key": "C",
+     "text": "Mitral stenosis"
+    },
+    {
+     "key": "D",
+     "text": "Tricuspid atresia"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO's hospital care book notes that chronic rheumatic heart disease is a major cause of mitral valve stenosis in children.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a vessel bulge"
+    },
+    {
+     "key": "B",
+     "rationale": "that is a clot"
+    },
+    {
+     "key": "D",
+     "rationale": "that is a birth defect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.146",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Valve disease and rheumatic heart disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0381",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Lorna, 72, has had a permanent pacemaker for a year. She thinks that once it is in, she never needs to have it checked. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The battery never needs any checking at all"
+    },
+    {
+     "key": "B",
+     "text": "It needs regular checks of leads and battery"
+    },
+    {
+     "key": "C",
+     "text": "It is checked only if she faints or falls"
+    },
+    {
+     "key": "D",
+     "text": "Each check requires a new operation in hospital"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A permanent pacemaker is checked or interrogated periodically, often remotely, for rhythm, lead and generator function and battery life.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "battery life is checked"
+    },
+    {
+     "key": "C",
+     "rationale": "checks are routine"
+    },
+    {
+     "key": "D",
+     "rationale": "checks are often done remotely"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.543",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "An introduction to abnormal heart rhythms and pacemakers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0382",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Carlos, 60, has venous insufficiency. He bought compression stockings at a drugstore and plans to wear them without help. What safety advice should the nurse give?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Get them properly fitted and check the skin for breakdown"
+    },
+    {
+     "key": "B",
+     "text": "Wear a smaller size for a tighter effect"
+    },
+    {
+     "key": "C",
+     "text": "Wear them only on days when the legs are swollen"
+    },
+    {
+     "key": "D",
+     "text": "Rub herbal oil under them each morning"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses explain the purpose of compression stockings, help with proper fitting, teach how to put them on and remove them, and teach the client to check for skin breakdown.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "proper fitting is advised"
+    },
+    {
+     "key": "C",
+     "rationale": "they are used to prevent pooling"
+    },
+    {
+     "key": "D",
+     "rationale": "no remedy is part of this advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.617",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Venous disease: varicose veins, venous insufficiency and ulcers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0383",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Vilma, 66, has an abdominal aortic aneurysm. The nurse asked her which signs need urgent care. Which answer shows she understands?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Mild tiredness after a long walk.\""
+    },
+    {
+     "key": "B",
+     "text": "\"A dry mouth in the morning.\""
+    },
+    {
+     "key": "C",
+     "text": "\"A small bruise on my arm.\""
+    },
+    {
+     "key": "D",
+     "text": "\"A throbbing in my belly with sudden severe pain.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "A ruptured or tearing abdominal aneurysm shows as a pulsation in the abdomen with sudden severe pain and signs of bleeding, which needs urgent care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not an aneurysm warning"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not an aneurysm sign"
+    },
+    {
+     "key": "C",
+     "rationale": "a bruise is not an aneurysm sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.468",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Aneurysm and aortic dissection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0384",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the potassium level checked before giving digoxin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "High potassium makes digoxin work less"
+    },
+    {
+     "key": "B",
+     "text": "Digoxin is made from potassium"
+    },
+    {
+     "key": "C",
+     "text": "Low potassium increases digoxin's effect and toxicity"
+    },
+    {
+     "key": "D",
+     "text": "Potassium shows if the dose was taken"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypokalemia increases the effect of digoxin and can cause digoxin toxicity, so serum potassium is closely monitored.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "low potassium is the stated danger"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.232",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart medicines on the ward: what to check before each dose",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0385",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the blood, what carries most of the oxygen to the tissues?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plasma water"
+    },
+    {
+     "key": "B",
+     "text": "Hemoglobin inside red cells"
+    },
+    {
+     "key": "C",
+     "text": "Platelets"
+    },
+    {
+     "key": "D",
+     "text": "White cells"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Oxygen does not dissolve well in liquid, so it binds to hemoglobin in red cells to form oxyhemoglobin and travels to the tissues.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "only a little oxygen dissolves in it"
+    },
+    {
+     "key": "C",
+     "rationale": "they help clotting"
+    },
+    {
+     "key": "D",
+     "rationale": "they fight infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.358",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How blood problems cause poor oxygen delivery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0386",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Totoy, 60, has iron deficiency anemia. He mentions that his stools have been black and tarry for weeks, before he started any iron. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report possible bleeding from the gut"
+    },
+    {
+     "key": "B",
+     "text": "Reassure him that iron always darkens stool"
+    },
+    {
+     "key": "C",
+     "text": "Advise more leafy vegetables"
+    },
+    {
+     "key": "D",
+     "text": "Give a laxative for the dark stool"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Iron deficiency can come from blood loss such as gastrointestinal bleeding; nurses assess and report signs of bleeding such as bloody stools.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "he was not taking iron yet"
+    },
+    {
+     "key": "C",
+     "rationale": "the cause must be found"
+    },
+    {
+     "key": "D",
+     "rationale": "this misses the bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.614, p.616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Iron deficiency anemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0387",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which protein made in the stomach is needed to absorb vitamin B12?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pepsin"
+    },
+    {
+     "key": "B",
+     "text": "Gastrin"
+    },
+    {
+     "key": "C",
+     "text": "Intrinsic factor"
+    },
+    {
+     "key": "D",
+     "text": "Albumin"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Parietal and chief cells of the stomach make intrinsic factor, a protein needed for vitamin B12 absorption in the small intestine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it digests protein"
+    },
+    {
+     "key": "B",
+     "rationale": "it is a stomach hormone"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a blood protein"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.613",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Vitamin B12 and folate deficiency anemias",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0388",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Linda, 58, has severe anemia. She becomes short of breath when she bathes, dresses and eats breakfast one after another. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Finish all her care quickly in one session"
+    },
+    {
+     "key": "B",
+     "text": "Keep her in bed and stop all activity"
+    },
+    {
+     "key": "C",
+     "text": "Increase her oxygen without an order"
+    },
+    {
+     "key": "D",
+     "text": "Space out her care with rest periods in between"
+    }
+   ],
+   "answer": "D",
+   "rationale": "To avoid fatigue in anemia, daily activities are clustered with planned rest periods, and fall precautions are used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this tires her more"
+    },
+    {
+     "key": "B",
+     "rationale": "rest periods, not total rest, are advised"
+    },
+    {
+     "key": "C",
+     "rationale": "oxygen needs a prescription"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How blood problems cause poor oxygen delivery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0389",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lorna, 24, has aplastic anemia. During the morning check she has new tiny red spots on her legs, bleeding gums and a temperature of 38.5 °C. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Petechiae, gum oozing and fever from low counts"
+    },
+    {
+     "key": "B",
+     "text": "Signs of a mild skin allergy to her soap"
+    },
+    {
+     "key": "C",
+     "text": "Signs of iron deficiency from poor diet only"
+    },
+    {
+     "key": "D",
+     "text": "Signs of normal recovery after her treatment"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Low platelets in aplastic anemia cause petechiae and bleeding gums, and low white cells raise infection risk, so these signs are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the spots are petechiae"
+    },
+    {
+     "key": "C",
+     "rationale": "the picture is low platelets and white cells"
+    },
+    {
+     "key": "D",
+     "rationale": "these are warning signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.374",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Aplastic anemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0390",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tolentino, 29, has thalassemia trait and is planning to start a family with her husband. What should the nurse include in teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid all pregnancies"
+    },
+    {
+     "key": "B",
+     "text": "Genetic counselling before a pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "The trait never affects children"
+    },
+    {
+     "key": "D",
+     "text": "Start iron tablets for the trait"
+    }
+   ],
+   "answer": "B",
+   "rationale": "People with thalassemia or its trait may need genetic counselling when they plan a family, along with regular blood surveillance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "counselling, not a ban, is advised"
+    },
+    {
+     "key": "C",
+     "rationale": "it can be inherited"
+    },
+    {
+     "key": "D",
+     "rationale": "iron is not the treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.621",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Inherited anemias: thalassemia and sickle cell disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0391",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Myrna, 66, has anemia with a hemoglobin that keeps falling. She has heavy menstrual bleeding history, takes warfarin and her INR is high. Which action is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her iron and recheck in a month"
+    },
+    {
+     "key": "B",
+     "text": "Encourage a high-protein diet"
+    },
+    {
+     "key": "C",
+     "text": "Report the high INR so reversal can be ordered"
+    },
+    {
+     "key": "D",
+     "text": "Teach her to keep a menstrual diary"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nursing care for anemia from bleeding can include giving vitamin K, as ordered, to reverse a high INR from warfarin, with serial hemoglobin checks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the bleeding cause needs action"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this does not address the INR"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anemia from blood loss and from destroyed red cells",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0392",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cabrera, 40, has aplastic anemia with a very low platelet count. He has a headache and asks for his usual aspirin. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the aspirin with food to protect her stomach"
+    },
+    {
+     "key": "B",
+     "text": "Give ibuprofen instead of aspirin for the headache"
+    },
+    {
+     "key": "C",
+     "text": "Give the aspirin with a cup of ginger tea"
+    },
+    {
+     "key": "D",
+     "text": "Withhold aspirin and ask the prescriber for another option"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With low platelets, medicines and supplements that increase bleeding, such as aspirin, NSAIDs, warfarin, heparin, clopidogrel and ginger, are avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "aspirin raises bleeding risk"
+    },
+    {
+     "key": "B",
+     "rationale": "NSAIDs also raise bleeding risk"
+    },
+    {
+     "key": "C",
+     "rationale": "ginger also increases bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.363, p.377",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Aplastic anemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0393",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ibañez, 59, with polycythemia vera, drinks little water and stays in bed most of the day. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her on bed rest to save energy"
+    },
+    {
+     "key": "B",
+     "text": "Promote fluids and help her move about"
+    },
+    {
+     "key": "C",
+     "text": "Restrict fluids to reduce blood volume"
+    },
+    {
+     "key": "D",
+     "text": "Give iron to strengthen her blood"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nurses help prevent clots in polycythemia vera by promoting adequate hydration and mobility and giving prescribed medicines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "immobility raises clot risk"
+    },
+    {
+     "key": "C",
+     "rationale": "hydration is encouraged"
+    },
+    {
+     "key": "D",
+     "rationale": "iron is not the treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.352",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Polycythemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0394",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Fely, 45, has a very low platelet count. Her morning care is due and her injection for nausea is ordered IM. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the IM injection and press for a minute"
+    },
+    {
+     "key": "B",
+     "text": "Shave her legs with a razor blade"
+    },
+    {
+     "key": "C",
+     "text": "Use a soft toothbrush and ask about a non-IM route"
+    },
+    {
+     "key": "D",
+     "text": "Give a rectal suppository for the nausea"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clients with low platelets are protected from bleeding: no IM injections, a soft toothbrush, an electric razor and no rectal suppositories.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "IM injections are avoided"
+    },
+    {
+     "key": "B",
+     "rationale": "an electric razor is used"
+    },
+    {
+     "key": "D",
+     "rationale": "rectal routes are avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.363",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low platelets and immune platelet destruction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0395",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Belen, 50, has severe sepsis. He now has bleeding gums and oozing from puncture sites, and his toes look mottled and cold from small clots. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An allergic reaction to his new antibiotic drip"
+    },
+    {
+     "key": "B",
+     "text": "Simple bruising left over from many blood draws"
+    },
+    {
+     "key": "C",
+     "text": "Iron deficiency from poor food intake in hospital"
+    },
+    {
+     "key": "D",
+     "text": "Clots and blood loss at once, as in DIC"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Disseminated intravascular coagulation triggers clotting that uses up clotting factors, causing a mix of clotting and bleeding; sepsis is a trigger.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the pattern is a clotting disorder"
+    },
+    {
+     "key": "B",
+     "rationale": "clots and bleeding together are serious"
+    },
+    {
+     "key": "C",
+     "rationale": "this does not cause clots and bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.635",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Disseminated clotting and bleeding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0396",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ong, 61, is newly diagnosed with polycythemia vera. He asks what the main treatment will be. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Regular scheduled removal of blood"
+    },
+    {
+     "key": "B",
+     "text": "Daily iron tablets"
+    },
+    {
+     "key": "C",
+     "text": "Monthly blood transfusions"
+    },
+    {
+     "key": "D",
+     "text": "Lifelong B12 injections"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The primary treatment for polycythemia vera is routinely scheduled phlebotomy to lower the red cell mass.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "iron is for anemia"
+    },
+    {
+     "key": "C",
+     "rationale": "he has too many red cells"
+    },
+    {
+     "key": "D",
+     "rationale": "that treats pernicious anemia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.351",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Polycythemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0397",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are baseline vital signs taken before a blood transfusion starts?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To decide the patient's blood type"
+    },
+    {
+     "key": "B",
+     "text": "To decide the size of the IV needle"
+    },
+    {
+     "key": "C",
+     "text": "To meet a rule with no clinical use"
+    },
+    {
+     "key": "D",
+     "text": "To spot changes that signal a reaction"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Baseline temperature, pulse, blood pressure and breathing are taken before the transfusion so that deviations signalling a reaction can be noticed quickly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "blood typing is a lab test"
+    },
+    {
+     "key": "B",
+     "rationale": "needle choice is separate"
+    },
+    {
+     "key": "C",
+     "rationale": "it has a clear purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.644",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blood transfusion on the ward: the full procedure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0398",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ten minutes into a unit of red cells, Mr. Uy, 62, develops itchy hives but has normal breathing and blood pressure. The physician is contacted. Which medicine is usually used to relieve this kind of reaction?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Acetaminophen for the itch"
+    },
+    {
+     "key": "B",
+     "text": "Normal saline only"
+    },
+    {
+     "key": "C",
+     "text": "An antihistamine such as diphenhydramine"
+    },
+    {
+     "key": "D",
+     "text": "Vitamin K by injection"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An allergic reaction to donor proteins often needs no stop in the transfusion because diphenhydramine may give enough relief; serious anaphylaxis is rare.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it treats fever reactions"
+    },
+    {
+     "key": "B",
+     "rationale": "saline keeps the line open"
+    },
+    {
+     "key": "D",
+     "rationale": "it reverses warfarin"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.645",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Transfusion reactions: types and what to do",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0399",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the aim of the National Voluntary Blood Services Program?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Free blood for private hospitals only"
+    },
+    {
+     "key": "B",
+     "text": "Adequate, safe and accessible blood for all"
+    },
+    {
+     "key": "C",
+     "text": "Paid blood donation centres in each town"
+    },
+    {
+     "key": "D",
+     "text": "Blood only for disaster victims"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH program's vision is safe blood for all, and its mission is adequate, safe and accessible blood through voluntary donation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the aim is safe blood for all"
+    },
+    {
+     "key": "C",
+     "rationale": "donation is voluntary"
+    },
+    {
+     "key": "D",
+     "rationale": "it serves all needs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH CHD Cordillera Program Briefer, DOH, 2020",
+     "page": "p.55",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Voluntary blood donation and the blood services law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0400",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the usual hospital policy, how many registered nurses check a blood unit against the patient before it is hung?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Two"
+    },
+    {
+     "key": "B",
+     "text": "One"
+    },
+    {
+     "key": "C",
+     "text": "Three"
+    },
+    {
+     "key": "D",
+     "text": "None, the blood bank checks it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Institutional policies require two registered nurses to verify patient details, consent, product type, unit number and expiry before transfusion.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "policy requires two"
+    },
+    {
+     "key": "C",
+     "rationale": "two is the usual rule"
+    },
+    {
+     "key": "D",
+     "rationale": "bedside checking is required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.644",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blood transfusion on the ward: the full procedure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0401",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A blood count for Mr. Garcia, 69, shows a very low hemoglobin. He is pale, dizzy on standing and his heart rate is fast. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Walk him to the toilet to test his strength"
+    },
+    {
+     "key": "B",
+     "text": "Give an iron tablet from the ward stock"
+    },
+    {
+     "key": "C",
+     "text": "Put fall precautions in place and report"
+    },
+    {
+     "key": "D",
+     "text": "Recheck the count next week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nursing care for anemia includes frequent vital signs and fall precautions to reduce harm while the cause is treated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he is at risk of falling"
+    },
+    {
+     "key": "B",
+     "rationale": "medicines need an order"
+    },
+    {
+     "key": "D",
+     "rationale": "he needs action now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading the blood count in anemia and bleeding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0402",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 45, has large red cells on her blood count and numbness in her feet. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start iron tablets for her small red cells"
+    },
+    {
+     "key": "B",
+     "text": "A full nerve check, since B12 lack is likely"
+    },
+    {
+     "key": "C",
+     "text": "Reassure her the numbness is not related"
+    },
+    {
+     "key": "D",
+     "text": "Advise her to cut down her meat intake"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Large red cells (macrocytic) point to B12 or folate deficiency; B12 lack also has neurological effects, so a full neurological assessment is done.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "her cells are large"
+    },
+    {
+     "key": "C",
+     "rationale": "numbness fits B12 lack"
+    },
+    {
+     "key": "D",
+     "rationale": "meat supplies B12"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.615",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.325",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading the blood count in anemia and bleeding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0403",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Dizon, 64, was treated for anemia. Which finding shows the care plan has worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He still needs to rest after walking a few steps"
+    },
+    {
+     "key": "B",
+     "text": "His pulse is still fast at rest"
+    },
+    {
+     "key": "C",
+     "text": "He fainted once this week"
+    },
+    {
+     "key": "D",
+     "text": "He finishes his daily activities with less fatigue"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Outcomes for anemia care include vital signs back to target, no syncope, better intake of B12, iron and folate, and less fatigue so the patient can complete daily activities.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this shows little change"
+    },
+    {
+     "key": "B",
+     "rationale": "tachycardia is a sign of anemia"
+    },
+    {
+     "key": "C",
+     "rationale": "syncope should have resolved"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.617",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading the blood count in anemia and bleeding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0404",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the mean corpuscular volume on a blood count describe?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The average size of a red cell"
+    },
+    {
+     "key": "B",
+     "text": "The number of platelets"
+    },
+    {
+     "key": "C",
+     "text": "The amount of iron in the blood"
+    },
+    {
+     "key": "D",
+     "text": "The hemoglobin per white cell"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The mean corpuscular volume (MCV) describes the average size of a red blood cell; MCHC describes the hemoglobin concentration in a red cell.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is the platelet count"
+    },
+    {
+     "key": "C",
+     "rationale": "that is an iron study"
+    },
+    {
+     "key": "D",
+     "rationale": "white cells do not carry it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.615",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading the blood count in anemia and bleeding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0405",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse check for delayed capillary refill and a low pulse oximetry reading in a patient with anemia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They show the kidneys are failing"
+    },
+    {
+     "key": "B",
+     "text": "They show a new infection"
+    },
+    {
+     "key": "C",
+     "text": "They are signs that tissues are poorly perfused"
+    },
+    {
+     "key": "D",
+     "text": "They confirm the anemia is from iron loss"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Objective signs of anemia include pale skin and mucous membranes, delayed capillary refill, hypotension, tachycardia and low pulse oximetry, showing decreased perfusion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they reflect perfusion"
+    },
+    {
+     "key": "B",
+     "rationale": "these are not infection signs"
+    },
+    {
+     "key": "D",
+     "rationale": "they do not show the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How blood problems cause poor oxygen delivery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0406",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ate Joan, 27, is taking ferrous sulfate tablets and complains of hard stools. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat more fibre and drink more fluids"
+    },
+    {
+     "key": "B",
+     "text": "Stop the iron until her stools soften"
+    },
+    {
+     "key": "C",
+     "text": "Take double doses every other day"
+    },
+    {
+     "key": "D",
+     "text": "Take the iron with milk to soften stools"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Constipation is a common side effect of iron, so fibre and fluids are encouraged; iron can also make stools black or greenish-black.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "constipation can be prevented"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "milk can block iron"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.313",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Iron deficiency anemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0407",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group is at risk of vitamin B12 deficiency from diet alone?",
+   "options": [
+    {
+     "key": "A",
+     "text": "People who eat a lot of red meat"
+    },
+    {
+     "key": "B",
+     "text": "Strict vegans who eat no animal foods"
+    },
+    {
+     "key": "C",
+     "text": "People who drink milk daily"
+    },
+    {
+     "key": "D",
+     "text": "People who take iron tablets"
+    }
+   ],
+   "answer": "B",
+   "rationale": "People on a strict vegetarian (vegan) diet with no animal products are at risk of not taking in enough vitamin B12.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "meat contains B12"
+    },
+    {
+     "key": "C",
+     "rationale": "milk is an animal food"
+    },
+    {
+     "key": "D",
+     "rationale": "iron does not cause B12 lack"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.317",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Vitamin B12 and folate deficiency anemias",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0408",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Cora, 50, has aplastic anemia and is on immunosuppressive therapy. She wants to stop her medicines because she feels weak anyway. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Agree that weakness means the drugs are useless"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to halve the doses on her own"
+    },
+    {
+     "key": "C",
+     "text": "Suggest herbal supplements instead"
+    },
+    {
+     "key": "D",
+     "text": "Explain why the treatment plan and follow-up matter"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nurses make sure prescribed immunosuppressive or growth factor medicines are given and explain the importance of following the treatment plan and follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weakness is part of the disease"
+    },
+    {
+     "key": "B",
+     "rationale": "changes need the prescriber"
+    },
+    {
+     "key": "C",
+     "rationale": "they may add risks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.377",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Aplastic anemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0409",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jenny shares a medical ward with an aide. A patient with sickle cell disease is admitted in a pain crisis, and another is a stable thalassemia patient for routine monitoring. Which task can go to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Remind the second patient to drink fluids as planned"
+    },
+    {
+     "key": "B",
+     "text": "Start the IV fluids for the patient in crisis"
+    },
+    {
+     "key": "C",
+     "text": "Assess the crisis patient's pain level"
+    },
+    {
+     "key": "D",
+     "text": "Teach the crisis patient about triggers"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Assistive personnel can reinforce a plan already made, but assessment, medicines, IV therapy and new teaching stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "starting IV therapy needs a nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "assessment needs nursing judgment"
+    },
+    {
+     "key": "D",
+     "rationale": "new teaching is the nurse's task"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Inherited anemias: thalassemia and sickle cell disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0410",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a transfusion for anemia, Mr. Robles, 40, suddenly complains of low back pain and chills, and his blood pressure drops. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Slow the transfusion and recheck later"
+    },
+    {
+     "key": "B",
+     "text": "Stop the transfusion"
+    },
+    {
+     "key": "C",
+     "text": "Give acetaminophen and continue"
+    },
+    {
+     "key": "D",
+     "text": "Call the blood bank before doing anything"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Low back pain, chills and hypotension suggest an acute hemolytic reaction from ABO mismatch; the first step is to stop the transfusion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it must be stopped"
+    },
+    {
+     "key": "C",
+     "rationale": "this suggests a hemolytic reaction"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.645, p.646",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anemia from blood loss and from destroyed red cells",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0411",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Pia gets four patients on a hematology ward. Each has a blood disorder. Who needs her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with polycythemia asking about her itchy skin"
+    },
+    {
+     "key": "B",
+     "text": "A man with iron deficiency who feels tired"
+    },
+    {
+     "key": "C",
+     "text": "A woman with thalassemia trait asking about counselling"
+    },
+    {
+     "key": "D",
+     "text": "A man with polycythemia and new sudden leg swelling and calf pain"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Polycythemia raises clot risk; sudden calf pain and leg swelling suggest a thrombosis and need urgent attention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "itching is common and less urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "fatigue is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a teaching need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.348, p.621",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Polycythemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0412",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lito, 35, has immune thrombocytopenia. He falls in the bathroom and hits his head but says he feels fine. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let him rest since he feels fine"
+    },
+    {
+     "key": "B",
+     "text": "Give aspirin for a possible headache"
+    },
+    {
+     "key": "C",
+     "text": "Check him closely and notify the provider"
+    },
+    {
+     "key": "D",
+     "text": "Apply heat to the bump"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Fall precautions are used because falls carry a high risk of internal bleeding in low platelets; any bleeding is acted on and the provider notified.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "internal bleeding risk is high"
+    },
+    {
+     "key": "B",
+     "rationale": "aspirin raises bleeding risk"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the priority"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.363",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low platelets and immune platelet destruction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0413",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Ester's husband is with her as she is treated for DIC. He wants to clean her mouth because her gums bleed. What should the nurse teach him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use a firm brush to remove the blood"
+    },
+    {
+     "key": "B",
+     "text": "Use a soft toothbrush or swab, gently"
+    },
+    {
+     "key": "C",
+     "text": "Use dental floss to clear the gums"
+    },
+    {
+     "key": "D",
+     "text": "Skip mouth care until the bleeding stops"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Bleeding precautions include using a soft toothbrush; if bleeding occurs, pressure is applied and the provider notified.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "firm brushing can cause more bleeding"
+    },
+    {
+     "key": "C",
+     "rationale": "flossing can injure gums"
+    },
+    {
+     "key": "D",
+     "rationale": "gentle care continues"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.363",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Disseminated clotting and bleeding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0414",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Navarro, 70, is to receive packed red cells. Her IV line has dextrose running. Which fluid should the nurse use to prime the blood tubing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal saline"
+    },
+    {
+     "key": "B",
+     "text": "The dextrose already running"
+    },
+    {
+     "key": "C",
+     "text": "Lactated Ringer's"
+    },
+    {
+     "key": "D",
+     "text": "Sterile water"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Normal saline is the fluid used with blood products, for example to flush the line and keep the vein open if a reaction occurs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dextrose is not used with blood"
+    },
+    {
+     "key": "C",
+     "rationale": "not the solution used in this source"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not an IV infusion fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.646",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blood transfusion on the ward: the full procedure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0761",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOH classification for adult Filipinos, why is a reading of 130/84 called borderline?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is the goal reading for treated patients"
+    },
+    {
+     "key": "B",
+     "text": "It is above normal but below hypertension"
+    },
+    {
+     "key": "C",
+     "text": "It is the level where medicines must start"
+    },
+    {
+     "key": "D",
+     "text": "It is normal for adults over 40"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH classes are normal below 120/80, borderline 120 to 139 over 80 to 89, and hypertension 140/90 or more.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the goal is under 130/80"
+    },
+    {
+     "key": "C",
+     "rationale": "hypertension starts at 140/90"
+    },
+    {
+     "key": "D",
+     "rationale": "normal is under 120/80"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.256",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "High blood pressure in adults 2: lifestyle, medicines and teaching",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0762",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ilagan, 35, has known rheumatic heart disease and comes to the RHU for a routine visit. What should the nurse check next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "That she has stopped all antibiotics for good"
+    },
+    {
+     "key": "B",
+     "text": "That she drinks herbal tea for her valves"
+    },
+    {
+     "key": "C",
+     "text": "That she is getting her monthly penicillin injections"
+    },
+    {
+     "key": "D",
+     "text": "That she avoids all exercise"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH Omnibus guideline lists monthly intramuscular penicillin G prophylaxis for people with known rheumatic heart disease.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the prophylaxis is continued"
+    },
+    {
+     "key": "B",
+     "rationale": "no herbal treatment is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the key check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.177",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Valve disease and rheumatic heart disease",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0763",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is stopping smoking so important in Buerger disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is the main risk factor for the disease"
+    },
+    {
+     "key": "B",
+     "text": "Smoking causes the cholesterol to drop too low"
+    },
+    {
+     "key": "C",
+     "text": "Smoking spreads the disease to the lungs"
+    },
+    {
+     "key": "D",
+     "text": "Smoking only matters for women with it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Buerger disease affects small blood vessels, causing poor perfusion that can lead to gangrene; cigarette smoking is the major risk factor.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it does not lower cholesterol"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a vessel disease"
+    },
+    {
+     "key": "D",
+     "rationale": "it is more common in men"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.816",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Buerger's disease and Raynaud's phenomenon",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0764",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which factor can bring on a sickle cell crisis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drinking plenty of water"
+    },
+    {
+     "key": "B",
+     "text": "Gentle range of motion exercise"
+    },
+    {
+     "key": "C",
+     "text": "Keeping the room warm"
+    },
+    {
+     "key": "D",
+     "text": "Dehydration"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Dehydration can trigger vaso-occlusive crises; infection, trauma and emotional upset can also set one off.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluids prevent crises"
+    },
+    {
+     "key": "B",
+     "rationale": "exercise within limits is encouraged"
+    },
+    {
+     "key": "C",
+     "rationale": "warmth without overheating is advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.343",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Inherited anemias: thalassemia and sickle cell disease",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0765",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ricardo, 30, a factory worker, wants to donate blood but worries it is against the rules to give without being paid. What should the nurse teach him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Paid donors are the ones the law allows"
+    },
+    {
+     "key": "B",
+     "text": "Voluntary unpaid donation is what the law promotes"
+    },
+    {
+     "key": "C",
+     "text": "He needs to be a relative of a patient"
+    },
+    {
+     "key": "D",
+     "text": "He needs to join a donor club first"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 7719 promotes voluntary blood donation by citizens, and the DOH program aims to make voluntary donation a way of life for every qualified Filipino.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the law promotes voluntary donation"
+    },
+    {
+     "key": "C",
+     "rationale": "any qualified person may donate"
+    },
+    {
+     "key": "D",
+     "rationale": "joining is optional"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH CHD Cordillera Program Briefer, DOH, 2020",
+     "page": "p.55",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Voluntary blood donation and the blood services law",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

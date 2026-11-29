@@ -1,0 +1,2834 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-C-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0036",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does an enlarged prostate cause trouble passing urine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It produces too much urine"
+    },
+    {
+     "key": "B",
+     "text": "It infects the kidneys first"
+    },
+    {
+     "key": "C",
+     "text": "It weakens the pelvic floor in men"
+    },
+    {
+     "key": "D",
+     "text": "It presses on the outlet of the bladder"
+    }
+   ],
+   "answer": "D",
+   "rationale": "An enlarged prostate obstructs the bladder outlet, so the bladder does not empty fully, causing retention and overflow leakage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "B",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "C",
+     "rationale": "not the main mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1060",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Enlarged prostate",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0037",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The day after a urostomy, the nurse finds the stoma dark purple and dry. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record it as normal post-surgery swelling"
+    },
+    {
+     "key": "B",
+     "text": "Report it to the provider at once"
+    },
+    {
+     "key": "C",
+     "text": "Apply a warm compress to improve colour"
+    },
+    {
+     "key": "D",
+     "text": "Change the pouch and check again tomorrow"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A healthy stoma is moist and dark red or pink; a bluish, purple, black, pale or dry stoma should be reported to the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "purple and dry is abnormal"
+    },
+    {
+     "key": "C",
+     "rationale": "delays reporting in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "needs reporting now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.606",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary diversion and care of a urostomy",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0042",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Belen, 55, leaks urine when she coughs, sneezes or laughs. She had four vaginal births. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink very little water all day"
+    },
+    {
+     "key": "B",
+     "text": "Use a pad and accept it as normal"
+    },
+    {
+     "key": "C",
+     "text": "Pelvic floor exercises to strengthen bladder control"
+    },
+    {
+     "key": "D",
+     "text": "Hold her breath when she coughs"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Leakage with coughing, sneezing or laughing is stress incontinence from weak pelvic floor muscles; Kegel exercises strengthen them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dehydration is not the treatment"
+    },
+    {
+     "key": "B",
+     "rationale": "it can be improved"
+    },
+    {
+     "key": "D",
+     "rationale": "not the advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1063",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary incontinence",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0043",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ocampo, 40, has nephrotic syndrome with swollen ankles and puffy eyes. She asks why she swells. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too much protein in her blood holds water"
+    },
+    {
+     "key": "B",
+     "text": "Her heart is too weak to pump"
+    },
+    {
+     "key": "C",
+     "text": "She drinks too much water at night"
+    },
+    {
+     "key": "D",
+     "text": "Protein leaks into the urine, so fluid leaks into tissues"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In nephrotic syndrome, leaky glomeruli lose albumin into the urine; low albumin reduces oncotic pressure, so fluid leaks into the tissues as edema.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "protein is lost"
+    },
+    {
+     "key": "B",
+     "rationale": "not the cause here"
+    },
+    {
+     "key": "C",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1155",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.497",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nephrotic syndrome",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0048",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ramon, 76, with an enlarged prostate, has not voided for eight hours. His lower abdomen is firm and he is restless. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal reduced urine from drinking less"
+    },
+    {
+     "key": "B",
+     "text": "A kidney stone needing pain relief only"
+    },
+    {
+     "key": "C",
+     "text": "Possible urinary retention needing urgent review"
+    },
+    {
+     "key": "D",
+     "text": "Anxiety needing a sleeping pill"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Bladder outlet obstruction such as an enlarged prostate causes retention; it is a recognised indication for catheterisation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the firm bladder suggests retention"
+    },
+    {
+     "key": "B",
+     "rationale": "the picture is retention"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1060",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.601",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary retention",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0049",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Vargas, 55, has an arteriovenous fistula in his left arm for hemodialysis. A new aide prepares to take his blood pressure on that arm. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop her and use the other arm"
+    },
+    {
+     "key": "B",
+     "text": "Allow it if the cuff is loose"
+    },
+    {
+     "key": "C",
+     "text": "Allow it since the fistula is healed"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to draw blood from the fistula too"
+    }
+   ],
+   "answer": "A",
+   "rationale": "To protect the fistula, blood pressure readings, blood draws and anything that constricts flow in that arm are avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "constriction is avoided"
+    },
+    {
+     "key": "C",
+     "rationale": "it is always protected"
+    },
+    {
+     "key": "D",
+     "rationale": "fistulas are not used for draws"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1030",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dialysis basics: by machine and by the abdomen",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0134",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which habit raises the risk of forming kidney stones?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Walking briskly every day"
+    },
+    {
+     "key": "B",
+     "text": "Drinking too little fluid"
+    },
+    {
+     "key": "C",
+     "text": "Eating vegetables daily"
+    },
+    {
+     "key": "D",
+     "text": "Sleeping eight hours a night"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Risk factors for stones include insufficient fluid intake, a diet high in minerals, hypercalcemia, gout and repeated urinary infections.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "activity is not a stone risk"
+    },
+    {
+     "key": "C",
+     "rationale": "not the risk named"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not related"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1068",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kidney and bladder stones",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0135",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is protein often reduced to a moderate amount in chronic kidney disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Protein raises the blood sugar"
+    },
+    {
+     "key": "B",
+     "text": "Protein causes kidney stones in everyone who eats it"
+    },
+    {
+     "key": "C",
+     "text": "Less protein lessens the workload on the kidneys"
+    },
+    {
+     "key": "D",
+     "text": "Protein is not needed by adults"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Reducing protein can lessen kidney workload; a moderate amount of high-quality protein maintains muscle without taxing the kidneys.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "it is still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1031",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Long-term kidney disease 2: diet, fluid, medicines and anemia",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0140",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Navarro, 38, has fever, chills, painful urination and pain at her side over the lower ribs. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report signs that fit a kidney infection"
+    },
+    {
+     "key": "B",
+     "text": "Treat it as a simple bladder infection at home"
+    },
+    {
+     "key": "C",
+     "text": "Give her cranberry juice and send her home"
+    },
+    {
+     "key": "D",
+     "text": "Tell her it is a muscle strain"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH guideline suspects acute pyelonephritis with fever, flank pain or costovertebral angle tenderness, chills and dysuria.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fever and flank pain suggest the kidney"
+    },
+    {
+     "key": "C",
+     "rationale": "she needs assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "the signs point to infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.357",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Kidney infection",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0141",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 62, with chronic kidney disease, has itchy skin and feels tired all the time. He asks why he is so tired. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His tiredness is from too much sleep"
+    },
+    {
+     "key": "B",
+     "text": "His kidneys make less red-cell hormone"
+    },
+    {
+     "key": "C",
+     "text": "His blood has too many red cells"
+    },
+    {
+     "key": "D",
+     "text": "His heart has stopped pumping well"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Anaemia in CKD comes from decreased erythropoietin production by the kidneys, causing fatigue.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "he has fewer"
+    },
+    {
+     "key": "D",
+     "rationale": "not the main cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1025",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Long-term kidney disease 1: stages and effects on the body",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0146",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nelia, 42, is taking an antibiotic and phenazopyridine for a bladder infection. She calls, worried that her urine is reddish-orange. What should the nurse tell her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She is bleeding and must come to the ER now"
+    },
+    {
+     "key": "B",
+     "text": "The antibiotic has failed and must be stopped"
+    },
+    {
+     "key": "C",
+     "text": "The pain-relief medicine can change urine colour"
+    },
+    {
+     "key": "D",
+     "text": "She has a new kidney stone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Phenazopyridine soothes the urinary tract lining but can turn the urine reddish-orange.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the colour is a known drug effect"
+    },
+    {
+     "key": "B",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1041",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bladder infection",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0147",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Villa, 60, was admitted with severe bleeding and low blood pressure. His urine output has dropped. How should the nurse classify the kidney injury?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Postrenal, from a blocked outlet below the kidneys"
+    },
+    {
+     "key": "B",
+     "text": "Intrarenal, from a nephrotoxic drug"
+    },
+    {
+     "key": "C",
+     "text": "Chronic kidney disease"
+    },
+    {
+     "key": "D",
+     "text": "Prerenal, from reduced blood flow to the kidneys"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Prerenal injury comes from factors outside the kidneys that reduce renal blood flow, such as hypovolemia or low cardiac output.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "there is no blockage"
+    },
+    {
+     "key": "B",
+     "rationale": "the cause is low blood volume"
+    },
+    {
+     "key": "C",
+     "rationale": "this is sudden"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1013",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sudden kidney failure on the ward",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0232",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which blood test result rises when the kidneys cannot filter muscle waste well?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Serum albumin level"
+    },
+    {
+     "key": "B",
+     "text": "Hemoglobin level"
+    },
+    {
+     "key": "C",
+     "text": "Serum creatinine"
+    },
+    {
+     "key": "D",
+     "text": "Blood glucose level"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Creatinine is a waste from muscle breakdown that the kidneys must filter; elevated levels may indicate kidney dysfunction.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "albumin is a protein, not a muscle waste"
+    },
+    {
+     "key": "B",
+     "rationale": "it reflects red cells"
+    },
+    {
+     "key": "D",
+     "rationale": "it reflects sugar control"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1005",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing urinary function and the tests of the urinary tract",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0233",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the urine drainage bag kept below the level of the bladder?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To make the bag easier to empty"
+    },
+    {
+     "key": "B",
+     "text": "To keep the bag out of the patient's sight"
+    },
+    {
+     "key": "C",
+     "text": "To make the urine flow faster"
+    },
+    {
+     "key": "D",
+     "text": "To stop urine from flowing backward"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Keeping the bag below the bladder, and off the floor, prevents backflow of urine and helps prevent catheter-associated infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the main reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.603",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Catheter care and preventing catheter infection",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0239",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 64, is going home after prostate surgery. He asks what bleeding is normal. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Some blood is expected; report large clots"
+    },
+    {
+     "key": "B",
+     "text": "Any blood means he must return at once"
+    },
+    {
+     "key": "C",
+     "text": "Bleeding will never happen after surgery"
+    },
+    {
+     "key": "D",
+     "text": "Large clots are normal for several weeks"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Some bleeding after prostate surgery is normal and clears in several days, but large clots, urine too red to see through or pain should be reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "some bleeding is normal"
+    },
+    {
+     "key": "C",
+     "rationale": "some is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "they should be reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1083",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Enlarged prostate",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0240",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Pedro, 62, has a urostomy and asks what he can do to lower his risk of urine infections. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop drinking fluids at night to keep the bag light"
+    },
+    {
+     "key": "B",
+     "text": "Learn the signs of infection and report them early"
+    },
+    {
+     "key": "C",
+     "text": "Take antibiotics daily on his own"
+    },
+    {
+     "key": "D",
+     "text": "Ignore blood in the urine"
+    }
+   ],
+   "answer": "B",
+   "rationale": "People with a urostomy are at risk of urinary tract infection, so they are taught its signs; mucus in urine is normal but blood is not.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluids help in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "needs a prescription"
+    },
+    {
+     "key": "D",
+     "rationale": "blood should be reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.609",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary diversion and care of a urostomy",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0245",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Dizon, 70, has sudden strong urges and leaks before she reaches the toilet. Which plan should the nurse start first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Scheduled voiding, slowly lengthening the time between"
+    },
+    {
+     "key": "B",
+     "text": "An indwelling catheter for comfort"
+    },
+    {
+     "key": "C",
+     "text": "Limit drinks to a few sips a day"
+    },
+    {
+     "key": "D",
+     "text": "Advise surgery right away"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bladder retraining uses scheduled voiding and gradually longer intervals to increase capacity and reduce the urge response.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "catheters are not for incontinence alone"
+    },
+    {
+     "key": "C",
+     "rationale": "dehydration irritates the bladder"
+    },
+    {
+     "key": "D",
+     "rationale": "conservative care comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1063",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.601",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary incontinence",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0246",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Diego, 45, with nephrotic syndrome, is on a diuretic for edema. What should the nurse monitor next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pupil reaction to light twice a day"
+    },
+    {
+     "key": "B",
+     "text": "Hearing in both ears"
+    },
+    {
+     "key": "C",
+     "text": "Weight, intake, output and edema"
+    },
+    {
+     "key": "D",
+     "text": "Hand grip strength"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Management of nephrotic syndrome includes diuretics for edema, so fluid balance is followed by weight, intake and output and edema checks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not related"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not related"
+    },
+    {
+     "key": "D",
+     "rationale": "not the key check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1155",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.523",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nephrotic syndrome",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0475",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Andoy, 70, has a high blood urea nitrogen, but his creatinine is normal. He has been vomiting and drinking little. How should the nurse interpret the BUN?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It proves the kidneys have failed completely"
+    },
+    {
+     "key": "B",
+     "text": "It shows he has eaten too little protein"
+    },
+    {
+     "key": "C",
+     "text": "Dehydration may be raising it"
+    },
+    {
+     "key": "D",
+     "text": "It means his liver has stopped working"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Elevated BUN can indicate kidney damage, but BUN can also rise from dehydration or a high protein intake.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "BUN can rise for other reasons"
+    },
+    {
+     "key": "B",
+     "rationale": "high protein raises BUN"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reading"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1005",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing urinary function and the tests of the urinary tract",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0476",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are women taught to wipe from front to back after using the toilet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To keep the perineal skin from drying out"
+    },
+    {
+     "key": "B",
+     "text": "To stop the spread of skin fungus to the legs"
+    },
+    {
+     "key": "C",
+     "text": "To lower the chance of haemorrhoids"
+    },
+    {
+     "key": "D",
+     "text": "To keep bowel bacteria away from the urethra"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Wiping from front to back, especially after a bowel movement, prevents bacteria from entering the urethra and causing cystitis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1037",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bladder infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0477",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn and an aide care for a ward with several urinary patients. One has a kidney infection with a temperature of 39.6 °C and new confusion. Which task fits the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess the confused patient's mental status"
+    },
+    {
+     "key": "B",
+     "text": "Help a stable patient with routine perineal care"
+    },
+    {
+     "key": "C",
+     "text": "Decide if the febrile patient needs a blood culture"
+    },
+    {
+     "key": "D",
+     "text": "Teach the febrile patient about kidney infection"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Routine care of stable clients may be delegated, while care of unstable clients, assessment and teaching stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "assessment needs the nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs judgment"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is the nurse's task"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.52",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kidney infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0478",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Ong, 48, is scheduled for an IV urogram with contrast dye. She has diabetes and kidney disease. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report her disease before the dye is given"
+    },
+    {
+     "key": "B",
+     "text": "Give extra fluids only after the test"
+    },
+    {
+     "key": "C",
+     "text": "Prepare her without telling anyone"
+    },
+    {
+     "key": "D",
+     "text": "Cancel the test on her own"
+    }
+   ],
+   "answer": "A",
+   "rationale": "IV urography uses intravenous contrast dye, and contrast media can directly injure the kidneys, so kidney disease is reported before the test.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the risk is reported first"
+    },
+    {
+     "key": "C",
+     "rationale": "the risk must be shared"
+    },
+    {
+     "key": "D",
+     "rationale": "the team decides"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1009, p.1013",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing urinary function and the tests of the urinary tract",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0479",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Eddie, 45, is admitted with severe pain from a kidney stone. His pain medicine has been given. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Restrict his fluids to rest the kidney"
+    },
+    {
+     "key": "B",
+     "text": "Keep him flat in bed all day"
+    },
+    {
+     "key": "C",
+     "text": "Discard the urine to avoid infection"
+    },
+    {
+     "key": "D",
+     "text": "Strain his urine to catch any stone"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The client's urine is often strained, and any stone is sent to the laboratory to find its make-up, which guides prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluids help passage"
+    },
+    {
+     "key": "B",
+     "rationale": "not part of the care"
+    },
+    {
+     "key": "C",
+     "rationale": "the stone is collected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1072",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kidney and bladder stones",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0480",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Galang, 66, has an enlarged prostate and trouble emptying his bladder. What should the nurse teach him to help empty fully?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Try to void a second time after the first"
+    },
+    {
+     "key": "B",
+     "text": "Drink large amounts just before bed"
+    },
+    {
+     "key": "C",
+     "text": "Drink more coffee to push the urine"
+    },
+    {
+     "key": "D",
+     "text": "Hold urine as long as he can each time"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Double voiding, trying to urinate a second time after voiding, helps empty the bladder; caffeine, alcohol and fluids before sleep are limited.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fluids before sleep worsen it"
+    },
+    {
+     "key": "C",
+     "rationale": "caffeine worsens symptoms"
+    },
+    {
+     "key": "D",
+     "rationale": "not the advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1079",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary retention",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0481",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 72, has urge incontinence and a new order for oxybutynin. What should the nurse explain about this medicine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It tightens the urethra to stop leaks"
+    },
+    {
+     "key": "B",
+     "text": "It increases urine to flush the bladder"
+    },
+    {
+     "key": "C",
+     "text": "It relaxes the bladder muscle"
+    },
+    {
+     "key": "D",
+     "text": "It is an antibiotic for bladder germs"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Anticholinergic or antispasmodic medicines such as oxybutynin relax the bladder muscle and reduce urinary urgency in urge incontinence.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not its action"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not a diuretic"
+    },
+    {
+     "key": "D",
+     "rationale": "not an antibiotic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1063",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary incontinence",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0482",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a passed kidney stone sent to the laboratory?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To check if the stone is infectious"
+    },
+    {
+     "key": "B",
+     "text": "Its make-up guides how to prevent new stones"
+    },
+    {
+     "key": "C",
+     "text": "To measure its exact weight for the chart"
+    },
+    {
+     "key": "D",
+     "text": "To decide if surgery is still needed"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Analysing the stone's composition helps guide interventions to prevent future stones, such as diet changes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "the stone has passed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1072",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kidney and bladder stones",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0483",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Fermin, 79, had prostate surgery yesterday. His urine has become so red it is hard to see through, and he has pain. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait several days for it to clear"
+    },
+    {
+     "key": "B",
+     "text": "Give more oral fluids and recheck later"
+    },
+    {
+     "key": "C",
+     "text": "Notify the surgeon promptly"
+    },
+    {
+     "key": "D",
+     "text": "Remove the catheter to ease the pain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After prostate surgery, the surgeon is notified if urine contains large clots, is so red it is difficult to see through, or the client has pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is beyond normal bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "he needs review now"
+    },
+    {
+     "key": "D",
+     "rationale": "not the action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1083",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Enlarged prostate",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0484",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should an indwelling catheter be reviewed every day?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To change the catheter for a new one every day"
+    },
+    {
+     "key": "B",
+     "text": "To refill the balloon each morning"
+    },
+    {
+     "key": "C",
+     "text": "To measure the catheter's length"
+    },
+    {
+     "key": "D",
+     "text": "To remove it once it is no longer needed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After a catheter is inserted, the patient is assessed daily to see if it is still indicated; if not, it is removed per policy to prevent CAUTI.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not needed"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.601",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Catheter care and preventing catheter infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0485",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a renal ward at the start of the night shift, Nurse Ana receives four patients with kidney problems. Which one needs her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man with acute kidney failure and an irregular pulse"
+    },
+    {
+     "key": "B",
+     "text": "A woman with stable chronic kidney disease asking about diet"
+    },
+    {
+     "key": "C",
+     "text": "A man waiting for his ultrasound"
+    },
+    {
+     "key": "D",
+     "text": "A woman with a kidney stone whose pain is controlled"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Acute kidney failure commonly causes high potassium and arrhythmias, which can be life-threatening.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "teaching can wait"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "she is stable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1016",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sudden kidney failure on the ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0486",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Danny, 65, with an enlarged prostate, was taught to limit evening fluids and caffeine. Which report shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He drinks three cups of coffee after dinner"
+    },
+    {
+     "key": "B",
+     "text": "He now gets up only once at night"
+    },
+    {
+     "key": "C",
+     "text": "He drinks a litre of water just before bed"
+    },
+    {
+     "key": "D",
+     "text": "He still wakes many times to urinate"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Lifestyle changes for an enlarged prostate include reducing fluids before sleep and avoiding caffeine and alcohol; fewer night voids show success.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "caffeine worsens it"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids before sleep worsen it"
+    },
+    {
+     "key": "D",
+     "rationale": "this shows no improvement"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1079",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Enlarged prostate",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0487",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tess, 60, has chronic kidney disease and a high phosphorus. She drinks cola daily and eats nuts as snacks. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach her to limit cola, nuts and dairy"
+    },
+    {
+     "key": "B",
+     "text": "Encourage more dairy every day for strong bones"
+    },
+    {
+     "key": "C",
+     "text": "Tell her phosphorus does not matter"
+    },
+    {
+     "key": "D",
+     "text": "Add more nuts for protein"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Foods high in phosphorus such as dairy, nuts, seeds and colas are limited in CKD, and phosphate binders may be prescribed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dairy is high in phosphorus"
+    },
+    {
+     "key": "C",
+     "rationale": "it builds up in CKD"
+    },
+    {
+     "key": "D",
+     "rationale": "nuts are high in phosphorus"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1031",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Long-term kidney disease 1: stages and effects on the body",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0488",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What do phosphate binders do in chronic kidney disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They remove extra potassium out through the stool"
+    },
+    {
+     "key": "B",
+     "text": "They lower its uptake from food in the gut"
+    },
+    {
+     "key": "C",
+     "text": "They raise the body's production of red cells"
+    },
+    {
+     "key": "D",
+     "text": "They lower the blood pressure in kidney disease"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Phosphate binders are prescribed to limit the absorption of phosphate in the digestive tract.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not their action"
+    },
+    {
+     "key": "C",
+     "rationale": "that is erythropoietin"
+    },
+    {
+     "key": "D",
+     "rationale": "not their action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1031",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Long-term kidney disease 2: diet, fluid, medicines and anemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0489",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What finding shows that an arteriovenous fistula is open?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No pulse at the site"
+    },
+    {
+     "key": "B",
+     "text": "Cool, pale skin over the fistula"
+    },
+    {
+     "key": "C",
+     "text": "Swelling and redness"
+    },
+    {
+     "key": "D",
+     "text": "A thrill and a bruit"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The patency of a fistula is checked by feeling for a thrill (vibration) and listening for a bruit (whooshing sound).",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this suggests a block"
+    },
+    {
+     "key": "B",
+     "rationale": "this suggests poor flow"
+    },
+    {
+     "key": "C",
+     "rationale": "these suggest infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1030",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dialysis basics: by machine and by the abdomen",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0490",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Carlos, 66, has chronic kidney disease and is told to limit potassium. He loves bananas and dried fruit. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat more bananas for his heart"
+    },
+    {
+     "key": "B",
+     "text": "Potassium limits apply only to children"
+    },
+    {
+     "key": "C",
+     "text": "Cut down on bananas and dried fruit"
+    },
+    {
+     "key": "D",
+     "text": "Use salt substitutes instead of salt"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When potassium is high in CKD, he limits potassium-rich foods, which include bananas and dried fruit.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they raise potassium"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "many contain potassium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1031",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Long-term kidney disease 1: stages and effects on the body",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0491",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pia, 35, with nephrotic syndrome, is taking a loop diuretic. Before each dose, what should the nurse check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her blood sugar only"
+    },
+    {
+     "key": "B",
+     "text": "Blood pressure and potassium"
+    },
+    {
+     "key": "C",
+     "text": "Her pupil size only"
+    },
+    {
+     "key": "D",
+     "text": "Her hearing alone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "With a loop diuretic, the nurse assesses blood pressure, monitors electrolytes especially potassium, and watches for dehydration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the key check"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not related"
+    },
+    {
+     "key": "D",
+     "rationale": "ototoxicity is a fast IV risk, not the routine check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.239",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nephrotic syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0492",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Rivera, 58, has a new urostomy. She notices some mucus in her urine pouch and is upset. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her it is an infection that needs antibiotics"
+    },
+    {
+     "key": "B",
+     "text": "Remove the pouch and clean the stoma with alcohol"
+    },
+    {
+     "key": "C",
+     "text": "Reassure her that some mucus is normal"
+    },
+    {
+     "key": "D",
+     "text": "Call the surgeon for an urgent review"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Some mucus in the urine is normal with a urostomy, but blood is not expected and should be reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mucus is normal"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not needed"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.609",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary diversion and care of a urostomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0493",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the term for protein in the urine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hematuria"
+    },
+    {
+     "key": "B",
+     "text": "Pyuria"
+    },
+    {
+     "key": "C",
+     "text": "Glycosuria"
+    },
+    {
+     "key": "D",
+     "text": "Proteinuria"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Protein leaking into the urine, as in nephrotic syndrome, is called proteinuria.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is blood in urine"
+    },
+    {
+     "key": "B",
+     "rationale": "that is pus in urine"
+    },
+    {
+     "key": "C",
+     "rationale": "that is sugar in urine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1155",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nephrotic syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0494",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ramon, 74, has a urostomy and is learning to care for it at home. His pouch is half full. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Empty it when about one-third full"
+    },
+    {
+     "key": "B",
+     "text": "Empty the pouch only once a day, at bedtime"
+    },
+    {
+     "key": "C",
+     "text": "Wait until the pouch is full to the top"
+    },
+    {
+     "key": "D",
+     "text": "Change the whole pouch every time"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A urostomy pouch must be emptied regularly, often every two to four hours or when it is one-third full, and can be linked to a night drainage bag.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it fills often"
+    },
+    {
+     "key": "C",
+     "rationale": "it may leak or detach"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.609",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary diversion and care of a urostomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0495",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Benito, 78, had a bladder ultrasound after voiding. It shows a large amount of urine left in the bladder. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A normal finding after drinking water"
+    },
+    {
+     "key": "B",
+     "text": "A sign of a kidney stone in the ureter"
+    },
+    {
+     "key": "C",
+     "text": "A high post-void residual suggesting retention"
+    },
+    {
+     "key": "D",
+     "text": "A sign that he needs less fluid"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A bladder ultrasound measures post-void residual urine; a large residual shows the bladder is not emptying, as in retention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a large residual is not normal"
+    },
+    {
+     "key": "B",
+     "rationale": "the scan shows bladder emptying"
+    },
+    {
+     "key": "D",
+     "rationale": "not the meaning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1009",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing urinary function and the tests of the urinary tract",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0496",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why might an older adult with a bladder infection become newly confused?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Confusion always means a stroke in older adults"
+    },
+    {
+     "key": "B",
+     "text": "Infection can show as confusion in older adults"
+    },
+    {
+     "key": "C",
+     "text": "Antibiotics for the infection cause the confusion"
+    },
+    {
+     "key": "D",
+     "text": "Older adults cannot feel bladder pain"
+    }
+   ],
+   "answer": "B",
+   "rationale": "New onset confusion or delirium can be a sign of cystitis, especially in elderly clients.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "infection can cause it"
+    },
+    {
+     "key": "C",
+     "rationale": "the infection can cause it"
+    },
+    {
+     "key": "D",
+     "rationale": "not the explanation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1038",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bladder infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0497",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Several patients wait at the rural health unit's morning clinic with urinary complaints. Whose care comes first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with mild burning and frequency since yesterday"
+    },
+    {
+     "key": "B",
+     "text": "A woman asking how to prevent repeat infections"
+    },
+    {
+     "key": "C",
+     "text": "A man needing a refill for his prostate medicine"
+    },
+    {
+     "key": "D",
+     "text": "A man with fever, chills and flank pain"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fever and flank pain with chills point to acute pyelonephritis, a more serious upper tract infection than simple cystitis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cystitis signs are less urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "this is a teaching need"
+    },
+    {
+     "key": "C",
+     "rationale": "this is routine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.357",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Kidney infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0498",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 50, had a calcium oxalate stone. She asks what to eat to avoid another. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep calcium adequate; cut high-oxalate foods"
+    },
+    {
+     "key": "B",
+     "text": "Avoid all dairy and calcium foods"
+    },
+    {
+     "key": "C",
+     "text": "Eat more spinach and nuts each day"
+    },
+    {
+     "key": "D",
+     "text": "Add more salt to her meals"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For calcium oxalate stones, adequate calcium from low-fat dairy is advised, with less high-oxalate food such as spinach, nuts, tea and chocolate, and less salt.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "adequate calcium is advised"
+    },
+    {
+     "key": "C",
+     "rationale": "these are high-oxalate foods"
+    },
+    {
+     "key": "D",
+     "rationale": "salt is limited"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1073",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kidney and bladder stones",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0499",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 68, with an enlarged prostate, has a cold. He wants to buy a decongestant and an antihistamine at the drugstore. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take both at double strength for faster relief"
+    },
+    {
+     "key": "B",
+     "text": "They can worsen his flow; ask his doctor"
+    },
+    {
+     "key": "C",
+     "text": "These are safe for anyone with prostate problems"
+    },
+    {
+     "key": "D",
+     "text": "Take them only with a cup of coffee"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Decongestants, antihistamines, antidepressants and diuretics can worsen urinary symptoms of an enlarged prostate and are avoided or used with care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not safe"
+    },
+    {
+     "key": "C",
+     "rationale": "they can worsen symptoms"
+    },
+    {
+     "key": "D",
+     "rationale": "caffeine also worsens symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1079",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary retention",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0500",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila, 66, has urge incontinence. She drinks several cups of coffee and diet soda daily. What should the nurse advise first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink more coffee to keep alert at night"
+    },
+    {
+     "key": "B",
+     "text": "Stop drinking water entirely"
+    },
+    {
+     "key": "C",
+     "text": "Cut down on caffeine and artificial sweeteners"
+    },
+    {
+     "key": "D",
+     "text": "Switch to diet drinks only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Bladder irritants such as caffeine, artificial sweeteners and nicotine contribute to urge incontinence.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "caffeine irritates the bladder"
+    },
+    {
+     "key": "B",
+     "rationale": "fluids are still needed"
+    },
+    {
+     "key": "D",
+     "rationale": "artificial sweeteners also irritate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1060",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary incontinence",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0501",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 70, with an enlarged prostate, has a new order for tamsulosin. He asks how it helps. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It shrinks the kidney to make less urine"
+    },
+    {
+     "key": "B",
+     "text": "It kills bacteria in the prostate"
+    },
+    {
+     "key": "C",
+     "text": "It increases urine production"
+    },
+    {
+     "key": "D",
+     "text": "It relaxes the bladder neck and prostate"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Alpha-blockers such as tamsulosin relax the bladder neck and prostate muscle fibres, making it easier to empty the bladder.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not its action"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not an antibiotic"
+    },
+    {
+     "key": "C",
+     "rationale": "not its action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1063",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Enlarged prostate",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0502",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is urine for culture taken from the catheter's sampling port and not from the bag?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Urine in the bag is contaminated"
+    },
+    {
+     "key": "B",
+     "text": "The bag urine is too dilute"
+    },
+    {
+     "key": "C",
+     "text": "The port gives a larger amount"
+    },
+    {
+     "key": "D",
+     "text": "The bag cannot be opened"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For a culture, fresh urine is drawn from the needleless sampling port with a sterile syringe; urine already in the bag is contaminated.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "it can be emptied"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.604",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Catheter care and preventing catheter infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0503",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Gloria, 58, is recovering from acute kidney injury and takes ibuprofen for back pain. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take more ibuprofen to ease her back"
+    },
+    {
+     "key": "B",
+     "text": "Ask the provider before taking pain medicines"
+    },
+    {
+     "key": "C",
+     "text": "Kidneys recover no matter what she takes"
+    },
+    {
+     "key": "D",
+     "text": "Stop all fluids to rest the kidneys"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In acute kidney failure, potentially nephrotoxic medicines are identified and avoided; recovery is possible if the cause is treated early.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it may harm the kidneys"
+    },
+    {
+     "key": "C",
+     "rationale": "drugs can slow recovery"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids are managed carefully"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1018",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sudden kidney failure on the ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0504",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a person with chronic kidney disease bruise and bleed more easily?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The kidneys make too many platelets"
+    },
+    {
+     "key": "B",
+     "text": "Their blood pressure is always too low"
+    },
+    {
+     "key": "C",
+     "text": "They take too much vitamin K"
+    },
+    {
+     "key": "D",
+     "text": "The platelets do not work properly"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In CKD, anaemia from low erythropoietin and a bleeding tendency from platelet dysfunction occur.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "B",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "C",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1025",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Long-term kidney disease 1: stages and effects on the body",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0767",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Pacing, 81, has constant dribbling of small amounts of urine though she says her bladder never feels empty. How should the nurse classify this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Overflow incontinence from incomplete emptying"
+    },
+    {
+     "key": "B",
+     "text": "Stress incontinence from weak pelvic muscles"
+    },
+    {
+     "key": "C",
+     "text": "Urge incontinence from an overactive bladder"
+    },
+    {
+     "key": "D",
+     "text": "Functional incontinence from slow walking"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Overflow incontinence is continuous or intermittent leakage of small amounts of urine due to incomplete bladder emptying.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that occurs with coughing or laughing"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a sudden strong urge"
+    },
+    {
+     "key": "D",
+     "rationale": "that is about reaching the toilet"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1060",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Urinary retention",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0768",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Joy, 50, does peritoneal dialysis at home. The nurse asked her which sign she must report at once. Which answer shows she understands?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Mild tiredness after a busy day.\""
+    },
+    {
+     "key": "B",
+     "text": "\"A good appetite at lunch and dinner.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Clear drain fluid every exchange.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Fever, belly pain or cloudy drain fluid.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Peritoneal dialysis carries a risk of peritonitis, an infection of the abdominal cavity, so signs of infection are reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the key warning"
+    },
+    {
+     "key": "B",
+     "rationale": "not a warning"
+    },
+    {
+     "key": "C",
+     "rationale": "clear fluid is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1029",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dialysis basics: by machine and by the abdomen",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0773",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Velez, 39, with a stone stuck in the ureter, has a stent placed. He asks why. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The stent dissolves the stone in a day"
+    },
+    {
+     "key": "B",
+     "text": "The stent prevents all future stones"
+    },
+    {
+     "key": "C",
+     "text": "The stent lets urine bypass the blocked spot"
+    },
+    {
+     "key": "D",
+     "text": "The stent replaces the need for fluids"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A stone lodged in the ureter can block urine and damage the kidney; a ureteral stent bypasses the obstruction so urine can flow to the bladder.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it does not dissolve stones"
+    },
+    {
+     "key": "B",
+     "rationale": "its role is to relieve blockage"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids are still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1072",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kidney and bladder stones",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0774",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Chan, 59, has stage 4 chronic kidney disease. She asks if she can eat whatever she wants now that she takes her medicines. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Medicines remove the need for diet care"
+    },
+    {
+     "key": "B",
+     "text": "Diet limits on potassium, phosphorus and protein still apply"
+    },
+    {
+     "key": "C",
+     "text": "She should eat a high-protein diet"
+    },
+    {
+     "key": "D",
+     "text": "She should take herbal teas to clean the kidneys"
+    }
+   ],
+   "answer": "B",
+   "rationale": "CKD diet includes limiting potassium-rich and phosphorus-rich foods and keeping protein moderate, alongside prescribed medicines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diet remains key"
+    },
+    {
+     "key": "C",
+     "rationale": "protein is moderate"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1031",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Long-term kidney disease 2: diet, fluid, medicines and anemia",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

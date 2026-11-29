@@ -1,0 +1,497 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-b-2",
+ "questions": [
+  {
+   "id": "Q-NP2-0177",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In a ventricular septal defect, which way does blood mainly flow through the hole?",
+   "options": [
+    {
+     "key": "A",
+     "text": "From the right ventricle to the left ventricle"
+    },
+    {
+     "key": "B",
+     "text": "From the right atrium to the left atrium"
+    },
+    {
+     "key": "C",
+     "text": "From the left ventricle to the right ventricle"
+    },
+    {
+     "key": "D",
+     "text": "From the aorta to the pulmonary trunk"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pressure is higher in the left ventricle, so blood shunts left to right through the septal hole and returns to the lungs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "right-to-left shunting marks cyanotic defects"
+    },
+    {
+     "key": "B",
+     "rationale": "that describes flow through the foramen ovale"
+    },
+    {
+     "key": "D",
+     "rationale": "that describes a patent ductus"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2383",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ventricular septal defect",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0179",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does an infant with a heart defect often feed poorly and grow slowly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The defect blocks the milk from reaching the stomach"
+    },
+    {
+     "key": "B",
+     "text": "Feeding takes a lot of energy that the weak heart cannot meet"
+    },
+    {
+     "key": "C",
+     "text": "Babies with heart defects do not feel hungry"
+    },
+    {
+     "key": "D",
+     "text": "The heart medicines stop the baby from digesting milk"
+    }
+   ],
+   "answer": "B",
+   "rationale": "With low cardiac output, feeding uses much energy, so infants feed poorly, sweat with feeds and grow slowly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the defect does not block the gut"
+    },
+    {
+     "key": "C",
+     "rationale": "these babies are often hungry soon after feeds"
+    },
+    {
+     "key": "D",
+     "rationale": "medicine is not the main reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2400",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Caring for a child with a heart defect: feeding, infection, surgery",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0400",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila says her 3-week-old takes a long time to feed, sweats on the forehead while feeding and seems hungry soon after. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise her to switch to a thicker formula"
+    },
+    {
+     "key": "B",
+     "text": "Tell her that sweating during feeds is normal in warm weather"
+    },
+    {
+     "key": "C",
+     "text": "Advise longer feeds so he finishes each bottle"
+    },
+    {
+     "key": "D",
+     "text": "Check his breathing at rest and his weight, then report"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Slow feeding, sweating with feeds and early hunger are subtle cues of a heart defect; the nurse assesses breathing at rest and weight gain and reports.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "formula change does not address a heart cause"
+    },
+    {
+     "key": "B",
+     "rationale": "sweating with feeds is a warning cue"
+    },
+    {
+     "key": "C",
+     "rationale": "longer feeds tire the baby more"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2406, p.2409",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blood flow before and after birth, and how a heart defect changes it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0401",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Baby Noel has a ventricular septal defect and tires quickly with feeds. Which feeding plan should the nurse make with his mother?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lying-flat feeds that continue until every bottle is empty"
+    },
+    {
+     "key": "B",
+     "text": "Two long feeds a day so he can rest in between"
+    },
+    {
+     "key": "C",
+     "text": "Medicines mixed into his milk to save his energy"
+    },
+    {
+     "key": "D",
+     "text": "Upright feeds on waking or every three hours, each kept to about 20 minutes"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Infants with heart defects are fed upright on demand or every three hours, feeds limited to about 20 minutes, and medicines are not mixed with milk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "long, flat feeds tire him and raise aspiration risk"
+    },
+    {
+     "key": "B",
+     "rationale": "long gaps and long feeds tire him"
+    },
+    {
+     "key": "C",
+     "rationale": "mixing risks an incomplete dose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ventricular septal defect",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0402",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse reassure the parents of a newborn with a cleft lip early, soon after birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reassurance replaces the need for surgery"
+    },
+    {
+     "key": "B",
+     "text": "A cleft lip always heals on its own in weeks"
+    },
+    {
+     "key": "C",
+     "text": "Parents are not told about a cleft until later"
+    },
+    {
+     "key": "D",
+     "text": "Parents often worry about the look, and the problem can be treated"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Parents may be concerned about the appearance; reassuring them that the problem can be dealt with lowers anxiety and guilt.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "surgical repair is still needed"
+    },
+    {
+     "key": "B",
+     "rationale": "clefts need surgical closure"
+    },
+    {
+     "key": "C",
+     "rationale": "early, honest information is the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.288",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1125",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is a congenital anomaly, and how do families react?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0404",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a sign of heart failure in an infant with a heart defect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A steady gain in weight each week"
+    },
+    {
+     "key": "B",
+     "text": "Sleeping well between feeds"
+    },
+    {
+     "key": "C",
+     "text": "Heavy sweating, especially on the head, during feeds"
+    },
+    {
+     "key": "D",
+     "text": "A pink colour during crying"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Infant heart failure shows as poor weight gain, trouble feeding and excessive sweating during feeds, especially on the head.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "steady gain is good growth"
+    },
+    {
+     "key": "B",
+     "rationale": "good sleep is reassuring"
+    },
+    {
+     "key": "D",
+     "rationale": "pink colour is a good sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2414",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Caring for a child with a heart defect: feeding, infection, surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0420",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which fetal vessel connects the pulmonary trunk to the aorta?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ductus arteriosus"
+    },
+    {
+     "key": "B",
+     "text": "Foramen ovale"
+    },
+    {
+     "key": "C",
+     "text": "Ductus venosus"
+    },
+    {
+     "key": "D",
+     "text": "Umbilical vein"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The ductus arteriosus is a short muscular vessel connecting the pulmonary trunk to the aorta, so most blood bypasses the fetal lungs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the foramen ovale is between the atria"
+    },
+    {
+     "key": "C",
+     "rationale": "the ductus venosus drains the umbilical vein"
+    },
+    {
+     "key": "D",
+     "rationale": "the umbilical vein brings blood from the placenta"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anatomy and Physiology 2e, OpenStax, 2022",
+     "page": "p.919",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blood flow before and after birth, and how a heart defect changes it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0421",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before discharge, the parents of an infant with a VSD ask when they should call the doctor. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Call only if he turns completely blue all over his body"
+    },
+    {
+     "key": "B",
+     "text": "Call if he sweats a lot or breathes hard during feeds"
+    },
+    {
+     "key": "C",
+     "text": "Call if he sleeps for a while after each feeding"
+    },
+    {
+     "key": "D",
+     "text": "Call if he cries loudly whenever he is hungry"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Parents call promptly for feeding problems, trouble breathing or excess sweating during feeds, signs of respiratory distress, fever or new cyanosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they should not wait for severe cyanosis"
+    },
+    {
+     "key": "C",
+     "rationale": "sleeping after feeds is normal"
+    },
+    {
+     "key": "D",
+     "rationale": "hunger cries are normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2444",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ventricular septal defect",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0423",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The mother of an infant on a daily heart medicine has been taught how to give it. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "If he vomits after a dose, I will give it again right away"
+    },
+    {
+     "key": "B",
+     "text": "If he vomits after a dose, I will give the next one at the usual time"
+    },
+    {
+     "key": "C",
+     "text": "I will mix the medicine into his bottle so he takes it easily"
+    },
+    {
+     "key": "D",
+     "text": "If I miss a dose, I will give two doses next time"
+    }
+   ],
+   "answer": "B",
+   "rationale": "If a dose is missed or vomited, it is not repeated; the next dose is given as scheduled, and medicines are not mixed with milk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "repeating a dose risks an overdose"
+    },
+    {
+     "key": "C",
+     "rationale": "mixing may leave part of the dose untaken"
+    },
+    {
+     "key": "D",
+     "rationale": "doubling up risks an overdose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Caring for a child with a heart defect: feeding, infection, surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

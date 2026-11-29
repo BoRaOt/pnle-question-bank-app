@@ -1,0 +1,718 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-E-10",
+ "questions": [
+  {
+   "id": "Q-NP5-0018",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Celia, 22, comes to the ER two days after a sexual assault. She asks if it is too late to prevent pregnancy. Which reply matches the WHO handbook?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Emergency contraception can still be taken up to 5 days after"
+    },
+    {
+     "key": "B",
+     "text": "Only a hospital procedure can help now"
+    },
+    {
+     "key": "C",
+     "text": "She must wait for a pregnancy test in a month"
+    },
+    {
+     "key": "D",
+     "text": "It is too late after 24 hours"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The WHO handbook, not a Philippine source, says the pills are best started early but still work if taken by day 5 after sex without protection.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pills are still an option"
+    },
+    {
+     "key": "C",
+     "rationale": "this delays prevention"
+    },
+    {
+     "key": "D",
+     "rationale": "pills can be taken up to 5 days"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO clinical handbook: Health care for women subjected to intimate partner violence or sexual violence, 2014",
+     "page": "p.48",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Care after sexual assault",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0115",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gilda examines Bembem, 4, who has burns on both palms and a line-shaped bruise on his back. His mother's story does not explain them. What is the next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat the burns and say nothing"
+    },
+    {
+     "key": "B",
+     "text": "Wait to see if more injuries appear"
+    },
+    {
+     "key": "C",
+     "text": "Report the suspected abuse to DSWD within 48 hours"
+    },
+    {
+     "key": "D",
+     "text": "Ask the mother to sign a promise of care"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Under the 1993 DOJ rules on RA 7610, the attending physician and nurse must tell DSWD, orally or in writing, about a child who seems to have been abused, within 48 hours of learning of it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nurses must report"
+    },
+    {
+     "key": "B",
+     "rationale": "reporting is required on suspicion"
+    },
+    {
+     "key": "D",
+     "rationale": "this does not protect the child"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOJ Rules and Regulations on the Reporting and Investigation of Child Abuse Cases, 1993",
+     "page": "p.1",
+     "origin": "philippine"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.396",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Abuse of children and of older persons",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0212",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 9262, which act is a form of psychological violence?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Forcing a sexual act"
+    },
+    {
+     "key": "B",
+     "text": "Withdrawing financial support"
+    },
+    {
+     "key": "C",
+     "text": "Hitting or slapping"
+    },
+    {
+     "key": "D",
+     "text": "Repeated verbal abuse and public humiliation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "RA 9262 defines psychological violence as acts or omissions causing mental or emotional suffering, such as intimidation, harassment, stalking, public ridicule or humiliation and repeated verbal abuse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is sexual violence"
+    },
+    {
+     "key": "B",
+     "rationale": "this is economic abuse"
+    },
+    {
+     "key": "C",
+     "rationale": "this is physical violence"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 9262, Anti-Violence Against Women and Their Children Act of 2004",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The law on violence against women and their children",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0219",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea helps Aling Rosa, 37, who has disclosed partner abuse at a rural health unit, plan her next steps. Which teaching point is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leaving can be the most dangerous time, so plan for safety"
+    },
+    {
+     "key": "B",
+     "text": "She should leave tonight without telling anyone"
+    },
+    {
+     "key": "C",
+     "text": "The abuse will stop if she obeys him"
+    },
+    {
+     "key": "D",
+     "text": "She must press charges today to get help"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Safety is a top priority once partner violence is found; a personalised safety plan and referrals are made, because the most dangerous time is when the abused person decides to leave.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "leaving without a plan raises danger"
+    },
+    {
+     "key": "C",
+     "rationale": "abuse is not her fault"
+    },
+    {
+     "key": "D",
+     "rationale": "pressure to file is avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.402",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Caring for a person who has been abused by a partner",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0383",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mercy, 34, says her husband beat her last week, then brought flowers and promised to change, and now he is calm. In which phase of the cycle of abuse is she?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Calm phase only"
+    },
+    {
+     "key": "B",
+     "text": "Acute violence phase"
+    },
+    {
+     "key": "C",
+     "text": "Tension-building phase"
+    },
+    {
+     "key": "D",
+     "text": "Reconciliation or honeymoon phase"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The abuse cycle moves from rising tension to an outburst of violence, then a making-up or honeymoon stage, then calm; apologies, gifts and promises mark the making-up stage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the apology and promises mark reconciliation"
+    },
+    {
+     "key": "B",
+     "rationale": "the beating has passed"
+    },
+    {
+     "key": "C",
+     "rationale": "this phase has rising stress and verbal abuse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.289",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Violence in the home: the cycle and why people stay",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0385",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man accompanies his wife, Tess, 30, to the clinic and answers every question for her. Nurse Lorna notices bruises on her neck. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Find a way to speak with Tess alone"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to stop speaking for his wife"
+    },
+    {
+     "key": "C",
+     "text": "Treat the bruises and send them home"
+    },
+    {
+     "key": "D",
+     "text": "Ask Tess about abuse in front of him"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The nurse should be suspicious when the partner answers for the patient and should get the partner to leave before asking about abuse; never raise violence unless the woman is alone.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "confrontation may raise danger"
+    },
+    {
+     "key": "C",
+     "rationale": "possible abuse needs private assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "asking with the partner present is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.401",
+     "origin": "us_open"
+    },
+    {
+     "name": "WHO clinical handbook: Health care for women subjected to intimate partner violence or sexual violence, 2014",
+     "page": "p.18",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Caring for a person who has been abused by a partner",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0386",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does RA 9262 require a nurse who suspects abuse to document the woman's injuries and observations?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To replace the need for police reports"
+    },
+    {
+     "key": "B",
+     "text": "To share the record with her partner"
+    },
+    {
+     "key": "C",
+     "text": "To charge her for the medical certificate"
+    },
+    {
+     "key": "D",
+     "text": "To support her rights and remedies under the law"
+    }
+   ],
+   "answer": "D",
+   "rationale": "RA 9262 Section 31 requires health care providers who suspect abuse to document injuries and observations, give a free medical certificate, safeguard records and tell her of her rights and services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "documentation does not replace legal steps"
+    },
+    {
+     "key": "B",
+     "rationale": "records are safeguarded"
+    },
+    {
+     "key": "C",
+     "rationale": "the certificate is free"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 9262, Anti-Violence Against Women and Their Children Act of 2004",
+     "page": "p.8, p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The law on violence against women and their children",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0387",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Pilar, 79, lives with her son. At a home visit, Nurse Abby finds her thin, unwashed and afraid to speak in front of him. The nurse has spoken to her privately. What is the next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the neighbours to watch her"
+    },
+    {
+     "key": "B",
+     "text": "Report the suspected neglect through the proper channels"
+    },
+    {
+     "key": "C",
+     "text": "Leave and come back in three months"
+    },
+    {
+     "key": "D",
+     "text": "Tell the son his mother looks neglected"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Abuse of older adults, including neglect and exploitation, is common, and mandated reporters must by law report any abuse or neglect they suspect in their work.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not a report"
+    },
+    {
+     "key": "C",
+     "rationale": "suspected abuse needs action"
+    },
+    {
+     "key": "D",
+     "rationale": "confronting him may raise risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.397, p.398",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Abuse of children and of older persons",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0388",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the WHO first-line support approach for a woman who discloses violence, what does the letter V in LIVES stand for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Validate"
+    },
+    {
+     "key": "B",
+     "text": "Voice"
+    },
+    {
+     "key": "C",
+     "text": "Verify"
+    },
+    {
+     "key": "D",
+     "text": "Visit"
+    }
+   ],
+   "answer": "A",
+   "rationale": "LIVES stands for Listen, Inquire about needs, Validate, Enhance safety and Support; validating means believing her and assuring her she is not to blame.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not one of the five tasks"
+    },
+    {
+     "key": "C",
+     "rationale": "it means believing her, not checking her story"
+    },
+    {
+     "key": "D",
+     "rationale": "home visits are not the step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO clinical handbook: Health care for women subjected to intimate partner violence or sexual violence, 2014",
+     "page": "p.22",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Caring for a person who has been abused by a partner",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0389",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Hazel cares for Joy, 19, who was sexually assaulted and does not want to report it to the police now. Which teaching point is most accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She can never report the assault at a later date"
+    },
+    {
+     "key": "B",
+     "text": "She may change her mind, within limits"
+    },
+    {
+     "key": "C",
+     "text": "The nurse will report it without telling her"
+    },
+    {
+     "key": "D",
+     "text": "Evidence can be collected any time in the next year"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The WHO handbook, not a Philippine source, says to respect her choice and tell her she may change her mind, noting that evidence has to be gathered by day 5.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she may change her mind"
+    },
+    {
+     "key": "C",
+     "rationale": "she must be told of any legal duty"
+    },
+    {
+     "key": "D",
+     "rationale": "evidence is collected within 5 days"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO clinical handbook: Health care for women subjected to intimate partner violence or sexual violence, 2014",
+     "page": "p.44",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Care after sexual assault",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0390",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Liza, 24, arrives 30 hours after a sexual assault by an unknown man. The ER plans post-exposure prophylaxis for HIV. Which timing point applies?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It can start any time within the next two weeks"
+    },
+    {
+     "key": "B",
+     "text": "It is too late after 24 hours"
+    },
+    {
+     "key": "C",
+     "text": "Wait for her HIV test result first"
+    },
+    {
+     "key": "D",
+     "text": "Start now, within 72 hours"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The WHO handbook, not a Philippine source, says HIV post-exposure prophylaxis should begin quickly and by 72 hours after exposure at the latest.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the limit is 72 hours"
+    },
+    {
+     "key": "B",
+     "rationale": "it can still start up to 72 hours"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting wastes time"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO clinical handbook: Health care for women subjected to intimate partner violence or sexual violence, 2014",
+     "page": "p.48",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Care after sexual assault",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0391",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the WHO handbook on care after sexual assault, what must the health worker do before the examination?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Collect evidence before explaining anything"
+    },
+    {
+     "key": "B",
+     "text": "Examine fully, since refusal is not allowed"
+    },
+    {
+     "key": "C",
+     "text": "Obtain her informed consent for each part"
+    },
+    {
+     "key": "D",
+     "text": "Ask the police for permission"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Before examining, the health worker explains each aspect of the exam, invites questions and asks her to decide yes or no to each; she can refuse any or all parts.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "consent comes first"
+    },
+    {
+     "key": "B",
+     "rationale": "she can refuse any part"
+    },
+    {
+     "key": "D",
+     "rationale": "consent is hers to give"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO clinical handbook: Health care for women subjected to intimate partner violence or sexual violence, 2014",
+     "page": "p.52",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Care after sexual assault",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0392",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-10",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mina, 26, arrives at a district hospital in tears after a sexual assault an hour ago. She is shaking and holding her arms tight. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give first-line support: listen with empathy, without judging"
+    },
+    {
+     "key": "B",
+     "text": "Begin the pelvic exam at once to save evidence"
+    },
+    {
+     "key": "C",
+     "text": "Call her family to take over"
+    },
+    {
+     "key": "D",
+     "text": "Ask her why she was out alone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The WHO handbook, not a Philippine source, puts first-line support (LIVES) first: listen closely with empathy and without judging, then inquire about needs and validate.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "consent and support come first"
+    },
+    {
+     "key": "C",
+     "rationale": "her wishes and consent come first"
+    },
+    {
+     "key": "D",
+     "rationale": "this blames her"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO clinical handbook: Health care for women subjected to intimate partner violence or sexual violence, 2014",
+     "page": "p.22, p.47",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Care after sexual assault",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

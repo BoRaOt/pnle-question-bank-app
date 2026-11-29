@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-A-5",
+ "questions": [
+  {
+   "id": "Q-NP5-0152",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Jun, 55, has been on a ventilator for three days in the ICU. Which order is part of the bundle to prevent ventilator-associated pneumonia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Antibiotics for every ventilated patient"
+    },
+    {
+     "key": "B",
+     "text": "A sedative given without daily breaks"
+    },
+    {
+     "key": "C",
+     "text": "Daily stress ulcer and clot prevention medicines"
+    },
+    {
+     "key": "D",
+     "text": "Lying flat to protect the spine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The VAP bundle includes ETT cuff pressure, head of bed raised, oral care, a daily sedation break and prophylactic medicines for stress ulcers and deep vein thrombosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not part of the bundle"
+    },
+    {
+     "key": "B",
+     "rationale": "daily sedation breaks are advised"
+    },
+    {
+     "key": "D",
+     "rationale": "the head of bed is raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1419",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pneumonia in a ventilated patient",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0633",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gina finds Lito, 48, on a ventilator lying flat after a bed bath. She has checked his tube. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep him flat to rest his back"
+    },
+    {
+     "key": "B",
+     "text": "Raise the bed head to 30 degrees or more"
+    },
+    {
+     "key": "C",
+     "text": "Give extra sedation before moving him"
+    },
+    {
+     "key": "D",
+     "text": "Turn off the ventilator during repositioning"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The US textbook's bundle to prevent ventilator-associated pneumonia keeps the bed head raised to 30 degrees or more.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "flat raises aspiration risk"
+    },
+    {
+     "key": "C",
+     "rationale": "not the next step"
+    },
+    {
+     "key": "D",
+     "rationale": "this is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1419",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pneumonia in a ventilated patient",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0636",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four ventilated ICU clients are due for care. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gemma, whose family is visiting"
+    },
+    {
+     "key": "B",
+     "text": "Dina, due for routine oral care"
+    },
+    {
+     "key": "C",
+     "text": "Remy, with fever and thick secretions"
+    },
+    {
+     "key": "D",
+     "text": "Paolo, due for a sedation break later"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Ventilators raise the risk of aspiration and infection, causing ventilator-associated pneumonia, which develops within 48 hours of intubation and prolongs hospital stays.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "this is scheduled"
+    },
+    {
+     "key": "D",
+     "rationale": "this is scheduled"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1419",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pneumonia in a ventilated patient",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0647",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Bing, 60, has been intubated for a day. The nurse has suctioned her airway. What should the nurse do next to lower her pneumonia risk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give oral care with chlorhexidine as ordered"
+    },
+    {
+     "key": "B",
+     "text": "Leave mouth care until extubation"
+    },
+    {
+     "key": "C",
+     "text": "Remove the cuff air to make her comfortable"
+    },
+    {
+     "key": "D",
+     "text": "Stop her ulcer prevention medicine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The VAP prevention bundle includes regular oral care with chlorhexidine swabs, maintained cuff pressure and head-of-bed elevation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "regular oral care is part of the bundle"
+    },
+    {
+     "key": "C",
+     "rationale": "cuff pressure is maintained"
+    },
+    {
+     "key": "D",
+     "rationale": "it is part of the bundle"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1419",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pneumonia in a ventilated patient",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

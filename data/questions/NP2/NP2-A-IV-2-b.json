@@ -1,0 +1,330 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-2-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0026",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does uncontrolled diabetes in pregnancy put the newborn at risk of low blood sugar?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby makes extra insulin before birth in response to high sugar"
+    },
+    {
+     "key": "B",
+     "text": "The baby gets no sugar at all from the mother before the birth"
+    },
+    {
+     "key": "C",
+     "text": "The baby's liver cannot store any sugar"
+    },
+    {
+     "key": "D",
+     "text": "Breast milk has no sugar in it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Neonatal hypoglycaemia and macrosomia are listed fetal effects of diabetes in pregnancy; treatment aims to normalize glucose.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the baby receives glucose across the placenta"
+    },
+    {
+     "key": "C",
+     "rationale": "liver storage is not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "breast milk contains sugar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.560, p.585",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes that starts in pregnancy 2: diet, monitoring, insulin and the baby",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0225",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-b",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "For a pregnant woman not at increased risk, when is the 1-hour glucose challenge test usually done?",
+   "options": [
+    {
+     "key": "A",
+     "text": "24 to 28 weeks"
+    },
+    {
+     "key": "B",
+     "text": "6 to 8 weeks"
+    },
+    {
+     "key": "C",
+     "text": "36 to 40 weeks"
+    },
+    {
+     "key": "D",
+     "text": "After delivery"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In patients not at increased risk, the 1-hour glucose challenge test may be given at 24 to 28 weeks; high-risk women may be screened in the first trimester.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "too early for routine screening"
+    },
+    {
+     "key": "C",
+     "rationale": "too late to manage"
+    },
+    {
+     "key": "D",
+     "rationale": "screening is in pregnancy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.584",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes that starts in pregnancy 1: screening and risks",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0671",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lani's 1-hour sugar screening test came back high at 26 weeks. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her she has diabetes for life from now on"
+    },
+    {
+     "key": "B",
+     "text": "Start her on insulin herself without an order"
+    },
+    {
+     "key": "C",
+     "text": "Tell her the result does not matter in pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "Explain that a longer glucose test is needed to confirm"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If the challenge test raises concern, a 3-hour glucose tolerance test is given to confirm gestational diabetes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a screen is not a diagnosis"
+    },
+    {
+     "key": "B",
+     "rationale": "insulin needs an order"
+    },
+    {
+     "key": "C",
+     "rationale": "the result matters"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.585",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes that starts in pregnancy 1: screening and risks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0672",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman with poorly controlled diabetes is in labour with a large baby. Which risk should the nurse anticipate at birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Post-term rupture of the cord"
+    },
+    {
+     "key": "B",
+     "text": "A very small baby"
+    },
+    {
+     "key": "C",
+     "text": "A shortened second stage only"
+    },
+    {
+     "key": "D",
+     "text": "Shoulder dystocia"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Macrosomia and shoulder dystocia are listed fetal effects of diabetes in pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the cord is not the risk named"
+    },
+    {
+     "key": "B",
+     "rationale": "macrosomia is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "dystocia is the risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.560",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes that starts in pregnancy 2: diet, monitoring, insulin and the baby",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0674",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does gestational diabetes develop in some women?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby makes too much sugar"
+    },
+    {
+     "key": "B",
+     "text": "Pregnancy hormones increase insulin resistance beyond what insulin can meet"
+    },
+    {
+     "key": "C",
+     "text": "The mother eats too little sugar and rice in pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "The kidneys stop removing sugar"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Gestational diabetes occurs because pregnancy hormones increase insulin resistance with insufficient insulin secretion; genetics may play a role.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the baby does not make the sugar"
+    },
+    {
+     "key": "C",
+     "rationale": "low sugar intake is not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "the kidneys are not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.584",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes that starts in pregnancy 1: screening and risks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0698",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are women at high risk screened for high blood sugar early in pregnancy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To learn from her sugar whether it is a boy or a girl"
+    },
+    {
+     "key": "B",
+     "text": "To decide the date of delivery from her sugar levels in pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "To find diabetes that was there before the pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "To replace later diabetes screening for every woman in pregnancy"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pre-existing diabetes can be ruled out in the first trimester through a glucose challenge test in patients at high risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sex is not related"
+    },
+    {
+     "key": "B",
+     "rationale": "dating is by other means"
+    },
+    {
+     "key": "D",
+     "rationale": "other women are screened later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.584",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes that starts in pregnancy 1: screening and risks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

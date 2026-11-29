@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-C-2-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0138",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mila is teaching the family of Ruben, 23, newly diagnosed with psychosis at a health centre in Antique. Which teaching point fits mhGAP?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He will never work again"
+    },
+    {
+     "key": "B",
+     "text": "With care, he can recover"
+    },
+    {
+     "key": "C",
+     "text": "He can stop pills once he feels well"
+    },
+    {
+     "key": "D",
+     "text": "His illness was caused by the family"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Key messages: the symptoms come from a mental health condition, psychosis can be treated, the person can recover, and no one should be blamed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "recovery is possible"
+    },
+    {
+     "key": "C",
+     "rationale": "he needs to keep taking them"
+    },
+    {
+     "key": "D",
+     "rationale": "do not blame the family"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.48",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosis under mhGAP",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0533",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Totoy, 62, suddenly sees things that are not there after starting a new medicine for fever. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Admit him to a psychiatric ward"
+    },
+    {
+     "key": "B",
+     "text": "Start an antipsychotic for psychosis"
+    },
+    {
+     "key": "C",
+     "text": "Check for delirium from a body cause"
+    },
+    {
+     "key": "D",
+     "text": "Tell the family it is old age"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Before diagnosing psychosis, the guide asks the worker to evaluate for medical conditions such as delirium from infection or medication side effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "medical causes come first"
+    },
+    {
+     "key": "B",
+     "rationale": "physical causes are first"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a sudden change"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.43",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosis under mhGAP",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0548",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy is teaching the parents of Bea, 20, treated for psychosis, at a health centre in Iligan. Which teaching point fits the follow-up plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her inside the house at all times"
+    },
+    {
+     "key": "B",
+     "text": "She should take her medicine and keep follow-up"
+    },
+    {
+     "key": "C",
+     "text": "Follow-up is only needed if she gets worse"
+    },
+    {
+     "key": "D",
+     "text": "She may stop when the voices stop"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Families learn that the person must keep taking the prescribed medicines and come back for regular follow-up, and that daily activity is encouraged.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "daily activities are promoted"
+    },
+    {
+     "key": "C",
+     "rationale": "regular follow-up is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "regular medicine is advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.48",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosis under mhGAP",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-6",
+ "questions": [
+  {
+   "id": "Q-NP2-0212",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mila, in her first labour, reached the active first stage some hours ago. She and the baby are well, and her cervix keeps opening slowly. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the doctor to start oxytocin now so that labour goes faster"
+    },
+    {
+     "key": "B",
+     "text": "Keep supporting and monitoring her, since slower progress alone is not a reason to intervene"
+    },
+    {
+     "key": "C",
+     "text": "Prepare her for a caesarean right away because labour is slow"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to push with each contraction to speed things up"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO: a dilatation rate slower than a fixed hourly rate is not alone an indication for intervention; the active first stage usually does not extend beyond a set limit in first labours.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "slower progress alone is not a reason"
+    },
+    {
+     "key": "C",
+     "rationale": "surgery is not indicated by this alone"
+    },
+    {
+     "key": "D",
+     "rationale": "pushing before full dilatation is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations: Intrapartum Care for a Positive…, 2018",
+     "page": "p.12",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "How long should labor take?",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0600",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-6",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Rose taught a couple what WHO says about how long the active first stage takes. Which statement shows they understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It ends within 2 hours for nearly every woman in labour"
+    },
+    {
+     "key": "B",
+     "text": "It lasts about the same time for every woman, first or later"
+    },
+    {
+     "key": "C",
+     "text": "It is usually 12 hours or less in a first labour and 10 or less later"
+    },
+    {
+     "key": "D",
+     "text": "It lasts longer in later labours than in a first labour"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO: the active first stage usually does not extend beyond 12 hours in first labours and 10 hours in subsequent labours.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it often takes longer"
+    },
+    {
+     "key": "B",
+     "rationale": "it varies between women"
+    },
+    {
+     "key": "D",
+     "rationale": "later labours are usually shorter"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations: Intrapartum Care for a Positive…, 2018",
+     "page": "p.12",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "How long should labor take?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

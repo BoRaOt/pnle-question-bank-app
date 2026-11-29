@@ -1,0 +1,227 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-12",
+ "questions": [
+  {
+   "id": "Q-NP2-0012",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-12",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At 5 minutes, a baby's Apgar score is 6. The nurse has continued the support the baby needs. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop scoring, since 5 minutes is the last"
+    },
+    {
+     "key": "B",
+     "text": "Wait until the next day to score again"
+    },
+    {
+     "key": "C",
+     "text": "Record the score and take a break"
+    },
+    {
+     "key": "D",
+     "text": "Score the baby again at 10 minutes"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If the 5-minute score is less than 7, another Apgar assessment is done at 10 minutes and escalated care continues.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a repeat is advised"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting a day is too late"
+    },
+    {
+     "key": "C",
+     "rationale": "care and scoring continue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.978",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Scoring the newborn at one and five minutes",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0210",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-12",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are routine episiotomies not recommended?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Episiotomy always prevents tears of the perineum"
+    },
+    {
+     "key": "B",
+     "text": "Episiotomy is needed in every first vaginal birth to protect her"
+    },
+    {
+     "key": "C",
+     "text": "Evidence supports cutting only when there is a clear reason"
+    },
+    {
+     "key": "D",
+     "text": "Episiotomy shortens every labour by several hours"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO does not recommend routine or liberal episiotomy, and the Philippine guideline recommends restrictive over routine episiotomy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it does not always prevent tears"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not needed in every first birth"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not shorten labour"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations: Intrapartum Care for a Positive…, 2018",
+     "page": "p.14",
+     "origin": "who"
+    },
+    {
+     "name": "Intrapartum and Immediate Postpartum Care Guidelines, DOH and POGS, 2012",
+     "page": "p.37",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Perineal tears, episiotomy and bladder care at birth",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0613",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-12",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After birth, a woman's tear involves the skin, tissue under it and the muscle of the perineum, but not the anal sphincter. How should the nurse classify it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Second-degree tear"
+    },
+    {
+     "key": "B",
+     "text": "First-degree tear"
+    },
+    {
+     "key": "C",
+     "text": "Third-degree tear"
+    },
+    {
+     "key": "D",
+     "text": "Fourth-degree tear"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A first-degree tear affects skin and subcutaneous tissue; a second-degree also affects perineal muscle and vagina; third-degree reaches the anal sphincter; fourth-degree involves rectal mucosa.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "first-degree spares muscle"
+    },
+    {
+     "key": "C",
+     "rationale": "third-degree reaches the sphincter"
+    },
+    {
+     "key": "D",
+     "rationale": "fourth-degree reaches the rectum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.811",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Perineal tears, episiotomy and bladder care at birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0614",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-12",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A hospital is training new nurses to score babies at birth. Which plan best fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Score heart rate, breathing, tone, reflexes and colour at 1 and 5 minutes"
+    },
+    {
+     "key": "B",
+     "text": "Score weight, length and head size at 1 and 5 minutes"
+    },
+    {
+     "key": "C",
+     "text": "Score heart rate, breathing, tone, reflexes and colour at 1 hour"
+    },
+    {
+     "key": "D",
+     "text": "Score the strength of the cry at 1 and 5 minutes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The Apgar assesses heart rate, respiration, reflex irritability, muscle tone and colour at 1 and 5 minutes after birth.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "weight and length are not scored"
+    },
+    {
+     "key": "C",
+     "rationale": "the timing is 1 and 5 minutes"
+    },
+    {
+     "key": "D",
+     "rationale": "cry is part of one sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.978",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Scoring the newborn at one and five minutes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-II-3",
+ "questions": [
+  {
+   "id": "Q-NP2-0069",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On the morning of discharges in a district hospital, Nurse Ivy has four children to see. Which child does she see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 4-year-old who is afebrile, alert and eating well"
+    },
+    {
+     "key": "B",
+     "text": "A 6-year-old whose mother has the pictorial home-care card to take home"
+    },
+    {
+     "key": "C",
+     "text": "A 2-year-old whose vaccination record is up to date"
+    },
+    {
+     "key": "D",
+     "text": "A 3-year-old recovering from meningitis who no longer turns to voices"
+    }
+   ],
+   "answer": "D",
+   "rationale": "At discharge after meningitis, children are assessed for neurological problems, especially hearing loss; not turning to voices needs assessment and referral.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "afebrile, alert and eating shows readiness"
+    },
+    {
+     "key": "B",
+     "rationale": "the card supports home care"
+    },
+    {
+     "key": "C",
+     "rationale": "an updated record is a discharge step done"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.198, p.345",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Helping a child recover and regain function after illness",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0262",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the FLACC pain scale, what do the two letters C stand for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Colour and comfort"
+    },
+    {
+     "key": "B",
+     "text": "Cough and cry"
+    },
+    {
+     "key": "C",
+     "text": "Calmness and crying time"
+    },
+    {
+     "key": "D",
+     "text": "Cry and consolability"
+    }
+   ],
+   "answer": "D",
+   "rationale": "FLACC stands for Face, Legs, Activity, Cry and Consolability, each scored 0 to 2.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "colour is not a FLACC item"
+    },
+    {
+     "key": "B",
+     "rationale": "cough is not a FLACC item"
+    },
+    {
+     "key": "C",
+     "rationale": "these are not the FLACC items"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1941",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Measuring pain in children",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0271",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After a week in hospital, a toilet-trained 3-year-old has begun wetting himself and using baby talk. His mother is upset. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reassure her that this is regression and meet his needs with patience"
+    },
+    {
+     "key": "B",
+     "text": "Advise her to scold him so he does not lose the habit"
+    },
+    {
+     "key": "C",
+     "text": "Put him back in diapers for good to avoid accidents"
+    },
+    {
+     "key": "D",
+     "text": "Refer him for a bladder problem"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Regression is common under the stress of hospitalisation; once the child's physical and emotional needs are met, skills usually return.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "scolding adds stress and worsens regression"
+    },
+    {
+     "key": "C",
+     "rationale": "the skill usually returns once needs are met"
+    },
+    {
+     "key": "D",
+     "rationale": "regression is emotional, not a bladder disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1920, p.1921",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping a child recover and regain function after illness",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0344",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ramil, 5, needs an IV line inserted, and his doctor has ordered a topical anaesthetic cream. Which plan best limits his pain and distress?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Restrain him lying flat so the nurse can work quickly"
+    },
+    {
+     "key": "B",
+     "text": "Skip the anaesthetic cream to save time and distract him with a song"
+    },
+    {
+     "key": "C",
+     "text": "Ask his mother to wait outside until it is done"
+    },
+    {
+     "key": "D",
+     "text": "Apply the anaesthetic cream and let him sit upright on his mother's lap"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Topical anaesthetics are given as appropriate, and children are less distressed sitting upright, often on a parent's lap, than lying restrained.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "supine restraint raises distress"
+    },
+    {
+     "key": "B",
+     "rationale": "distraction helps but does not replace the ordered anaesthetic"
+    },
+    {
+     "key": "C",
+     "rationale": "a parent nearby reduces fear"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1907",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The child in hospital: easing fear and separation by age",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0345",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Lani, 2, is recovering from severe acute malnutrition in hospital. Which plan for her stimulation fits WHO guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bed rest in a quiet room until her weight is normal"
+    },
+    {
+     "key": "B",
+     "text": "Daily structured play with her mother taking part in her care"
+    },
+    {
+     "key": "C",
+     "text": "Play and stimulation only after she is discharged"
+    },
+    {
+     "key": "D",
+     "text": "Fewer visits from her mother so staff can work"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Recovery care includes tender loving care, a cheerful setting, structured play 15 to 30 minutes a day, activity once well and as much maternal involvement as possible.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a quiet bed delays her development"
+    },
+    {
+     "key": "C",
+     "rationale": "stimulation starts in hospital"
+    },
+    {
+     "key": "D",
+     "rationale": "the mother's involvement is encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.239",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Helping a child recover and regain function after illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0347",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a paediatric ward, Nurse Grace has four children to check. Which child should she assess for pain first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 2-year-old guarding his arm and refusing his favourite toy"
+    },
+    {
+     "key": "B",
+     "text": "A 7-year-old who points to the face that hurts just a little"
+    },
+    {
+     "key": "C",
+     "text": "A 15-year-old who rates his pain 1 out of 10"
+    },
+    {
+     "key": "D",
+     "text": "A 6-month-old sleeping quietly and relaxed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Guarding a body part and refusing a favourite toy are toddler pain behaviours; the others show little or no pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that face shows mild pain"
+    },
+    {
+     "key": "C",
+     "rationale": "a rating of 1 is low"
+    },
+    {
+     "key": "D",
+     "rationale": "relaxed sleep scores no pain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1935, p.1942",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Measuring pain in children",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0350",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the FACES scale often used for preschoolers instead of a 0-to-10 number scale?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Faces give a more accurate pain score than numbers do at every age"
+    },
+    {
+     "key": "B",
+     "text": "Preschoolers do not feel pain as strongly as adults"
+    },
+    {
+     "key": "C",
+     "text": "They can point to a face more easily than give a number"
+    },
+    {
+     "key": "D",
+     "text": "The nurse chooses the face that matches the child's look"
+    }
+   ],
+   "answer": "C",
+   "rationale": "FACES suits children who cannot rate pain from 0 to 10; the child, not the nurse, chooses the face that matches the pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "older children can use numbers well"
+    },
+    {
+     "key": "B",
+     "rationale": "even newborns feel pain"
+    },
+    {
+     "key": "D",
+     "rationale": "the child picks the face, not the nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1942, p.1934",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Measuring pain in children",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0366",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Before going home for the night, a mother asks the nurse how to leave her hospitalised 2-year-old. Which statement shows she understood the teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will slip out while he is asleep so he does not cry"
+    },
+    {
+     "key": "B",
+     "text": "I will stay at the door until he stops crying"
+    },
+    {
+     "key": "C",
+     "text": "I will say goodbye quickly and calmly, then leave"
+    },
+    {
+     "key": "D",
+     "text": "I will tell him I will be right back even if I will not"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Parents should not linger: goodbyes are quick and calm, which lowers separation anxiety; honesty keeps trust.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sneaking out breaks trust"
+    },
+    {
+     "key": "B",
+     "rationale": "lingering heightens anxiety"
+    },
+    {
+     "key": "D",
+     "rationale": "untrue promises break trust"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1918",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The child in hospital: easing fear and separation by age",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0367",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to WHO hospital guidance, which step is part of every child's discharge?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Taking a chest X-ray before the child leaves"
+    },
+    {
+     "key": "B",
+     "text": "Repeating the full blood count"
+    },
+    {
+     "key": "C",
+     "text": "Making sure the vaccination record is up to date"
+    },
+    {
+     "key": "D",
+     "text": "Arranging a home visit by a doctor"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Discharge includes timing it correctly, counselling on home treatment and feeding, updating the vaccination record and planning follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "X-rays are not a routine discharge step"
+    },
+    {
+     "key": "B",
+     "rationale": "blood tests are not a routine discharge step"
+    },
+    {
+     "key": "D",
+     "rationale": "follow-up is with a health worker, not routine doctor visits"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.345",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Helping a child recover and regain function after illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0368",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should the nurse ask an adolescent about pain in private?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teens may hide pain around peers to look tough"
+    },
+    {
+     "key": "B",
+     "text": "Teens cannot use a number scale with others present"
+    },
+    {
+     "key": "C",
+     "text": "Teens feel less pain when friends are near"
+    },
+    {
+     "key": "D",
+     "text": "Teens need a parent to rate their pain"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Adolescents may hide pain around peers to appear tough, so private assessment gives more accurate results.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "teens can use number scales"
+    },
+    {
+     "key": "C",
+     "rationale": "pain is not reduced by friends"
+    },
+    {
+     "key": "D",
+     "rationale": "teens can self-report"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1937",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Measuring pain in children",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

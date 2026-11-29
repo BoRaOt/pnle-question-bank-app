@@ -1,0 +1,60 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-F-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0753",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tess, 60, collapses at a market in the heat. Her skin is very hot and she is confused. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait to see if she improves in the shade"
+    },
+    {
+     "key": "B",
+     "text": "Wrap her in blankets so she can rest"
+    },
+    {
+     "key": "C",
+     "text": "Give her a hot drink to settle her"
+    },
+    {
+     "key": "D",
+     "text": "Cool her at once with water mist and a fan"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Heat stroke follows prolonged exposure to heat and sun with high body temperature and very warm skin, and the WHO guide advises cooling with water mist and a fan with IV fluids; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is an emergency"
+    },
+    {
+     "key": "B",
+     "rationale": "this keeps heat in"
+    },
+    {
+     "key": "C",
+     "rationale": "this adds heat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.137",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Heat exhaustion and heat stroke",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

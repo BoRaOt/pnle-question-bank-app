@@ -1,0 +1,3850 @@
+{
+ "subject": "NP1",
+ "tos_line": "NP1-A-IV-H",
+ "questions": [
+  {
+   "id": "Q-NP1-0066",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay in Iloilo lets residents propose ideas, decide on the plan and share the work. Which kind of participation is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Meaningful participation in ideas and decisions"
+    },
+    {
+     "key": "B",
+     "text": "Outreach participation that informs them"
+    },
+    {
+     "key": "C",
+     "text": "Consulting participation for their feedback"
+    },
+    {
+     "key": "D",
+     "text": "Participation by attending meetings"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Meaningful participation goes beyond physical involvement to generating ideas and sharing decisions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "informing is the lowest level"
+    },
+    {
+     "key": "C",
+     "rationale": "consulting asks but does not share decisions"
+    },
+    {
+     "key": "D",
+     "rationale": "presence alone is not meaningful"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.27",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0167",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Residents of a fishing barangay in Iloilo help Nurse Joy choose a research question, gather the data and plan action on the results. What kind of research is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A randomized controlled trial run by outside researchers"
+    },
+    {
+     "key": "B",
+     "text": "A systematic review"
+    },
+    {
+     "key": "C",
+     "text": "A case study of one person"
+    },
+    {
+     "key": "D",
+     "text": "Participatory action research"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In community-based participatory research, the community takes part fully in every part of the research process.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no exposure is assigned by outsiders"
+    },
+    {
+     "key": "B",
+     "rationale": "a review pools published studies"
+    },
+    {
+     "key": "C",
+     "rationale": "a case study looks at one or a few people"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.39",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0268",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town in Quezon wants to reduce road-crash injuries among teenagers. Nurse Lito invites the police, schools and the transport office to plan with the health office. What is he doing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Taking over the police's work"
+    },
+    {
+     "key": "B",
+     "text": "Leaving the problem to the schools"
+    },
+    {
+     "key": "C",
+     "text": "Fostering cross-sector collaboration"
+    },
+    {
+     "key": "D",
+     "text": "Planning without any partners"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Cross-sector collaboration brings in organizations outside the traditional health sector.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "partners keep their own roles"
+    },
+    {
+     "key": "B",
+     "rationale": "the schools are only one partner"
+    },
+    {
+     "key": "D",
+     "rationale": "he is bringing partners in"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.446",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0278",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "An NGO in Ifugao wants residents to take charge of a water project. Its nurse, Gino, weighs four approaches. Which fits community organizing best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Be ready to hand control to the community"
+    },
+    {
+     "key": "B",
+     "text": "Keep every decision in the NGO's office in the town centre"
+    },
+    {
+     "key": "C",
+     "text": "Tell residents what to do each week"
+    },
+    {
+     "key": "D",
+     "text": "Pay residents to attend meetings"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Organizations that engage a community must be prepared to release control of actions to it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "central control blocks ownership"
+    },
+    {
+     "key": "C",
+     "rationale": "directing them is not organizing"
+    },
+    {
+     "key": "D",
+     "rationale": "payment does not build ownership"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.64",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0427",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is one of the principles that community organizing is based on?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Starting with the expert's plan"
+    },
+    {
+     "key": "B",
+     "text": "Acting for the community"
+    },
+    {
+     "key": "C",
+     "text": "Working only with officials"
+    },
+    {
+     "key": "D",
+     "text": "Starting where the people are"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Community organizing is based on empowerment, community competence, active participation and starting where the people are.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that imposes outside concerns"
+    },
+    {
+     "key": "B",
+     "rationale": "organizing means the people act"
+    },
+    {
+     "key": "C",
+     "rationale": "officials are not the whole community"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.26",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0429",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before a sitio's first health assembly, a nurse orients the barangay health workers on what community participation means. Which statement should she include?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Participation means sharing ideas and decisions"
+    },
+    {
+     "key": "B",
+     "text": "A high attendance count shows strong participation"
+    },
+    {
+     "key": "C",
+     "text": "Residents participate best by following instructions"
+    },
+    {
+     "key": "D",
+     "text": "Participation is complete once residents are informed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Meaningful participation goes beyond being present to generating ideas, deciding and sharing responsibility.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "attendance is only physical involvement"
+    },
+    {
+     "key": "C",
+     "rationale": "following orders is not deciding"
+    },
+    {
+     "key": "D",
+     "rationale": "informing is the lowest level, outreach"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.27",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0430",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse wants to run participatory action research on why few families attend weighing day. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Draft the whole questionnaire before meeting anyone there"
+    },
+    {
+     "key": "B",
+     "text": "Ask the purok to help name the question"
+    },
+    {
+     "key": "C",
+     "text": "Collect all the data herself to save time"
+    },
+    {
+     "key": "D",
+     "text": "Publish the findings first to attract funds"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In participatory research the community takes part in every step, starting with naming the problem.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it sets the question without them"
+    },
+    {
+     "key": "C",
+     "rationale": "data are gathered with the community"
+    },
+    {
+     "key": "D",
+     "rationale": "action comes after the study"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.39, p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0431",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After months of meeting leaders and earning trust, a nurse finds a few residents who keep raising the same worry about flooding drains. What is the next step in organizing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hand the whole project over to the barangay"
+    },
+    {
+     "key": "B",
+     "text": "Call a town-wide referendum on the drains"
+    },
+    {
+     "key": "C",
+     "text": "Bring them together as a core group"
+    },
+    {
+     "key": "D",
+     "text": "Write the final evaluation report"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Coalition formation usually begins by recruiting a core group of people committed to resolving the issue.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "handing over comes last"
+    },
+    {
+     "key": "B",
+     "rationale": "a referendum skips the core group"
+    },
+    {
+     "key": "D",
+     "rationale": "evaluation comes after action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.111",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0432",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A university team designs a study, collects samples from a barangay, and leaves with the data. Residents were never asked about the question or the results. How should this study be classified?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Participatory action research"
+    },
+    {
+     "key": "B",
+     "text": "Community-based participatory research"
+    },
+    {
+     "key": "C",
+     "text": "A community health improvement plan for the barangay"
+    },
+    {
+     "key": "D",
+     "text": "Research on, not with, the community"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Participatory research is done with communities, which take part in every step; here residents were only data sources.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no community part in the steps"
+    },
+    {
+     "key": "B",
+     "rationale": "same reason: no full participation"
+    },
+    {
+     "key": "C",
+     "rationale": "a plan is not a study"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.143",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0433",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The public health nurse helps the mayor's office set up the municipal development council, which will have 40 members when fully organized. Under the Local Government Code, at least how many must be representatives of non-governmental organizations?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "8"
+    },
+    {
+     "key": "C",
+     "text": "10"
+    },
+    {
+     "key": "D",
+     "text": "20"
+    }
+   ],
+   "answer": "C",
+   "rationale": "NGO representatives must be at least one fourth of the fully organized council; one fourth of 40 is 10.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one tenth, not one fourth"
+    },
+    {
+     "key": "B",
+     "rationale": "one fifth, not one fourth"
+    },
+    {
+     "key": "D",
+     "rationale": "one half, not one fourth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": "p.24",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0434",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "School children in a barangay walk to school on a road with no sidewalk, beside an open canal. Which plan best addresses the problem?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A coalition of school, barangay, public works and parents"
+    },
+    {
+     "key": "B",
+     "text": "A road-safety health talk for every family in the barangay"
+    },
+    {
+     "key": "C",
+     "text": "A stocked first-aid kit placed at the school clinic each week"
+    },
+    {
+     "key": "D",
+     "text": "A letter asking all parents to drive their children to school"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A coalition joins the sectors that can act on the cause, which no single agency could fix alone.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "teaching alone leaves the road unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "first aid treats harm after it happens"
+    },
+    {
+     "key": "D",
+     "rationale": "shifts the burden to families"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.498",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0435",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse teaches a new barangay health committee how to set up a partnership with a local church for a feeding program. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A handshake agreement is enough between old friends"
+    },
+    {
+     "key": "B",
+     "text": "Write the roles down and review them yearly"
+    },
+    {
+     "key": "C",
+     "text": "Let the church decide every role on its own"
+    },
+    {
+     "key": "D",
+     "text": "Avoid any agreement so things stay flexible"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The best approach is a written agreement, reviewed annually, that sets each partner's roles and responsibilities.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a verbal deal is weaker"
+    },
+    {
+     "key": "C",
+     "rationale": "roles are agreed by all partners"
+    },
+    {
+     "key": "D",
+     "rationale": "no agreement invites confusion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.500, p.499",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0436",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the Declaration of Alma-Ata say primary health care needs sectors such as agriculture, education, housing and public works?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Other sectors should replace the barangay health workers"
+    },
+    {
+     "key": "B",
+     "text": "Those sectors pay for all of the country's health care"
+    },
+    {
+     "key": "C",
+     "text": "Hospitals need their help to put up new buildings"
+    },
+    {
+     "key": "D",
+     "text": "Many health problems start outside health services"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Alma-Ata says primary health care involves all related sectors of development and demands their coordinated efforts.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they work with, not instead of, health"
+    },
+    {
+     "key": "B",
+     "rationale": "financing is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "buildings are not the point"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0445",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Residents of a sitio form an association to run their own transport for women in labour. Under the Universal Health Care Act, how is such a group classified?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A health care provider network"
+    },
+    {
+     "key": "B",
+     "text": "A community-based health care organization"
+    },
+    {
+     "key": "C",
+     "text": "A local health board"
+    },
+    {
+     "key": "D",
+     "text": "A primary care facility"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The Act calls an association of community members organized to improve the community's health a community-based health care organization.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a network of primary to tertiary providers"
+    },
+    {
+     "key": "C",
+     "rationale": "a municipal advisory body"
+    },
+    {
+     "key": "D",
+     "rationale": "a licensed health facility"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0446",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse coaches barangay health workers on how to start a community health worker program. Which teaching point follows WHO guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Consult leaders; let the community help select"
+    },
+    {
+     "key": "B",
+     "text": "Let the health office pick the workers by itself"
+    },
+    {
+     "key": "C",
+     "text": "Choose workers from outside the barangay for fairness"
+    },
+    {
+     "key": "D",
+     "text": "Skip consultation so the program can start sooner"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO recommends pre-programme consultation with community leaders and community participation in selecting the workers.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the community should help select"
+    },
+    {
+     "key": "C",
+     "rationale": "local selection is part of engagement"
+    },
+    {
+     "key": "D",
+     "rationale": "consultation comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guideline on Health Policy and System Support…, 2018",
+     "page": "p.18",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0818",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gary has just started work in a barangay in Abra and wants to organize the people. Which first step follows the principles of community organizing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start with the people's own concerns"
+    },
+    {
+     "key": "B",
+     "text": "Bring his own list of problems to the meeting"
+    },
+    {
+     "key": "C",
+     "text": "Choose the leaders himself"
+    },
+    {
+     "key": "D",
+     "text": "Start a project without asking"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Community organizing starts where the people are; imposing one's own health concerns risks being irrelevant.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "his list may not be theirs"
+    },
+    {
+     "key": "C",
+     "rationale": "people choose their leaders"
+    },
+    {
+     "key": "D",
+     "rationale": "action needs their say"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.26",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0824",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Leo of Bohol must design a water project with a barangay. Which design gives the community the most say, according to the community engagement continuum?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Inform them once the plan is done"
+    },
+    {
+     "key": "B",
+     "text": "Ask for feedback after building it"
+    },
+    {
+     "key": "C",
+     "text": "Let officials decide alone"
+    },
+    {
+     "key": "D",
+     "text": "Partner with them at each step"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Collaboration forms partnerships with the community on each aspect of the project, from development to solution.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "informing gives the least say"
+    },
+    {
+     "key": "B",
+     "rationale": "feedback after is consulting"
+    },
+    {
+     "key": "C",
+     "rationale": "officials alone leave people out"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.22",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1417",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a far sitio, a nurse helps mothers meet, discuss why women deliver at home, and decide on their own plan to get women to the birthing clinic. What role is the nurse taking?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Provider of direct care"
+    },
+    {
+     "key": "B",
+     "text": "Decision-maker for the sitio"
+    },
+    {
+     "key": "C",
+     "text": "Facilitator of community organizing"
+    },
+    {
+     "key": "D",
+     "text": "Researcher collecting data"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Helping people meet, analyse their own problem and decide their own action is facilitating community organizing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no care is given here"
+    },
+    {
+     "key": "B",
+     "rationale": "the mothers decide, not the nurse"
+    },
+    {
+     "key": "D",
+     "rationale": "data are not the aim here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.45",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1418",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which principle is the nurse following when she begins with the problem the residents raise, not the one on her own list?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Starting where the people are"
+    },
+    {
+     "key": "B",
+     "text": "Imposing expert priorities"
+    },
+    {
+     "key": "C",
+     "text": "Working with the most powerful"
+    },
+    {
+     "key": "D",
+     "text": "Delivering services quickly"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Community organizing starts where the people are, with the concerns they feel.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "imposing concerns risks irrelevance"
+    },
+    {
+     "key": "C",
+     "rationale": "the powerful may not represent all"
+    },
+    {
+     "key": "D",
+     "rationale": "speed is not a principle"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.26",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1419",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse has just begun work in a barangay she has never visited. Which activity belongs at this early stage of organizing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Calling an assembly to approve her plan"
+    },
+    {
+     "key": "B",
+     "text": "Meeting leaders and learning the community"
+    },
+    {
+     "key": "C",
+     "text": "Handing the project over to residents"
+    },
+    {
+     "key": "D",
+     "text": "Forming a coalition of outside agencies"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Organizing starts by learning the community and building relationships and trust with its formal and informal leaders.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "imposes a plan before trust"
+    },
+    {
+     "key": "C",
+     "rationale": "handing over comes last"
+    },
+    {
+     "key": "D",
+     "rationale": "outside agencies are not the community"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.60",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1420",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When a coalition first forms, who usually makes up its core group?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Officials appointed by the mayor"
+    },
+    {
+     "key": "B",
+     "text": "Every adult in the barangay"
+    },
+    {
+     "key": "C",
+     "text": "People committed to resolving the issue"
+    },
+    {
+     "key": "D",
+     "text": "Health centre staff only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Coalition formation usually begins by recruiting a core group of people committed to resolving the issue.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "appointment is not the basis"
+    },
+    {
+     "key": "B",
+     "rationale": "that is the whole community, not a core"
+    },
+    {
+     "key": "D",
+     "rationale": "staff are outsiders to the community"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.111",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1421",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Sitio mothers choose the problem, plan the solution with the nurse, and the final decision is theirs. Which level of the engagement continuum is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Outreach"
+    },
+    {
+     "key": "B",
+     "text": "Consult"
+    },
+    {
+     "key": "C",
+     "text": "Involve"
+    },
+    {
+     "key": "D",
+     "text": "Shared leadership"
+    }
+   ],
+   "answer": "D",
+   "rationale": "When final decision-making is at community level, the engagement is shared leadership.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "outreach only informs"
+    },
+    {
+     "key": "B",
+     "rationale": "consult only gathers feedback"
+    },
+    {
+     "key": "C",
+     "rationale": "involve is participation short of deciding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.22",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1422",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which nurse action best builds community empowerment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Training a resident to lead the group"
+    },
+    {
+     "key": "B",
+     "text": "Giving the health talk herself each week"
+    },
+    {
+     "key": "C",
+     "text": "Deciding the program to save time"
+    },
+    {
+     "key": "D",
+     "text": "Counting attendance at each meeting"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Building local leadership skills is capacity building, which helps the community act for itself.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it keeps the nurse at the centre"
+    },
+    {
+     "key": "C",
+     "rationale": "it takes the decision away"
+    },
+    {
+     "key": "D",
+     "rationale": "attendance is not participation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.29",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1423",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which study is participatory action research?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Students survey a barangay and publish their report"
+    },
+    {
+     "key": "B",
+     "text": "The RHU reviews FHSIS records on child weights"
+    },
+    {
+     "key": "C",
+     "text": "Mothers choose the question, gather data and change weighing day"
+    },
+    {
+     "key": "D",
+     "text": "A drug company tests a new vitamin in the town"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The community takes part in every step, from the question to acting on the findings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the community only answers the survey"
+    },
+    {
+     "key": "B",
+     "rationale": "a records review uses existing data"
+    },
+    {
+     "key": "D",
+     "rationale": "residents are only subjects"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.39",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1424",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In participatory action research, what is the main aim beyond answering the research question?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Publishing in a journal"
+    },
+    {
+     "key": "B",
+     "text": "Social change that improves health"
+    },
+    {
+     "key": "C",
+     "text": "Training student researchers"
+    },
+    {
+     "key": "D",
+     "text": "Testing a new medicine"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Participatory research begins with a topic but aims at social change to improve health outcomes and reduce disparities.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "publication is not the main aim"
+    },
+    {
+     "key": "C",
+     "rationale": "training is a side benefit"
+    },
+    {
+     "key": "D",
+     "rationale": "drug trials are a different design"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.39",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1425",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay's open drainage canal floods homes and breeds mosquitoes each rainy season. Besides the health centre, which office should the nurse bring in first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The public works office"
+    },
+    {
+     "key": "B",
+     "text": "The social welfare office"
+    },
+    {
+     "key": "C",
+     "text": "The civil registrar"
+    },
+    {
+     "key": "D",
+     "text": "The tourism office"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A drainage canal is infrastructure, so public works is the sector able to act on its cause.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "welfare helps families, not canals"
+    },
+    {
+     "key": "C",
+     "rationale": "the registrar keeps vital records"
+    },
+    {
+     "key": "D",
+     "rationale": "tourism has no role in drainage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.497",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1426",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A school, the barangay council, the police and parents join to make the route to school safe. What is this group called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A focus group"
+    },
+    {
+     "key": "B",
+     "text": "A coalition"
+    },
+    {
+     "key": "C",
+     "text": "A core group"
+    },
+    {
+     "key": "D",
+     "text": "A key informant panel"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A coalition connects several sectors to solve a specific community problem.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a focus group is a data-gathering method"
+    },
+    {
+     "key": "C",
+     "rationale": "a core group is the first committed few"
+    },
+    {
+     "key": "D",
+     "rationale": "informants give data, not joint action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.498",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1429",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the DOH MNCHN manual, the Province of Ifugao organized community health teams named after a hammock used to carry the sick. What are the teams called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bayanihan"
+    },
+    {
+     "key": "B",
+     "text": "Barangay Health Teams"
+    },
+    {
+     "key": "C",
+     "text": "Women's Health Teams"
+    },
+    {
+     "key": "D",
+     "text": "Ayod"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Ifugao's community health teams are called Ayod, meaning hammock.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bayanihan describes their spirit, not their name"
+    },
+    {
+     "key": "B",
+     "rationale": "a general name for barangay teams"
+    },
+    {
+     "key": "C",
+     "rationale": "another kind of community team"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.45",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1430",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A small core group of mothers has met for three months about flooded drains. All four are from the same purok. What should the organizer help them do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the group small so it stays focused"
+    },
+    {
+     "key": "B",
+     "text": "Hand the drain project over to the city"
+    },
+    {
+     "key": "C",
+     "text": "Widen the group to other interest groups"
+    },
+    {
+     "key": "D",
+     "text": "Replace them with the barangay officials"
+    }
+   ],
+   "answer": "C",
+   "rationale": "More effective coalitions result when the core group expands to include diverse interest groups.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "staying small limits the coalition"
+    },
+    {
+     "key": "B",
+     "rationale": "handing over comes at the end"
+    },
+    {
+     "key": "D",
+     "rationale": "replacing them takes their ownership"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.111",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1431",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does participatory research often find causes that outside researchers miss?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Residents know their own local circumstances"
+    },
+    {
+     "key": "B",
+     "text": "The community uses more expensive tools"
+    },
+    {
+     "key": "C",
+     "text": "Outside researchers are not trained"
+    },
+    {
+     "key": "D",
+     "text": "Participatory studies use larger samples"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Community knowledge of local circumstances can reveal causal links not seen before.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cost of tools is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "training is not the issue"
+    },
+    {
+     "key": "D",
+     "rationale": "sample size is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.23",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1432",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newly elected mayor is forming the municipal health board and asks the nurse who must sit on it besides the mayor and the municipal health officer. Under the Local Government Code, which member should she name?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A representative of the national police force"
+    },
+    {
+     "key": "B",
+     "text": "A private-sector or NGO health representative"
+    },
+    {
+     "key": "C",
+     "text": "A representative of the municipal tourism office"
+    },
+    {
+     "key": "D",
+     "text": "A barangay health worker from every barangay"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The board includes a representative from the private sector or NGOs involved in health services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the police are not named"
+    },
+    {
+     "key": "C",
+     "rationale": "tourism is not named"
+    },
+    {
+     "key": "D",
+     "rationale": "health workers are not members by law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": "p.23",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1435",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse is assigned to organize a barangay she has never visited. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Form a core group of volunteers"
+    },
+    {
+     "key": "B",
+     "text": "Present a ready-made health plan"
+    },
+    {
+     "key": "C",
+     "text": "Learn the community and meet its leaders"
+    },
+    {
+     "key": "D",
+     "text": "Ask the mayor to choose the priority"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Organizing begins by learning the community and building relationships and trust with formal and informal leaders.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the core group comes after trust"
+    },
+    {
+     "key": "B",
+     "rationale": "a ready plan imposes our agenda"
+    },
+    {
+     "key": "D",
+     "rationale": "the community defines its problems"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.60",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1436",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "What makes participatory action research different from an ordinary survey of a community?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It uses larger samples"
+    },
+    {
+     "key": "B",
+     "text": "It is done by doctors"
+    },
+    {
+     "key": "C",
+     "text": "It never collects numbers"
+    },
+    {
+     "key": "D",
+     "text": "The community takes part in every step"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In participatory research the community participates fully in all aspects of the research and acts on findings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sample size is not the difference"
+    },
+    {
+     "key": "B",
+     "rationale": "anyone can lead it with the community"
+    },
+    {
+     "key": "C",
+     "rationale": "it may count and measure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.39",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1437",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which Philippine law puts participatory action research on health promotion on the national health research agenda?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Universal Health Care Act"
+    },
+    {
+     "key": "B",
+     "text": "The Local Government Code"
+    },
+    {
+     "key": "C",
+     "text": "The Philippine Nursing Act"
+    },
+    {
+     "key": "D",
+     "text": "The Magna Carta of Public Health Workers"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The UHC Act makes participatory action researches part of the national health research agenda.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it devolved health services"
+    },
+    {
+     "key": "C",
+     "rationale": "it governs nursing practice"
+    },
+    {
+     "key": "D",
+     "rationale": "it covers health workers' benefits"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.8",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1445",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse prepares to choose partners for a program. She first lists each sector's people, places, materials and programs. What is this called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Windshield survey"
+    },
+    {
+     "key": "B",
+     "text": "Process evaluation"
+    },
+    {
+     "key": "C",
+     "text": "Community asset mapping"
+    },
+    {
+     "key": "D",
+     "text": "Priority setting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Community asset mapping is an inventory of resources across all community sectors.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is observation"
+    },
+    {
+     "key": "B",
+     "rationale": "that checks delivery"
+    },
+    {
+     "key": "D",
+     "rationale": "that ranks problems"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.500",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1446",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Residents of a sitio form an association to keep their spring clean. A nurse explains its place under the UHC Act. How is such a group described?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A local health board for the municipality"
+    },
+    {
+     "key": "B",
+     "text": "A community-based health care organization"
+    },
+    {
+     "key": "C",
+     "text": "A health care provider network"
+    },
+    {
+     "key": "D",
+     "text": "A health promotion bureau office"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The UHC Act names an association of community members organized to improve its health a community-based health care organization.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a municipal advisory body"
+    },
+    {
+     "key": "C",
+     "rationale": "a network of facilities"
+    },
+    {
+     "key": "D",
+     "rationale": "a DOH bureau"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1455",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse plans participatory research on why few families use the health station. She has not begun yet. What is her first step?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Write the whole questionnaire by herself first"
+    },
+    {
+     "key": "B",
+     "text": "Ask residents to help name the question"
+    },
+    {
+     "key": "C",
+     "text": "Collect the data before telling anyone"
+    },
+    {
+     "key": "D",
+     "text": "Publish early findings to attract funds"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In participatory research the community takes part in every step, starting with the question.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she sets it alone"
+    },
+    {
+     "key": "C",
+     "rationale": "data are gathered with them"
+    },
+    {
+     "key": "D",
+     "rationale": "action and sharing come later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.39",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1457",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A core group of four mothers from one purok has worked well for three months. What should the organizer help them do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep it to the four mothers"
+    },
+    {
+     "key": "B",
+     "text": "Hand it to the city at once"
+    },
+    {
+     "key": "C",
+     "text": "Replace them with officials"
+    },
+    {
+     "key": "D",
+     "text": "Widen the group to diverse interest groups"
+    }
+   ],
+   "answer": "D",
+   "rationale": "More effective coalitions widen the core group to include diverse interest groups.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "staying small limits it"
+    },
+    {
+     "key": "B",
+     "rationale": "handover comes last"
+    },
+    {
+     "key": "C",
+     "rationale": "replacing them removes ownership"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.111",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1458",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health centre helps a neighbourhood group set up its board. The nurse is asked who should fill it. Who should hold most of the seats?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Residents who live in the community"
+    },
+    {
+     "key": "B",
+     "text": "Health department staff"
+    },
+    {
+     "key": "C",
+     "text": "University researchers"
+    },
+    {
+     "key": "D",
+     "text": "Business owners from the city centre"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Community representatives should mainly be people who live there; residents hold the majority.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "staff often live elsewhere"
+    },
+    {
+     "key": "C",
+     "rationale": "researchers are partners, not the majority"
+    },
+    {
+     "key": "D",
+     "rationale": "they live elsewhere"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.142, p.144",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1462",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse plans her work in a barangay she has never visited. She lists the stages of organizing in order. Which order is right?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Core group, enter, prepare and hand over"
+    },
+    {
+     "key": "B",
+     "text": "Hand over, build and then prepare"
+    },
+    {
+     "key": "C",
+     "text": "Mobilize, prepare, enter and core group"
+    },
+    {
+     "key": "D",
+     "text": "Prepare, enter, core group, build, hand over"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Organizing moves from preparing to entering, a core group, building and mobilizing, then handing over.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the core group needs trust first"
+    },
+    {
+     "key": "B",
+     "rationale": "handover is last"
+    },
+    {
+     "key": "C",
+     "rationale": "mobilizing needs an organization"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.499",
+     "origin": "us_open"
+    },
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.59, p.60, p.111, p.29",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1465",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the DOH MNCHN manual, what does Ayod, the name of Ifugao's community health teams, mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hammock"
+    },
+    {
+     "key": "B",
+     "text": "Bridge"
+    },
+    {
+     "key": "C",
+     "text": "Neighbour"
+    },
+    {
+     "key": "D",
+     "text": "Lantern"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Ayod means hammock, from carrying the sick in a hammock to the nearest facility.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the meaning given"
+    },
+    {
+     "key": "C",
+     "rationale": "not the meaning given"
+    },
+    {
+     "key": "D",
+     "rationale": "not the meaning given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.45",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1466",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does community organizing start where the people are?",
+   "options": [
+    {
+     "key": "A",
+     "text": "People cannot learn new ideas at all"
+    },
+    {
+     "key": "B",
+     "text": "Outside concerns can make the work irrelevant"
+    },
+    {
+     "key": "C",
+     "text": "Nurses rarely have enough data to plan"
+    },
+    {
+     "key": "D",
+     "text": "It is faster to work without experts"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Imposing our own health concerns risks irrelevance and powerlessness in the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "people can learn"
+    },
+    {
+     "key": "C",
+     "rationale": "data are not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "experts still help"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.26",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1467",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse helps the mayor's office set up the municipal development council. It will have 32 members. Under the Local Government Code, at least how many must be NGO representatives?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "8"
+    },
+    {
+     "key": "C",
+     "text": "10"
+    },
+    {
+     "key": "D",
+     "text": "16"
+    }
+   ],
+   "answer": "B",
+   "rationale": "NGOs are at least one fourth of a fully organized council; one fourth of 32 is 8.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one eighth, too few"
+    },
+    {
+     "key": "C",
+     "rationale": "more than the minimum required"
+    },
+    {
+     "key": "D",
+     "rationale": "one half, more than required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": "p.24",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1468",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A sitio group lists poverty, no road, no clinic and dirty water. The nurse helps them choose a first issue. Where should they start?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clean water, a winnable, specific issue"
+    },
+    {
+     "key": "B",
+     "text": "Ending poverty in the sitio first"
+    },
+    {
+     "key": "C",
+     "text": "All four issues at the very same time"
+    },
+    {
+     "key": "D",
+     "text": "Whichever issue the nurse prefers"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Organizing picks issues that are winnable, simple and specific, while looking at root causes.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "too big to win first"
+    },
+    {
+     "key": "C",
+     "rationale": "spreads the group too thin"
+    },
+    {
+     "key": "D",
+     "rationale": "the people choose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.27",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1472",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse starts work in a barangay with many health problems. She wants to practise community organizing. Which action fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giving a health lecture and leaving"
+    },
+    {
+     "key": "B",
+     "text": "Writing the residents' plan for them"
+    },
+    {
+     "key": "C",
+     "text": "Choosing the purok's leaders herself"
+    },
+    {
+     "key": "D",
+     "text": "Helping residents meet, choose and act"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Organizing brings people together to pursue a shared interest through their own action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "informing is not organizing"
+    },
+    {
+     "key": "B",
+     "rationale": "the people should plan"
+    },
+    {
+     "key": "C",
+     "rationale": "the people choose leaders"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.26, p.30",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1477",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A purok's mothers ran their own study of weighing day. A university now asks to use their data. What should have been settled early?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Who owns the data and may use it"
+    },
+    {
+     "key": "B",
+     "text": "Which journal will publish it"
+    },
+    {
+     "key": "C",
+     "text": "How much the residents will pay"
+    },
+    {
+     "key": "D",
+     "text": "Which researcher leads it alone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The community should be involved early in agreeing what the research produces and each partner's rights.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "publishing is secondary"
+    },
+    {
+     "key": "C",
+     "rationale": "residents should not pay"
+    },
+    {
+     "key": "D",
+     "rationale": "leadership is shared"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.28",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1479",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mothers in a purok studied low weighing-day turnout. They found it clashes with market day. What should happen next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "File the findings at the station"
+    },
+    {
+     "key": "B",
+     "text": "The community acts, such as moving weighing day"
+    },
+    {
+     "key": "C",
+     "text": "Repeat the same study for a year"
+    },
+    {
+     "key": "D",
+     "text": "Send the findings to the province only"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Participatory research uses findings to bring about change.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "findings should lead to action"
+    },
+    {
+     "key": "C",
+     "rationale": "the cause is already found"
+    },
+    {
+     "key": "D",
+     "rationale": "the community acts first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.23, p.39",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1480",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An organizer works with a barangay group for a year. She now trains residents to run meetings, keep records and lead. Which stage of organizing is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Preparing before entry"
+    },
+    {
+     "key": "B",
+     "text": "Entering and building trust"
+    },
+    {
+     "key": "C",
+     "text": "Ending the partnership"
+    },
+    {
+     "key": "D",
+     "text": "Building capacity"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Capacity building develops lasting skills, resources, structures and leadership in the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "preparing comes before entry"
+    },
+    {
+     "key": "B",
+     "rationale": "trust comes earlier"
+    },
+    {
+     "key": "C",
+     "rationale": "ending comes later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.29",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1483",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse designs a participatory study on unsafe water with a barangay. She wants the community fully involved. Which design is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Staff design, collect and report alone"
+    },
+    {
+     "key": "B",
+     "text": "Residents ask, gather, read and act"
+    },
+    {
+     "key": "C",
+     "text": "An outside lab tests the water and leaves"
+    },
+    {
+     "key": "D",
+     "text": "The council orders a survey of homes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The community participates fully in all aspects of the research and acts on findings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no community role"
+    },
+    {
+     "key": "C",
+     "rationale": "data taken, no action"
+    },
+    {
+     "key": "D",
+     "rationale": "ordered, not shared"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.39, p.143",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1487",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health office starts a program in a barangay. It sends residents a flyer about it but asks for no views. Which level of the continuum is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Outreach"
+    },
+    {
+     "key": "B",
+     "text": "Consult"
+    },
+    {
+     "key": "C",
+     "text": "Collaborate"
+    },
+    {
+     "key": "D",
+     "text": "Shared leadership"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Outreach only provides the community with information; no views are sought.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "no feedback is sought"
+    },
+    {
+     "key": "C",
+     "rationale": "no partnership is formed"
+    },
+    {
+     "key": "D",
+     "rationale": "no decisions are shared"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.22",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1490",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay and a church agree to run a feeding program together. The nurse helps them set it up. How should they set out each partner's roles?",
+   "options": [
+    {
+     "key": "A",
+     "text": "By word of mouth between the leaders"
+    },
+    {
+     "key": "B",
+     "text": "By letting one partner decide everything"
+    },
+    {
+     "key": "C",
+     "text": "In a written agreement, reviewed yearly"
+    },
+    {
+     "key": "D",
+     "text": "Without any agreement, to stay flexible"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The best approach is a written agreement, reviewed annually.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "verbal deals are weaker"
+    },
+    {
+     "key": "B",
+     "rationale": "roles are agreed together"
+    },
+    {
+     "key": "D",
+     "rationale": "no agreement invites confusion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.500",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1492",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A municipality wants a fishermen's association to help run a coastal health program. The nurse checks the Local Government Code. What does it allow?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nothing, since only government may deliver services"
+    },
+    {
+     "key": "B",
+     "text": "A joint venture to deliver basic services"
+    },
+    {
+     "key": "C",
+     "text": "Taking over the association completely"
+    },
+    {
+     "key": "D",
+     "text": "Requiring the DOH to run the program"
+    }
+   ],
+   "answer": "B",
+   "rationale": "LGUs may enter joint ventures with people's and non-governmental organizations to deliver basic services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Code allows partners"
+    },
+    {
+     "key": "C",
+     "rationale": "partners stay independent"
+    },
+    {
+     "key": "D",
+     "rationale": "the DOH is not required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1494",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse writes the year's report on a barangay program. She must show real participation. Which statement shows it best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Attendance rose to 200 people"
+    },
+    {
+     "key": "B",
+     "text": "Residents received 500 leaflets"
+    },
+    {
+     "key": "C",
+     "text": "The nurse gave ten talks"
+    },
+    {
+     "key": "D",
+     "text": "Residents chose the problem and lead"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Real participation includes ideas, decisions and shared responsibility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "attendance is presence only"
+    },
+    {
+     "key": "B",
+     "rationale": "receiving is not taking part"
+    },
+    {
+     "key": "C",
+     "rationale": "talks are the nurse's activity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.27",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1495",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When a community coalition first forms, what usually comes first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Recruiting a committed core group"
+    },
+    {
+     "key": "B",
+     "text": "Writing the final evaluation report"
+    },
+    {
+     "key": "C",
+     "text": "Handing control to the government"
+    },
+    {
+     "key": "D",
+     "text": "Hiring outside staff to lead it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Coalition formation usually begins by recruiting a core group of committed people.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "evaluation comes later"
+    },
+    {
+     "key": "C",
+     "rationale": "handover comes last"
+    },
+    {
+     "key": "D",
+     "rationale": "outsiders are not the start"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.111",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1496",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the organizer build trust with leaders before forming a core group?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leaders must approve every meeting"
+    },
+    {
+     "key": "B",
+     "text": "People act with those they trust"
+    },
+    {
+     "key": "C",
+     "text": "Trust replaces the need for data"
+    },
+    {
+     "key": "D",
+     "text": "The DOH requires it for funding"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Engagement means going to the community and building relationships and trust with its leaders first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "approval is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "data are still needed"
+    },
+    {
+     "key": "D",
+     "rationale": "not what the source says"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.60, p.141",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1501",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse reviews four studies done in barangays of her town. She must name the true participatory action research. Which study is it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Residents chose the question and acted"
+    },
+    {
+     "key": "B",
+     "text": "Students surveyed residents and left"
+    },
+    {
+     "key": "C",
+     "text": "A team took water samples alone"
+    },
+    {
+     "key": "D",
+     "text": "Staff reviewed the clinic records"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Participatory research is done with the community in every step, ending in action.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "residents only answered"
+    },
+    {
+     "key": "C",
+     "rationale": "no community role"
+    },
+    {
+     "key": "D",
+     "rationale": "existing data, no community role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.143, p.39",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is participatory action research?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1504",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay road has no sidewalk, and children walk beside a canal to school. The nurse looks for partners. Besides the health centre, which office should she bring in?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The civil registrar"
+    },
+    {
+     "key": "B",
+     "text": "The tourism office"
+    },
+    {
+     "key": "C",
+     "text": "The election office"
+    },
+    {
+     "key": "D",
+     "text": "The public works office"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Primary health care involves other sectors, including public works, in coordinated efforts.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the registrar keeps records"
+    },
+    {
+     "key": "B",
+     "rationale": "tourism has no role here"
+    },
+    {
+     "key": "C",
+     "rationale": "elections have no role here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1505",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "At which point of the engagement continuum are final decisions made at community level?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shared leadership"
+    },
+    {
+     "key": "B",
+     "text": "Consult"
+    },
+    {
+     "key": "C",
+     "text": "Involve"
+    },
+    {
+     "key": "D",
+     "text": "Outreach"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Shared leadership is the point where final decision-making is at community level.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "consult gathers feedback"
+    },
+    {
+     "key": "C",
+     "rationale": "involve is short of deciding"
+    },
+    {
+     "key": "D",
+     "rationale": "outreach only informs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.22",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1506",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does meaningful community participation include beyond being present?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signing the attendance sheet"
+    },
+    {
+     "key": "B",
+     "text": "Ideas, decisions and shared responsibility"
+    },
+    {
+     "key": "C",
+     "text": "Listening to the health talk"
+    },
+    {
+     "key": "D",
+     "text": "Receiving free supplies"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Meaningful participation goes beyond physical involvement to ideas, decisions and shared responsibility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is presence only"
+    },
+    {
+     "key": "C",
+     "rationale": "listening is passive"
+    },
+    {
+     "key": "D",
+     "rationale": "receiving is not taking part"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.27",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1508",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Few residents come to the nurse's barangay meetings. They say meetings take too long and nothing changes. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fine the residents who do not attend"
+    },
+    {
+     "key": "B",
+     "text": "Make the benefits visible and the effort smaller"
+    },
+    {
+     "key": "C",
+     "text": "Stop holding the barangay meetings altogether"
+    },
+    {
+     "key": "D",
+     "text": "Hold longer meetings with more speakers"
+    }
+   ],
+   "answer": "B",
+   "rationale": "People take part when they see the benefits of participating as greater than the effort required.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "penalties do not build participation"
+    },
+    {
+     "key": "C",
+     "rationale": "giving up ends participation"
+    },
+    {
+     "key": "D",
+     "rationale": "more effort lowers participation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.27",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1510",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother in a sitio grows confident. Her group starts its own garden, and the barangay adopts their idea. What does this show about empowerment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It happens in individuals only"
+    },
+    {
+     "key": "B",
+     "text": "It is an outcome, never a process"
+    },
+    {
+     "key": "C",
+     "text": "It needs no participation"
+    },
+    {
+     "key": "D",
+     "text": "It works at three levels"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Empowerment takes place at the individual, group and community levels, as process and outcome.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the group and barangay also changed"
+    },
+    {
+     "key": "B",
+     "rationale": "it is both process and outcome"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a participatory process"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.30",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1511",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a purok meeting, residents analyse why mothers deliver at home. The nurse helps them talk it through and decide their own plan. What is her role?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decision-maker for the purok"
+    },
+    {
+     "key": "B",
+     "text": "Direct care provider"
+    },
+    {
+     "key": "C",
+     "text": "Data collector only"
+    },
+    {
+     "key": "D",
+     "text": "Facilitator offering tools"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In organizing, the nurse offers tools and resources so the community acts in its own interest.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the people decide"
+    },
+    {
+     "key": "B",
+     "rationale": "no care is given here"
+    },
+    {
+     "key": "C",
+     "rationale": "she does more than collect data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.30",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community organizing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1512",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse plans how to tackle flooding drains that breed mosquitoes in a barangay. She wants a lasting fix. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A health talk on mosquitoes for each purok"
+    },
+    {
+     "key": "B",
+     "text": "A coalition of barangay, public works, schools, residents"
+    },
+    {
+     "key": "C",
+     "text": "Fogging by the health centre staff alone"
+    },
+    {
+     "key": "D",
+     "text": "A letter of warning to each household"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Coalitions join the sectors that can act on the cause, sharing resources and limiting duplication.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching leaves the drains"
+    },
+    {
+     "key": "C",
+     "rationale": "the centre alone cannot fix drains"
+    },
+    {
+     "key": "D",
+     "rationale": "letters do not act on the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.498",
+     "origin": "us_open"
+    },
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1514",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a purok meeting, one councilor speaks for everyone. The other residents stay silent. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Follow the councilor's view"
+    },
+    {
+     "key": "B",
+     "text": "End the meeting early"
+    },
+    {
+     "key": "C",
+     "text": "Decide the issue herself"
+    },
+    {
+     "key": "D",
+     "text": "Invite the quiet ones to speak"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The most empowered members may not represent the community; others must be heard.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one voice may not represent all"
+    },
+    {
+     "key": "B",
+     "rationale": "ending loses the chance"
+    },
+    {
+     "key": "C",
+     "rationale": "the community decides"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.26",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traps: who decides? Questions on participation and the nurse's role",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1518",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A new organizer arrives in a city neighbourhood for the health centre. She has met no one yet. What should she do in her first weeks?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Call an assembly to present her plan"
+    },
+    {
+     "key": "B",
+     "text": "Form a core group from strangers"
+    },
+    {
+     "key": "C",
+     "text": "Meet leaders and learn the community"
+    },
+    {
+     "key": "D",
+     "text": "Write the evaluation design first"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Organizing starts by learning the community and building relationships with its leaders.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a plan before trust imposes it"
+    },
+    {
+     "key": "B",
+     "rationale": "the core group comes after trust"
+    },
+    {
+     "key": "D",
+     "rationale": "evaluation comes later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.59, p.60",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The phases of community organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1519",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse plans her first month in a new barangay. She wants to avoid the usual traps of community work. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Present her finished plan on the first day"
+    },
+    {
+     "key": "B",
+     "text": "Work only with the barangay captain"
+    },
+    {
+     "key": "C",
+     "text": "Listen, build trust, let residents choose, support"
+    },
+    {
+     "key": "D",
+     "text": "Wait for residents to call on her"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Trust first, the community defines its problems, many voices are heard, and the nurse supports actively.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "imposes her agenda"
+    },
+    {
+     "key": "B",
+     "rationale": "one leader may not represent all"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting is not facilitating"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.60, p.62, p.26, p.30",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traps: who decides? Questions on participation and the nurse's role",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1525",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health centre, a school and a church plan one health fair together. They share the costs and the tasks. What is this arrangement?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A focus group"
+    },
+    {
+     "key": "B",
+     "text": "A partnership"
+    },
+    {
+     "key": "C",
+     "text": "A core group"
+    },
+    {
+     "key": "D",
+     "text": "A forum"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A partnership is mutual cooperation and shared responsibility, combining resources for joint activities.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a focus group gathers data"
+    },
+    {
+     "key": "C",
+     "rationale": "a core group starts a coalition"
+    },
+    {
+     "key": "D",
+     "rationale": "a forum is a public meeting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.497",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1528",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay starts a community health worker program with the nurse. She follows WHO guidance. What should happen first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Consult leaders; let residents help select"
+    },
+    {
+     "key": "B",
+     "text": "The health office picks the workers alone"
+    },
+    {
+     "key": "C",
+     "text": "Workers are hired from another town"
+    },
+    {
+     "key": "D",
+     "text": "Consultation is skipped to save time"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO recommends pre-programme consultation with leaders and community participation in selection.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the community should help select"
+    },
+    {
+     "key": "C",
+     "rationale": "local selection is part of engagement"
+    },
+    {
+     "key": "D",
+     "rationale": "consultation comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guideline on Health Policy and System Support…, 2018",
+     "page": "p.18",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Participation and empowerment: the principles behind organizing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1530",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A school, the barangay, the police and parents join to make the routes to school safe. The nurse explains the arrangement. Why is it a coalition and not just a partnership?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It has only two members working together"
+    },
+    {
+     "key": "B",
+     "text": "It has no shared goal among its members"
+    },
+    {
+     "key": "C",
+     "text": "It is run directly by the DOH"
+    },
+    {
+     "key": "D",
+     "text": "It joins several sectors on one problem"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Coalitions connect multiple sectors and are formed in response to a specific health problem.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it has four members"
+    },
+    {
+     "key": "B",
+     "rationale": "the goal is shared"
+    },
+    {
+     "key": "C",
+     "rationale": "the DOH is not named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.498",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Partnerships and working across sectors",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1535",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A purok committee is organizing a clean-up. The nurse wants to respect their lead. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until they fail first"
+    },
+    {
+     "key": "B",
+     "text": "Run the clean-up herself"
+    },
+    {
+     "key": "C",
+     "text": "Hand it to the mayor"
+    },
+    {
+     "key": "D",
+     "text": "Offer the tools they ask for"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Facilitating means offering tools and resources so the community acts in its own interest.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting is not facilitating"
+    },
+    {
+     "key": "B",
+     "rationale": "doing it takes control"
+    },
+    {
+     "key": "C",
+     "rationale": "control stays with the community"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.30",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traps: who decides? Questions on participation and the nurse's role",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1537",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-H",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse joins a barangay that has started organizing. She wants to keep the community in charge while still helping. Which action fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Choose the problem from her data"
+    },
+    {
+     "key": "B",
+     "text": "Facilitate residents' own decisions"
+    },
+    {
+     "key": "C",
+     "text": "Do nothing unless she is asked"
+    },
+    {
+     "key": "D",
+     "text": "Let the captain decide for all"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The community defines its problems; the nurse actively offers tools and resources.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she would decide for them"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting is not facilitating"
+    },
+    {
+     "key": "D",
+     "rationale": "one leader may not represent all"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.62, p.30",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traps: who decides? Questions on participation and the nurse's role",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

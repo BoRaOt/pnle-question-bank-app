@@ -1,0 +1,2029 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-B-2-1",
+ "questions": [
+  {
+   "id": "Q-NP4-0030",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 62, with hypothyroidism, is constipated, has dry skin and feels cold. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start the bowel regimen and skin care in her plan"
+    },
+    {
+     "key": "B",
+     "text": "Give her a laxative and stop her thyroid tablet"
+    },
+    {
+     "key": "C",
+     "text": "Put her in a cold room to stimulate the thyroid"
+    },
+    {
+     "key": "D",
+     "text": "Tell her these signs are normal ageing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hypothyroid care includes a bowel regimen for constipation, skin moisturiser for dry skin, exercise, and monitoring weight and intake.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the thyroid tablet is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "cold does not stimulate the thyroid"
+    },
+    {
+     "key": "D",
+     "rationale": "these are thyroid signs, not ageing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.925, p.923",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive thyroid",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0032",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 40, has diabetes insipidus and is going home on desmopressin. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink as little as possible"
+    },
+    {
+     "key": "B",
+     "text": "Stop desmopressin when urine slows"
+    },
+    {
+     "key": "C",
+     "text": "Weigh daily on the same scale"
+    },
+    {
+     "key": "D",
+     "text": "Skip daily weights"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Teaching for diabetes insipidus covers intake and output at home, daily weights at the same time on the same scale, dehydration signs and a medical alert bracelet.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluids are needed"
+    },
+    {
+     "key": "B",
+     "rationale": "stopping without advice is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "daily weights track fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.930",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too little water-holding hormone",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0038",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 60, takes long-term prednisone. He stopped it suddenly and now has vomiting, abdominal pain, very low blood pressure and confusion. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report urgently and prepare IV fluids, dextrose and hydrocortisone"
+    },
+    {
+     "key": "B",
+     "text": "Give him oral fluids and wait"
+    },
+    {
+     "key": "C",
+     "text": "Give him a laxative for the pain"
+    },
+    {
+     "key": "D",
+     "text": "Restart his prednisone tablet by mouth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Adrenal crisis from stopping steroids brings shock and is an emergency treated with IV fluids, dextrose and hydrocortisone.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "waiting is unsafe in shock"
+    },
+    {
+     "key": "C",
+     "rationale": "laxatives do not treat the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "he cannot keep tablets down and needs IV treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.934",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Adrenal crisis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0044",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "It is the first night on a surgical floor in Manila. Four thyroidectomy clients call at once. Whom does the nurse attend to first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A thyroidectomy client with a mildly hoarse voice"
+    },
+    {
+     "key": "B",
+     "text": "A thyroidectomy client asking for pain medicine"
+    },
+    {
+     "key": "C",
+     "text": "A thyroidectomy client with stridor and a swelling neck"
+    },
+    {
+     "key": "D",
+     "text": "A thyroidectomy client who wants to sit up"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Airway compromise from bleeding, swelling or tetany after thyroidectomy is the most urgent danger; stridor and neck swelling need immediate action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild hoarseness is monitored but less urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "pain needs care but airway comes first"
+    },
+    {
+     "key": "D",
+     "rationale": "sitting up can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.923",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Thyroid surgery: the four dangers afterwards",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0046",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 50, has a low TSH and high T4 with weight loss and tremor. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Monitor heart rate and rhythm for overactive thyroid"
+    },
+    {
+     "key": "B",
+     "text": "Start thyroid hormone replacement"
+    },
+    {
+     "key": "C",
+     "text": "Treat her for underactive thyroid"
+    },
+    {
+     "key": "D",
+     "text": "Tell her the results are normal"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Low TSH with high T4 shows an overactive thyroid; care monitors vital signs and heart rhythm.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "replacement worsens overactivity"
+    },
+    {
+     "key": "C",
+     "rationale": "these results show overactivity"
+    },
+    {
+     "key": "D",
+     "rationale": "the results are abnormal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.921, p.925",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading hormone and related laboratory results",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0050",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse at a provincial hospital in Iloilo builds a teaching plan on gland disorders for new staff. Which plan best organises the topic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sort by gland and by too much or too little"
+    },
+    {
+     "key": "B",
+     "text": "Memorise each disease name without linking it to what the hormone does"
+    },
+    {
+     "key": "C",
+     "text": "Use one care plan for all clients with gland problems"
+    },
+    {
+     "key": "D",
+     "text": "Teach the laboratory values and leave out the signs"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Endocrine disorders come from too much or too little hormone; knowing each hormone's job, such as thyroid control of metabolism, predicts the signs of each direction.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "names alone do not explain the signs"
+    },
+    {
+     "key": "C",
+     "rationale": "care depends on the gland and direction"
+    },
+    {
+     "key": "D",
+     "rationale": "signs and care matter as well as labs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.920, p.922, p.923",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too little or too much: how to think about any gland",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0126",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which sign shows low calcium when the facial nerve is tapped?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Trousseau's sign"
+    },
+    {
+     "key": "B",
+     "text": "Chvostek's sign"
+    },
+    {
+     "key": "C",
+     "text": "Cullen's sign"
+    },
+    {
+     "key": "D",
+     "text": "Kernig's sign"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Tapping the facial nerve makes the face twitch in Chvostek's sign; Trousseau's sign is a hand spasm while a blood pressure cuff is inflated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Trousseau's sign uses a blood pressure cuff"
+    },
+    {
+     "key": "C",
+     "rationale": "Cullen's sign is bruising around the navel"
+    },
+    {
+     "key": "D",
+     "rationale": "Kernig's sign is not a calcium sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.926",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive parathyroid",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0127",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which pituitary hormone stimulates the adrenal cortex?",
+   "options": [
+    {
+     "key": "A",
+     "text": "TSH"
+    },
+    {
+     "key": "B",
+     "text": "ADH"
+    },
+    {
+     "key": "C",
+     "text": "ACTH"
+    },
+    {
+     "key": "D",
+     "text": "Prolactin"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The anterior pituitary makes ACTH, which stimulates the adrenal cortex; TSH acts on the thyroid and ADH on the kidneys.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "TSH stimulates the thyroid"
+    },
+    {
+     "key": "B",
+     "rationale": "ADH acts on the kidneys"
+    },
+    {
+     "key": "D",
+     "rationale": "prolactin acts on the breasts"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.928",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive pituitary",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0132",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 72, stopped her thyroid tablets months ago. She is now cold, drowsy, with a slow pulse and shallow breathing. Which treatment does the nurse expect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Antithyroid medicine to lower hormone"
+    },
+    {
+     "key": "B",
+     "text": "A cold bath to wake her"
+    },
+    {
+     "key": "C",
+     "text": "A sedative to help her rest"
+    },
+    {
+     "key": "D",
+     "text": "IV thyroid hormone with cardiac and breathing monitoring"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Myxedema coma, severe hypothyroidism, needs IV thyroid hormone replacement, continuous cardiac monitoring and close watch for hypothermia and respiratory depression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "antithyroid medicine worsens low thyroid"
+    },
+    {
+     "key": "B",
+     "rationale": "cold worsens hypothermia"
+    },
+    {
+     "key": "C",
+     "rationale": "sedation worsens breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.925",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe underactive thyroid crisis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0133",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 50, has Addison's disease and reports dizziness, weakness and dark skin. His blood pressure is low. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check his glucose, sodium and pulse"
+    },
+    {
+     "key": "B",
+     "text": "Restrict his salt intake at meals"
+    },
+    {
+     "key": "C",
+     "text": "Give him a potassium supplement now"
+    },
+    {
+     "key": "D",
+     "text": "Encourage hard exercise to build strength"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Adrenal insufficiency causes low blood pressure from sodium loss, low glucose and high potassium; care tracks blood pressure, glucose and sodium.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "salt loss is the problem"
+    },
+    {
+     "key": "C",
+     "rationale": "potassium is often high"
+    },
+    {
+     "key": "D",
+     "rationale": "rest is clustered for fatigue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.933, p.935",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive adrenal glands",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0147",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 58, had both adrenal glands removed. Which statement shows he understood his lifelong steroid teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will take steroids only when I feel tired"
+    },
+    {
+     "key": "B",
+     "text": "I will never stop my steroids suddenly"
+    },
+    {
+     "key": "C",
+     "text": "I can stop them after a year"
+    },
+    {
+     "key": "D",
+     "text": "Stress has no effect on my dose"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After bilateral adrenalectomy, lifelong glucocorticoid and mineralocorticoid replacement is needed; stopping suddenly or not raising doses under stress risks adrenal crisis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are taken daily, not as needed"
+    },
+    {
+     "key": "C",
+     "rationale": "replacement is lifelong"
+    },
+    {
+     "key": "D",
+     "rationale": "stress may require more"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.938",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.936",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Adrenal surgery and lifelong steroid teaching",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0227",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is levothyroxine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An antithyroid medicine"
+    },
+    {
+     "key": "B",
+     "text": "A steroid hormone"
+    },
+    {
+     "key": "C",
+     "text": "A synthetic T4 thyroid hormone"
+    },
+    {
+     "key": "D",
+     "text": "A calcium supplement"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Levothyroxine is synthetic T4 and the classic treatment for hypothyroidism, taken daily to keep TSH in the normal range.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "antithyroid medicines treat overactivity"
+    },
+    {
+     "key": "B",
+     "rationale": "steroids replace cortisol"
+    },
+    {
+     "key": "D",
+     "rationale": "calcium treats low calcium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive thyroid",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0229",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does diabetes insipidus cause large amounts of dilute urine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too little ADH means the kidneys cannot hold water"
+    },
+    {
+     "key": "B",
+     "text": "Too much insulin makes the kidneys leak"
+    },
+    {
+     "key": "C",
+     "text": "Too much ADH floods the kidneys"
+    },
+    {
+     "key": "D",
+     "text": "High blood sugar pulls water into urine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In diabetes insipidus, too little ADH means water cannot be retained by the kidneys and is lost as urine.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "insulin is not involved"
+    },
+    {
+     "key": "C",
+     "rationale": "too much ADH is SIADH"
+    },
+    {
+     "key": "D",
+     "rationale": "high sugar is diabetes mellitus"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.929, p.928",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too little water-holding hormone",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0235",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 55, has adrenal insufficiency and is admitted to a ward in Pampanga with pneumonia. What medicine teaching prevents adrenal crisis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the steroid until the infection clears"
+    },
+    {
+     "key": "B",
+     "text": "Take half the usual dose"
+    },
+    {
+     "key": "C",
+     "text": "Increase the steroid dose as instructed during illness"
+    },
+    {
+     "key": "D",
+     "text": "Switch to an over-the-counter pain reliever"
+    }
+   ],
+   "answer": "C",
+   "rationale": "During illness, injury or stress, glucocorticoid doses are increased as instructed to prevent adrenal crisis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping can trigger a crisis"
+    },
+    {
+     "key": "B",
+     "rationale": "lower doses can trigger a crisis"
+    },
+    {
+     "key": "D",
+     "rationale": "pain relievers do not replace cortisol"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.936",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Adrenal crisis",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0248",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 55, is going home from a Quezon City ward with hypoparathyroidism after calcium teaching. Which of her statements shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I can stop my calcium once I feel well"
+    },
+    {
+     "key": "B",
+     "text": "Low calcium causes kidney stones"
+    },
+    {
+     "key": "C",
+     "text": "I should avoid all calcium foods"
+    },
+    {
+     "key": "D",
+     "text": "I will report tingling around my mouth or muscle cramps"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Low calcium causes numbness, tingling and cramps; treatment is calcium and calcitriol with calcium- and vitamin D-rich foods.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "calcium is continued as ordered"
+    },
+    {
+     "key": "B",
+     "rationale": "kidney stones come with high calcium"
+    },
+    {
+     "key": "C",
+     "rationale": "calcium foods are encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.947",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive parathyroid",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0249",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Jun, 14, was found to lack growth hormone at a clinic in Naga and started somatropin injections. Which finding at follow-up best shows it is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His growth rate has improved"
+    },
+    {
+     "key": "B",
+     "text": "His growth has stalled over the past year"
+    },
+    {
+     "key": "C",
+     "text": "His blood sugar is now very low"
+    },
+    {
+     "key": "D",
+     "text": "He has stopped going through puberty"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Somatropin replaces growth hormone to treat failure to grow from deficiency; improved growth shows it works, and it can raise glucose.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "no growth shows no effect"
+    },
+    {
+     "key": "C",
+     "rationale": "somatropin tends to raise glucose"
+    },
+    {
+     "key": "D",
+     "rationale": "stopped puberty is a concern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.741",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive pituitary",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0573",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 50, has a high TSH and a low T4. How should the nurse read these results?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The thyroid is overactive"
+    },
+    {
+     "key": "B",
+     "text": "The pituitary has stopped working"
+    },
+    {
+     "key": "C",
+     "text": "The thyroid is underactive"
+    },
+    {
+     "key": "D",
+     "text": "The results are within normal range"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When the thyroid cannot make enough T3 and T4, the feedback loop makes the pituitary secrete more TSH; high TSH with low T4 shows an underactive thyroid.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "overactivity gives low TSH with high hormone"
+    },
+    {
+     "key": "B",
+     "rationale": "a working pituitary is raising TSH"
+    },
+    {
+     "key": "D",
+     "rationale": "these results are abnormal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.921",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too little or too much: how to think about any gland",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0574",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 70, with hypothyroidism, is slow and tired on a medical floor in Cebu. Which of his needs can a nursing aide safely meet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessing his mental status for slowing"
+    },
+    {
+     "key": "B",
+     "text": "Deciding whether his chest pain needs a report"
+    },
+    {
+     "key": "C",
+     "text": "Teaching him about his thyroid tablet"
+    },
+    {
+     "key": "D",
+     "text": "Applying moisturiser to his dry skin"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Skin care may go to an aide; assessing, judging new symptoms and teaching are nursing roles.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "assessment is a nursing role"
+    },
+    {
+     "key": "B",
+     "rationale": "judging a symptom needs clinical reasoning"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.925",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive thyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0575",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Several clients with thyroid problems arrive at an emergency room in Tarlac. Whom should the nurse assess before the rest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with hypothyroidism who is very cold, drowsy and breathing shallowly"
+    },
+    {
+     "key": "B",
+     "text": "A client with hypothyroidism who has dry skin"
+    },
+    {
+     "key": "C",
+     "text": "A client starting levothyroxine who asks about timing"
+    },
+    {
+     "key": "D",
+     "text": "A client with a goitre who wants a check-up"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Myxedema coma brings hypothermia, slow pulse, depressed breathing and falling consciousness and needs ICU-level care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dry skin is a common sign"
+    },
+    {
+     "key": "C",
+     "rationale": "a timing question can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "a check-up can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.925",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe underactive thyroid crisis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0579",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 52, is on a surgical ward in Bacolod one day after thyroidectomy. The nurse checks his neck. Which finding should be reported?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blood pooling at the back of the dressing"
+    },
+    {
+     "key": "B",
+     "text": "A dry dressing at the front"
+    },
+    {
+     "key": "C",
+     "text": "Mild sore throat when swallowing"
+    },
+    {
+     "key": "D",
+     "text": "Voice that is the same as before surgery"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bleeding after thyroidectomy may pool at the back of the dressing and can compromise the airway, so it is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a dry front may hide bleeding behind"
+    },
+    {
+     "key": "C",
+     "rationale": "mild soreness is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "an unchanged voice is reassuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.923",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Thyroid surgery: the four dangers afterwards",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0581",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay nurse in the mountains of Abra sees many adults with neck swelling. Few eat seafood. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer everyone for thyroid surgery"
+    },
+    {
+     "key": "B",
+     "text": "Advise them to avoid all salt"
+    },
+    {
+     "key": "C",
+     "text": "Assess their use of iodised salt"
+    },
+    {
+     "key": "D",
+     "text": "Tell them neck swelling is normal in the hills"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Iodine is needed to make thyroid hormone; iodised salt is a main source where seafood is scarce, and iodine lack enlarges the thyroid.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "surgery is not the first step"
+    },
+    {
+     "key": "B",
+     "rationale": "iodised salt is a key source"
+    },
+    {
+     "key": "D",
+     "rationale": "goitre from iodine lack is not normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.921",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Goitre and thyroid nodules",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0582",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 60, with hypoparathyroidism, has muscle spasms and a positive Trousseau's sign. After calling the provider, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him a potassium supplement"
+    },
+    {
+     "key": "B",
+     "text": "Have him exercise to relax the muscles"
+    },
+    {
+     "key": "C",
+     "text": "Encourage a low-calcium diet"
+    },
+    {
+     "key": "D",
+     "text": "Start seizure precautions and monitor his heart rhythm"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hypoparathyroid care includes calcium as ordered, cardiac monitoring, seizure precautions and readiness for airway support.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "potassium is not the treatment"
+    },
+    {
+     "key": "B",
+     "rationale": "exercise does not treat low calcium"
+    },
+    {
+     "key": "C",
+     "rationale": "calcium-rich foods are encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.927, p.926",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive parathyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0585",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 45, started hydrocortisone and fludrocortisone for Addison's disease. Which finding best shows the treatment is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her potassium is still higher than normal"
+    },
+    {
+     "key": "B",
+     "text": "She is dizzy each time she stands up"
+    },
+    {
+     "key": "C",
+     "text": "Her blood pressure, sodium and glucose are normal"
+    },
+    {
+     "key": "D",
+     "text": "Her skin is darker than it was before"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Replacing cortisol and aldosterone in Addison's disease should correct low blood pressure, low sodium and low glucose.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "high potassium shows ongoing deficiency"
+    },
+    {
+     "key": "B",
+     "rationale": "dizziness suggests low pressure"
+    },
+    {
+     "key": "D",
+     "rationale": "darker skin suggests ongoing deficiency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.935",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.934",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive adrenal glands",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0586",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 58, has adrenal insufficiency and is going home from a ward in Laguna after teaching. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I can stop my medicine whenever I feel completely well"
+    },
+    {
+     "key": "B",
+     "text": "Stress and illness do not affect my dose at all"
+    },
+    {
+     "key": "C",
+     "text": "I do not need to tell my other doctors"
+    },
+    {
+     "key": "D",
+     "text": "I will wear an alert bracelet and carry emergency hydrocortisone"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Teaching includes an alert bracelet stating adrenal insufficiency and how to self-give an emergency hydrocortisone injection in times of stress.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping risks crisis"
+    },
+    {
+     "key": "B",
+     "rationale": "stress can trigger crisis"
+    },
+    {
+     "key": "C",
+     "rationale": "other providers need to know"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.935",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Adrenal crisis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0588",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Tan, 52, with Addison's disease, was taught about stress dosing. Which finding at follow-up best shows teaching success?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He stopped his tablets once he felt better"
+    },
+    {
+     "key": "B",
+     "text": "He took extra doses during a fever"
+    },
+    {
+     "key": "C",
+     "text": "He skipped doses on busy days"
+    },
+    {
+     "key": "D",
+     "text": "He had a crisis during a cold"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clients with Addison's disease increase their glucocorticoid doses during illness, injury or stress to prevent an adrenal crisis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping risks crisis"
+    },
+    {
+     "key": "C",
+     "rationale": "skipping risks crisis"
+    },
+    {
+     "key": "D",
+     "rationale": "a crisis shows the teaching was not used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.936",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive adrenal glands",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0590",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 60, has had both adrenal glands removed. Two days after surgery she has low blood pressure, nausea and confusion. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal tiredness after major surgery"
+    },
+    {
+     "key": "B",
+     "text": "Too much adrenal cortisol in the blood"
+    },
+    {
+     "key": "C",
+     "text": "A urinary infection only"
+    },
+    {
+     "key": "D",
+     "text": "Possible crisis from too little steroid"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Without adrenal glands, inadequate steroid replacement can cause adrenal crisis with low blood pressure, nausea and altered mental status.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these signs are dangerous"
+    },
+    {
+     "key": "B",
+     "rationale": "she has too little cortisol"
+    },
+    {
+     "key": "C",
+     "rationale": "infection alone does not explain shock"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.934",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Adrenal surgery and lifelong steroid teaching",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0591",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 15-year-old with hypopituitarism is on a ward for tests. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Measuring and recording his height and weight"
+    },
+    {
+     "key": "B",
+     "text": "Explaining his hormone results to him"
+    },
+    {
+     "key": "C",
+     "text": "Deciding whether his symptoms need a report"
+    },
+    {
+     "key": "D",
+     "text": "Teaching his family about his injections"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Measuring and recording height and weight may go to an aide; explaining results, judging symptoms and teaching need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "explaining results is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "judging needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.909",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive pituitary",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0593",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which hormone is lacking in diabetes insipidus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Insulin"
+    },
+    {
+     "key": "B",
+     "text": "Aldosterone"
+    },
+    {
+     "key": "C",
+     "text": "Antidiuretic hormone"
+    },
+    {
+     "key": "D",
+     "text": "Thyroid hormone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Diabetes insipidus is chronic underproduction of ADH, or receptor failure, so water is lost in the urine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "insulin lack is diabetes mellitus"
+    },
+    {
+     "key": "B",
+     "rationale": "aldosterone lack is adrenal insufficiency"
+    },
+    {
+     "key": "D",
+     "rationale": "thyroid hormone lack is hypothyroidism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.929",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too little water-holding hormone",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0596",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 55, has diabetes insipidus after a head injury and passes large amounts of urine. After checking her vital signs, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Limit her fluids to slow the urine"
+    },
+    {
+     "key": "B",
+     "text": "Keep strict intake and output and weigh her daily"
+    },
+    {
+     "key": "C",
+     "text": "Give her a diuretic to clear fluid"
+    },
+    {
+     "key": "D",
+     "text": "Wait for her thirst to settle"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Care in diabetes insipidus closely monitors strict intake and output, daily weights, vital signs, consciousness and labs to catch dehydration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluid limits risk dehydration"
+    },
+    {
+     "key": "C",
+     "rationale": "a diuretic adds fluid loss"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting misses dehydration"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.929",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too little water-holding hormone",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0598",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 60, on levothyroxine, has new chest pain. His recent thyroid level is high. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Double his dose to settle his level"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it as an unrelated problem"
+    },
+    {
+     "key": "C",
+     "text": "Report the chest pain to the provider"
+    },
+    {
+     "key": "D",
+     "text": "Stop all of his heart medicines"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Older adults starting thyroid replacement are taught to report chest pain, and signs of overtreatment are reported to the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more medicine worsens overtreatment"
+    },
+    {
+     "key": "B",
+     "rationale": "chest pain may be a medicine effect"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping other medicines is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.925",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading hormone and related laboratory results",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0601",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does an underactive thyroid cause weight gain and cold hands and feet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low hormone slows metabolism and heat production"
+    },
+    {
+     "key": "B",
+     "text": "The client eats more sweets"
+    },
+    {
+     "key": "C",
+     "text": "Too much cortisol is made"
+    },
+    {
+     "key": "D",
+     "text": "The kidneys hold sugar"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Low thyroid hormone lowers the metabolic rate, causing weight gain, cold extremities, constipation and slowed thinking.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "diet is not the cause described"
+    },
+    {
+     "key": "C",
+     "rationale": "excess cortisol is Cushing's syndrome"
+    },
+    {
+     "key": "D",
+     "rationale": "kidneys holding sugar is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.923, p.920",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too little or too much: how to think about any gland",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0602",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 68, attends a health centre in Pangasinan for hypothyroidism. He often forgets his tablet. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He can take it only when he feels tired"
+    },
+    {
+     "key": "B",
+     "text": "Daily dosing as directed prevents myxedema coma"
+    },
+    {
+     "key": "C",
+     "text": "Missing doses is harmless for this illness"
+    },
+    {
+     "key": "D",
+     "text": "He can just double the dose the next day instead"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Taking thyroid replacement as directed and keeping follow-up visits prevents myxedema coma, a dangerous slowing of the body in hypothyroidism.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "daily dosing keeps levels steady"
+    },
+    {
+     "key": "C",
+     "rationale": "missed doses can lead to severe slowing"
+    },
+    {
+     "key": "D",
+     "rationale": "doubling is not the teaching"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.911, p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe underactive thyroid crisis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0604",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 50, is scheduled for a thyroid nodule biopsy. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explaining why the biopsy is done"
+    },
+    {
+     "key": "B",
+     "text": "Checking the biopsy site for bleeding afterwards"
+    },
+    {
+     "key": "C",
+     "text": "Deciding if she is fit to go home"
+    },
+    {
+     "key": "D",
+     "text": "Helping her change into a gown"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Help with changing may go to an aide; explaining, assessing the site and judging fitness for discharge need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "explaining is a teaching role"
+    },
+    {
+     "key": "B",
+     "rationale": "site assessment is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "discharge decisions need judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.924",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Goitre and thyroid nodules",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0606",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 50, is in adrenal crisis and IV hydrocortisone and fluids are running. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the fluids once she feels better"
+    },
+    {
+     "key": "B",
+     "text": "Monitor blood pressure, glucose and electrolytes closely"
+    },
+    {
+     "key": "C",
+     "text": "Give her a large meal"
+    },
+    {
+     "key": "D",
+     "text": "Remove the heart monitor"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Care in adrenal insufficiency puts heart and circulation needs first and closely tracks electrolytes and glucose, often with telemetry.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluids continue as ordered"
+    },
+    {
+     "key": "C",
+     "rationale": "food is not the priority"
+    },
+    {
+     "key": "D",
+     "rationale": "telemetry detects dysrhythmias"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.935, p.934",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Adrenal crisis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0608",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Clients with pituitary and thyroid problems wait at a hormone clinic in Cebu. Whose condition is the most urgent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A teen with delayed puberty here for review"
+    },
+    {
+     "key": "B",
+     "text": "A child starting growth hormone who asks about the pen"
+    },
+    {
+     "key": "C",
+     "text": "A client with a stable goitre"
+    },
+    {
+     "key": "D",
+     "text": "A client with diabetes insipidus who is dizzy with a fast pulse"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Diabetes insipidus can cause dehydration and hypovolaemic shock, so dizziness with a fast pulse is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delayed puberty review is not urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "a device question can wait"
+    },
+    {
+     "key": "C",
+     "rationale": "a stable goitre can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.929, p.909",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive pituitary",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0688",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Ising, 80, is in myxedema coma in the ICU. IV thyroid hormone is ordered. Which safety check is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Continuous cardiac monitoring for rhythm changes"
+    },
+    {
+     "key": "B",
+     "text": "Giving the dose by mouth to save time"
+    },
+    {
+     "key": "C",
+     "text": "Rapid warming with a hot pad on her chest"
+    },
+    {
+     "key": "D",
+     "text": "Holding the dose until she wakes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Myxedema coma needs IV thyroid hormone with continuous cardiac monitoring because of bradycardia risk, plus close watch of temperature and breathing.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the route ordered is IV"
+    },
+    {
+     "key": "C",
+     "rationale": "rapid hot pads are not the care described"
+    },
+    {
+     "key": "D",
+     "rationale": "the dose is needed now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.925",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe underactive thyroid crisis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0689",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Diaz, 48, with Addison's disease, has these results today. Which should the nurse report urgently?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A normal sodium level"
+    },
+    {
+     "key": "B",
+     "text": "A high potassium level"
+    },
+    {
+     "key": "C",
+     "text": "A normal glucose level"
+    },
+    {
+     "key": "D",
+     "text": "A steady weight"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clients with adrenal insufficiency often have abnormal electrolytes; high potassium needs urgent treatment and cardiac monitoring.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "normal sodium is reassuring"
+    },
+    {
+     "key": "C",
+     "rationale": "normal glucose is reassuring"
+    },
+    {
+     "key": "D",
+     "rationale": "steady weight is reassuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.935",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Underactive adrenal glands",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

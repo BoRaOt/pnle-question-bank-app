@@ -1,0 +1,600 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-D-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0066",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a rise in one part of the skull's contents raise the pressure inside the skull?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pressure rises only when the person lies flat"
+    },
+    {
+     "key": "B",
+     "text": "The skull slowly expands to make room for any swelling inside"
+    },
+    {
+     "key": "C",
+     "text": "Brain fluid always rises when blood falls"
+    },
+    {
+     "key": "D",
+     "text": "The rigid skull means brain, blood and fluid must balance"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The skull holds brain, cerebrospinal fluid and blood, and a rise in one must be offset by a fall in another; pressure rises when that compensation is not enough.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "position is one factor only"
+    },
+    {
+     "key": "B",
+     "rationale": "the skull cannot expand"
+    },
+    {
+     "key": "C",
+     "rationale": "compensation can fail"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1422",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe brain injury",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0069",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ramon takes over four ICU clients with head injuries at handover. Which client should he see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The one with a slow pulse, irregular breathing and widening pulse pressure"
+    },
+    {
+     "key": "B",
+     "text": "The one with a mild headache who is awake and talking with his visitors"
+    },
+    {
+     "key": "C",
+     "text": "The one who asks for something to eat"
+    },
+    {
+     "key": "D",
+     "text": "The one whose dressing needs changing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Slow pulse, irregular breathing and systolic hypertension with widening pulse pressure form Cushing's triad, a sign of raised intracranial pressure that needs quick action.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not a danger sign"
+    },
+    {
+     "key": "D",
+     "rationale": "this is routine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1422",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rising pressure in the skull: emergency care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0166",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse make sure a person with severe brain injury gets enough oxygen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oxygen lowers the blood sugar in the brain"
+    },
+    {
+     "key": "B",
+     "text": "Low oxygen can make the pressure in the skull worse"
+    },
+    {
+     "key": "C",
+     "text": "Oxygen is given only to keep the skin and lips pink"
+    },
+    {
+     "key": "D",
+     "text": "Extra oxygen dissolves blood clots in the brain"
+    }
+   ],
+   "answer": "B",
+   "rationale": "If the brain is not getting enough oxygen, hypoxia can worsen intracranial pressure, so the nurse ensures adequate oxygenation, and ventilator settings may be changed to protect brain perfusion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "colour is not the goal"
+    },
+    {
+     "key": "D",
+     "rationale": "oxygen does not dissolve clots"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1424",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe brain injury",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0169",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Totoy, 60, admitted after a fall, was alert but is now more drowsy and slightly confused. Which change should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His wish to see his son"
+    },
+    {
+     "key": "B",
+     "text": "His request for a blanket"
+    },
+    {
+     "key": "C",
+     "text": "His dry lips"
+    },
+    {
+     "key": "D",
+     "text": "The new drowsiness and confusion"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A fall in level of consciousness, such as new drowsiness or slight confusion, is the first and easily missed sign of raised intracranial pressure and should be reported quickly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is a normal request"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not a danger sign"
+    },
+    {
+     "key": "C",
+     "rationale": "this is minor"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1422",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rising pressure in the skull: emergency care",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0266",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the head of the bed raised and the head kept in line for a person with raised skull pressure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It stops all seizures from happening"
+    },
+    {
+     "key": "B",
+     "text": "It improves the person's appetite"
+    },
+    {
+     "key": "C",
+     "text": "It helps fluid drain from the head"
+    },
+    {
+     "key": "D",
+     "text": "It keeps the person awake for checks"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Keeping the head midline, avoiding hip flexion and raising the head of the bed promotes drainage of cerebrospinal fluid and lowers intracranial pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it does not prevent seizures"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the aim"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1425",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe brain injury",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0269",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ate Marie, 32, with a head injury, starts vomiting forcefully without nausea and complains of blurred vision. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report these signs of raised skull pressure right away"
+    },
+    {
+     "key": "B",
+     "text": "Give an antacid for the vomiting"
+    },
+    {
+     "key": "C",
+     "text": "Dim the lights and leave her to sleep until the morning"
+    },
+    {
+     "key": "D",
+     "text": "Encourage her to drink to replace fluid"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Headache, blurred sight and forceful vomiting, often with no nausea, are signs of raised intracranial pressure, and quick intervention is needed to prevent severe neurological harm.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this misses the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "she needs urgent review"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the first need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1422",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rising pressure in the skull: emergency care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0693",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse keep the room of a person with severe brain injury dim and quiet with few visitors?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It prevents infection from visitors only"
+    },
+    {
+     "key": "B",
+     "text": "It keeps the family from seeing the person"
+    },
+    {
+     "key": "C",
+     "text": "It lets the person sleep through all the neurological checks at night"
+    },
+    {
+     "key": "D",
+     "text": "Less stimulation helps rest and avoids raising skull pressure"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Limiting visitors and procedures and keeping the room dim and quiet lets the person rest and helps prevent a rise in intracranial pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the main reason is lowering stimulation"
+    },
+    {
+     "key": "B",
+     "rationale": "family is not the target"
+    },
+    {
+     "key": "C",
+     "rationale": "checks must continue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1425",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe brain injury",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0694",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Carlo teaches a student about checking a person at risk of raised skull pressure. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pupils that widen and stop reacting may mean rising pressure"
+    },
+    {
+     "key": "B",
+     "text": "Only the blood pressure needs checking"
+    },
+    {
+     "key": "C",
+     "text": "Check the coma scale once a day"
+    },
+    {
+     "key": "D",
+     "text": "Pupils do not change at all when brain pressure rises"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pupillary dilation and loss of reactivity are linked with raised intracranial pressure, and the coma scale is used to track changes from the person's baseline.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "consciousness and pupils matter"
+    },
+    {
+     "key": "C",
+     "rationale": "checks are frequent"
+    },
+    {
+     "key": "D",
+     "rationale": "they do change"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1422",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rising pressure in the skull: emergency care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0696",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Allan Uy, 35, with a head injury and raised skull pressure, is ordered IV mannitol. Which nursing point is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop checking blood pressure while it runs"
+    },
+    {
+     "key": "B",
+     "text": "Give it only with close neuro checks, and never too fast"
+    },
+    {
+     "key": "C",
+     "text": "Give it as fast as possible to shrink the brain quickly"
+    },
+    {
+     "key": "D",
+     "text": "Give it by mouth with water"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Mannitol pulls water out of the brain into the vessels; it is given IV only when pressure and neurological status can be closely watched, as fast rates cause severe fluid shifts, and it can cause dehydration and hypotension.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it can cause low blood pressure"
+    },
+    {
+     "key": "C",
+     "rationale": "fast rates cause harmful fluid shifts"
+    },
+    {
+     "key": "D",
+     "rationale": "it is given by vein"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1424",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe brain injury",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0710",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Kevin, 24, in the ICU with a brain injury, is straining at stool and has not had a bowel movement for three days. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask for an order for a stool softener"
+    },
+    {
+     "key": "B",
+     "text": "Lay him flat with his hips bent to help him pass stool"
+    },
+    {
+     "key": "C",
+     "text": "Encourage him to push hard to empty his bowels"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it, since the bowel does not affect the brain"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Laxatives and stool softeners are given to reduce straining and constipation, which raise intracranial pressure, as part of lowering the body's demands after brain injury.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "hip flexion raises pressure"
+    },
+    {
+     "key": "C",
+     "rationale": "straining raises skull pressure"
+    },
+    {
+     "key": "D",
+     "rationale": "straining raises skull pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1425",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe brain injury",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0827",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Grace Tan, 50, is being treated for raised skull pressure. Which finding shows that the brain is being protected?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her pupils are now dilated and slow to react"
+    },
+    {
+     "key": "B",
+     "text": "She has new projectile vomiting"
+    },
+    {
+     "key": "C",
+     "text": "She is more drowsy than at the last check"
+    },
+    {
+     "key": "D",
+     "text": "Her pressure stays in range and she stays alert"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Care aims to keep the mean arterial pressure high enough for brain perfusion and lower intracranial pressure; new drowsiness, vomiting or dilated, sluggish pupils would show the opposite.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is a sign of rising pressure"
+    },
+    {
+     "key": "B",
+     "rationale": "this is a sign of rising pressure"
+    },
+    {
+     "key": "C",
+     "rationale": "this may be early worsening"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1424",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe brain injury",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

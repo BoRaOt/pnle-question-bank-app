@@ -1,0 +1,222 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-3-4",
+ "questions": [
+  {
+   "id": "Q-NP4-0251",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which condition results from long-standing high blood sugar damaging the blood vessels of the retina?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Diabetic retinopathy"
+    },
+    {
+     "key": "B",
+     "text": "Cataract"
+    },
+    {
+     "key": "C",
+     "text": "Allergic conjunctivitis"
+    },
+    {
+     "key": "D",
+     "text": "Keratoconus"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Diabetic retinopathy results from long-standing high blood sugar that damages retinal vessels and is a leading cause of blindness.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a cataract is a clouding of the lens"
+    },
+    {
+     "key": "C",
+     "rationale": "conjunctivitis is inflammation of the conjunctiva"
+    },
+    {
+     "key": "D",
+     "rationale": "keratoconus is a thinning of the cornea"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.759",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How diabetes, high blood pressure and other diseases damage the eye",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0415",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-4",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse at a rural health unit in Nueva Ecija plans eye care for clients with diabetes. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eye checks whenever a client first notices blurred vision"
+    },
+    {
+     "key": "B",
+     "text": "Free reading glasses for every client with diabetes"
+    },
+    {
+     "key": "C",
+     "text": "Yearly eye checks and support to control sugar, pressure and cholesterol"
+    },
+    {
+     "key": "D",
+     "text": "Eye drops for every client to prevent eye damage"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Diabetic eye disease is managed by controlling blood sugar, blood pressure and cholesterol, and yearly eye exams find disease early.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting for symptoms misses early damage"
+    },
+    {
+     "key": "B",
+     "rationale": "glasses do not prevent retinal damage"
+    },
+    {
+     "key": "D",
+     "rationale": "no drop prevents diabetic retinopathy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.760, p.751",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How diabetes, high blood pressure and other diseases damage the eye",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0418",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 55, has high blood pressure and says her vision has become blurred. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy stronger reading glasses at a pharmacy"
+    },
+    {
+     "key": "B",
+     "text": "Keep her blood pressure controlled and have her eyes checked"
+    },
+    {
+     "key": "C",
+     "text": "Stop her blood pressure medicine when her vision blurs"
+    },
+    {
+     "key": "D",
+     "text": "Rest her eyes and wait for the blurring to pass"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Long-standing high blood pressure damages retinal vessels and causes blurred vision; treatment controls the blood pressure, with an eye exam to assess the damage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "glasses do not treat vessel damage"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping the medicine worsens the damage"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.760",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How diabetes, high blood pressure and other diseases damage the eye",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0440",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which long-term condition can damage the retina along with diabetes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Asthma"
+    },
+    {
+     "key": "B",
+     "text": "Osteoarthritis"
+    },
+    {
+     "key": "C",
+     "text": "Migraine headache"
+    },
+    {
+     "key": "D",
+     "text": "High blood pressure"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Both diabetes and high blood pressure can cause disease of the retina, or retinopathy, so both need good control and eye checks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "asthma does not damage the retina"
+    },
+    {
+     "key": "B",
+     "rationale": "osteoarthritis does not damage the retina"
+    },
+    {
+     "key": "C",
+     "rationale": "migraine is not named as a cause of retinopathy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.744",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How diabetes, high blood pressure and other diseases damage the eye",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

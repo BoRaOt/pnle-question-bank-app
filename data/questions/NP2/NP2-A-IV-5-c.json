@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-5-c",
+ "questions": [
+  {
+   "id": "Q-NP2-0131",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-c",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught Lani, who has mastitis, how to care for herself. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will stop breastfeeding on both sides"
+    },
+    {
+     "key": "B",
+     "text": "I will stop the antibiotics as soon as the redness goes away"
+    },
+    {
+     "key": "C",
+     "text": "I will use hot oil on the breast"
+    },
+    {
+     "key": "D",
+     "text": "I will keep breastfeeding and use cold compresses between feeds"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Mastitis: antibiotics as prescribed, continue breastfeeding, support the breasts, cold compresses between feedings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "breastfeeding should continue"
+    },
+    {
+     "key": "B",
+     "rationale": "antibiotics are finished"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.277",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Mastitis and breast abscess",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0748",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-c",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa has mastitis and was given antibiotics at the health centre. She says she will stop them when the redness fades. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the tablets once the redness fades"
+    },
+    {
+     "key": "B",
+     "text": "Take a double dose so she finishes faster"
+    },
+    {
+     "key": "C",
+     "text": "Finish the full course of the tablets"
+    },
+    {
+     "key": "D",
+     "text": "Share the leftover tablets with a friend"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Mastitis is treated with a full course of antibiotics, with follow-up to ensure response.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping early risks relapse"
+    },
+    {
+     "key": "B",
+     "rationale": "doubling is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "sharing medicine is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.277",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Mastitis and breast abscess",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0763",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-c",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which finding suggests a breast abscess rather than mastitis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A reddened wedge-shaped area"
+    },
+    {
+     "key": "B",
+     "text": "A fluctuant swelling with pus"
+    },
+    {
+     "key": "C",
+     "text": "Both breasts hard and full"
+    },
+    {
+     "key": "D",
+     "text": "Mild nipple soreness"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Breast abscess: firm, very tender breast with overlying erythema, fluctuant swelling and draining pus; mastitis is a reddened wedge-shaped area.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is mastitis"
+    },
+    {
+     "key": "C",
+     "rationale": "that is engorgement"
+    },
+    {
+     "key": "D",
+     "rationale": "that is early soreness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.272",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Mastitis and breast abscess",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

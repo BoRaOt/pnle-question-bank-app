@@ -1,0 +1,119 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-2-c",
+ "questions": [
+  {
+   "id": "Q-NP2-0673",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On an antenatal ward, the nurse cares for Joy, who has hyperemesis gravidarum. Which task can the nurse give to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Judging whether Joy is dehydrated"
+    },
+    {
+     "key": "B",
+     "text": "Recording how much Joy drinks and passes"
+    },
+    {
+     "key": "C",
+     "text": "Deciding when Joy can eat solid food"
+    },
+    {
+     "key": "D",
+     "text": "Assessing Joy's electrolyte results"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Recording intake and output is a routine task; judging hydration, deciding diet and assessing labs need clinical reasoning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "judging needs reasoning"
+    },
+    {
+     "key": "C",
+     "rationale": "deciding needs reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "assessing needs reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.573",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe vomiting in pregnancy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0699",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-c",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is hyperemesis gravidarum?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Severe vomiting with weight loss, dehydration and electrolyte imbalance"
+    },
+    {
+     "key": "B",
+     "text": "Mild morning nausea that passes by noon each day"
+    },
+    {
+     "key": "C",
+     "text": "Heartburn after meals in late pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "Vomiting caused only by food poisoning"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hyperemesis gravidarum is severe nausea and vomiting in the first trimester leading to electrolyte imbalances, weight loss, malnutrition and dehydration.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "mild nausea is common"
+    },
+    {
+     "key": "C",
+     "rationale": "heartburn is different"
+    },
+    {
+     "key": "D",
+     "rationale": "food poisoning is a separate cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.572",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe vomiting in pregnancy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

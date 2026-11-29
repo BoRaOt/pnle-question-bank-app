@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-C-2-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0236",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the WHO mhGAP guideline, which is one psychological intervention recommended for adults with PTSD?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Electroconvulsive therapy"
+    },
+    {
+     "key": "B",
+     "text": "Long-term benzodiazepines"
+    },
+    {
+     "key": "C",
+     "text": "Trauma-focused CBT"
+    },
+    {
+     "key": "D",
+     "text": "Avoiding all talk about the event"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The WHO guideline recommends psychological interventions for adults with PTSD, including trauma-focused CBT, EMDR and stress management.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not recommended for PTSD"
+    },
+    {
+     "key": "B",
+     "rationale": "not a recommended psychological intervention"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not a therapy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Guideline for Mental, Neurological and Substance…, WHO, 2023",
+     "page": "p.24",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Post-traumatic stress under mhGAP",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0532",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the WHO guideline caution against prescribing benzodiazepines widely for distress?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are for select, severe cases"
+    },
+    {
+     "key": "B",
+     "text": "They cure PTSD in one dose"
+    },
+    {
+     "key": "C",
+     "text": "They are illegal everywhere"
+    },
+    {
+     "key": "D",
+     "text": "They have no effect on anxiety at all"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Benzodiazepines should not be universally prescribed for anxiety or distress and should be used in select cases of acute severe distress where other treatments failed or are unavailable.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is untrue"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "they do reduce anxiety"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Guideline for Mental, Neurological and Substance…, WHO, 2023",
+     "page": "p.57",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Post-traumatic stress under mhGAP",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0547",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is psychological care also offered to children and adolescents with PTSD under the WHO guideline?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only medicine works in children"
+    },
+    {
+     "key": "B",
+     "text": "Young people should wait until adulthood"
+    },
+    {
+     "key": "C",
+     "text": "Trauma-focused therapies help young people too"
+    },
+    {
+     "key": "D",
+     "text": "Children cannot develop PTSD"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The guideline recommends psychological interventions for children and adolescents with PTSD, such as trauma-focused CBT, individually or in groups, and EMDR.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "psychological care is recommended"
+    },
+    {
+     "key": "B",
+     "rationale": "care is offered now"
+    },
+    {
+     "key": "D",
+     "rationale": "this is they can"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Guideline for Mental, Neurological and Substance…, WHO, 2023",
+     "page": "p.24",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Post-traumatic stress under mhGAP",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

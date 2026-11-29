@@ -1,0 +1,1322 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-2-1",
+ "questions": [
+  {
+   "id": "Q-NP4-0153",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which statement best describes an open fracture?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The broken bone pierces through the skin"
+    },
+    {
+     "key": "B",
+     "text": "The bone is broken but the skin is not broken"
+    },
+    {
+     "key": "C",
+     "text": "The bone is only partly broken, as in children"
+    },
+    {
+     "key": "D",
+     "text": "The bone is crushed into several pieces"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In an open or compound fracture, the broken bone pierces the skin, which lets bacteria reach the wound.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this describes a closed fracture"
+    },
+    {
+     "key": "C",
+     "rationale": "this describes a greenstick fracture"
+    },
+    {
+     "key": "D",
+     "rationale": "this describes a comminuted fracture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1353",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fractures 1: types and how bone heals",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0154",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are antibiotics often ordered for a client with an open fracture?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Antibiotics speed up the forming of new bone"
+    },
+    {
+     "key": "B",
+     "text": "Bacteria can reach the bone through the broken skin"
+    },
+    {
+     "key": "C",
+     "text": "They lower the pain and swelling at the fracture"
+    },
+    {
+     "key": "D",
+     "text": "They prevent blood clots in the leg veins"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In an open fracture the bone pierces the skin, so bacteria can contaminate the wound; antibiotics are ordered to prevent infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "antibiotics do not speed bone healing"
+    },
+    {
+     "key": "C",
+     "rationale": "pain medicines and ice ease pain and swelling"
+    },
+    {
+     "key": "D",
+     "rationale": "anticoagulants prevent clots"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1353, p.1376, p.1365",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fractures 2: first aid and emergency care",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0155",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 28, has a new cast for a forearm fracture. Two hours after an opioid dose he says the pain is worse than ever and deep in the arm. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give another opioid dose and recheck in an hour"
+    },
+    {
+     "key": "B",
+     "text": "Give an anti-inflammatory tablet with the opioid"
+    },
+    {
+     "key": "C",
+     "text": "Report it at once, since pain not eased by opioids is a warning sign"
+    },
+    {
+     "key": "D",
+     "text": "Raise the arm higher and check again at the next round"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Severe pain out of proportion to the injury and not relieved by opioids is usually the first sign of compartment syndrome, which is reported immediately.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more opioid hides a warning sign"
+    },
+    {
+     "key": "B",
+     "rationale": "these medicines are avoided after fractures"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays care for a limb at risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1361, p.1376",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.509",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fracture complications 1: pressure build-up in a limb compartment",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0156",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Edwin, 55, broke his femur 36 hours ago. He suddenly becomes short of breath and confused, and a pinpoint rash appears on his chest. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give his ordered pain medicine and let him rest"
+    },
+    {
+     "key": "B",
+     "text": "Send him for a repeat X-ray of the femur"
+    },
+    {
+     "key": "C",
+     "text": "Lower the head of the bed and raise his legs"
+    },
+    {
+     "key": "D",
+     "text": "Give oxygen, raise the head of the bed high and call for help"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fat embolism after long-bone fracture causes breathing distress, confusion and a pinpoint rash, usually 24 to 72 hours after injury; oxygen, high Fowler's position and emergency help come first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rest does not treat a life-threatening embolism"
+    },
+    {
+     "key": "B",
+     "rationale": "imaging the leg does not treat the lungs"
+    },
+    {
+     "key": "C",
+     "rationale": "lying flat worsens his breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1364",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fracture complications 2: fat embolism, clots, infection, poor healing",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0157",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Carmen, 82, falls in her bathroom at a home for the aged in Quezon City. Her left leg looks shorter and turned outward, and she cannot stand. After checking her, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her from standing and report a possible hip fracture"
+    },
+    {
+     "key": "B",
+     "text": "Help her walk to her bed to test the leg"
+    },
+    {
+     "key": "C",
+     "text": "Rub the hip firmly to ease the pain"
+    },
+    {
+     "key": "D",
+     "text": "Turn the leg back to face forward"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pain, inability to bear weight and a shorter, outward-turned leg point to a hip fracture, which usually needs surgery within 48 hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "walking may worsen a fracture"
+    },
+    {
+     "key": "C",
+     "rationale": "rubbing does not treat a fracture"
+    },
+    {
+     "key": "D",
+     "rationale": "moving the leg may worsen the injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1357",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hip fracture in older adults",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0158",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jomar, 18, twisted his ankle playing basketball in Marikina. It is a sprain. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep walking on it so it does not get stiff"
+    },
+    {
+     "key": "B",
+     "text": "Rest it, ice it, wrap it and raise it above the heart"
+    },
+    {
+     "key": "C",
+     "text": "Soak it in hot water every hour today"
+    },
+    {
+     "key": "D",
+     "text": "Let it hang down and wrap it as tightly as possible"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Soft tissue injuries are treated with rest, ice for 20 minutes several times a day, a compression bandage, and raising the limb above heart level.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rest from the activity is part of the care"
+    },
+    {
+     "key": "C",
+     "rationale": "ice, not heat, is used"
+    },
+    {
+     "key": "D",
+     "rationale": "the limb is raised; very tight wrapping is not taught"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.520",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sprains, strains and dislocations",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0159",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Aguilar, 60, had a below-knee amputation two days ago. He says his missing foot is burning with pain. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him the pain is imagined since the foot is gone"
+    },
+    {
+     "key": "B",
+     "text": "Hold pain medicine since there is no foot to treat"
+    },
+    {
+     "key": "C",
+     "text": "Accept the pain as real and give the ordered pain medicine"
+    },
+    {
+     "key": "D",
+     "text": "Put a pillow under the residual limb to ease it"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Phantom limb pain is real pain felt in the removed limb because the brain still senses it; ordered pain medicines manage it, and pillows under the limb are avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the pain is real, not imagined"
+    },
+    {
+     "key": "B",
+     "rationale": "his pain still needs treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "pillows under the limb lead to contractures"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1347, p.1350",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Amputation",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0160",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On her first day after hip replacement, the nurse finds Mrs. Ramos, 70, lying in bed with her legs crossed. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Raise the head of the bed to 100 degrees"
+    },
+    {
+     "key": "B",
+     "text": "Turn her leg inward to help her rest"
+    },
+    {
+     "key": "C",
+     "text": "Leave her as she is if she feels comfortable"
+    },
+    {
+     "key": "D",
+     "text": "Uncross her legs and place a pillow between them"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hip precautions after replacement avoid crossing the legs, use a pillow between the legs, avoid bending past 90 degrees and avoid turning the leg inward, to prevent dislocation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sitting that high bends the hip past 90 degrees"
+    },
+    {
+     "key": "B",
+     "rationale": "turning the leg inward is to be avoided"
+    },
+    {
+     "key": "C",
+     "rationale": "comfort does not outweigh the dislocation risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1388",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hip and knee replacement: care and precautions",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0365",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two hours after a tibia fracture, the nurse in a Naga hospital finds the client's foot pale and cold, the pedal pulse weak and capillary refill slow. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An infection starting at the fracture site"
+    },
+    {
+     "key": "B",
+     "text": "An expected finding in the first day after a fracture"
+    },
+    {
+     "key": "C",
+     "text": "Poor blood flow to the limb below the injury"
+    },
+    {
+     "key": "D",
+     "text": "A nerve injury with normal blood flow"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pale, cold skin with weak pulses and slow capillary refill below a fracture mean blood flow to the limb is reduced.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "infection shows redness, warmth and pus"
+    },
+    {
+     "key": "B",
+     "rationale": "these are warning signs, not expected findings"
+    },
+    {
+     "key": "D",
+     "rationale": "pulse and refill changes point to blood flow, not nerves"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1360",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing bones, joints, muscles and the circulation and nerves of a limb",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0366",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The charge nurse of an orthopaedic ward in Cebu is assigning clients. Which client may be assigned to the nursing aide for help?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with a femur fracture yesterday who is newly short of breath"
+    },
+    {
+     "key": "B",
+     "text": "A client with a new cast who reports burning pain under it"
+    },
+    {
+     "key": "C",
+     "text": "A client with an open fracture whose wound has new pus"
+    },
+    {
+     "key": "D",
+     "text": "A client with a healing wrist fracture who needs help with meals"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A stable client needing help with meals may be given to an aide; new breathlessness, burning pain and wound changes need a nurse's assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "new breathlessness after a femur fracture may be fat embolism"
+    },
+    {
+     "key": "B",
+     "rationale": "burning pain under a cast may mean compartment syndrome"
+    },
+    {
+     "key": "C",
+     "rationale": "new pus may mean infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fractures 1: types and how bone heals",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0367",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 35, a construction worker in Pasig, arrives with an open fracture of the thigh after a fall. His pulse is 128, blood pressure 84/50, and he is confused. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Call for help and prepare intravenous fluids to restore blood volume"
+    },
+    {
+     "key": "B",
+     "text": "Send him for an X-ray to see the type of fracture"
+    },
+    {
+     "key": "C",
+     "text": "Give an anti-inflammatory medicine for the pain"
+    },
+    {
+     "key": "D",
+     "text": "Teach him how to use crutches for later"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A severe fracture with bleeding can cause hypovolemic shock with a fast pulse, low pressure and confusion; stabilising with fluids and blood comes first.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "imaging comes after he is stable"
+    },
+    {
+     "key": "C",
+     "rationale": "these medicines are avoided after fractures"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching comes much later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1364, p.1376",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fractures 2: first aid and emergency care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0369",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 40, has a tibia fracture in a long-leg cast. Which finding is the earliest warning of compartment syndrome?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No pulse in the foot"
+    },
+    {
+     "key": "B",
+     "text": "Inability to move the toes"
+    },
+    {
+     "key": "C",
+     "text": "Severe pain out of proportion to the injury"
+    },
+    {
+     "key": "D",
+     "text": "Pale, cool skin on the foot"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pain that is severe, unrelenting and out of proportion to the injury is typically the first sign; loss of pulse and movement come later.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "loss of pulse is a later sign"
+    },
+    {
+     "key": "B",
+     "rationale": "paralysis is a later sign"
+    },
+    {
+     "key": "D",
+     "rationale": "pallor and coolness are not the first sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1361",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fracture complications 1: pressure build-up in a limb compartment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0370",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bautista, 68, is three days after repair of a hip fracture. Her right calf is now swollen, warm, red and painful. After checking the leg, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Massage the calf to ease the pain"
+    },
+    {
+     "key": "B",
+     "text": "Walk her farther to improve the circulation"
+    },
+    {
+     "key": "C",
+     "text": "Put a hot pack on the calf"
+    },
+    {
+     "key": "D",
+     "text": "Report the findings to the provider"
+    }
+   ],
+   "answer": "D",
+   "rationale": "One-sided swelling, warmth, redness and pain after a fracture suggest a deep vein clot that may travel to the lungs, so the nurse reports it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "massage could move a clot"
+    },
+    {
+     "key": "B",
+     "rationale": "walking is for prevention, not a suspected clot"
+    },
+    {
+     "key": "C",
+     "rationale": "heat is not the response to a suspected clot"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1365, p.1364",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fracture complications 2: fat embolism, clots, infection, poor healing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0371",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Celso, 79, is a day after hip surgery. His pain is 8 out of 10 and he refuses physical therapy, which is due in one hour. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give his ordered pain medicine about an hour before therapy"
+    },
+    {
+     "key": "B",
+     "text": "Cancel therapy until his pain is gone"
+    },
+    {
+     "key": "C",
+     "text": "Tell him therapy must be done whatever the pain"
+    },
+    {
+     "key": "D",
+     "text": "Wait until after therapy to give the pain medicine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Good pain control helps clients take part in therapy; pain medicine is planned about one hour before physical therapy.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cancelling delays mobility and adds risks"
+    },
+    {
+     "key": "C",
+     "rationale": "pushing through pain ignores pain control"
+    },
+    {
+     "key": "D",
+     "rationale": "medicine after therapy misses the session"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1390",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hip fracture in older adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0372",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 50, goes home today with a long-leg cast after a teaching session. Which of her statements tells the nurse the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pain that the medicine does not help is normal in the first week"
+    },
+    {
+     "key": "B",
+     "text": "If my toes go numb or the pain gets much worse, I will call at once"
+    },
+    {
+     "key": "C",
+     "text": "Tingling in my toes means the bone is healing"
+    },
+    {
+     "key": "D",
+     "text": "I will wait a day to see if the swelling goes down by itself"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Numbness, tingling, or severe pain not eased by medicine can mean compartment syndrome or nerve pressure and are reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain not eased by opioids is a warning sign"
+    },
+    {
+     "key": "C",
+     "rationale": "tingling may signal nerve compression"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays care for a limb at risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1361, p.1377",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fracture complications 1: pressure build-up in a limb compartment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0373",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 34, has a wrist sprain, and a brace has been ordered. She is going home today. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her the brace to put on when she gets home"
+    },
+    {
+     "key": "B",
+     "text": "Tell her the brace is for night use only"
+    },
+    {
+     "key": "C",
+     "text": "Help her put on the brace, then watch her do it alone"
+    },
+    {
+     "key": "D",
+     "text": "Tell her a follow-up visit is not needed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For a sprain, the nurse helps apply the brace the first time and checks the client can do it before discharge, and a follow-up is scheduled.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she should practise before she leaves"
+    },
+    {
+     "key": "B",
+     "rationale": "night-only use was not ordered"
+    },
+    {
+     "key": "D",
+     "rationale": "a follow-up checks that healing is on track"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.520",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sprains, strains and dislocations",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0374",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 58, had an above-knee amputation. She asks to stop her preventive antibiotic because the wound looks clean. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She may stop it now since the wound shows no signs of infection"
+    },
+    {
+     "key": "B",
+     "text": "She should double the dose so the wound heals faster"
+    },
+    {
+     "key": "C",
+     "text": "Antibiotics are only for the pain of an amputation"
+    },
+    {
+     "key": "D",
+     "text": "The antibiotic helps prevent infection after surgery, so check with the provider first"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Preventive antibiotics are often ordered after amputation to prevent infection; stopping is decided with the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a clean wound is the goal of prevention"
+    },
+    {
+     "key": "B",
+     "rationale": "doubling is not her choice and adds risk"
+    },
+    {
+     "key": "C",
+     "rationale": "pain is managed with pain medicines"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1350",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Amputation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0375",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "After hip replacement, the client should not bend the hip more than how many degrees?",
+   "options": [
+    {
+     "key": "A",
+     "text": "45 degrees"
+    },
+    {
+     "key": "B",
+     "text": "60 degrees"
+    },
+    {
+     "key": "C",
+     "text": "90 degrees"
+    },
+    {
+     "key": "D",
+     "text": "120 degrees"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hip precautions include not flexing the hip more than 90 degrees, for example not leaning far forward or sitting with the knee above the hip.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "45 degrees is not the stated limit"
+    },
+    {
+     "key": "B",
+     "rationale": "60 degrees is not the stated limit"
+    },
+    {
+     "key": "D",
+     "rationale": "120 degrees is past the safe limit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1388",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hip and knee replacement: care and precautions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0376",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the difference between a sprain and a strain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A sprain hurts a muscle; a strain hurts a ligament"
+    },
+    {
+     "key": "B",
+     "text": "A sprain hurts a ligament; a strain hurts a muscle or tendon"
+    },
+    {
+     "key": "C",
+     "text": "A sprain is a bruise; a strain is a broken bone"
+    },
+    {
+     "key": "D",
+     "text": "A sprain is from overuse; a strain is from a blow"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A sprain is an overstretched or torn ligament; a strain is an overstretched or torn muscle or tendon.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this reverses the two"
+    },
+    {
+     "key": "C",
+     "rationale": "a bruise and a break are different injuries"
+    },
+    {
+     "key": "D",
+     "rationale": "overuse causes tendinitis, and a blow causes a bruise"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.518, p.519",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sprains, strains and dislocations",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0393",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dela Cruz, 30, had his arm cast removed today. The nurse notes no deformity, less swelling, mild pain, full finger movement, normal colour and a strong radial pulse. What do these findings show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The bone has healed out of line"
+    },
+    {
+     "key": "B",
+     "text": "The fracture treatment was effective"
+    },
+    {
+     "key": "C",
+     "text": "A blood clot is forming in the arm"
+    },
+    {
+     "key": "D",
+     "text": "The arm needs another cast at once"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After cast removal, no deformity, less swelling and pain, movement, normal colour and a strong pulse below the fracture show the treatment worked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no deformity argues against poor alignment"
+    },
+    {
+     "key": "C",
+     "rationale": "a clot would cause swelling, warmth and pain"
+    },
+    {
+     "key": "D",
+     "rationale": "a new cast is needed only if healing failed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing bones, joints, muscles and the circulation and nerves of a limb",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0394",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Tan, 23, is sent home from an emergency room in Iloilo with a fractured ankle in a splint. What should the nurse teach her about ice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put ice right on the skin for an hour so it works well"
+    },
+    {
+     "key": "B",
+     "text": "Use a hot pack instead of ice to ease the swelling"
+    },
+    {
+     "key": "C",
+     "text": "Wrap ice in a thin cloth and use it for 10 to 20 minutes at a time"
+    },
+    {
+     "key": "D",
+     "text": "Keep the leg hanging down while the ice is on"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Ice in a thin cloth for 10 to 20 minutes, repeated every one to two hours while awake, plus raising the limb, eases pain and swelling.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ice on bare skin for long can injure it"
+    },
+    {
+     "key": "B",
+     "rationale": "ice, not heat, is prescribed early for fractures"
+    },
+    {
+     "key": "D",
+     "rationale": "the limb is raised, not hanging, to reduce swelling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1377",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fractures 2: first aid and emergency care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0395",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 33, is on bed rest with a femur fracture. Which task may the nurse give the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Checking his breathing for signs of fat embolism"
+    },
+    {
+     "key": "B",
+     "text": "Assessing his calf for a deep vein clot"
+    },
+    {
+     "key": "C",
+     "text": "Judging whether his wound drainage is normal"
+    },
+    {
+     "key": "D",
+     "text": "Helping with range-of-motion exercises of his other limbs"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Assisting with range of motion and positioning may be handed to an aide; checks for embolism, clots and wound changes need nursing assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "embolism checks are nursing assessments"
+    },
+    {
+     "key": "B",
+     "rationale": "clot assessment needs nursing judgment"
+    },
+    {
+     "key": "C",
+     "rationale": "judging drainage needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1377",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fracture complications 2: fat embolism, clots, infection, poor healing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0396",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients are waiting at a Baguio orthopaedic clinic this morning. Whose concern is most urgent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client after hip replacement who felt a snap and now cannot bear weight"
+    },
+    {
+     "key": "B",
+     "text": "A client with an ankle sprain who wants an elastic bandage"
+    },
+    {
+     "key": "C",
+     "text": "A client with tennis elbow from playing every day"
+    },
+    {
+     "key": "D",
+     "text": "A client with a bruised thigh from a fall last week"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Sudden pain, a snapping feeling and inability to bear weight after hip replacement suggest dislocation, which is reported to the surgeon at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a sprain is stable and self-limiting"
+    },
+    {
+     "key": "C",
+     "rationale": "overuse tendinitis is not urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "an old bruise is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1391",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sprains, strains and dislocations",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0397",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bacani, 66, is going home after knee replacement on an anticoagulant for several weeks. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the tablet as soon as he can walk well"
+    },
+    {
+     "key": "B",
+     "text": "Watch for bleeding and keep the blood test appointments"
+    },
+    {
+     "key": "C",
+     "text": "Take it with aspirin for extra protection"
+    },
+    {
+     "key": "D",
+     "text": "Bleeding gums are expected and need no report"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After joint replacement, anticoagulants may be given for weeks; teaching covers bleeding precautions and routine laboratory follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the course is set by the surgeon, not by walking"
+    },
+    {
+     "key": "C",
+     "rationale": "adding medicines raises bleeding risk"
+    },
+    {
+     "key": "D",
+     "rationale": "bleeding is to be watched for and reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hip and knee replacement: care and precautions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

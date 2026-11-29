@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-D-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0145",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ely taught a student about behavioural therapy on a ward in Quezon City. Which statement by the student shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"It changes behaviour, often by rewarding the behaviour we want.\""
+    },
+    {
+     "key": "B",
+     "text": "\"It uses medicines to change brain chemicals.\""
+    },
+    {
+     "key": "C",
+     "text": "\"It never uses praise as a reward.\""
+    },
+    {
+     "key": "D",
+     "text": "\"It works by finding the client's unconscious conflicts.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "Behavioural therapy teaches people to control or change negative behaviour, often through reward systems; positive reinforcement gives a reward such as praise for a desired behaviour.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is biological"
+    },
+    {
+     "key": "C",
+     "rationale": "praise can be a reward"
+    },
+    {
+     "key": "D",
+     "rationale": "that is psychoanalytic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.70",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Behavioural therapies",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0557",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Bong explained counterconditioning to Lito, 30, who fears elevators. Which statement by Lito shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I'll think about my childhood to find the cause.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I'll take a pill every time I see an elevator.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I'll avoid elevators for the rest of my life.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I'll ride a short way with support.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Counterconditioning means becoming deconditioned to a feared stimulus through brief supported exposures until tolerance is built, or by using relaxation to ease the stress of exposure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is psychoanalytic"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not counterconditioning"
+    },
+    {
+     "key": "C",
+     "rationale": "avoidance maintains the fear"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.71",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Behavioural therapies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0560",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is positive reinforcement in behavioural therapy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Punishing an unwanted behaviour"
+    },
+    {
+     "key": "B",
+     "text": "Ignoring all behaviour"
+    },
+    {
+     "key": "C",
+     "text": "Praising a wanted behaviour"
+    },
+    {
+     "key": "D",
+     "text": "Changing negative thoughts"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Positive reinforcement means providing a reward, such as praise or a material incentive, for a desired behaviour; it is used in acceptance and commitment therapy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is not reinforcement"
+    },
+    {
+     "key": "B",
+     "rationale": "that does not reinforce"
+    },
+    {
+     "key": "D",
+     "rationale": "that is cognitive restructuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.71",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Behavioural therapies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

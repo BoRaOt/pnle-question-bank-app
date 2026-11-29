@@ -1,0 +1,3689 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-B-1-3",
+ "questions": [
+  {
+   "id": "Q-NP4-0028",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a consistent carbohydrate diet used in diabetes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It removes all carbohydrates from the diet"
+    },
+    {
+     "key": "B",
+     "text": "It lets the client eat sweets freely"
+    },
+    {
+     "key": "C",
+     "text": "It spreads carbohydrate evenly over meals"
+    },
+    {
+     "key": "D",
+     "text": "It focuses only on cutting calories"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A consistent carbohydrate diet spreads carbohydrates over all meals to keep glucose steady and avoid highs and lows; it controls carbohydrates rather than calories.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "carbohydrates are kept, not removed"
+    },
+    {
+     "key": "B",
+     "rationale": "added sugars are limited"
+    },
+    {
+     "key": "D",
+     "rationale": "the focus is carbohydrate, not calories"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.934",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eating with diabetes",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0029",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does diabetic ketoacidosis cause rapid, deep breathing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The lungs are filled with fluid"
+    },
+    {
+     "key": "B",
+     "text": "Low sugar starves the lungs of fuel"
+    },
+    {
+     "key": "C",
+     "text": "The heart is beating too slowly"
+    },
+    {
+     "key": "D",
+     "text": "The body breathes off acid from fat breakdown"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In DKA, lack of insulin leads to fat breakdown into ketones and metabolic acidosis; Kussmaul respirations are rapid, deep breathing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluid in the lungs is not the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "DKA is a high sugar state"
+    },
+    {
+     "key": "C",
+     "rationale": "pulse is usually fast, not slow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.915, p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Very high blood sugar: the two emergencies in brief",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0035",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 62, takes metformin and is scheduled for a CT scan with iodinated contrast. After checking his kidney function, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give an extra metformin dose before the scan"
+    },
+    {
+     "key": "B",
+     "text": "Ask about holding metformin for the scan"
+    },
+    {
+     "key": "C",
+     "text": "Stop all his medicines for a week"
+    },
+    {
+     "key": "D",
+     "text": "Give the contrast and metformin together"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Metformin is temporarily stopped for radiologic studies with iodinated contrast and stopped immediately with signs of lactic acidosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an extra dose adds risk"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping everything is too broad"
+    },
+    {
+     "key": "D",
+     "rationale": "giving both together is the risk to avoid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.918",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tablets and other non-insulin medicines: a nursing guide",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0036",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 66, has diabetes and works barefoot in his garden in Laguna. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Going barefoot strengthens the skin of the feet"
+    },
+    {
+     "key": "B",
+     "text": "Check his feet once a month"
+    },
+    {
+     "key": "C",
+     "text": "Wear footwear always; check feet daily"
+    },
+    {
+     "key": "D",
+     "text": "Soak his feet in hot water daily"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clients with diabetes check their feet daily, wear appropriate footwear at all times and avoid walking barefoot.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "barefoot walking risks injury"
+    },
+    {
+     "key": "B",
+     "rationale": "feet are checked daily"
+    },
+    {
+     "key": "D",
+     "rationale": "numb feet risk burns from hot water"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.904",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Foot care in diabetes",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0041",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 55, has chronic pancreatitis from alcohol. He has fatty stools and weight loss. What is the priority teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat a high-fat diet to gain weight"
+    },
+    {
+     "key": "B",
+     "text": "Drink beer instead of hard spirits on weekends"
+    },
+    {
+     "key": "C",
+     "text": "Skip meals to rest the pancreas"
+    },
+    {
+     "key": "D",
+     "text": "Stop alcohol and take the enzymes"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Chronic pancreatitis care includes alcohol abstinence, a low-fat diet, pain control and pancreatic enzymes to aid food absorption.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fat worsens fatty stools"
+    },
+    {
+     "key": "B",
+     "rationale": "all alcohol harms the pancreas"
+    },
+    {
+     "key": "C",
+     "rationale": "skipping meals worsens weight loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1650",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.830",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chronic pancreatitis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0042",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse is mixing regular and NPH insulin in one syringe for Mrs. Reyes, 55. Which order is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Draw up the clear regular insulin first, then the cloudy NPH"
+    },
+    {
+     "key": "B",
+     "text": "Draw up the cloudy NPH first, then the clear regular insulin"
+    },
+    {
+     "key": "C",
+     "text": "Shake both vials hard before drawing up"
+    },
+    {
+     "key": "D",
+     "text": "Mix them in a cup before drawing up"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When mixing, the clear short- or rapid-acting insulin is drawn into the syringe before the cloudy NPH, and NPH is rolled gently, not shaken.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "NPH is drawn up second"
+    },
+    {
+     "key": "C",
+     "rationale": "NPH is gently rolled, not shaken"
+    },
+    {
+     "key": "D",
+     "rationale": "insulin is drawn directly from vials"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.368",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Insulin 2: drawing up, mixing, sites and storage",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0043",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Fe, 82, has diabetes and lives in a home for the aged. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessing her for signs of low sugar"
+    },
+    {
+     "key": "B",
+     "text": "Helping her eat her meal on time"
+    },
+    {
+     "key": "C",
+     "text": "Deciding whether to give her insulin"
+    },
+    {
+     "key": "D",
+     "text": "Teaching her family about sick days"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Helping with meals may go to an aide; assessing, deciding on insulin and teaching need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "assessment is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "insulin decisions need judgment"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes in older adults",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0048",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A school nurse in Quezon City taught a mother whose 10-year-old has type 1 diabetes. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He got it from eating too many sweets"
+    },
+    {
+     "key": "B",
+     "text": "Tablets alone will control it once he loses weight"
+    },
+    {
+     "key": "C",
+     "text": "His body no longer makes insulin"
+    },
+    {
+     "key": "D",
+     "text": "It will go away when he becomes an adult"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Type 1 diabetes is an autoimmune disease that damages the beta cells so they do not make insulin, and insulin must be given; it often starts in childhood.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sweets do not cause type 1"
+    },
+    {
+     "key": "B",
+     "rationale": "type 1 needs insulin"
+    },
+    {
+     "key": "D",
+     "rationale": "type 1 is lifelong"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.912",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Type 1, type 2 and other types",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0049",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 60, was shaky and sweating with a low reading. She was given fast carbohydrate per protocol. Which finding 15 minutes later shows the treatment worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She is still shaky and sweating"
+    },
+    {
+     "key": "B",
+     "text": "She is now drowsy and hard to wake"
+    },
+    {
+     "key": "C",
+     "text": "Her pulse is faster than before"
+    },
+    {
+     "key": "D",
+     "text": "Her recheck has risen; she feels clear"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The protocol gives fast carbohydrate, waits 15 minutes and rechecks; a rising reading with relief of symptoms shows it worked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ongoing symptoms mean repeat treatment"
+    },
+    {
+     "key": "B",
+     "rationale": "drowsiness suggests worsening"
+    },
+    {
+     "key": "C",
+     "rationale": "a faster pulse suggests ongoing low sugar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.873",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low blood sugar",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0130",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 48, has type 2 diabetes and plans to start walking each morning. After praising his plan, what should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Walk on an empty stomach before breakfast"
+    },
+    {
+     "key": "B",
+     "text": "Check sugar before and after; carry sugar"
+    },
+    {
+     "key": "C",
+     "text": "Walk only in the hottest part of the day"
+    },
+    {
+     "key": "D",
+     "text": "Skip his medicine on walking days"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Exercise guidance includes exercising about an hour after a meal, checking glucose before, during and after, and carrying fast-acting carbohydrate for low sugar.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "exercising fasting raises the risk of low sugar"
+    },
+    {
+     "key": "C",
+     "rationale": "extreme heat risks dehydration"
+    },
+    {
+     "key": "D",
+     "rationale": "medicine changes are for the provider"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.902, p.901",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Activity with diabetes",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0131",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 50, has type 2 diabetes. What should the nurse teach about yearly checks?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eye checks are needed once vision blurs"
+    },
+    {
+     "key": "B",
+     "text": "Kidney checks are needed once pain starts"
+    },
+    {
+     "key": "C",
+     "text": "Have yearly eye, nerve and kidney checks"
+    },
+    {
+     "key": "D",
+     "text": "Checks are needed every ten years"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Regular screening includes yearly retinal exams, yearly neuropathy checks, periodic urinalysis, blood pressure at each visit and yearly lipids.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "damage can occur before vision changes"
+    },
+    {
+     "key": "B",
+     "rationale": "kidney damage can be silent"
+    },
+    {
+     "key": "D",
+     "rationale": "checks are yearly or more often"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.919",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Long-term damage: eyes, kidneys, nerves, heart and vessels",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0136",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 45, has acute pancreatitis and severe pain. Pain medicine and IV fluids are ordered. Which safety check is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giving the fluids only when he is thirsty"
+    },
+    {
+     "key": "B",
+     "text": "Giving food by mouth with the pain medicine"
+    },
+    {
+     "key": "C",
+     "text": "Stopping fluids once his pulse slows"
+    },
+    {
+     "key": "D",
+     "text": "Strict intake and output and overload checks"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Acute pancreatitis needs aggressive fluids, pain control and strict intake and output; vital signs are watched for overhydration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluids follow the order, not thirst"
+    },
+    {
+     "key": "B",
+     "rationale": "the pancreas is rested with nothing by mouth"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids are adjusted by orders and monitoring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.830",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1650",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute pancreatitis on the ward",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0137",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 50, is ordered rapid-acting insulin before lunch. Her tray will arrive in 45 minutes. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it within 15 minutes of the meal"
+    },
+    {
+     "key": "B",
+     "text": "Give it now so it is done"
+    },
+    {
+     "key": "C",
+     "text": "Give it two hours after lunch"
+    },
+    {
+     "key": "D",
+     "text": "Skip it since she is not eating yet"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Rapid-acting insulin is given within 15 minutes before or right after a meal because of its quick onset and risk of hypoglycaemia.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "giving it now risks low sugar before food"
+    },
+    {
+     "key": "C",
+     "rationale": "two hours after misses the meal"
+    },
+    {
+     "key": "D",
+     "rationale": "the dose is timed, not skipped"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.917, p.916",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Insulin 1: types and their timing",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0138",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 58, on insulin, has the flu and is eating less. After assessing him, what should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop insulin while he is not eating"
+    },
+    {
+     "key": "B",
+     "text": "Check sugar every four hours; keep insulin"
+    },
+    {
+     "key": "C",
+     "text": "Check sugar once a day only"
+    },
+    {
+     "key": "D",
+     "text": "Avoid fluids to prevent vomiting"
+    }
+   ],
+   "answer": "B",
+   "rationale": "On sick days glucose can rise from cortisol even with less food; sugar is checked at least every four hours, insulin adjusted as instructed, and fluids taken.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping insulin risks high sugar and DKA"
+    },
+    {
+     "key": "C",
+     "rationale": "checks are more frequent when ill"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids prevent dehydration"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.906",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sick days, surgery and travel with diabetes",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0143",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Tonyo, 55, has newly found type 2 diabetes at a health centre in Leyte. He is overweight, sits most of the day and drinks sweet drinks. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Starting insulin injections today"
+    },
+    {
+     "key": "B",
+     "text": "Teaching changes in diet and activity"
+    },
+    {
+     "key": "C",
+     "text": "Testing his eyes before anything else"
+    },
+    {
+     "key": "D",
+     "text": "Telling him diabetes will go away"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Type 2 diabetes is linked with obesity and inactivity; a balanced diet with less refined sugar and regular activity improve glucose control and come first in teaching.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "insulin is not the first step described for him"
+    },
+    {
+     "key": "C",
+     "rationale": "eye checks are yearly, not before teaching"
+    },
+    {
+     "key": "D",
+     "rationale": "diabetes is lifelong"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.912, p.919",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.901",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is diabetes? Insulin, sugar and what goes wrong",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0144",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 57, an adult with type 2 diabetes, shows his home log: fasting readings 90 to 120 mg/dL and 2-hour after-meal readings 150 to 170 mg/dL. How should the nurse read this log?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dangerously low readings"
+    },
+    {
+     "key": "B",
+     "text": "Readings that need urgent insulin"
+    },
+    {
+     "key": "C",
+     "text": "Within the guideline targets"
+    },
+    {
+     "key": "D",
+     "text": "Readings that are all too high"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Philippine guideline suggests fasting 80 to 130 mg/dL and 2-hour after-meal below 180 mg/dL for non-pregnant adults with type 2 diabetes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are not low readings"
+    },
+    {
+     "key": "B",
+     "rationale": "these readings are in range"
+    },
+    {
+     "key": "D",
+     "rationale": "these are within the suggested targets"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Type 2 Diabetes Clinical Practice Guidelines, PCEDM, 2026",
+     "page": "p.121",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Checking blood sugar at home and the long-term sugar test",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0145",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a ward in Iloilo, a client with diabetes has finger-prick sugar checks before meals. Which task may the nurse hand to a trained nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Deciding the insulin dose from the reading"
+    },
+    {
+     "key": "B",
+     "text": "Judging whether a pattern needs a report"
+    },
+    {
+     "key": "C",
+     "text": "Teaching the client what the readings mean"
+    },
+    {
+     "key": "D",
+     "text": "Taking and recording the bedside readings"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Taking and recording readings may be delegated to trained staff; deciding doses, judging patterns and teaching need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dose decisions need judgment"
+    },
+    {
+     "key": "B",
+     "rationale": "judging patterns needs clinical reasoning"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56, p.46",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading sugar results",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0150",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse at a rural health unit in Bohol plans meals with a client who has type 2 diabetes and eats mostly white rice and sweet drinks. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Spread carbohydrate over meals and cut sweet drinks"
+    },
+    {
+     "key": "B",
+     "text": "Skip breakfast and eat one large meal at night"
+    },
+    {
+     "key": "C",
+     "text": "Stop all rice and fruit for good"
+    },
+    {
+     "key": "D",
+     "text": "Drink sweet drinks only after exercise"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A balanced diet with whole grains, lean protein and vegetables, less refined sugar, and carbohydrates spread over meals keeps glucose steady.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "one large meal causes swings"
+    },
+    {
+     "key": "C",
+     "rationale": "carbohydrates are kept, not removed"
+    },
+    {
+     "key": "D",
+     "rationale": "sweet drinks are limited"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.919",
+     "origin": "us_open"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.934",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eating with diabetes",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0226",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which diabetic emergency usually occurs in type 2 diabetes and develops over days to weeks?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Diabetic ketoacidosis"
+    },
+    {
+     "key": "B",
+     "text": "Hyperosmolar hyperglycaemic state"
+    },
+    {
+     "key": "C",
+     "text": "Hypoglycaemia"
+    },
+    {
+     "key": "D",
+     "text": "Gestational diabetes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hyperosmolar hyperglycaemic state is more common in type 2, develops over days to weeks and causes severe dehydration without ketones.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "DKA usually occurs in type 1 within 24 hours"
+    },
+    {
+     "key": "C",
+     "rationale": "hypoglycaemia is low sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "gestational diabetes is not an emergency state"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Very high blood sugar: the two emergencies in brief",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0232",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Diaz, 70, often has low blood sugar episodes. She takes a sulfonylurea. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to double her dose"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to skip breakfast"
+    },
+    {
+     "key": "C",
+     "text": "Give her more of the same tablet"
+    },
+    {
+     "key": "D",
+     "text": "Report the episodes for medicine review"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Philippine guideline advises against sulfonylureas in clients at high risk of hypoglycaemia, so repeated lows are reported for review.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more medicine worsens the lows"
+    },
+    {
+     "key": "B",
+     "rationale": "skipping meals causes lows"
+    },
+    {
+     "key": "C",
+     "rationale": "more of the same worsens the lows"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Type 2 Diabetes Clinical Practice Guidelines, PCEDM, 2026",
+     "page": "p.49",
+     "origin": "philippine"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.872",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tablets and other non-insulin medicines: a nursing guide",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0233",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 70, has diabetes. The nurse finds a small blister on her heel during a home visit. After cleaning it, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report the break in the skin for follow-up"
+    },
+    {
+     "key": "B",
+     "text": "Pop the blister with a pin"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to walk barefoot to let it air"
+    },
+    {
+     "key": "D",
+     "text": "Wait a month before mentioning it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Breaks in the skin of the feet that do not heal are reported to prevent infection and amputation; clients wear footwear and inspect feet daily.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "popping risks infection"
+    },
+    {
+     "key": "C",
+     "rationale": "barefoot walking risks injury"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.904",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Foot care in diabetes",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0238",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 50, has chronic pancreatitis. What should the nurse teach about her enzyme capsules?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are a pain medicine"
+    },
+    {
+     "key": "B",
+     "text": "They help her digest and absorb food"
+    },
+    {
+     "key": "C",
+     "text": "They lower her blood sugar"
+    },
+    {
+     "key": "D",
+     "text": "They are needed only when she has diarrhoea"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Pancreatic enzymes are prescribed in chronic pancreatitis to aid food absorption, along with a high-protein, high-calorie diet.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain medicines are separate"
+    },
+    {
+     "key": "C",
+     "rationale": "enzymes do not lower blood sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "they are used for absorption, not only diarrhoea"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.830",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chronic pancreatitis",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0239",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 60, has injected insulin into the same spot on his abdomen for years. Which finding should the nurse report or address?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A clean, unbroken injection area"
+    },
+    {
+     "key": "B",
+     "text": "Soft skin with no bruising"
+    },
+    {
+     "key": "C",
+     "text": "A lump or dent at that spot"
+    },
+    {
+     "key": "D",
+     "text": "Blood sugar in his target range"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Repeated injections in one spot can cause lipodystrophy, a lump or dent; rotating sites within the same region reduces this.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clean skin is normal"
+    },
+    {
+     "key": "B",
+     "rationale": "soft, unbruised skin is normal"
+    },
+    {
+     "key": "D",
+     "rationale": "target sugars are good"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.367",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Insulin 2: drawing up, mixing, sites and storage",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0240",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Andres, 80, has diabetes and dementia. He is suddenly more confused before lunch. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assume it is his dementia getting worse"
+    },
+    {
+     "key": "B",
+     "text": "Give him a sedative to calm him"
+    },
+    {
+     "key": "C",
+     "text": "Wait until after lunch to assess"
+    },
+    {
+     "key": "D",
+     "text": "Check his blood sugar for possible hypoglycaemia"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hypoglycaemia may be hard to recognise in older adults and can show as confusion, so blood sugar is checked first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "assuming dementia may miss low sugar"
+    },
+    {
+     "key": "B",
+     "rationale": "sedation hides the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting delays treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.872",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes in older adults",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0245",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 32, had gestational diabetes in her last pregnancy, which went away after birth. What is the priority teaching now?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her type 2 risk is higher; she needs checks"
+    },
+    {
+     "key": "B",
+     "text": "She can never get diabetes again"
+    },
+    {
+     "key": "C",
+     "text": "She has type 1 diabetes for life"
+    },
+    {
+     "key": "D",
+     "text": "She should avoid all future pregnancies"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Gestational diabetes usually resolves after pregnancy but increases the risk of type 2 diabetes, and past gestational diabetes is a type 2 risk factor.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "her risk is raised, not removed"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not type 1"
+    },
+    {
+     "key": "D",
+     "rationale": "pregnancy is not forbidden"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.912",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Type 1, type 2 and other types",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0246",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Pedro, 78, on insulin and a beta-blocker, is found confused and pale before lunch, without shaking. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal confusion of old age"
+    },
+    {
+     "key": "B",
+     "text": "Possible hidden hypoglycaemia"
+    },
+    {
+     "key": "C",
+     "text": "High blood sugar from stress"
+    },
+    {
+     "key": "D",
+     "text": "A side effect of the meal"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hypoglycaemia may be hard to recognise in older adults and in people taking beta-blockers, so confusion before a meal suggests low sugar.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "confusion is not normal ageing"
+    },
+    {
+     "key": "C",
+     "rationale": "high sugar is less likely before a meal on insulin"
+    },
+    {
+     "key": "D",
+     "rationale": "he has not eaten yet"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.872",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low blood sugar",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0526",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a client with acute pancreatitis kept nothing by mouth at first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To prepare for an X-ray"
+    },
+    {
+     "key": "B",
+     "text": "To lower blood pressure"
+    },
+    {
+     "key": "C",
+     "text": "To prevent constipation"
+    },
+    {
+     "key": "D",
+     "text": "To rest the pancreas"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nothing by mouth stops the activity of the pancreas; food restarts when pain is well controlled.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not only for tests"
+    },
+    {
+     "key": "B",
+     "rationale": "it does not aim at blood pressure"
+    },
+    {
+     "key": "C",
+     "rationale": "it does not prevent constipation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1650",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute pancreatitis on the ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0527",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 52, with chronic pancreatitis, asks if he can keep drinking on weekends while taking his enzymes. What should the nurse tell him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop alcohol, since it keeps harming the pancreas"
+    },
+    {
+     "key": "B",
+     "text": "Weekend drinking is fine while he takes enzymes"
+    },
+    {
+     "key": "C",
+     "text": "Enzymes protect the pancreas from alcohol"
+    },
+    {
+     "key": "D",
+     "text": "Double the enzymes on drinking days"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Chronic pancreatitis is most often caused by alcohol, and care includes alcohol abstinence along with enzymes.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "any drinking continues the damage"
+    },
+    {
+     "key": "C",
+     "rationale": "enzymes do not protect against alcohol"
+    },
+    {
+     "key": "D",
+     "rationale": "more enzymes do not remove the harm"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1649, p.1650",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chronic pancreatitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0539",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 60, has type 2 diabetes and asks why her blood sugar is high even though her pancreas still makes insulin. What should the nurse explain first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her cells respond poorly to insulin"
+    },
+    {
+     "key": "B",
+     "text": "Her pancreas makes too much glucagon only"
+    },
+    {
+     "key": "C",
+     "text": "Her liver has stopped storing glucose"
+    },
+    {
+     "key": "D",
+     "text": "Her kidneys are adding sugar to the blood"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In type 2 diabetes the body's cells become resistant to insulin, so the pancreas makes more; over time it may make less.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "glucagon is not the main problem described"
+    },
+    {
+     "key": "C",
+     "rationale": "the liver still stores glucose"
+    },
+    {
+     "key": "D",
+     "rationale": "kidneys do not add sugar to blood"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.912, p.911",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is diabetes? Insulin, sugar and what goes wrong",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0540",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four adults attend a diabetes screening at a barangay hall in Batangas. Who has the most risk factors for type 2 diabetes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A slim 25-year-old who jogs daily"
+    },
+    {
+     "key": "B",
+     "text": "An overweight, inactive 50-year-old with a diabetic parent"
+    },
+    {
+     "key": "C",
+     "text": "A 30-year-old with normal weight and no family history"
+    },
+    {
+     "key": "D",
+     "text": "A 20-year-old athlete who eats a balanced diet"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Type 2 diabetes risks include overweight, older age, inactivity and a family history of type 2.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "slim and active lowers risk"
+    },
+    {
+     "key": "C",
+     "rationale": "normal weight with no family history lowers risk"
+    },
+    {
+     "key": "D",
+     "rationale": "young, active and balanced diet lowers risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.912",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Type 1, type 2 and other types",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0541",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 50, reports passing urine often, constant thirst and hunger, and blurred vision for a month. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are signs of low blood sugar"
+    },
+    {
+     "key": "B",
+     "text": "They are signs of a urinary infection only"
+    },
+    {
+     "key": "C",
+     "text": "They are classic signs of high blood sugar"
+    },
+    {
+     "key": "D",
+     "text": "They are normal signs of ageing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "High glucose causes osmotic diuresis with excessive urination, thirst and hunger, and can affect vision; these are classic diabetes signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "low sugar causes shakiness, sweating and confusion"
+    },
+    {
+     "key": "B",
+     "rationale": "infection does not explain thirst and hunger together"
+    },
+    {
+     "key": "D",
+     "rationale": "these are not ageing changes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.878",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.912",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is diabetes? Insulin, sugar and what goes wrong",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0542",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which type of diabetes is an autoimmune disease that destroys the insulin-making cells?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Type 2 diabetes"
+    },
+    {
+     "key": "B",
+     "text": "Gestational diabetes"
+    },
+    {
+     "key": "C",
+     "text": "Prediabetes"
+    },
+    {
+     "key": "D",
+     "text": "Type 1 diabetes"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Type 1 diabetes is an autoimmune disease that damages the beta cells of the pancreas so they do not produce insulin.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "type 2 is insulin resistance"
+    },
+    {
+     "key": "B",
+     "rationale": "gestational diabetes arises in pregnancy"
+    },
+    {
+     "key": "C",
+     "rationale": "prediabetes is raised glucose below diabetes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.912",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Type 1, type 2 and other types",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0543",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which foods does the nurse teach a client with diabetes to limit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refined sugars and saturated fats"
+    },
+    {
+     "key": "B",
+     "text": "Vegetables and lean fish"
+    },
+    {
+     "key": "C",
+     "text": "Whole grains"
+    },
+    {
+     "key": "D",
+     "text": "Water and unsweetened tea"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For diabetes, a balanced diet rich in whole grains, lean proteins and vegetables, with less refined sugar and saturated fat, helps control glucose.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "vegetables and lean protein are encouraged"
+    },
+    {
+     "key": "C",
+     "rationale": "whole grains are encouraged"
+    },
+    {
+     "key": "D",
+     "rationale": "water and plain tea do not raise sugar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.919",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eating with diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0544",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 55, with type 2 diabetes, asks when the best time to exercise is. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Right after taking insulin, before eating"
+    },
+    {
+     "key": "B",
+     "text": "About an hour after a meal"
+    },
+    {
+     "key": "C",
+     "text": "Late at night before sleep only"
+    },
+    {
+     "key": "D",
+     "text": "Only once a week"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Exercising about an hour after a meal helps ensure adequate glucose; sessions are regular, without long gaps between them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "insulin before eating plus exercise risks low sugar"
+    },
+    {
+     "key": "C",
+     "rationale": "the advice is about meal timing, not night only"
+    },
+    {
+     "key": "D",
+     "rationale": "regular sessions are advised, not once a week"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.902",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Activity with diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0545",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 55, starts metformin and has mild nausea and loose stools. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the medicine at once"
+    },
+    {
+     "key": "B",
+     "text": "Take double doses to get used to it"
+    },
+    {
+     "key": "C",
+     "text": "These are common; report severe weakness"
+    },
+    {
+     "key": "D",
+     "text": "These mean his kidneys are failing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Common effects of metformin are diarrhoea, nausea and abdominal discomfort; it is stopped at once with signs of lactic acidosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild effects do not require stopping"
+    },
+    {
+     "key": "B",
+     "rationale": "higher doses increase side effects"
+    },
+    {
+     "key": "D",
+     "rationale": "these effects do not mean kidney failure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.918",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tablets and other non-insulin medicines: a nursing guide",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0546",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 58, takes glipizide and often skips lunch at her sari-sari store. Which medicine safety teaching is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take an extra dose when she skips lunch"
+    },
+    {
+     "key": "B",
+     "text": "Take it only at bedtime"
+    },
+    {
+     "key": "C",
+     "text": "Stop it on busy days"
+    },
+    {
+     "key": "D",
+     "text": "Take it with meals and do not skip meals"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Sulfonylureas such as glipizide are timed with meals and can cause hypoglycaemia; missed or delayed meals are a common cause of low sugar.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an extra dose raises the risk of low sugar"
+    },
+    {
+     "key": "B",
+     "rationale": "it is timed with meals"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping is decided with the provider"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.918",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.872",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eating with diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0547",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 60, needs insulin at lunch. The nurse is very busy. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Telling the nurse when his tray arrives"
+    },
+    {
+     "key": "B",
+     "text": "Drawing up and giving his insulin"
+    },
+    {
+     "key": "C",
+     "text": "Checking his insulin type and dose"
+    },
+    {
+     "key": "D",
+     "text": "Deciding whether to hold the dose"
+    }
+   ],
+   "answer": "A",
+   "rationale": "An aide may help with simple tasks such as reporting tray arrival; preparing, checking and giving insulin and deciding on doses are nursing responsibilities.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "giving insulin is a nursing task"
+    },
+    {
+     "key": "C",
+     "rationale": "double checks of insulin are nursing tasks"
+    },
+    {
+     "key": "D",
+     "rationale": "dose decisions need judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.789",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Insulin 1: types and their timing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0548",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a Cebu ward, four clients with diabetes call for help in the same minute. Who needs the nurse first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client asking for an insulin pen demonstration"
+    },
+    {
+     "key": "B",
+     "text": "A client given rapid insulin whose meal is late"
+    },
+    {
+     "key": "C",
+     "text": "A client whose glargine is due at bedtime"
+    },
+    {
+     "key": "D",
+     "text": "A client who wants to know how to store insulin"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Rapid-acting insulin acts within minutes and must be matched with food, so a client who took it without a meal is at risk of hypoglycaemia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a demonstration can wait"
+    },
+    {
+     "key": "C",
+     "rationale": "a bedtime dose is not yet due"
+    },
+    {
+     "key": "D",
+     "rationale": "storage teaching can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.917, p.916",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Insulin 2: drawing up, mixing, sites and storage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0549",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 66, on insulin, shows a home reading done while she felt sweaty and shaky. Which action should the nurse take?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ignore it since she now feels fine"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to take more insulin"
+    },
+    {
+     "key": "C",
+     "text": "Treat per protocol and report it"
+    },
+    {
+     "key": "D",
+     "text": "Wait for her next clinic visit"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypoglycaemia is treated quickly by protocol and the episode is reported; symptomatic hyperglycaemia is also reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "low episodes are reported"
+    },
+    {
+     "key": "B",
+     "rationale": "more insulin worsens low sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays review"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.916",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.872",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Checking blood sugar at home and the long-term sugar test",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0550",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 65, takes NPH in the morning. When is she most at risk of low blood sugar?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Right after the injection only"
+    },
+    {
+     "key": "B",
+     "text": "The next morning before her dose"
+    },
+    {
+     "key": "C",
+     "text": "At no time, since NPH never causes lows"
+    },
+    {
+     "key": "D",
+     "text": "When the insulin is peaking"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The risk of hypoglycaemia is highest when insulin is peaking, so peak times are matched with meals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "onset, not peak, follows right after"
+    },
+    {
+     "key": "B",
+     "rationale": "the effect wanes by then"
+    },
+    {
+     "key": "C",
+     "rationale": "NPH can cause low sugar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.789",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.916",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Insulin 1: types and their timing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0551",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can low blood sugar cause confusion and seizures?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Brain cells lack glucose"
+    },
+    {
+     "key": "B",
+     "text": "The blood becomes too thick"
+    },
+    {
+     "key": "C",
+     "text": "The kidneys stop working"
+    },
+    {
+     "key": "D",
+     "text": "The heart stops pumping"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Untreated hypoglycaemia can cause loss of consciousness, seizures and coma because brain cells lack glucose.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "thick blood is not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "kidney failure is not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "the heart is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.872",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low blood sugar",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0552",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 30, with type 1 diabetes, missed doses during a flu. He now has deep, rapid breathing, vomiting and very high sugar. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him fast sugar and insulin by mouth"
+    },
+    {
+     "key": "B",
+     "text": "Report urgently and prepare IV fluids"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to sleep it off"
+    },
+    {
+     "key": "D",
+     "text": "Give him a large meal"
+    }
+   ],
+   "answer": "B",
+   "rationale": "These signs suggest DKA, often from a missed insulin dose or infection; treatment is IV insulin, aggressive IV fluids and electrolyte correction.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sugar by mouth worsens high sugar"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting is dangerous"
+    },
+    {
+     "key": "D",
+     "rationale": "food does not treat DKA"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Very high blood sugar: the two emergencies in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0553",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 64, has had type 2 diabetes for ten years. His urine shows protein. After noting this, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him to drink less water"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it as normal in diabetes"
+    },
+    {
+     "key": "C",
+     "text": "Report it as possible kidney damage"
+    },
+    {
+     "key": "D",
+     "text": "Give him a high-protein diet"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Diabetes causes nephropathy with proteinuria; urine tests check for kidney damage, which is reported for management.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "less water does not treat kidney damage"
+    },
+    {
+     "key": "B",
+     "rationale": "protein in urine is a warning sign"
+    },
+    {
+     "key": "D",
+     "rationale": "more protein may stress the kidneys"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.878, p.907",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Long-term damage: eyes, kidneys, nerves, heart and vessels",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0554",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 55, on insulin, is sweaty, shaky and anxious with a fast pulse, an hour after skipping lunch. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Likely high blood sugar"
+    },
+    {
+     "key": "B",
+     "text": "A panic attack only"
+    },
+    {
+     "key": "C",
+     "text": "Normal hunger"
+    },
+    {
+     "key": "D",
+     "text": "Likely hypoglycaemia"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Sweating, shakiness, anxiety and fast pulse after a missed meal in a client on insulin are signs of hypoglycaemia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "high sugar brings thirst and urination"
+    },
+    {
+     "key": "B",
+     "rationale": "a panic attack does not explain the missed-meal link"
+    },
+    {
+     "key": "C",
+     "rationale": "these signs are more than hunger"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.872",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low blood sugar",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0555",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 60, with diabetes, asks why foot care matters so much. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Poor blood flow and feeling risk ulcers"
+    },
+    {
+     "key": "B",
+     "text": "Diabetes makes the feet grow larger"
+    },
+    {
+     "key": "C",
+     "text": "Foot care matters only in older adults"
+    },
+    {
+     "key": "D",
+     "text": "Diabetes causes flat feet"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Clients with diabetes are at high risk for foot ulcers and injury because of decreased blood flow and sensation in the lower limbs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "feet do not grow larger"
+    },
+    {
+     "key": "C",
+     "rationale": "risk exists at any age with diabetes"
+    },
+    {
+     "key": "D",
+     "rationale": "flat feet are not the concern described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.904",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Foot care in diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0556",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 55, with type 2 diabetes, has a cold and wants to buy an over-the-counter cold syrup. Which medicine safety advice is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Any cold syrup is safe with diabetes"
+    },
+    {
+     "key": "B",
+     "text": "Use it with caution; some affect sugar"
+    },
+    {
+     "key": "C",
+     "text": "Stop her diabetes medicine while taking it"
+    },
+    {
+     "key": "D",
+     "text": "Take double the syrup to recover faster"
+    }
+   ],
+   "answer": "B",
+   "rationale": "On sick days, over-the-counter cold medicines are used with caution because they can affect blood glucose or prescribed medicines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "some cold medicines affect sugar"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping diabetes medicine raises sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "higher doses add risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.907",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sick days, surgery and travel with diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0557",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 79, with diabetes, takes a sulfonylurea and has had two falls with dizziness this month. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to take an extra tablet"
+    },
+    {
+     "key": "B",
+     "text": "Restrict her meals to lower sugar"
+    },
+    {
+     "key": "C",
+     "text": "Check her sugar and report the falls"
+    },
+    {
+     "key": "D",
+     "text": "Keep her in bed until next month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Sulfonylureas can cause hypoglycaemia, which may be hard to recognise in older adults; the Philippine guideline advises against them in those at high risk of lows.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an extra tablet adds low-sugar risk"
+    },
+    {
+     "key": "B",
+     "rationale": "restricting meals causes lows"
+    },
+    {
+     "key": "D",
+     "rationale": "bed rest does not find the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Type 2 Diabetes Clinical Practice Guidelines, PCEDM, 2026",
+     "page": "p.49",
+     "origin": "philippine"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.872",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes in older adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0558",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 72, with diabetes, is on a medical ward and her toenails are long. Who should trim them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nursing aide during her bath"
+    },
+    {
+     "key": "B",
+     "text": "Her daughter during visiting hours"
+    },
+    {
+     "key": "C",
+     "text": "Mrs. Lim herself, using a razor"
+    },
+    {
+     "key": "D",
+     "text": "A podiatrist or a specially trained nurse"
+    }
+   ],
+   "answer": "D",
+   "rationale": "During inpatient care, only podiatrists or specially trained nurses trim the toenails of clients with diabetes to prevent injury and infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "aides are not trained for this"
+    },
+    {
+     "key": "B",
+     "rationale": "family members are not trained for this"
+    },
+    {
+     "key": "C",
+     "rationale": "a razor risks injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.904",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Foot care in diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0559",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse look at blood sugar readings across the whole day rather than just one?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Patterns show what affects sugar"
+    },
+    {
+     "key": "B",
+     "text": "A single reading is usually wrong"
+    },
+    {
+     "key": "C",
+     "text": "Only bedtime readings matter"
+    },
+    {
+     "key": "D",
+     "text": "Readings never change during the day"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Monitoring glucose regularly and adjusting diet and exercise from the readings supports management; patterns show how meals, activity and medicines affect sugar.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "single readings are still useful"
+    },
+    {
+     "key": "C",
+     "rationale": "fasting and after-meal readings both matter"
+    },
+    {
+     "key": "D",
+     "rationale": "readings change through the day"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.919",
+     "origin": "us_open"
+    },
+    {
+     "name": "Type 2 Diabetes Clinical Practice Guidelines, PCEDM, 2026",
+     "page": "p.121",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Reading sugar results",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0560",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 54, with type 2 diabetes, was taught about her home readings. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will only check when I feel unwell"
+    },
+    {
+     "key": "B",
+     "text": "I will bring my log to each visit"
+    },
+    {
+     "key": "C",
+     "text": "I will hide high readings so I am not scolded"
+    },
+    {
+     "key": "D",
+     "text": "One normal reading means I can stop my medicine"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Regular self-monitoring and sharing results allow the plan to be adjusted toward the guideline targets.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "regular checks are advised"
+    },
+    {
+     "key": "C",
+     "rationale": "honest records guide care"
+    },
+    {
+     "key": "D",
+     "rationale": "one reading does not end treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Type 2 Diabetes Clinical Practice Guidelines, PCEDM, 2026",
+     "page": "p.121",
+     "origin": "philippine"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.919",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading sugar results",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0561",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 61, adjusted his meals and activity for a month. Which home results best show the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fasting readings mostly above 200 mg/dL"
+    },
+    {
+     "key": "B",
+     "text": "Frequent readings with shakiness and sweating"
+    },
+    {
+     "key": "C",
+     "text": "Fasting readings mostly 80 to 130 mg/dL"
+    },
+    {
+     "key": "D",
+     "text": "No readings taken this month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Philippine guideline suggests a fasting target of 80 to 130 mg/dL; readings mostly in this range show the plan is working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "readings above target show poor control"
+    },
+    {
+     "key": "B",
+     "rationale": "shakiness suggests low sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "no readings cannot show results"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Type 2 Diabetes Clinical Practice Guidelines, PCEDM, 2026",
+     "page": "p.121, p.52",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Reading sugar results",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0562",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse plans a monitoring routine with Mrs. Lopez, 56, who has type 2 diabetes and a home meter. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check only when she feels dizzy"
+    },
+    {
+     "key": "B",
+     "text": "Check once a year at the clinic"
+    },
+    {
+     "key": "C",
+     "text": "Check only after a large party meal"
+    },
+    {
+     "key": "D",
+     "text": "Check fasting and after-meal readings and log them"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Self-monitoring of fasting and after-meal glucose against the Philippine guideline targets, with records reviewed at visits, guides adjustments.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "symptom-only checks miss patterns"
+    },
+    {
+     "key": "B",
+     "rationale": "yearly checks miss daily control"
+    },
+    {
+     "key": "C",
+     "rationale": "one meal type gives a narrow picture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Type 2 Diabetes Clinical Practice Guidelines, PCEDM, 2026",
+     "page": "p.121",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Reading sugar results",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0563",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 45, a vendor in Iloilo, has new type 2 diabetes. After teaching, which statement shows she understood how insulin works?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Insulin moves sugar into my cells"
+    },
+    {
+     "key": "B",
+     "text": "Insulin raises my blood sugar when it is low"
+    },
+    {
+     "key": "C",
+     "text": "Insulin is made by my liver"
+    },
+    {
+     "key": "D",
+     "text": "Insulin turns sugar into urine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Insulin from the pancreas helps cells absorb glucose and lowers blood sugar; glucagon raises it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "glucagon raises blood sugar"
+    },
+    {
+     "key": "C",
+     "rationale": "insulin is made by the pancreas"
+    },
+    {
+     "key": "D",
+     "rationale": "insulin does not make urine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.911",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is diabetes? Insulin, sugar and what goes wrong",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0564",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 52, has type 2 diabetes and is started on metformin. After explaining his diagnosis, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach him to inject insulin before meals"
+    },
+    {
+     "key": "B",
+     "text": "Teach him how and when to take the medicine"
+    },
+    {
+     "key": "C",
+     "text": "Tell him no diet change is needed"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to stop taking it if his sugar falls"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Teaching covers how to use prescribed oral medicines correctly, along with meal planning and monitoring; metformin is the preferred first medicine for type 2.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "insulin is not his ordered medicine"
+    },
+    {
+     "key": "C",
+     "rationale": "diet change remains part of care"
+    },
+    {
+     "key": "D",
+     "rationale": "changes are made with the provider"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.916, p.918",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Type 1, type 2 and other types",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0565",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a diabetes club meeting in Pasig, the nurse hears four concerns. Which client needs attention first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman asking how to cook brown rice"
+    },
+    {
+     "key": "B",
+     "text": "A man who wants to know about sugar-free drinks"
+    },
+    {
+     "key": "C",
+     "text": "A man on insulin, shaky after skipping lunch"
+    },
+    {
+     "key": "D",
+     "text": "A woman asking when to check her sugar"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Shakiness and sweating after a missed meal in a client on insulin suggest hypoglycaemia, which needs rapid treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a cooking question can wait"
+    },
+    {
+     "key": "B",
+     "rationale": "a drink question can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "a monitoring question can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.872",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eating with diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0566",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 60, on insulin, began playing basketball in the evenings. Which finding should the nurse tell him to report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Feeling pleasantly tired after games"
+    },
+    {
+     "key": "B",
+     "text": "Lower stress since he started"
+    },
+    {
+     "key": "C",
+     "text": "A small drop in his weight"
+    },
+    {
+     "key": "D",
+     "text": "Shakiness and sweating after games"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients are taught the risk of hypoglycaemia during and after exercise and its signs, such as shakiness and sweating.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "normal tiredness is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "lower stress is a benefit"
+    },
+    {
+     "key": "C",
+     "rationale": "small weight loss is a benefit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.902, p.872",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Activity with diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0567",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When is glipizide, a sulfonylurea, usually taken?",
+   "options": [
+    {
+     "key": "A",
+     "text": "With meals"
+    },
+    {
+     "key": "B",
+     "text": "Only at bedtime"
+    },
+    {
+     "key": "C",
+     "text": "Only when sugar is high"
+    },
+    {
+     "key": "D",
+     "text": "Once a week"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Glipizide is timed with meals and peaks one to three hours after a dose; it can cause hypoglycaemia.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is not limited to bedtime"
+    },
+    {
+     "key": "C",
+     "rationale": "it is taken on schedule, not as needed"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not a weekly medicine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.918",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tablets and other non-insulin medicines: a nursing guide",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0568",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which insulin has no peak and lasts more than 24 hours?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Insulin lispro"
+    },
+    {
+     "key": "B",
+     "text": "Insulin glargine"
+    },
+    {
+     "key": "C",
+     "text": "Regular insulin"
+    },
+    {
+     "key": "D",
+     "text": "NPH insulin"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Long-acting insulin glargine has no peak effect and lasts more than 24 hours, unlike lispro, regular and NPH insulin, which all peak.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lispro is rapid-acting with a short peak"
+    },
+    {
+     "key": "C",
+     "rationale": "regular insulin peaks about 3 hours"
+    },
+    {
+     "key": "D",
+     "rationale": "NPH has a peak"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.918",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Insulin 1: types and their timing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0569",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan, 48, is going home on insulin. What should the nurse teach about storage and injection sites?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Freeze unopened vials to keep them longer"
+    },
+    {
+     "key": "B",
+     "text": "Use the same spot each time for steady action"
+    },
+    {
+     "key": "C",
+     "text": "Refrigerate unopened vials; rotate sites"
+    },
+    {
+     "key": "D",
+     "text": "Leave unopened vials in a hot car"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Unopened insulin vials are kept in the refrigerator, and sites are rotated within the same region to reduce lipodystrophy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the advice is the refrigerator, not freezing"
+    },
+    {
+     "key": "B",
+     "rationale": "rotation prevents lipodystrophy"
+    },
+    {
+     "key": "D",
+     "rationale": "heat is not where insulin is stored"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.369, p.367",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Insulin 2: drawing up, mixing, sites and storage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0570",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 52, has type 2 diabetes. His HbA1c is above 7 percent despite his medicines. Which step is most important for medicine safety?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Double his tablets without telling the provider"
+    },
+    {
+     "key": "B",
+     "text": "Stop his tablets and rely on diet"
+    },
+    {
+     "key": "C",
+     "text": "Add a relative's insulin pen"
+    },
+    {
+     "key": "D",
+     "text": "Review how he takes them and report it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Philippine guideline sets an HbA1c target below 7 percent; when not met, the nurse reviews correct medicine use and the provider adjusts treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dose changes are made with the provider"
+    },
+    {
+     "key": "B",
+     "rationale": "stopping medicines raises sugar further"
+    },
+    {
+     "key": "C",
+     "rationale": "using another person's medicine is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Type 2 Diabetes Clinical Practice Guidelines, PCEDM, 2026",
+     "page": "p.52",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Checking blood sugar at home and the long-term sugar test",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0571",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 63, on insulin, is sweaty and shaky but awake and able to swallow. Her reading is low. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give fast-acting carbohydrate by mouth per protocol"
+    },
+    {
+     "key": "B",
+     "text": "Call the provider and wait for an order"
+    },
+    {
+     "key": "C",
+     "text": "Give her insulin dose now"
+    },
+    {
+     "key": "D",
+     "text": "Give glucagon by injection"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Agencies have a hypoglycaemia protocol for immediate treatment without first notifying the provider; a client who can swallow gets fast carbohydrate by mouth.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the protocol allows treatment at once"
+    },
+    {
+     "key": "C",
+     "rationale": "insulin lowers sugar further"
+    },
+    {
+     "key": "D",
+     "rationale": "glucagon is for clients who cannot swallow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.873, p.875",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low blood sugar",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0572",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Carmen, 75, with type 2 diabetes, has been confused and very dry for several days after an infection, with very high sugar and no ketones. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low-sugar treatment with juice"
+    },
+    {
+     "key": "B",
+     "text": "Fluids and monitoring for HHS"
+    },
+    {
+     "key": "C",
+     "text": "Diet teaching about rice"
+    },
+    {
+     "key": "D",
+     "text": "Waiting for her family before acting"
+    }
+   ],
+   "answer": "B",
+   "rationale": "HHS, more common in type 2, develops over days with severe dehydration and confusion and no ketones; aggressive IV fluids, insulin and electrolyte care are needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "her sugar is high, not low"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching waits until she is stable"
+    },
+    {
+     "key": "D",
+     "rationale": "delay risks seizures and coma"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Very high blood sugar: the two emergencies in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0686",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse at a workplace clinic in Makati designs an activity plan for employees with type 2 diabetes. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One long session every Sunday"
+    },
+    {
+     "key": "B",
+     "text": "Hard exercise in the midday heat"
+    },
+    {
+     "key": "C",
+     "text": "Regular sessions with sugar checks"
+    },
+    {
+     "key": "D",
+     "text": "Exercise only when sugar feels high"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Exercise for diabetes is regular, individualised, avoids long gaps and extreme heat, includes glucose checks, and keeps fast-acting carbohydrate ready.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "long gaps between sessions are avoided"
+    },
+    {
+     "key": "B",
+     "rationale": "extreme temperatures are avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "exercise is planned, not based on feeling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.902, p.901",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Activity with diabetes",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0687",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ramos, 58, a teacher in Antipolo, was taught about diabetes complications. Which statement shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Complications only happen in type 1 diabetes"
+    },
+    {
+     "key": "B",
+     "text": "If I feel well, my eyes need no checks"
+    },
+    {
+     "key": "C",
+     "text": "Blood pressure has nothing to do with diabetes"
+    },
+    {
+     "key": "D",
+     "text": "High sugar harms my eyes, kidneys and nerves"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Excess glucose damages blood vessels in the eyes, kidneys and peripheral nerves; regular screening includes eyes and blood pressure at each visit.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "complications occur in all types"
+    },
+    {
+     "key": "B",
+     "rationale": "damage can be silent"
+    },
+    {
+     "key": "C",
+     "rationale": "blood pressure is checked each visit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.912, p.919",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Long-term damage: eyes, kidneys, nerves, heart and vessels",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0692",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which blood test rises in acute pancreatitis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lipase"
+    },
+    {
+     "key": "B",
+     "text": "Albumin"
+    },
+    {
+     "key": "C",
+     "text": "Haemoglobin A1c"
+    },
+    {
+     "key": "D",
+     "text": "Ammonia"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pancreatitis raises blood lipase or amylase levels, while albumin, HbA1c and ammonia reflect other organs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "albumin falls in liver disease"
+    },
+    {
+     "key": "C",
+     "rationale": "HbA1c shows average blood sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "ammonia rises in liver failure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute pancreatitis on the ward",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0693",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 58, on insulin glargine at night, asks whether he can mix it with his mealtime insulin in one syringe. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mix them to save an injection"
+    },
+    {
+     "key": "B",
+     "text": "Explain glargine is not mixed"
+    },
+    {
+     "key": "C",
+     "text": "Give only the mealtime insulin tonight"
+    },
+    {
+     "key": "D",
+     "text": "Double the glargine and skip the other"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Long-acting insulin such as glargine is not mixed with any other insulin, so each is given as ordered in its own injection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mixing is not allowed for glargine"
+    },
+    {
+     "key": "C",
+     "rationale": "skipping changes his ordered treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "dose changes are not his to make"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.918",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Insulin 1: types and their timing",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0694",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 60, with type 2 diabetes, asks the nurse in April about preventing illness during the coming rainy season. After checking his vaccine record, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him vaccines are not needed in diabetes"
+    },
+    {
+     "key": "B",
+     "text": "Advise the flu vaccine only after he gets sick"
+    },
+    {
+     "key": "C",
+     "text": "Advise his yearly flu vaccine before the rainy season"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to stop his tablets in June"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Philippine guideline recommends a yearly influenza vaccine for adults with type 2 diabetes, ideally February to June before the rainy season.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vaccination is recommended in diabetes"
+    },
+    {
+     "key": "B",
+     "rationale": "the vaccine is given to prevent illness"
+    },
+    {
+     "key": "D",
+     "rationale": "medicine changes are not part of this advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Type 2 Diabetes Clinical Practice Guidelines, PCEDM, 2026",
+     "page": "p.53",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Sick days, surgery and travel with diabetes",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

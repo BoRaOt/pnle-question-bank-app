@@ -1,0 +1,3266 @@
+{
+ "subject": "NP1",
+ "tos_line": "NP1-A-IV-G",
+ "questions": [
+  {
+   "id": "Q-NP1-0070",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Aira is the only health worker at a public school in Iloilo. A teacher asks what her main focus is. What should she answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treating only the emergencies at the school gate"
+    },
+    {
+     "key": "B",
+     "text": "Protecting pupils' health so they can learn"
+    },
+    {
+     "key": "C",
+     "text": "Keeping the school's finances in order"
+    },
+    {
+     "key": "D",
+     "text": "Teaching every academic subject"
+    }
+   ],
+   "answer": "B",
+   "rationale": "School nursing protects and promotes student health so they can develop and learn.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "emergencies are only part of the role"
+    },
+    {
+     "key": "C",
+     "rationale": "finances are not nursing"
+    },
+    {
+     "key": "D",
+     "rationale": "academic teaching is the teacher's"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.807",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The school nurse: roles and services",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0161",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a physical hazard at work, according to WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Excessive noise"
+    },
+    {
+     "key": "B",
+     "text": "Bacteria in a laboratory"
+    },
+    {
+     "key": "C",
+     "text": "Chemical fumes"
+    },
+    {
+     "key": "D",
+     "text": "Long hours of stress"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Physical hazards include excessive noise, vibration, illumination, temperature and radiation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "bacteria are biological"
+    },
+    {
+     "key": "C",
+     "rationale": "fumes are chemical"
+    },
+    {
+     "key": "D",
+     "rationale": "stress is psychosocial"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.31",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0171",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A public school in Bohol wants to be a health-promoting school. What does WHO describe such a school as?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A school with a clinic, and nothing more than that"
+    },
+    {
+     "key": "B",
+     "text": "A school that bans all snacks"
+    },
+    {
+     "key": "C",
+     "text": "A school with one health day a year"
+    },
+    {
+     "key": "D",
+     "text": "A school that keeps strengthening itself"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A health-promoting school constantly strengthens its capacity as a safe and healthy setting for living, learning and working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a clinic is only one part"
+    },
+    {
+     "key": "B",
+     "rationale": "a ban alone is not the concept"
+    },
+    {
+     "key": "C",
+     "rationale": "once a year is not whole-school"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Making Every School a Health-promoting School, WHO, 2021",
+     "page": "p.12",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Health-promoting schools",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0262",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does RA 11058 require of employers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Free meals for workers each working day"
+    },
+    {
+     "key": "B",
+     "text": "A safe and healthful workplace"
+    },
+    {
+     "key": "C",
+     "text": "Work only at night"
+    },
+    {
+     "key": "D",
+     "text": "A gym in the office"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The State ensures a safe and healthful workplace for all working people under RA 11058.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "meals are not the requirement"
+    },
+    {
+     "key": "C",
+     "rationale": "night work is not required"
+    },
+    {
+     "key": "D",
+     "rationale": "gyms are not required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11058, Occupational Safety and Health Standards Act, 2018",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0272",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Kat of Bulacan helps trained teachers screen kindergarten pupils' eyes. What does the National Vision Screening Program provide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Simple screening by trained teachers"
+    },
+    {
+     "key": "B",
+     "text": "Eye surgery offered at every public school in the country"
+    },
+    {
+     "key": "C",
+     "text": "Free glasses for adults"
+    },
+    {
+     "key": "D",
+     "text": "Screening in private schools"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The program conducts simple vision screening of kindergarten pupils through trained teachers and health workers.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "surgery is not part of screening"
+    },
+    {
+     "key": "C",
+     "rationale": "the program is for pupils"
+    },
+    {
+     "key": "D",
+     "rationale": "public schools are included"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11358, National Vision Screening Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0490",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An elementary school in a fishing town has 45 undernourished pupils enrolled in the school-based feeding program. At the legal minimum, how many fortified meals must the school serve them in a year?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2,700 meals"
+    },
+    {
+     "key": "B",
+     "text": "4,500 meals"
+    },
+    {
+     "key": "C",
+     "text": "5,400 meals"
+    },
+    {
+     "key": "D",
+     "text": "8,100 meals"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Forty-five pupils times one meal a day for at least one hundred twenty days is five thousand four hundred meals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that uses 60 days"
+    },
+    {
+     "key": "B",
+     "rationale": "that uses 100 days"
+    },
+    {
+     "key": "D",
+     "rationale": "that uses 180 days, a full school year"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11037, Masustansyang Pagkain para sa Batang Pilipino Act, 2018",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The school nurse: roles and services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0491",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a grade 2 oral health session, Nurse Joy teaches pupils how to keep their teeth healthy. Which instruction should she give?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Brush once a week with a hard brush"
+    },
+    {
+     "key": "B",
+     "text": "Brush twice a day with fluoride toothpaste"
+    },
+    {
+     "key": "C",
+     "text": "Rinse with water instead of brushing"
+    },
+    {
+     "key": "D",
+     "text": "Brush only after eating sweets"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Twice-daily brushing with fluoride toothpaste is the dental hygiene practice the school nurse teaches.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weekly brushing is far too seldom"
+    },
+    {
+     "key": "C",
+     "rationale": "rinsing does not replace brushing"
+    },
+    {
+     "key": "D",
+     "rationale": "brushing only after sweets misses the daily routine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.814",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The school nurse: roles and services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0493",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy is planning the first vision and hearing screening at a new barangay elementary school next month. What should she secure first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eye charts and headphones for every classroom"
+    },
+    {
+     "key": "B",
+     "text": "A list of pupils who wear glasses"
+    },
+    {
+     "key": "C",
+     "text": "Parents' consent and a referral pathway for pupils who fail"
+    },
+    {
+     "key": "D",
+     "text": "A schedule of repeat screening in two years"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Screening is done only with consent, and the referral pathway must be ready before screening starts.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "equipment matters but comes after consent and referral plans"
+    },
+    {
+     "key": "B",
+     "rationale": "a glasses list is a detail, not the first step"
+    },
+    {
+     "key": "D",
+     "rationale": "repeat screening is planned after the first round"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.17",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0494",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "In a warehouse, many workers have back strain from lifting heavy boxes by hand all day. Which plan should the occupational health nurse propose to reduce the problem most?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give each worker a back support belt to wear daily"
+    },
+    {
+     "key": "B",
+     "text": "Hold a monthly talk on proper lifting posture"
+    },
+    {
+     "key": "C",
+     "text": "Refer every worker with back pain to a physician"
+    },
+    {
+     "key": "D",
+     "text": "Install lifting carts and redesign the job"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Redesigning the job and tools removes the ergonomic hazard at its source, the most effective control.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a worn device is protective equipment, the last line"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching changes practice but leaves the heavy lifting"
+    },
+    {
+     "key": "C",
+     "rationale": "referral treats strain after it happens"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.33",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0495",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A forklift driver at a bottling plant was treated in the emergency room for a crushed toe and given two weeks off. As case manager, what should the occupational health nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plan his return to work with his supervisor"
+    },
+    {
+     "key": "B",
+     "text": "Close his file since the hospital treated him"
+    },
+    {
+     "key": "C",
+     "text": "Give a talk on forklift safety to all drivers"
+    },
+    {
+     "key": "D",
+     "text": "Chart the plant's foot injuries for the past year"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The case manager follows the worker from the injury through a safe and timely return to work.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "case management continues after the hospital visit"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching all drivers is the educator role"
+    },
+    {
+     "key": "D",
+     "rationale": "charting injury trends is the researcher role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.806",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The occupational health nurse: roles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0496",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does the screener cover one of the pupil's eyes during vision screening?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To keep the pupil from guessing the symbols"
+    },
+    {
+     "key": "B",
+     "text": "So each eye is tested on its own"
+    },
+    {
+     "key": "C",
+     "text": "To shorten the test for young children"
+    },
+    {
+     "key": "D",
+     "text": "To check that the eyes are aligned"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Covering one eye tests the other alone, so a weak eye is not hidden by the good one.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "covering an eye does not stop guessing"
+    },
+    {
+     "key": "C",
+     "rationale": "testing each eye takes longer, not shorter"
+    },
+    {
+     "key": "D",
+     "rationale": "alignment is checked in the eye health screen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.21",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0497",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Carlo is the full-time nurse of an electronics plant that now has 700 employees. Under the Labor Code, how many beds must the plant's infirmary or emergency hospital have?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4 beds"
+    },
+    {
+     "key": "B",
+     "text": "7 beds"
+    },
+    {
+     "key": "C",
+     "text": "14 beds"
+    },
+    {
+     "key": "D",
+     "text": "70 beds"
+    }
+   ],
+   "answer": "B",
+   "rationale": "One bed for every one hundred employees: seven hundred divided by one hundred is seven beds.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that counts only the employees above 300"
+    },
+    {
+     "key": "C",
+     "rationale": "that uses one bed per 50 employees"
+    },
+    {
+     "key": "D",
+     "rationale": "that uses one bed per 10 employees"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Labor Code of the Philippines (PD 442), Book Four",
+     "page": "p.28",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0500",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a new workers' orientation at a construction firm, the nurse explains their rights under Republic Act 11058. Which statement should she include?",
+   "options": [
+    {
+     "key": "A",
+     "text": "You must buy your own safety boots and helmet"
+    },
+    {
+     "key": "B",
+     "text": "You may report accidents only to your own supervisor"
+    },
+    {
+     "key": "C",
+     "text": "You may skip the safety seminar if you are experienced"
+    },
+    {
+     "key": "D",
+     "text": "You may refuse uncorrected imminent danger"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The law gives workers the right to refuse work in imminent danger that the employer has not corrected, without reprisal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "protective equipment is given free of charge"
+    },
+    {
+     "key": "B",
+     "rationale": "workers may also report to the labour department"
+    },
+    {
+     "key": "C",
+     "rationale": "the eight-hour seminar is mandatory for all"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11058, Occupational Safety and Health Standards Act, 2018",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0512",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "analyzing",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "An occupational health nurse surveys a shoe factory and finds glue fumes in the stitching room, constant machine noise, mould on a storeroom wall, and workers bending over low benches all day. Which finding is an ergonomic hazard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Glue fumes in the stitching room"
+    },
+    {
+     "key": "B",
+     "text": "Constant machine noise"
+    },
+    {
+     "key": "C",
+     "text": "Mould on the storeroom wall"
+    },
+    {
+     "key": "D",
+     "text": "Stooped posture at the work tables"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Poorly designed work areas that force awkward posture all day are ergonomic hazards.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fumes are a chemical hazard"
+    },
+    {
+     "key": "B",
+     "rationale": "noise is a physical hazard"
+    },
+    {
+     "key": "C",
+     "rationale": "mould is a biological hazard"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.32, p.31",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0513",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A school vision screener shows a pupil the 5 symbols on the bottom line of the chart. Under the WHO pass rule of more than half, what is the fewest number of symbols the pupil must identify with that eye to pass?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 symbols"
+    },
+    {
+     "key": "B",
+     "text": "3 symbols"
+    },
+    {
+     "key": "C",
+     "text": "4 symbols"
+    },
+    {
+     "key": "D",
+     "text": "5 symbols"
+    }
+   ],
+   "answer": "B",
+   "rationale": "More than half of five is three, so three of five on the bottom line passes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "two of five is less than half: refer"
+    },
+    {
+     "key": "C",
+     "rationale": "four is more than needed"
+    },
+    {
+     "key": "D",
+     "rationale": "all five is not required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.28",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0514",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A new food-processing plant with 150 employees asks the municipal nurse to help set up its occupational health program. Which plan meets the law?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A first-aid box and a yearly medical mission"
+    },
+    {
+     "key": "B",
+     "text": "Full-time nurse, committee and written program"
+    },
+    {
+     "key": "C",
+     "text": "A part-time physician only, with no committee"
+    },
+    {
+     "key": "D",
+     "text": "Workers buy their own protective equipment"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Above fifty employees: a full-time nurse; covered workplaces also need a committee and written program.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a box and a yearly mission fall short of the law"
+    },
+    {
+     "key": "C",
+     "rationale": "a part-time physician alone is not the rule for 150, and a committee is required"
+    },
+    {
+     "key": "D",
+     "rationale": "protective equipment is given free"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11058, Occupational Safety and Health Standards Act, 2018",
+     "page": "p.4",
+     "origin": "philippine"
+    },
+    {
+     "name": "Labor Code of the Philippines (PD 442), Book Four",
+     "page": "p.27",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0820",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lily is new at a factory in Laguna. A group of new workers starts this week. What should she do first for them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give them vitamins"
+    },
+    {
+     "key": "B",
+     "text": "Wait until one is injured"
+    },
+    {
+     "key": "C",
+     "text": "Take an occupational health history"
+    },
+    {
+     "key": "D",
+     "text": "Ask for their school grades"
+    }
+   ],
+   "answer": "C",
+   "rationale": "OHNs take an occupational health history of every worker, including past work and exposures.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vitamins are not the first step"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting misses prevention"
+    },
+    {
+     "key": "D",
+     "rationale": "grades are not health data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.804",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The occupational health nurse: roles",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1708",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A grade 5 pupil with diabetes checks his blood sugar in the school clinic, and the nurse adjusts his snack using his written care plan. Which level of prevention is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primary prevention"
+    },
+    {
+     "key": "B",
+     "text": "Secondary prevention"
+    },
+    {
+     "key": "C",
+     "text": "Health education only"
+    },
+    {
+     "key": "D",
+     "text": "Tertiary prevention"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Managing a known chronic condition to limit its effects is tertiary prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "primary stops a disease starting"
+    },
+    {
+     "key": "B",
+     "rationale": "secondary finds a hidden disease early"
+    },
+    {
+     "key": "C",
+     "rationale": "this is direct care, not only teaching"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.807",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The school nurse: roles and services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1710",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A principal forms a committee of mothers and fathers, barangay officials and the health centre to plan a dengue clean-up around the campus. Which pillar does this strengthen most?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Physical school environment"
+    },
+    {
+     "key": "B",
+     "text": "Access to health services"
+    },
+    {
+     "key": "C",
+     "text": "Health skills and education"
+    },
+    {
+     "key": "D",
+     "text": "Links with parents and communities"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Bringing parents, the barangay and the health centre into school planning builds links with parents and communities.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the clean-up helps, but the step asked about is the committee"
+    },
+    {
+     "key": "B",
+     "rationale": "no health service is delivered to pupils"
+    },
+    {
+     "key": "C",
+     "rationale": "no lesson or skill training is described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DepEd Joint Administrative Order, Healthy Settings Framework in Learning Institutions",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health-promoting schools",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1711",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a kindergarten vision screening, a boy identifies 3 of 5 symbols on the bottom line with each eye, and his eyes look clear and aligned. What should the screener do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer him to an eye doctor at once"
+    },
+    {
+     "key": "B",
+     "text": "Record a pass result for both eyes"
+    },
+    {
+     "key": "C",
+     "text": "Repeat the test with both eyes open"
+    },
+    {
+     "key": "D",
+     "text": "Send him home to rest his eyes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Three of five is more than half the bottom line, and the eyes look healthy: a pass.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "referral is for reading less than half or abnormal eyes"
+    },
+    {
+     "key": "C",
+     "rationale": "each eye is tested separately, not together"
+    },
+    {
+     "key": "D",
+     "rationale": "resting the eyes is not a screening step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.28",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1712",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a school ear screen with headphones, a girl responds to every tone in her left ear but does not respond to the 4000 hertz tone in her right ear on any of three tries. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record a pass, since one ear is normal"
+    },
+    {
+     "key": "B",
+     "text": "Retest her next school year"
+    },
+    {
+     "key": "C",
+     "text": "Refer her for a full hearing assessment"
+    },
+    {
+     "key": "D",
+     "text": "Tell her parents to clean her ears"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Missing a tone in either ear is a refer result, so she goes for a full hearing assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "both ears must pass every tone"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting a year delays care for a refer result"
+    },
+    {
+     "key": "D",
+     "rationale": "the ear check is part of screening, not advice to clean"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.35",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1713",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A factory nurse follows a worker with a hand injury from the emergency room, through therapy, to a modified job and then full duty. Which role is she performing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Educator"
+    },
+    {
+     "key": "B",
+     "text": "Researcher"
+    },
+    {
+     "key": "C",
+     "text": "Case manager"
+    },
+    {
+     "key": "D",
+     "text": "Administrator"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Coordinating an injured worker's care from onset to a safe return to work is case management.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "educating teaches groups or workers about health"
+    },
+    {
+     "key": "B",
+     "rationale": "research looks for patterns across many workers"
+    },
+    {
+     "key": "D",
+     "rationale": "administration handles policies, records and programs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.806",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The occupational health nurse: roles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1714",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A plant nurse reviews a year of injury reports, finds that most back strains come from one loading bay, and recommends a lifting aid. Which role is she performing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clinician"
+    },
+    {
+     "key": "B",
+     "text": "Researcher"
+    },
+    {
+     "key": "C",
+     "text": "Case manager"
+    },
+    {
+     "key": "D",
+     "text": "Educator"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Analysing injury data to find a pattern and recommend a change is the researcher role.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the clinician cares for the individual worker"
+    },
+    {
+     "key": "C",
+     "rationale": "the case manager follows one injured worker"
+    },
+    {
+     "key": "D",
+     "rationale": "the educator teaches; here she analyses data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": null,
+     "origin": "us_open"
+    },
+    {
+     "name": "RA 11058, Occupational Safety and Health Standards Act, 2018",
+     "page": null,
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational health nurse: roles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1715",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a call centre, agents take calls nonstop to meet strict hourly targets, with little recognition, and many report poor sleep. Which type of hazard is most evident?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Physical hazard"
+    },
+    {
+     "key": "B",
+     "text": "Psychosocial hazard"
+    },
+    {
+     "key": "C",
+     "text": "Biological hazard"
+    },
+    {
+     "key": "D",
+     "text": "Chemical hazard"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Production pressure, stress and lack of recognition are psychosocial hazards.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "physical hazards are noise, heat, light, vibration, radiation"
+    },
+    {
+     "key": "C",
+     "rationale": "biological hazards are living agents of infection"
+    },
+    {
+     "key": "D",
+     "rationale": "chemical hazards are dusts, fumes, gases and vapours"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.33",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1716",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Workers in a furniture shop are exposed to a toxic varnish. Which control measure should the nurse recommend first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give every worker a respirator"
+    },
+    {
+     "key": "B",
+     "text": "Rotate workers so each spends less time varnishing"
+    },
+    {
+     "key": "C",
+     "text": "Teach workers to wash hands after varnishing"
+    },
+    {
+     "key": "D",
+     "text": "Replace the varnish with a non-toxic product"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Substituting a non-toxic product removes the hazard at its source, an engineering control that comes first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a respirator is protective equipment, the last line"
+    },
+    {
+     "key": "B",
+     "rationale": "rotation is administrative and leaves the toxin in place"
+    },
+    {
+     "key": "C",
+     "rationale": "hand washing helps but does not remove the source"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.40",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1717",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A welder sees that the scaffold he is told to climb is cracked, the labour inspector confirms imminent danger, and the employer has not repaired it. Under Republic Act 11058, what may the welder do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Climb carefully while a co-worker watches"
+    },
+    {
+     "key": "B",
+     "text": "Refuse the work without threat or reprisal"
+    },
+    {
+     "key": "C",
+     "text": "Resign at once without notice"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the safety committee's yearly meeting"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The law gives workers the right to refuse work in uncorrected imminent danger, without threat or reprisal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "climbing exposes him to the danger the right exists for"
+    },
+    {
+     "key": "C",
+     "rationale": "the law gives a right to refuse, not a duty to resign"
+    },
+    {
+     "key": "D",
+     "rationale": "imminent danger cannot wait for a yearly meeting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11058, Occupational Safety and Health Standards Act, 2018",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1718",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A canning factory in a coastal town has 260 employees. Under the Labor Code, which medical services must the employer furnish?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A graduate first-aider and a first-aid box"
+    },
+    {
+     "key": "B",
+     "text": "A full-time registered nurse and nothing more"
+    },
+    {
+     "key": "C",
+     "text": "Full-time physician, dentist and nurse, and an infirmary"
+    },
+    {
+     "key": "D",
+     "text": "Full-time nurse, part-time physician and dentist, clinic"
+    }
+   ],
+   "answer": "D",
+   "rationale": "More than 200 up to 300 employees requires a full-time nurse, a part-time physician and dentist, and an emergency clinic.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a first-aider is for smaller, non-hazardous workplaces without a nurse"
+    },
+    {
+     "key": "B",
+     "rationale": "a nurse alone is for more than 50 up to 200"
+    },
+    {
+     "key": "C",
+     "rationale": "a full-time physician and infirmary start above 300"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Labor Code of the Philippines (PD 442), Book Four",
+     "page": "p.28",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1719",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under Republic Act 11358, which pupils must receive vision screening?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Grade 1 pupils only"
+    },
+    {
+     "key": "B",
+     "text": "Grade 6 pupils"
+    },
+    {
+     "key": "C",
+     "text": "Kindergarten pupils"
+    },
+    {
+     "key": "D",
+     "text": "High school freshmen"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The National Vision Screening Program is intended to screen the eyes of kindergarten pupils.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the law names kindergarten, not grade 1"
+    },
+    {
+     "key": "B",
+     "rationale": "grade 6 is not the law's target"
+    },
+    {
+     "key": "D",
+     "rationale": "high school is outside the program"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11358, National Vision Screening Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1720",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A school's health team has fixed the toilets and set up clean water stations. The principal now wants to strengthen the social school environment. What should the team do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start an anti-bullying campaign with pupils and teachers"
+    },
+    {
+     "key": "B",
+     "text": "Add more handwashing sinks near the canteen"
+    },
+    {
+     "key": "C",
+     "text": "Post a no-tobacco rule at the school gate"
+    },
+    {
+     "key": "D",
+     "text": "Link the school clinic to the health centre"
+    }
+   ],
+   "answer": "A",
+   "rationale": "An anti-bullying campaign builds a safe, supportive climate: the social school environment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sinks improve the physical environment"
+    },
+    {
+     "key": "C",
+     "rationale": "a posted rule is a healthy school policy"
+    },
+    {
+     "key": "D",
+     "rationale": "a clinic link is access to health services"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DepEd Joint Administrative Order, Healthy Settings Framework in Learning Institutions",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health-promoting schools",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1721",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy works at a garment factory in an export zone that now has 500 employees. Under the Labor Code, how many beds must its infirmary or emergency hospital have?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3 beds"
+    },
+    {
+     "key": "B",
+     "text": "5 beds"
+    },
+    {
+     "key": "C",
+     "text": "10 beds"
+    },
+    {
+     "key": "D",
+     "text": "50 beds"
+    }
+   ],
+   "answer": "B",
+   "rationale": "One bed for every one hundred employees: five hundred divided by one hundred is five beds.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that counts only the employees above 200"
+    },
+    {
+     "key": "C",
+     "rationale": "that uses one bed per 50 employees"
+    },
+    {
+     "key": "D",
+     "rationale": "that uses one bed per 10 employees"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Labor Code of the Philippines (PD 442), Book Four",
+     "page": "p.28",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1722",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a printing press, workers complain of headaches from strong solvent fumes. What should the occupational health nurse recommend first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Masks for all press workers"
+    },
+    {
+     "key": "B",
+     "text": "Shorter shifts near the press"
+    },
+    {
+     "key": "C",
+     "text": "A talk on the effects of solvents"
+    },
+    {
+     "key": "D",
+     "text": "Local exhaust ventilation at the press"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Ventilation removes the fumes at the source, an engineering control that comes before masks or schedules.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "masks are protective equipment, the last line"
+    },
+    {
+     "key": "B",
+     "rationale": "shorter shifts are administrative and leave the fumes"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching leaves the exposure in place"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.40",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1741",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy advises a growing bakery that now has 51 employees and no hazardous processes. Under the Labor Code, what must the employer now provide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only a first-aid box"
+    },
+    {
+     "key": "B",
+     "text": "A part-time physician and dentist"
+    },
+    {
+     "key": "C",
+     "text": "A full-time registered nurse"
+    },
+    {
+     "key": "D",
+     "text": "An infirmary with one bed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "More than fifty employees requires a full-time registered nurse; a graduate first-aider may serve only where no nurse is available.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a first-aid box alone falls short above fifty"
+    },
+    {
+     "key": "B",
+     "rationale": "a part-time physician and dentist start above two hundred"
+    },
+    {
+     "key": "D",
+     "rationale": "an infirmary starts above three hundred"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Labor Code of the Philippines (PD 442), Book Four",
+     "page": "p.27",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1746",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A plant nurse reviews a year of injury reports and finds most cuts happen in one packing line on the night shift. She recommends a change to the line. Which role does this show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Researcher"
+    },
+    {
+     "key": "B",
+     "text": "Case manager"
+    },
+    {
+     "key": "C",
+     "text": "Clinician"
+    },
+    {
+     "key": "D",
+     "text": "Counselor"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Analysing surveillance data for patterns and recommending changes is the researcher role.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "case management follows one injured worker"
+    },
+    {
+     "key": "C",
+     "rationale": "the clinician treats the cuts"
+    },
+    {
+     "key": "D",
+     "rationale": "counseling advises individual workers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.807",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The occupational health nurse: roles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1748",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A new company nurse plans to file workers' health records together with their payroll files to save space. How should her supervisor judge this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Right: all employee files belong together"
+    },
+    {
+     "key": "B",
+     "text": "Right: payroll staff need health data"
+    },
+    {
+     "key": "C",
+     "text": "Wrong: health records should be thrown away yearly"
+    },
+    {
+     "key": "D",
+     "text": "Wrong: health records are kept separate and private"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Health records are kept separate from other employment records, under strict privacy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "health records need separate, private keeping"
+    },
+    {
+     "key": "B",
+     "rationale": "payroll staff have no need for health data"
+    },
+    {
+     "key": "C",
+     "rationale": "records are kept, not discarded"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.807",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The occupational health nurse: roles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1750",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is one of the six pillars of a health-promoting school in the DOH-DepEd joint order?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hospital beds for sick pupils"
+    },
+    {
+     "key": "B",
+     "text": "Teacher salary and pay scales"
+    },
+    {
+     "key": "C",
+     "text": "Private tutoring after class hours"
+    },
+    {
+     "key": "D",
+     "text": "Links with parents and communities"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The six pillars include links with parents and communities.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hospital beds are not a school pillar"
+    },
+    {
+     "key": "B",
+     "rationale": "salary scales are not a pillar"
+    },
+    {
+     "key": "C",
+     "rationale": "tutoring is not a pillar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DepEd Joint Administrative Order, Healthy Settings Framework in Learning Institutions",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health-promoting schools",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1752",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rice mill workers stand all day near a dryer so loud they must shout. Which type of hazard is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chemical"
+    },
+    {
+     "key": "B",
+     "text": "Biological"
+    },
+    {
+     "key": "C",
+     "text": "Physical"
+    },
+    {
+     "key": "D",
+     "text": "Psychosocial"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Excessive noise is a physical hazard, like vibration, heat, light and radiation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "chemical hazards are dusts, fumes, gases"
+    },
+    {
+     "key": "B",
+     "rationale": "biological hazards are living agents"
+    },
+    {
+     "key": "D",
+     "rationale": "psychosocial hazards are stress and pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.31",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1753",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A principal and school nurse want their school recognised as a healthy learning institution. Which plan best fits the joint order?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Work on all six pillars and the DOH priority areas"
+    },
+    {
+     "key": "B",
+     "text": "Build a bigger clinic and stop there"
+    },
+    {
+     "key": "C",
+     "text": "Ask the DOH to run the school for a year"
+    },
+    {
+     "key": "D",
+     "text": "Hold one health fair a year"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Healthy learning institutions follow all six pillars and the DOH's priority areas.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a clinic covers only one pillar"
+    },
+    {
+     "key": "C",
+     "rationale": "DepEd leads; DOH is the technical authority"
+    },
+    {
+     "key": "D",
+     "rationale": "one event does not cover the pillars"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DepEd Joint Administrative Order, Healthy Settings Framework in Learning Institutions",
+     "page": "p.9, p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health-promoting schools",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1759",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a hearing screen with headphones, a boy responds to every tone in his right ear but to none of the 4000 hertz tones in his left. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer him for a full hearing assessment"
+    },
+    {
+     "key": "B",
+     "text": "Record a pass since one ear is normal"
+    },
+    {
+     "key": "C",
+     "text": "Tell the parents he has hearing loss"
+    },
+    {
+     "key": "D",
+     "text": "Retest him in two years"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Missing a tone in either ear is a refer result.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "both ears must pass every tone"
+    },
+    {
+     "key": "C",
+     "rationale": "a refer result is not a diagnosis"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.35",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1762",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A pupil with asthma comes to the school clinic for her inhaler. What should the school nurse check before giving it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only that the inhaler has not expired"
+    },
+    {
+     "key": "B",
+     "text": "The action plan and the parent's written consent"
+    },
+    {
+     "key": "C",
+     "text": "That the pupil's teacher agrees to it"
+    },
+    {
+     "key": "D",
+     "text": "That the pupil has eaten breakfast today"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Medicines are given with a prescription and written caregiver consent, following the yearly asthma action plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "expiry matters but is not enough"
+    },
+    {
+     "key": "C",
+     "rationale": "the teacher cannot consent for the parent"
+    },
+    {
+     "key": "D",
+     "rationale": "breakfast is not the safety check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.815",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The school nurse: roles and services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1764",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a classroom check, a school nurse notices fresh bruises on a pupil's arms that the child cannot explain. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess the child and report the suspected abuse"
+    },
+    {
+     "key": "B",
+     "text": "Wait to see whether new bruises appear"
+    },
+    {
+     "key": "C",
+     "text": "Ask the classmates what happened at home"
+    },
+    {
+     "key": "D",
+     "text": "Tell the parents she will inform the police"
+    }
+   ],
+   "answer": "A",
+   "rationale": "School nurses assess for neglect or abuse and must report every suspected case.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "waiting delays protection"
+    },
+    {
+     "key": "C",
+     "rationale": "classmates are not the right source"
+    },
+    {
+     "key": "D",
+     "rationale": "warning the parents may endanger the child"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.814",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The school nurse: roles and services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1767",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a night quota with few breaks counted as a workplace hazard even though nobody is cut or burned?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Production pressure and stress are psychosocial hazards"
+    },
+    {
+     "key": "B",
+     "text": "It is a physical hazard of poor lighting"
+    },
+    {
+     "key": "C",
+     "text": "It is a biological hazard of fatigue"
+    },
+    {
+     "key": "D",
+     "text": "It is a chemical hazard of energy drinks"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Production pressure, stress and lack of recognition are psychosocial hazards.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lighting is a physical factor, but not the issue here"
+    },
+    {
+     "key": "C",
+     "rationale": "biological hazards are living agents"
+    },
+    {
+     "key": "D",
+     "rationale": "chemical hazards are substances"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.33",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1773",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Workers at a furniture shop breathe a toxic varnish all day. Which control should the occupational health nurse recommend first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give every worker a respirator to wear"
+    },
+    {
+     "key": "B",
+     "text": "Rotate workers to shorten each exposure"
+    },
+    {
+     "key": "C",
+     "text": "Teach workers to wash their hands often"
+    },
+    {
+     "key": "D",
+     "text": "Substitute a non-toxic finishing product"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Substituting a non-toxic product removes the hazard at its source, an engineering control that comes first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a respirator is the last line, used out of order"
+    },
+    {
+     "key": "B",
+     "rationale": "rotation leaves the hazard in place"
+    },
+    {
+     "key": "C",
+     "rationale": "hand washing does not stop inhaled fumes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.40, p.41",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1775",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy, the company nurse, sees a data encoder with pain and tingling in the wrist after months of nonstop typing. Which hazard type and condition does this suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Physical: noise-induced hearing loss"
+    },
+    {
+     "key": "B",
+     "text": "Ergonomic: carpal tunnel syndrome"
+    },
+    {
+     "key": "C",
+     "text": "Chemical: solvent poisoning"
+    },
+    {
+     "key": "D",
+     "text": "Biological: infection of the wrist"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Repetitive motion over long periods can inflame tendons of the hand and arm: carpal tunnel syndrome.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "noise affects hearing, not the wrist"
+    },
+    {
+     "key": "C",
+     "rationale": "no chemical is involved"
+    },
+    {
+     "key": "D",
+     "rationale": "no infectious agent is described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.33",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1776",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A packing plant has many back strains from manual lifting. Which plan should the nurse propose to reduce them most?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give every worker a back belt"
+    },
+    {
+     "key": "B",
+     "text": "Hold a monthly lifting-posture talk"
+    },
+    {
+     "key": "C",
+     "text": "Install lifting aids and redesign the job"
+    },
+    {
+     "key": "D",
+     "text": "Refer workers with pain to a doctor"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Ergonomic hazards are avoided mainly by redesigning the job and tools.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a worn device is the last line"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching leaves the heavy lifting"
+    },
+    {
+     "key": "D",
+     "rationale": "referral treats harm after it happens"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Occupational Health: A Manual for Primary Health Care…, WHO, 2001",
+     "page": "p.33, p.32",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Workplace hazards: physical, chemical, biological, ergonomic, psychosocial",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1779",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the Labor Code, at what number of employees must an employer provide a full-time registered nurse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "More than 10 employees"
+    },
+    {
+     "key": "B",
+     "text": "More than 100 employees"
+    },
+    {
+     "key": "C",
+     "text": "More than 50 employees"
+    },
+    {
+     "key": "D",
+     "text": "More than 300 employees"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Labor Code requires a full-time registered nurse when employees exceed fifty.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "10 is not the threshold"
+    },
+    {
+     "key": "B",
+     "rationale": "100 is not a threshold in the article"
+    },
+    {
+     "key": "D",
+     "rationale": "above 300 adds a full-time physician"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Labor Code of the Philippines (PD 442), Book Four",
+     "page": "p.27",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1781",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A school nurse plans the first vision screening at a new school next month. What should she secure first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eye charts for every classroom"
+    },
+    {
+     "key": "B",
+     "text": "Parents' consent and a referral pathway"
+    },
+    {
+     "key": "C",
+     "text": "A list of pupils who wear glasses"
+    },
+    {
+     "key": "D",
+     "text": "Dates for repeat screening in two years"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Screening is done only with consent, and diagnostic and referral services must be ready first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "equipment comes after consent and referral plans"
+    },
+    {
+     "key": "C",
+     "rationale": "a glasses list is a detail"
+    },
+    {
+     "key": "D",
+     "rationale": "repeat dates come after the first round"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.17",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1782",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A construction firm makes new workers buy their own helmets and gloves. How should the visiting nurse judge this under Republic Act 11058?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Right: workers own their equipment"
+    },
+    {
+     "key": "B",
+     "text": "Wrong: protective equipment is given free"
+    },
+    {
+     "key": "C",
+     "text": "Right: only permanent workers get free equipment"
+    },
+    {
+     "key": "D",
+     "text": "Wrong: helmets are not required"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Employers must provide protective equipment free of charge.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "workers do not pay for required protective equipment"
+    },
+    {
+     "key": "C",
+     "rationale": "the law does not limit it to permanent workers"
+    },
+    {
+     "key": "D",
+     "rationale": "head protection is protective equipment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11058, Occupational Safety and Health Standards Act, 2018",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1789",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A school bans selling soft drinks and junk food on campus and posts the rule at the canteen. Which pillar does this strengthen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Healthy school policies"
+    },
+    {
+     "key": "B",
+     "text": "School health skills and education"
+    },
+    {
+     "key": "C",
+     "text": "Access to health services"
+    },
+    {
+     "key": "D",
+     "text": "Links with parents and communities"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A school rule changing what is sold is a healthy school policy.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a rule is not a lesson"
+    },
+    {
+     "key": "C",
+     "rationale": "no service is given"
+    },
+    {
+     "key": "D",
+     "rationale": "no family or community group is involved"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DepEd Joint Administrative Order, Healthy Settings Framework in Learning Institutions",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health-promoting schools",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1796",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy advises a garment factory that now has 250 employees. Under the Labor Code, which medical services must it provide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A full-time registered nurse and nothing more"
+    },
+    {
+     "key": "B",
+     "text": "Full-time physician, dentist and nurse, and an infirmary"
+    },
+    {
+     "key": "C",
+     "text": "Full-time nurse, part-time physician and dentist, clinic"
+    },
+    {
+     "key": "D",
+     "text": "A graduate first-aider and a first-aid box"
+    }
+   ],
+   "answer": "C",
+   "rationale": "More than 200 up to 300 employees requires a full-time nurse, a part-time physician and dentist and an emergency clinic.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a nurse alone is for 51 to 200"
+    },
+    {
+     "key": "B",
+     "rationale": "full-time physician and infirmary start above 300"
+    },
+    {
+     "key": "D",
+     "rationale": "a first-aider is for smaller, non-hazardous places"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Labor Code of the Philippines (PD 442), Book Four",
+     "page": "p.28",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1800",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A new bottling plant with 120 employees asks the municipal nurse what to set up first. Which plan meets the law?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A first-aid box and a yearly medical mission"
+    },
+    {
+     "key": "B",
+     "text": "Full-time nurse, committee and written program"
+    },
+    {
+     "key": "C",
+     "text": "A part-time physician only, with no committee"
+    },
+    {
+     "key": "D",
+     "text": "Workers' own protective gear and one talk"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Above fifty employees: a full-time nurse; covered workplaces also need a committee and written program.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a box and a mission fall short"
+    },
+    {
+     "key": "C",
+     "rationale": "a committee is required and a nurse is the rule for 120"
+    },
+    {
+     "key": "D",
+     "rationale": "equipment is given free"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11058, Occupational Safety and Health Standards Act, 2018",
+     "page": "p.5",
+     "origin": "philippine"
+    },
+    {
+     "name": "Labor Code of the Philippines (PD 442), Book Four",
+     "page": "p.27",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1801",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A factory nurse takes the work history, past exposures and current health of every new worker. Which role is she performing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Researcher"
+    },
+    {
+     "key": "B",
+     "text": "Administrator"
+    },
+    {
+     "key": "C",
+     "text": "Clinician"
+    },
+    {
+     "key": "D",
+     "text": "Case manager"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Taking an occupational health history of every worker is part of the clinician role.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "research analyses patterns across workers"
+    },
+    {
+     "key": "B",
+     "rationale": "administration handles policies and records"
+    },
+    {
+     "key": "D",
+     "rationale": "case management follows an injured worker"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.804",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The occupational health nurse: roles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1811",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After bullying complaints, a high school starts a peer-support and anti-bullying campaign. Which pillar does this strengthen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Physical school environment"
+    },
+    {
+     "key": "B",
+     "text": "Social school environment"
+    },
+    {
+     "key": "C",
+     "text": "Healthy school policies"
+    },
+    {
+     "key": "D",
+     "text": "Access to health services"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A safe, supportive school climate is the social school environment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "physical environment is buildings and grounds"
+    },
+    {
+     "key": "C",
+     "rationale": "a campaign is not a rule"
+    },
+    {
+     "key": "D",
+     "rationale": "no health service is given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DepEd Joint Administrative Order, Healthy Settings Framework in Learning Institutions",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health-promoting schools",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1819",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a construction site, Nurse Ivy learns that a welder found a cracked scaffold; the labour inspector confirmed imminent danger and the employer has not fixed it. What right may the welder use?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Climb carefully with a co-worker watching"
+    },
+    {
+     "key": "B",
+     "text": "Resign without notice"
+    },
+    {
+     "key": "C",
+     "text": "Refuse the work without reprisal"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the yearly committee meeting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Workers may refuse work in uncorrected imminent danger without threat or reprisal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "climbing exposes him to the danger"
+    },
+    {
+     "key": "B",
+     "rationale": "the law gives a right to refuse, not a duty to resign"
+    },
+    {
+     "key": "D",
+     "rationale": "imminent danger cannot wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11058, Occupational Safety and Health Standards Act, 2018",
+     "page": "p.3, p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational safety and health law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1828",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza's factory forms its safety and health committee under Republic Act 11058. Who chairs it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The company nurse"
+    },
+    {
+     "key": "B",
+     "text": "The employer or the employer's representative"
+    },
+    {
+     "key": "C",
+     "text": "The safety officer"
+    },
+    {
+     "key": "D",
+     "text": "The workers' union president"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The employer or a representative chairs the committee; the safety officer is secretary.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the nurse is a member"
+    },
+    {
+     "key": "C",
+     "rationale": "the safety officer is secretary"
+    },
+    {
+     "key": "D",
+     "rationale": "workers' representatives are members"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11058, Occupational Safety and Health Standards Act, 2018",
+     "page": "p.5",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The occupational health nurse: roles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1829",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A new school nurse lists her week: vaccines on Monday, vision checks on Tuesday, diabetes care on Wednesday. Which statement shows she understands the levels?",
+   "options": [
+    {
+     "key": "A",
+     "text": "All three are secondary prevention"
+    },
+    {
+     "key": "B",
+     "text": "Vaccines are primary, checks secondary, diabetes care tertiary"
+    },
+    {
+     "key": "C",
+     "text": "Vaccines are tertiary because they come last"
+    },
+    {
+     "key": "D",
+     "text": "Diabetes care is primary because it is daily"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Immunization prevents disease (primary), screening finds it early (secondary), chronic care limits its effects (tertiary).",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the three are at different levels"
+    },
+    {
+     "key": "C",
+     "rationale": "vaccines prevent disease before it starts"
+    },
+    {
+     "key": "D",
+     "rationale": "daily care of a known disease is tertiary"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.814, p.815",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The school nurse: roles and services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1831",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a better school clinic alone not enough to make a health-promoting school?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clinics are not allowed in public schools"
+    },
+    {
+     "key": "B",
+     "text": "Only the DOH can run school clinics"
+    },
+    {
+     "key": "C",
+     "text": "It is a whole-school approach across six pillars"
+    },
+    {
+     "key": "D",
+     "text": "Pupils must be treated at the health centre"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A health-promoting school is a whole-school approach; health services are one of six pillars.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "school health services are one pillar"
+    },
+    {
+     "key": "B",
+     "rationale": "schools can have clinics"
+    },
+    {
+     "key": "D",
+     "rationale": "clinics are part of the pillar on health services"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Making Every School a Health-promoting School, WHO, 2021",
+     "page": "p.12",
+     "origin": "who"
+    },
+    {
+     "name": "DOH-DepEd Joint Administrative Order, Healthy Settings Framework in Learning Institutions",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health-promoting schools",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1835",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a kindergarten screening, Nurse Joy sees a pupil read 2 of 5 symbols on the bottom line with her right eye and 4 of 5 with her left. What should the screener do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record a pass since the left eye is good"
+    },
+    {
+     "key": "B",
+     "text": "Repeat the test with both eyes open"
+    },
+    {
+     "key": "C",
+     "text": "Retest her next school year"
+    },
+    {
+     "key": "D",
+     "text": "Refer her for an eye examination"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Reading less than half the bottom line with one eye is a refer result.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "each eye must pass on its own"
+    },
+    {
+     "key": "B",
+     "rationale": "each eye is tested separately"
+    },
+    {
+     "key": "C",
+     "rationale": "a refer result is acted on now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.28, p.21",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1840",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During screening, a pupil reads 3 of 5 on the bottom line with each eye, but the nurse's torch check shows pus on the eyelid margins. What should she conclude?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer him: the eye health check shows a problem"
+    },
+    {
+     "key": "B",
+     "text": "Pass him: his visual acuity is enough"
+    },
+    {
+     "key": "C",
+     "text": "Pass him and clean his eyes at the clinic"
+    },
+    {
+     "key": "D",
+     "text": "Repeat the chart test to be sure"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pus on the eyelid margin is a refer criterion even when acuity passes.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "acuity is only part of the screen"
+    },
+    {
+     "key": "C",
+     "rationale": "cleaning does not replace referral"
+    },
+    {
+     "key": "D",
+     "rationale": "the chart result was already a pass"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.29, p.28",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Screening pupils: growth, vision, hearing and teeth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1841",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the Masustansyang Pagkain para sa Batang Pilipino Act, for at least how many days a year must undernourished public school pupils receive a fortified meal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "60 days"
+    },
+    {
+     "key": "B",
+     "text": "90 days"
+    },
+    {
+     "key": "C",
+     "text": "120 days"
+    },
+    {
+     "key": "D",
+     "text": "180 days"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The school-based feeding program provides at least one fortified meal for not less than one hundred twenty days a year.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "60 days is half the minimum"
+    },
+    {
+     "key": "B",
+     "rationale": "90 days falls short of the law"
+    },
+    {
+     "key": "D",
+     "rationale": "180 days is a school year, not the minimum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11037, Masustansyang Pagkain para sa Batang Pilipino Act, 2018",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The school nurse: roles and services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1843",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-G",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A school nurse checks every grade 4 pupil's height and weight and refers the underweight ones to the health centre. Which level of prevention is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primary prevention"
+    },
+    {
+     "key": "B",
+     "text": "Secondary prevention"
+    },
+    {
+     "key": "C",
+     "text": "Tertiary prevention"
+    },
+    {
+     "key": "D",
+     "text": "Health promotion only"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Screening finds problems early and refers them: secondary prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "primary stops problems starting"
+    },
+    {
+     "key": "C",
+     "rationale": "tertiary manages known conditions"
+    },
+    {
+     "key": "D",
+     "rationale": "health promotion spans all three levels"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.814",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The school nurse: roles and services",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

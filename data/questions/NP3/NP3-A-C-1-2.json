@@ -1,0 +1,497 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-C-1-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0038",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Valencia, 50, has severe low sodium, and the physician orders 3 percent saline. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Run it as fast as possible"
+    },
+    {
+     "key": "B",
+     "text": "Give it to a patient with heart failure freely"
+    },
+    {
+     "key": "C",
+     "text": "Watch for breathing trouble and rising blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "Skip sodium checks during the infusion"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypertonic fluids pull water into the vessels, so the nurse monitors for hypervolemia (breathing difficulty, high blood pressure) and checks serum sodium closely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sodium is raised gradually"
+    },
+    {
+     "key": "B",
+     "rationale": "caution is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "sodium is closely monitored"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.505",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "IV fluids: isotonic, hypotonic and hypertonic",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0136",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a high blood sodium cause confusion and irritability?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Water enters the brain cells and they swell"
+    },
+    {
+     "key": "B",
+     "text": "Water leaves the brain cells and they shrink"
+    },
+    {
+     "key": "C",
+     "text": "Sodium blocks oxygen from the brain"
+    },
+    {
+     "key": "D",
+     "text": "The blood sugar falls too low"
+    }
+   ],
+   "answer": "B",
+   "rationale": "High sodium pulls water out of the cells by osmosis; as brain cells shrink, confusion, irritability, lethargy and even seizures can appear.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that happens with low sodium"
+    },
+    {
+     "key": "C",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "D",
+     "rationale": "not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cellular dehydration: when water leaves the cells",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0148",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ella's team includes an aide. Her patients include Mr. Ruiz, whose readings dropped after vomiting, and Mrs. Vela, stable, who needs a routine weight. Which task should Ella keep for herself?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessing Mr. Ruiz's blood pressure and fluid status"
+    },
+    {
+     "key": "B",
+     "text": "Weighing Mrs. Vela on the same scale"
+    },
+    {
+     "key": "C",
+     "text": "Refilling Mrs. Vela's water jug"
+    },
+    {
+     "key": "D",
+     "text": "Helping Mrs. Vela to the toilet"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Care of an unstable client, such as one whose blood pressure is falling from fluid loss, is not delegated; routine weights and comfort tasks for a stable client can be.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a routine weight of a stable client can be delegated"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a routine task"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a routine task"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.52",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.496",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How the body controls water and salt: thirst, hormones and the kidney",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0234",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a person with a low serum albumin develop oedema?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too much salt pulls water into the cells"
+    },
+    {
+     "key": "B",
+     "text": "Less blood protein lets fluid leak out"
+    },
+    {
+     "key": "C",
+     "text": "The heart pumps far too strongly"
+    },
+    {
+     "key": "D",
+     "text": "The kidneys lose all their water"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Albumin creates oncotic pressure that holds water in the vessels; with low albumin, intravascular fluid leaks into the interstitial space as oedema.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the cause is low oncotic pressure"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the mechanism"
+    },
+    {
+     "key": "D",
+     "rationale": "that would cause dehydration"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.497",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Where the body's water is, and how it moves",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0418",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Oping, 82, lives alone and often forgets to drink during hot days. Her daughter asks why older adults dehydrate easily. What is the best teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thirst sense weakens with age, so drinks should be offered often"
+    },
+    {
+     "key": "B",
+     "text": "Older adults need much less water than others"
+    },
+    {
+     "key": "C",
+     "text": "Dehydration in older adults always shows as a fever"
+    },
+    {
+     "key": "D",
+     "text": "Older kidneys hold water better than young ones"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Older people are at higher risk of dehydration because thirst perception weakens with age; a person must also be alert and able to reach fluids.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they still need fluids"
+    },
+    {
+     "key": "C",
+     "rationale": "the signs vary widely"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.500",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Where the body's water is, and how it moves",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0419",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Paras, 68, has cellular dehydration from high sodium, and the physician orders a hypotonic IV fluid. What should the nurse watch for during the infusion?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A rise in her blood sugar only"
+    },
+    {
+     "key": "B",
+     "text": "Signs of an allergic skin rash"
+    },
+    {
+     "key": "C",
+     "text": "Brain swelling or a falling pressure"
+    },
+    {
+     "key": "D",
+     "text": "Thicker and darker urine output"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypotonic fluids move water into the cells; too much can cause cerebral oedema or worsen hypovolemia and hypotension, so the patient is watched closely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the main risk"
+    },
+    {
+     "key": "B",
+     "rationale": "not the key risk"
+    },
+    {
+     "key": "D",
+     "rationale": "not the expected effect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.504",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cellular dehydration: when water leaves the cells",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0422",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What type of IV fluid is used to treat cellular dehydration?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hypertonic"
+    },
+    {
+     "key": "B",
+     "text": "Hypotonic"
+    },
+    {
+     "key": "C",
+     "text": "Isotonic"
+    },
+    {
+     "key": "D",
+     "text": "Colloid"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hypotonic solutions such as 0.45 percent saline lower the blood's solute concentration, so water moves into the cells; they are used for cellular dehydration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it pulls water out of cells"
+    },
+    {
+     "key": "C",
+     "rationale": "it stays in the vessels"
+    },
+    {
+     "key": "D",
+     "rationale": "not the fluid named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.504",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cellular dehydration: when water leaves the cells",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0426",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Rina asks a new nurse about hypotonic IV fluids. Which statement shows the new nurse understands?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Water moves out of the cells into the blood.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Water stays in the vessels without shifting.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Water moves from the blood into the cells.\""
+    },
+    {
+     "key": "D",
+     "text": "\"It is the first choice for any low blood pressure.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypotonic fluids lower the solute concentration of the blood, so water moves into the cells; they treat cellular dehydration and can worsen hypotension.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is hypertonic"
+    },
+    {
+     "key": "B",
+     "rationale": "that is isotonic"
+    },
+    {
+     "key": "D",
+     "rationale": "it can worsen hypotension"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.504",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "IV fluids: isotonic, hypotonic and hypertonic",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0442",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does high sodium cause severe thirst?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The mouth tissues absorb too much salt water"
+    },
+    {
+     "key": "B",
+     "text": "The kidneys make too much urine"
+    },
+    {
+     "key": "C",
+     "text": "The heart pumps less blood to the throat"
+    },
+    {
+     "key": "D",
+     "text": "Brain sensors detect concentrated blood"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Rising sodium increases serum osmolality; osmoreceptors in the hypothalamus sense it, trigger ADH release and produce thirst.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "thirst comes from rising osmolality"
+    },
+    {
+     "key": "C",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.500",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cellular dehydration: when water leaves the cells",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

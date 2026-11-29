@@ -1,0 +1,438 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-III-1-a",
+ "questions": [
+  {
+   "id": "Q-NP2-0020",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On the second day after birth, Nurse Ana finds Rosa's fundus is soft and boggy. She has massaged it. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave her and check again tomorrow"
+    },
+    {
+     "key": "B",
+     "text": "Check the lochia and the bladder"
+    },
+    {
+     "key": "C",
+     "text": "Give her a hot drink and let her sleep"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to stop breastfeeding"
+    }
+   ],
+   "answer": "B",
+   "rationale": "If the fundus is boggy the nurse massages it, assesses the lochia and the bladder, since a full bladder can make the uterus boggy and raised.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting risks bleeding"
+    },
+    {
+     "key": "C",
+     "rationale": "rest does not fix atony"
+    },
+    {
+     "key": "D",
+     "rationale": "breastfeeding helps the uterus contract"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.899, p.907",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The uterus and lochia after birth",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0023",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-a",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Lani, 2 days after birth at a lying-in clinic, was taught how to prevent constipation. Which finding at her next check shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She drinks more water, walks, eats fibre and has had a bowel movement"
+    },
+    {
+     "key": "B",
+     "text": "She avoids the toilet for fear of her stitches"
+    },
+    {
+     "key": "C",
+     "text": "She stays in bed most of the day"
+    },
+    {
+     "key": "D",
+     "text": "She drinks less water each day so that she can avoid the toilet"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Constipation is prevented by fluids, fibre and ambulation; fear of stitches can stop a bowel movement.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fear delays bowel movement"
+    },
+    {
+     "key": "C",
+     "rationale": "less activity worsens it"
+    },
+    {
+     "key": "D",
+     "rationale": "less water worsens it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.908, p.902",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breasts, bladder, bowel, blood and weight after birth",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0224",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-a",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health centre is making a handout on lochia for new mothers. Which content plan is most accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bright red bleeding for all six weeks is normal and needs no report"
+    },
+    {
+     "key": "B",
+     "text": "Lochia should stop by the second day; any later bleeding is a problem"
+    },
+    {
+     "key": "C",
+     "text": "A foul smell is normal after birth and does not need a report"
+    },
+    {
+     "key": "D",
+     "text": "Red, then pink-brown, then yellow-white; report heavy soaking, big clots or a bad smell"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Lochia changes from rubra to serosa to alba; soaking a pad in less than an hour is excessive, large clots need evaluation and a foul odour may mean infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "red lochia does not last six weeks"
+    },
+    {
+     "key": "B",
+     "rationale": "lochia lasts weeks"
+    },
+    {
+     "key": "C",
+     "rationale": "a foul smell may mean infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.900, p.908",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The uterus and lochia after birth",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0626",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-a",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the fundus sit lower each day after birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The uterus slides down into the vagina each day"
+    },
+    {
+     "key": "B",
+     "text": "The full bladder pushes the uterus lower each day"
+    },
+    {
+     "key": "C",
+     "text": "The uterus shrinks about 1 cm a day"
+    },
+    {
+     "key": "D",
+     "text": "The abdominal muscles squeeze it lower each day"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The uterus involutes about 1 cm per day and is within the pelvis by about day 10.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it does not slide into the vagina"
+    },
+    {
+     "key": "B",
+     "rationale": "a full bladder raises it"
+    },
+    {
+     "key": "D",
+     "rationale": "muscles do not push it down"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.899",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The uterus and lochia after birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0627",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-a",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "On about which postpartum day does milk usually change from colostrum to more plentiful milk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Day 2 or 3"
+    },
+    {
+     "key": "B",
+     "text": "Day 10"
+    },
+    {
+     "key": "C",
+     "text": "Day 21"
+    },
+    {
+     "key": "D",
+     "text": "Day 40"
+    }
+   ],
+   "answer": "A",
+   "rationale": "At about postpartum day 2 or 3, milk changes from colostrum to thinner milk with more volume.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "day 10 is too late"
+    },
+    {
+     "key": "C",
+     "rationale": "day 21 is far too late"
+    },
+    {
+     "key": "D",
+     "rationale": "day 40 is far too late"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.898",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breasts, bladder, bowel, blood and weight after birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0628",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-a",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Lea plans postnatal visits for a healthy mother who gave birth at home in a remote barangay. Which schedule fits WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A first contact within 24 hours, then three more by week six"
+    },
+    {
+     "key": "B",
+     "text": "One home visit when the baby is about a month old"
+    },
+    {
+     "key": "C",
+     "text": "Visits whenever the mother feels ill or worried"
+    },
+    {
+     "key": "D",
+     "text": "A single visit at the clinic when the baby is six months old"
+    }
+   ],
+   "answer": "A",
+   "rationale": "If birth is at home, the first postnatal contact is as early as possible within 24 hours, with at least three more contacts: 48 to 72 hours, 7 to 14 days, and week six.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the first contact is within 24 hours"
+    },
+    {
+     "key": "C",
+     "rationale": "routine contacts are for every mother"
+    },
+    {
+     "key": "D",
+     "rationale": "six months is too late"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Maternal and Newborn Care For…, 2022",
+     "page": "p.15",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is the puerperium?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0654",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On postpartum day 2, Joy's calf on one leg is swollen, red, warm and painful. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Massage the calf to ease the pain"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to walk more on that leg"
+    },
+    {
+     "key": "C",
+     "text": "Report it at once as a possible clot"
+    },
+    {
+     "key": "D",
+     "text": "Apply heat and recheck tomorrow"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Single-leg oedema with a painful red warm area suggests DVT, which can cause pulmonary embolism; it is reported promptly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "massage is not the action for a possible clot"
+    },
+    {
+     "key": "B",
+     "rationale": "walking does not treat a clot"
+    },
+    {
+     "key": "D",
+     "rationale": "delay is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.909",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breasts, bladder, bowel, blood and weight after birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0811",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Fe, who is not breastfeeding, has full, painful breasts on day 3. What should the nurse advise first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wear a firm, well-fitting bra and use cold packs"
+    },
+    {
+     "key": "B",
+     "text": "Pump the breasts often to empty them fully"
+    },
+    {
+     "key": "C",
+     "text": "Stand facing a warm shower"
+    },
+    {
+     "key": "D",
+     "text": "Massage the breasts with warm oil"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For those not breastfeeding, a tight, supportive bra and cold compresses reduce milk; warm water stimulates letdown.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pumping increases supply"
+    },
+    {
+     "key": "C",
+     "rationale": "warm water stimulates letdown"
+    },
+    {
+     "key": "D",
+     "rationale": "warmth stimulates milk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.898, p.899",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breasts, bladder, bowel, blood and weight after birth",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

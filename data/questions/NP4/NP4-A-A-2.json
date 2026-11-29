@@ -1,0 +1,1720 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-A-2",
+ "questions": [
+  {
+   "id": "Q-NP4-0003",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can clients with liver cirrhosis bleed from the oesophagus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The stomach acid is stronger in cirrhosis"
+    },
+    {
+     "key": "B",
+     "text": "The oesophagus muscle weakens and tears"
+    },
+    {
+     "key": "C",
+     "text": "Raised pressure enlarges veins in the oesophagus"
+    },
+    {
+     "key": "D",
+     "text": "Vitamin C is lost in cirrhosis"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Cirrhosis can cause portal hypertension, which enlarges veins in the oesophagus called varices; these can bleed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "acid is not the cause of variceal bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "the problem is the veins, not muscle tears"
+    },
+    {
+     "key": "D",
+     "rationale": "vitamin C lack causes gum bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.818",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1648",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bleeding veins of the esophagus",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0008",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 60, has a hiatal hernia and takes a proton pump inhibitor. He asks whether he can stop the medicine once his heartburn stops. What should the nurse tell him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop it as soon as the heartburn is gone"
+    },
+    {
+     "key": "B",
+     "text": "Take it only after large meals"
+    },
+    {
+     "key": "C",
+     "text": "Double the dose on bad days"
+    },
+    {
+     "key": "D",
+     "text": "Keep taking it and ask the provider before stopping"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hiatal hernia symptoms are managed with proton pump inhibitors and lifestyle changes; medicine changes are made with the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping early may bring symptoms back"
+    },
+    {
+     "key": "B",
+     "rationale": "it is taken as prescribed"
+    },
+    {
+     "key": "C",
+     "rationale": "dose changes are for the provider"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1633",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hiatal hernia",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0013",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Pedro, 79, coughs and clears his throat each time he drinks water at lunch. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the drink and report for a swallow check"
+    },
+    {
+     "key": "B",
+     "text": "Give him more water to clear his throat"
+    },
+    {
+     "key": "C",
+     "text": "Have him lie flat to rest after lunch"
+    },
+    {
+     "key": "D",
+     "text": "Give the rest of his pills with water"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Coughing with thin liquids signals unsafe swallowing; liquids may need thickening and a speech pathologist assesses swallowing to prevent aspiration.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "more thin water raises aspiration risk"
+    },
+    {
+     "key": "C",
+     "rationale": "lying flat after eating raises risk"
+    },
+    {
+     "key": "D",
+     "rationale": "thin liquids with pills add risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.936",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Swallowing difficulty",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0019",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a head and neck surgery ward in Manila has four clients after mouth cancer surgery. Which client should be seen first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client who wants a pen to write a question"
+    },
+    {
+     "key": "B",
+     "text": "A client sad about changes to his face"
+    },
+    {
+     "key": "C",
+     "text": "A client with noisy breathing and swelling of the neck"
+    },
+    {
+     "key": "D",
+     "text": "A client asking when he can eat by mouth"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After mouth cancer surgery, keeping a clear airway is the first priority; noisy breathing and neck swelling need immediate assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a pen request is a communication need"
+    },
+    {
+     "key": "B",
+     "rationale": "emotional support follows airway needs"
+    },
+    {
+     "key": "D",
+     "rationale": "eating questions can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.793",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the mouth and esophagus: nursing care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0024",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 58, had dysphagia from a narrowed oesophagus and was started on a soft diet and reflux treatment. Which finding best shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He now has pain each time he swallows"
+    },
+    {
+     "key": "B",
+     "text": "He has lost more weight this month"
+    },
+    {
+     "key": "C",
+     "text": "He coughs when he drinks water"
+    },
+    {
+     "key": "D",
+     "text": "He swallows soft foods safely and keeps his weight"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Reflux can narrow the oesophagus and cause dysphagia; texture changes aim for safe swallowing and adequate nutrition, shown by no choking and steady weight.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "painful swallowing is a worsening sign"
+    },
+    {
+     "key": "B",
+     "rationale": "weight loss shows poor intake"
+    },
+    {
+     "key": "C",
+     "rationale": "coughing with drinks suggests aspiration"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.936, p.937",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Achalasia and narrowing of the esophagus",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0104",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the client with acid reflux taught to stop eating three hours before bed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lying down full lets acid flow back up"
+    },
+    {
+     "key": "B",
+     "text": "Late meals cause weight gain only"
+    },
+    {
+     "key": "C",
+     "text": "Food at night makes the stomach make less acid"
+    },
+    {
+     "key": "D",
+     "text": "Night meals speed up digestion"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Eating close to bedtime and lying down lets stomach contents flow back into the oesophagus, so food is stopped three hours before bed and the head of the bed is raised.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the concern is reflux, not only weight"
+    },
+    {
+     "key": "C",
+     "rationale": "food does not lower acid at night"
+    },
+    {
+     "key": "D",
+     "rationale": "night meals do not speed digestion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1566, p.1570",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0109",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 72, has had a sore on his tongue for three weeks that does not heal. He smokes and drinks. After noting this, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him to rinse with salt water and wait"
+    },
+    {
+     "key": "B",
+     "text": "Report the sore to the provider for further checking"
+    },
+    {
+     "key": "C",
+     "text": "Teach him to brush the sore harder"
+    },
+    {
+     "key": "D",
+     "text": "Reassure him that mouth sores are common"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Oral cancer is suspected when a mouth sore does not heal in 2 weeks or more, and tobacco and heavy alcohol raise the risk; findings are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting delays diagnosis"
+    },
+    {
+     "key": "C",
+     "rationale": "harder brushing injures tissue"
+    },
+    {
+     "key": "D",
+     "rationale": "a non-healing sore is a warning sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.792",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Mouth inflammation, infections and tooth and gum disease",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0110",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 50, has a nasogastric tube connected to suction after surgery. What should the nurse teach him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The tube feeds him, so he can stop eating"
+    },
+    {
+     "key": "B",
+     "text": "He may tighten the tape himself if it feels loose"
+    },
+    {
+     "key": "C",
+     "text": "It drains his stomach; do not pull it"
+    },
+    {
+     "key": "D",
+     "text": "Pull the tube out a little if his throat is sore"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Stomach decompression uses suction through an NG tube to remove stomach contents; the nose is checked for pressure damage and the tube is kept secure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a suction tube is not for feeding"
+    },
+    {
+     "key": "B",
+     "rationale": "securing the tube is the nurse's task"
+    },
+    {
+     "key": "D",
+     "rationale": "moving the tube risks displacing it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.481, p.479",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.798",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nasogastric tubes for drainage, and care after surgery on the esophagus",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0115",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 55, has cirrhosis and is vomiting blood with a falling blood pressure. The nurse is working with a nursing aide. Which task may go to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Monitoring his blood pressure trend and deciding when to call"
+    },
+    {
+     "key": "B",
+     "text": "Assessing his level of consciousness"
+    },
+    {
+     "key": "C",
+     "text": "Inserting the nasogastric tube"
+    },
+    {
+     "key": "D",
+     "text": "Bringing emergency equipment and fresh linen to the bedside"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fetching supplies may go to an aide; judging vital signs, assessing consciousness and inserting tubes are nursing tasks in an unstable client.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "judging trends needs clinical reasoning"
+    },
+    {
+     "key": "B",
+     "rationale": "assessment is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "tube insertion is a skilled nursing task"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1436",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bleeding veins of the esophagus",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0120",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 58, has a hiatal hernia and is on a surgical ward. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Raising the head of her bed before she sleeps"
+    },
+    {
+     "key": "B",
+     "text": "Teaching her about foods that worsen reflux"
+    },
+    {
+     "key": "C",
+     "text": "Checking her vomit for blood and deciding on a report"
+    },
+    {
+     "key": "D",
+     "text": "Assessing her pain after meals"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Positioning, such as raising the head of the bed, may go to an aide; teaching, judging findings and assessing pain need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "teaching is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "judging findings needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "pain assessment is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1633",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hiatal hernia",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0125",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ramos, 76, has dysphagia after a stroke and a swallow study shows she aspirates thin liquids. Which meal plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clear liquids only for several months"
+    },
+    {
+     "key": "B",
+     "text": "Thickened liquids and soft foods, sitting upright"
+    },
+    {
+     "key": "C",
+     "text": "Regular diet with thin water through a straw"
+    },
+    {
+     "key": "D",
+     "text": "Nothing by mouth for good"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Thickening liquids slows their flow and improves swallowing for clients who aspirate thin liquids; texture-modified diets are planned with a speech pathologist.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clear liquids cannot be kept up long term"
+    },
+    {
+     "key": "C",
+     "rationale": "thin water is what she aspirates"
+    },
+    {
+     "key": "D",
+     "rationale": "a modified diet allows safe eating"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.936, p.937",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Swallowing difficulty",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0206",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 62, has mouth cancer and is having radiation. He has pain and eats little. What should the nurse do about his pain medicine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the pain medicine before meals"
+    },
+    {
+     "key": "B",
+     "text": "Hold pain medicine to avoid side effects"
+    },
+    {
+     "key": "C",
+     "text": "Give pain medicine only at bedtime"
+    },
+    {
+     "key": "D",
+     "text": "Wait until he asks twice before giving it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pain relief and nutrition are priorities in oral cancer, and pain medicine given before mealtime helps intake.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "holding it leaves pain that stops eating"
+    },
+    {
+     "key": "C",
+     "rationale": "bedtime dosing misses mealtimes"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting leaves pain untreated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.793",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.486",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the mouth and esophagus: nursing care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0211",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ocampo, 60, says food now sticks in her chest and she has lost weight. It is getting worse each month. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to drink soda to push food down"
+    },
+    {
+     "key": "B",
+     "text": "Report these signs for prompt testing"
+    },
+    {
+     "key": "C",
+     "text": "Advise her to eat bigger bites"
+    },
+    {
+     "key": "D",
+     "text": "Tell her this is normal with ageing"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Progressive dysphagia and unexplained weight loss are alarm signs that need immediate action, and a barium swallow can check for narrowing, tumours or achalasia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fizzy drinks are not a treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "bigger bites worsen sticking"
+    },
+    {
+     "key": "D",
+     "rationale": "these are alarm signs, not ageing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.802",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Achalasia and narrowing of the esophagus",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0216",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 55, has heartburn, is obese, smokes and takes nitroglycerin. Which finding is a risk factor for his reflux disease that he can change?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His age"
+    },
+    {
+     "key": "B",
+     "text": "His sex"
+    },
+    {
+     "key": "C",
+     "text": "His smoking"
+    },
+    {
+     "key": "D",
+     "text": "His past heart attack"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Smoking, obesity and alcohol are risk factors for GERD that can be changed; smoking also relaxes the lower oesophageal sphincter.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "age cannot be changed"
+    },
+    {
+     "key": "B",
+     "rationale": "sex cannot be changed"
+    },
+    {
+     "key": "D",
+     "rationale": "a past heart attack cannot be changed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1561, p.1570",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0221",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Remedios, 70, has brown and black spots on several teeth and pain when eating sweets. She has diabetes and a dry mouth. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oral cancer"
+    },
+    {
+     "key": "B",
+     "text": "A jaw joint disorder"
+    },
+    {
+     "key": "C",
+     "text": "Normal ageing of the teeth"
+    },
+    {
+     "key": "D",
+     "text": "Dental caries"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Dental caries cause tooth pain with hot, cold or sweet foods and brown, black or white staining; diabetes, dry mouth and age raise the risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "oral cancer is a non-healing sore or patch"
+    },
+    {
+     "key": "B",
+     "rationale": "jaw joint disorders cause jaw pain and clicking"
+    },
+    {
+     "key": "C",
+     "rationale": "caries are a disease, not normal ageing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.791",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Mouth inflammation, infections and tooth and gum disease",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0222",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 55, has an NG tube to suction after surgery. Which finding shows the tube is being cared for well?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her nose skin is intact and the tube is secure"
+    },
+    {
+     "key": "B",
+     "text": "There is redness and a sore on her nostril"
+    },
+    {
+     "key": "C",
+     "text": "The tube is curled in her mouth"
+    },
+    {
+     "key": "D",
+     "text": "The tape is loose and the tube has moved"
+    }
+   ],
+   "answer": "A",
+   "rationale": "NG tube checks include intact skin on the nose, a securely attached tube and no curling of the tube in the mouth.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a nostril sore shows pressure damage"
+    },
+    {
+     "key": "C",
+     "rationale": "a curled tube is out of place"
+    },
+    {
+     "key": "D",
+     "rationale": "a loose, moved tube is not secure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.479",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nasogastric tubes for drainage, and care after surgery on the esophagus",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0453",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Diaz, 45, has jaw pain from a temporomandibular disorder. Her provider suggests NSAIDs. What else should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid hard foods and gum; use heat or cold"
+    },
+    {
+     "key": "B",
+     "text": "Chew gum often to strengthen the jaw"
+    },
+    {
+     "key": "C",
+     "text": "Take the NSAID with no food at all"
+    },
+    {
+     "key": "D",
+     "text": "Clench the jaw to stretch the muscles"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Teaching for jaw joint disorders includes avoiding hard foods, cutting down jaw clenching and gum chewing, heat or cold, NSAIDs, and gentle stretching.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "gum chewing strains the joint"
+    },
+    {
+     "key": "C",
+     "rationale": "the teaching does not include taking it without food"
+    },
+    {
+     "key": "D",
+     "rationale": "clenching worsens the disorder"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.795",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Mouth inflammation, infections and tooth and gum disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0454",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Gomez, 70, has a chewing problem and a new order for a mechanical soft diet. What should the nurse do first when his tray arrives?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him nuts and raw vegetables for fibre"
+    },
+    {
+     "key": "B",
+     "text": "Check the food is soft and finely chopped"
+    },
+    {
+     "key": "C",
+     "text": "Cut the food into large pieces"
+    },
+    {
+     "key": "D",
+     "text": "Let him eat quickly so it stays warm"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A mechanical soft diet is processed to a soft texture, with meat and vegetables chopped or ground; clients chew slowly and eat small, frequent meals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nuts and raw vegetables are hard to chew"
+    },
+    {
+     "key": "C",
+     "rationale": "large pieces are unsafe for his chewing"
+    },
+    {
+     "key": "D",
+     "rationale": "slow, careful chewing is taught"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.937",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Swallowing difficulty",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0455",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan, 48, has taken pantoprazole for GERD for years. She now has muscle cramps and a low magnesium level. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A sign that her reflux is cured"
+    },
+    {
+     "key": "B",
+     "text": "An allergy to the medicine"
+    },
+    {
+     "key": "C",
+     "text": "A known effect of this medicine"
+    },
+    {
+     "key": "D",
+     "text": "A normal finding in reflux disease"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Long-term proton pump inhibitor therapy can cause low magnesium, and some cause vitamin B12 deficiency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "low magnesium is not a sign of cure"
+    },
+    {
+     "key": "B",
+     "rationale": "an allergy is not described this way"
+    },
+    {
+     "key": "D",
+     "rationale": "low magnesium is not a reflux sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.803",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0456",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ben, 88, cannot brush his own teeth after a stroke. Which mouth-care task may the nurse hand to a trained nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessing his mouth for sores that do not heal"
+    },
+    {
+     "key": "B",
+     "text": "Teaching his family about oral cancer signs"
+    },
+    {
+     "key": "C",
+     "text": "Deciding whether his gum bleeding needs a report"
+    },
+    {
+     "key": "D",
+     "text": "Brushing his teeth and putting gel on his lips"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Mouth care for a client who cannot do it, with a soft brush and lip gel, is hygiene care an aide may do; assessing, teaching and judging stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "assessing for warning signs is a nursing role"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "judging a finding needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.791",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Mouth inflammation, infections and tooth and gum disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0457",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is a hiatal hernia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Part of the stomach bulging up through the diaphragm"
+    },
+    {
+     "key": "B",
+     "text": "Bowel bulging through the groin canal"
+    },
+    {
+     "key": "C",
+     "text": "A bulge in the wall of the abdomen"
+    },
+    {
+     "key": "D",
+     "text": "A tear in the lining of the oesophagus"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A hiatal hernia is when part of the stomach bulges through the opening of the diaphragm, the esophageal hiatus.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this describes an inguinal hernia"
+    },
+    {
+     "key": "C",
+     "rationale": "this describes a ventral hernia"
+    },
+    {
+     "key": "D",
+     "rationale": "a tear is not a hernia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1621",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hiatal hernia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0458",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients are waiting at a stomach and bowel clinic in Iloilo City. Whose problem should the nurse look into first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with mild heartburn after coffee"
+    },
+    {
+     "key": "B",
+     "text": "A client with worsening swallowing and weight loss"
+    },
+    {
+     "key": "C",
+     "text": "A client asking about a low-acid diet"
+    },
+    {
+     "key": "D",
+     "text": "A client whose reflux is controlled with medicine"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Swallowing that keeps getting worse with unexplained weight loss is an alarm sign that needs immediate action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild heartburn after a trigger is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "diet questions can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "controlled reflux is stable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.802",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Achalasia and narrowing of the esophagus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0459",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 60, has known varices and suddenly vomits a large amount of bright red blood. His blood pressure is 82/50. The nurse has called for help. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him water to rinse his mouth"
+    },
+    {
+     "key": "B",
+     "text": "Walk him to the bathroom to clean up"
+    },
+    {
+     "key": "C",
+     "text": "Keep his airway clear and support circulation"
+    },
+    {
+     "key": "D",
+     "text": "Give him his oral medicines now"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Acute variceal bleeding brings low blood pressure and bloody vomit; care keeps him haemodynamically stable with the airway protected while the team treats the bleed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nothing goes by mouth during active bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "walking is unsafe with low blood pressure"
+    },
+    {
+     "key": "D",
+     "rationale": "oral medicines are not given during active bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1436, p.802",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bleeding veins of the esophagus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0460",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Navarro, 62, has a hiatal hernia and reflux. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mild heartburn after a spicy meal"
+    },
+    {
+     "key": "B",
+     "text": "Burping after eating"
+    },
+    {
+     "key": "C",
+     "text": "Feeling better with the head of the bed raised"
+    },
+    {
+     "key": "D",
+     "text": "Vomit that contains blood"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Blood in the vomit or stool may mean erosive reflux and is reported; GI bleeding is a high priority.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild heartburn after a trigger food is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "burping is a common symptom"
+    },
+    {
+     "key": "C",
+     "rationale": "relief with raising the head of bed is a good sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1570",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.802",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hiatal hernia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0461",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a known risk factor for cancer of the mouth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tobacco use"
+    },
+    {
+     "key": "B",
+     "text": "Drinking milk"
+    },
+    {
+     "key": "C",
+     "text": "Eating fruit"
+    },
+    {
+     "key": "D",
+     "text": "Brushing twice a day"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Risk factors for oral cancer include tobacco use, heavy alcohol use, HPV and too much sun on the lips.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "milk is not a listed risk"
+    },
+    {
+     "key": "C",
+     "rationale": "fruit is not a listed risk"
+    },
+    {
+     "key": "D",
+     "rationale": "brushing protects the mouth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.792",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the mouth and esophagus: nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0462",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 60, has an NG tube draining his stomach after bowel surgery. Which of his statements shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I can eat a full meal while the suction is on"
+    },
+    {
+     "key": "B",
+     "text": "I will report soreness of my nose"
+    },
+    {
+     "key": "C",
+     "text": "I will pull the tube out a little whenever it bothers me"
+    },
+    {
+     "key": "D",
+     "text": "The tube is giving me my food"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An NG tube for decompression removes stomach contents by suction; the nose is checked for pressure damage and the tube is not moved by the client.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "food is not taken while stomach contents are suctioned"
+    },
+    {
+     "key": "C",
+     "rationale": "moving the tube risks displacement"
+    },
+    {
+     "key": "D",
+     "rationale": "a decompression tube does not deliver food"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.481, p.479",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nasogastric tubes for drainage, and care after surgery on the esophagus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0463",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse give a client a pen and paper after an operation for mouth cancer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Writing keeps his hands and fingers exercised"
+    },
+    {
+     "key": "B",
+     "text": "It is required for his discharge papers"
+    },
+    {
+     "key": "C",
+     "text": "He may not be able to speak for a while"
+    },
+    {
+     "key": "D",
+     "text": "Writing at night helps him fall asleep"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After mouth cancer surgery the client may be unable to speak, so the nurse makes sure a pen and paper are at hand to communicate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "exercise is not the purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "it is for communication, not paperwork"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not for sleep"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.793",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the mouth and esophagus: nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0464",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 48, will have an NG tube for decompression after surgery. What does the nurse teach her before surgery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The tube will feed her a full diet"
+    },
+    {
+     "key": "B",
+     "text": "The tube will be placed through her mouth while awake"
+    },
+    {
+     "key": "C",
+     "text": "She can adjust the suction herself"
+    },
+    {
+     "key": "D",
+     "text": "The tube drains her stomach; do not pull it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A decompression NG tube removes stomach contents by suction; orogastric tubes are avoided in conscious clients because they cause gagging.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a suction tube does not feed her"
+    },
+    {
+     "key": "B",
+     "rationale": "mouth tubes are avoided in awake clients"
+    },
+    {
+     "key": "C",
+     "rationale": "suction is set by the nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.481",
+     "origin": "us_open"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.938",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nasogastric tubes for drainage, and care after surgery on the esophagus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0474",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a dental outreach in Zambales sees four adults. Which client needs referral first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A child with a small stain on one tooth"
+    },
+    {
+     "key": "B",
+     "text": "A smoker with a mouth patch for a month"
+    },
+    {
+     "key": "C",
+     "text": "An adult with mild gum soreness after flossing"
+    },
+    {
+     "key": "D",
+     "text": "An adult whose toothbrush is four months old"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A white or red patch or a sore that has not healed in 2 weeks may be oral cancer, especially in a smoker, and needs prompt referral.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an early stain needs routine dental care"
+    },
+    {
+     "key": "C",
+     "rationale": "mild soreness after flossing is not urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "an old toothbrush needs replacing, not referral"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.792",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Mouth inflammation, infections and tooth and gum disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0676",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Rivera, 58, with cirrhosis, is brought to an emergency room in Iloilo vomiting blood. Her pulse is 128 and blood pressure 80/50. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send her for an ultrasound of the liver"
+    },
+    {
+     "key": "B",
+     "text": "Call for help and support her circulation"
+    },
+    {
+     "key": "C",
+     "text": "Teach her about a low-salt diet"
+    },
+    {
+     "key": "D",
+     "text": "Give her a meal to raise her strength"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Signs of GI bleeding are a high priority and the provider is notified immediately; acute variceal bleeding needs haemodynamic stabilisation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "imaging comes after she is stable"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching waits until she is stable"
+    },
+    {
+     "key": "D",
+     "rationale": "food is not given during active bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.802, p.1436",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bleeding veins of the esophagus",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0681",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 65, has a hiatal hernia. He is obese, strains at stool and has a chronic cough. What should the nurse teach first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lift heavy loads to strengthen the belly muscles"
+    },
+    {
+     "key": "B",
+     "text": "Eat a large meal just before bed"
+    },
+    {
+     "key": "C",
+     "text": "Avoid straining and work toward weight loss"
+    },
+    {
+     "key": "D",
+     "text": "Lie flat right after meals"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Raised abdominal pressure from obesity, straining and chronic cough is a risk for hiatal hernia; avoiding straining and losing weight lower this pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lifting raises belly pressure"
+    },
+    {
+     "key": "B",
+     "rationale": "eating before bed worsens reflux"
+    },
+    {
+     "key": "D",
+     "rationale": "lying flat after meals worsens reflux"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1625, p.1570",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hiatal hernia",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

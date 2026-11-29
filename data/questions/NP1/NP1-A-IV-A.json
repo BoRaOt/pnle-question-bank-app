@@ -1,0 +1,6124 @@
+{
+ "subject": "NP1",
+ "tos_line": "NP1-A-IV-A",
+ "questions": [
+  {
+   "id": "Q-NP1-0061",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which two of WHO's six health system building blocks are cross-cutting, giving the basis for policy and regulation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hospital beds and the ambulances of the town"
+    },
+    {
+     "key": "B",
+     "text": "Medicines and vaccines"
+    },
+    {
+     "key": "C",
+     "text": "Nurses and doctors"
+    },
+    {
+     "key": "D",
+     "text": "Leadership and governance, and health information"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO names leadership and governance and health information systems as the cross-cutting components.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "beds and ambulances are not blocks"
+    },
+    {
+     "key": "B",
+     "rationale": "medical products are one block, not cross-cutting"
+    },
+    {
+     "key": "C",
+     "rationale": "the workforce is one block, not cross-cutting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.9",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0062",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which four agencies are represented in a Malasakit Center?",
+   "options": [
+    {
+     "key": "A",
+     "text": "DOH, DepEd, DILG and PNP"
+    },
+    {
+     "key": "B",
+     "text": "PRC, CHED, DOH and DOLE"
+    },
+    {
+     "key": "C",
+     "text": "PhilHealth, SSS, GSIS and Pag-IBIG"
+    },
+    {
+     "key": "D",
+     "text": "DOH, DSWD, PCSO and PhilHealth"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Each Malasakit Center has representatives from the DOH, DSWD, PCSO and PhilHealth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "DepEd, DILG and PNP are not in it"
+    },
+    {
+     "key": "B",
+     "rationale": "PRC, CHED and DOLE are not in it"
+    },
+    {
+     "key": "C",
+     "rationale": "SSS, GSIS and Pag-IBIG are not in it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0072",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family in Cebu asks Nurse Pat whether they may use a private clinic as their primary care provider. What is true of the health system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Public and private providers both deliver care"
+    },
+    {
+     "key": "B",
+     "text": "Only government clinics may give primary care"
+    },
+    {
+     "key": "C",
+     "text": "Private clinics are outside the health system"
+    },
+    {
+     "key": "D",
+     "text": "Families may not choose their provider"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The health system delivers care through both public and private providers.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "private providers are part of the system"
+    },
+    {
+     "key": "C",
+     "rationale": "they are not outside it"
+    },
+    {
+     "key": "D",
+     "rationale": "choice is part of the system"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0162",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What role does the DOH now have under devolution?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Steward and provider of specific services"
+    },
+    {
+     "key": "B",
+     "text": "The sole provider of every health service in the country"
+    },
+    {
+     "key": "C",
+     "text": "A private insurer of hospitals"
+    },
+    {
+     "key": "D",
+     "text": "A school for nurses"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH changed from sole provider to provider of specific services, helping LGUs and partners.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is no longer the sole provider"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not an insurer"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not a school"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0173",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A new nurse joins a rural health unit in Capiz. Who leads the unit and supervises its programs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay captain"
+    },
+    {
+     "key": "B",
+     "text": "The newest staff nurse"
+    },
+    {
+     "key": "C",
+     "text": "The municipal health officer"
+    },
+    {
+     "key": "D",
+     "text": "The PhilHealth officer"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The RHU is led by a city or municipal health officer who formulates and supervises health programs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the captain leads the barangay, not the RHU"
+    },
+    {
+     "key": "B",
+     "rationale": "a new nurse does not lead the unit"
+    },
+    {
+     "key": "D",
+     "rationale": "PhilHealth does not run the RHU"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0263",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What role do local government units play in the local health system under devolution?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Observers with no health duties in the town"
+    },
+    {
+     "key": "B",
+     "text": "Suppliers of private insurance"
+    },
+    {
+     "key": "C",
+     "text": "Licensers of nurses"
+    },
+    {
+     "key": "D",
+     "text": "Stewards who enforce local health ordinances"
+    }
+   ],
+   "answer": "D",
+   "rationale": "LGUs serve as stewards of the local health system and formulate and enforce local health policies and ordinances.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they have duties"
+    },
+    {
+     "key": "B",
+     "rationale": "PhilHealth is the insurer"
+    },
+    {
+     "key": "C",
+     "rationale": "the PRC licenses nurses"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0274",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay health worker paid by the municipality asks whether RA 7305 covers him. What does the law say about who is a health worker?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only doctors and nurses"
+    },
+    {
+     "key": "B",
+     "text": "Only hospital staff"
+    },
+    {
+     "key": "C",
+     "text": "Only workers with 10 years of service"
+    },
+    {
+     "key": "D",
+     "text": "All persons in health and health-related work"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Health workers under RA 7305 are all persons engaged in health and health-related work.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not limited to doctors and nurses"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not limited to hospitals"
+    },
+    {
+     "key": "C",
+     "rationale": "service length is not the test"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0357",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "For three months the rural health unit has run out of blood pressure tablets. The nurse learns the town cut its health budget this year. Which building block of the health system is the root of the shortage?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Access to essential medicines"
+    },
+    {
+     "key": "B",
+     "text": "Health workforce"
+    },
+    {
+     "key": "C",
+     "text": "Financing"
+    },
+    {
+     "key": "D",
+     "text": "Health information systems"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Financing is a key input; the missing tablets are only the visible output of the cut budget.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the visible gap, not its root"
+    },
+    {
+     "key": "B",
+     "rationale": "staff are not the problem here"
+    },
+    {
+     "key": "D",
+     "rationale": "records are not the problem here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.9",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0358",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A provincial health office is starting a dengue program in its towns. Its officer asks the nurse what to request from the Department of Health under its redirected role. Which plan fits that role best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the DOH to hire and run the program's staff"
+    },
+    {
+     "key": "B",
+     "text": "Wait until the DOH runs the program in every town"
+    },
+    {
+     "key": "C",
+     "text": "Ask each barangay to write the national standards"
+    },
+    {
+     "key": "D",
+     "text": "Ask the DOH for standards, training and logistic support"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Under EO 102 the DOH is the technical authority and a capacity-builder of local governments, not their staff.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "local governments run their own services"
+    },
+    {
+     "key": "B",
+     "rationale": "the province leads; the DOH assists"
+    },
+    {
+     "key": "C",
+     "rationale": "standards are the DOH's job"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.1, p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0359",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which law devolved the delivery of health services to local governments?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RA 7160, the Local Government Code"
+    },
+    {
+     "key": "B",
+     "text": "RA 7305, the Magna Carta of Public Health Workers"
+    },
+    {
+     "key": "C",
+     "text": "RA 11223, the Universal Health Care Act"
+    },
+    {
+     "key": "D",
+     "text": "RA 10606, the National Health Insurance Act"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The Local Government Code of 1991, RA 7160, devolved health service delivery to local governments.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it protects health workers"
+    },
+    {
+     "key": "C",
+     "rationale": "it set up universal coverage"
+    },
+    {
+     "key": "D",
+     "rationale": "it amended the PhilHealth law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0360",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit now has enough nurses and medicines, but patient records go missing every month. The nurse has reported this to the municipal health officer. What should the team set up next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A request for two more nurses"
+    },
+    {
+     "key": "B",
+     "text": "A reliable system to file and track every visit"
+    },
+    {
+     "key": "C",
+     "text": "A second store of medicines"
+    },
+    {
+     "key": "D",
+     "text": "A larger health budget for the year"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The weak block is health information; every provider must keep a health information system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "staff are already enough"
+    },
+    {
+     "key": "C",
+     "rationale": "medicines are already enough"
+    },
+    {
+     "key": "D",
+     "rationale": "money is not the gap named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.10",
+     "origin": "philippine"
+    },
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0361",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a barangay health station have no catchment area of its own?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It serves only emergencies and accidents"
+    },
+    {
+     "key": "B",
+     "text": "It only supports the rural health unit"
+    },
+    {
+     "key": "C",
+     "text": "Each household chooses its own area"
+    },
+    {
+     "key": "D",
+     "text": "The provincial hospital holds every area"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The rural health unit leads primary care in its catchment area; the station only augments its services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stations give routine care"
+    },
+    {
+     "key": "C",
+     "rationale": "areas are not chosen by households"
+    },
+    {
+     "key": "D",
+     "rationale": "hospitals receive referrals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.11",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0362",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "In a town with one public health centre and two private clinics, many families go straight to the far hospital. The nurse is asked which plan follows the Universal Health Care Act. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Register each family with a primary care provider they choose"
+    },
+    {
+     "key": "B",
+     "text": "Close both private clinics and send everyone to the centre"
+    },
+    {
+     "key": "C",
+     "text": "Tell families to keep going straight to the far hospital"
+    },
+    {
+     "key": "D",
+     "text": "Charge a small fee at the centre to cut the crowding"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The UHC Act has every Filipino register with a public or private primary care provider who coordinates higher care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the Act includes private providers"
+    },
+    {
+     "key": "C",
+     "rationale": "higher care goes through primary care"
+    },
+    {
+     "key": "D",
+     "rationale": "fees work against the Act's aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0363",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "evaluating",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A new public health nurse spends a month organising the town's immunization work. The municipal health officer checks how the roles now run. Which finding shows the roles match the program manual?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nurse gives every vaccine dose herself"
+    },
+    {
+     "key": "B",
+     "text": "The mayor checks every vaccine card at the station"
+    },
+    {
+     "key": "C",
+     "text": "Midwives give the vaccines while the nurse supervises them"
+    },
+    {
+     "key": "D",
+     "text": "Volunteers give vaccines with no one supervising them"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The manual names midwives the prime providers of immunization and nurses their supervisors, under the municipal health officer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "midwives are the prime providers"
+    },
+    {
+     "key": "B",
+     "rationale": "the mayor does not run sessions"
+    },
+    {
+     "key": "D",
+     "rationale": "volunteers are supervised by midwives"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.159",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0364",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A boy seen at the rural health unit needs specialised surgery that the unit and the district hospital cannot give. The nurse prepares the referral through the network. Where should the network refer him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Back to his barangay health station"
+    },
+    {
+     "key": "B",
+     "text": "To a private pharmacy in town"
+    },
+    {
+     "key": "C",
+     "text": "To the provincial health office"
+    },
+    {
+     "key": "D",
+     "text": "To the apex or end-referral facility"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Patients needing specialised care are referred by the provider network to the apex or end-referral hospital.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the station gives basic care"
+    },
+    {
+     "key": "B",
+     "rationale": "a pharmacy cannot operate"
+    },
+    {
+     "key": "C",
+     "rationale": "the office does not operate on patients"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0365",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lorna has served her rural health unit for fifteen continuous years with efficient ratings. Under RA 7305, what monthly longevity pay is she due, as a share of her basic pay?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5 percent"
+    },
+    {
+     "key": "B",
+     "text": "10 percent"
+    },
+    {
+     "key": "C",
+     "text": "15 percent"
+    },
+    {
+     "key": "D",
+     "text": "25 percent"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Longevity pay is 5 percent for every five years of service; fifteen years makes 15 percent.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "counts only one five-year block"
+    },
+    {
+     "key": "B",
+     "rationale": "counts only two blocks"
+    },
+    {
+     "key": "D",
+     "rationale": "that is the hazard allowance figure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0366",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay health worker walks with a grandfather whose wife is admitted to a DOH hospital. He fears the hospital's help desk will want money or a political endorsement before helping. Which fact from the Malasakit Centers Act answers his fear?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A small processing fee is charged per request"
+    },
+    {
+     "key": "B",
+     "text": "A letter from the mayor is needed for help"
+    },
+    {
+     "key": "C",
+     "text": "Help goes first to families of hospital staff"
+    },
+    {
+     "key": "D",
+     "text": "Its services are free of charge and non-partisan"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The law makes Malasakit Centers free of charge, non-partisan, convenient and accessible to patients.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Act makes the centres free"
+    },
+    {
+     "key": "B",
+     "rationale": "the Act makes them non-partisan"
+    },
+    {
+     "key": "C",
+     "rationale": "need, not connection, decides help"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0368",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A midwife is told she will be moved to a far town next week, with no written reason, during election season. She believes the move is unjustified. What should she do first under RA 7305?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Move at once, since transfers are the mayor's choice"
+    },
+    {
+     "key": "B",
+     "text": "Appeal to the Civil Service Commission, which holds the move"
+    },
+    {
+     "key": "C",
+     "text": "Resign and apply for work elsewhere"
+    },
+    {
+     "key": "D",
+     "text": "Join her co-workers in a strike on duty"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A worker who believes a transfer is unjustified may appeal to the Civil Service Commission, which holds the transfer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "transfers need written reasons"
+    },
+    {
+     "key": "C",
+     "rationale": "the Act protects her post"
+    },
+    {
+     "key": "D",
+     "rationale": "no strike while on duty"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.1-2, p.5",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0377",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A district hospital has doctors, funds and medicines in stock. Its out-patient clinic opens only two mornings a week, so many mothers are sent home unseen. Which building block is failing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Financing"
+    },
+    {
+     "key": "B",
+     "text": "Health workforce"
+    },
+    {
+     "key": "C",
+     "text": "Service delivery"
+    },
+    {
+     "key": "D",
+     "text": "Access to essential medicines"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Staff, money and medicines are present; the care itself is not being delivered, so service delivery fails.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the funds are present"
+    },
+    {
+     "key": "B",
+     "rationale": "the doctors are present"
+    },
+    {
+     "key": "D",
+     "rationale": "the medicines are in stock"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.9",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0378",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A micronutrient deficiency is rising in children across many towns of one region. The regional nurse coordinator drafts a response in line with the DOH's roles under EO 102. Which plan fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave each barangay to solve it on its own"
+    },
+    {
+     "key": "B",
+     "text": "Wait for WHO to run a program in the region"
+    },
+    {
+     "key": "C",
+     "text": "Close the town health units and run care from Manila"
+    },
+    {
+     "key": "D",
+     "text": "Run a national nutrition program with the local governments"
+    }
+   ],
+   "answer": "D",
+   "rationale": "EO 102 names the DOH a direct service provider for programs such as micronutrient deficiencies, working with local governments.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a regional problem needs the national program"
+    },
+    {
+     "key": "B",
+     "rationale": "WHO does not run national programs"
+    },
+    {
+     "key": "C",
+     "rationale": "towns keep running their units"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0379",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the devolved set-up, which level of government oversees district hospitals?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The provincial government"
+    },
+    {
+     "key": "B",
+     "text": "The municipal government"
+    },
+    {
+     "key": "C",
+     "text": "The barangay council"
+    },
+    {
+     "key": "D",
+     "text": "PhilHealth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Provincial governments oversee provincial and district hospitals; towns and cities run health units and stations.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "towns run health units and stations"
+    },
+    {
+     "key": "C",
+     "rationale": "barangays run no hospitals"
+    },
+    {
+     "key": "D",
+     "rationale": "PhilHealth pays, it does not run hospitals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0380",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newly trained barangay health worker asks the station nurse how many households the DOH standard gives each health worker. What should the nurse tell her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "10"
+    },
+    {
+     "key": "B",
+     "text": "20"
+    },
+    {
+     "key": "C",
+     "text": "50"
+    },
+    {
+     "key": "D",
+     "text": "100"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH standard for a health station is one barangay health worker per 20 households.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too few for the standard"
+    },
+    {
+     "key": "C",
+     "rationale": "too many for the standard"
+    },
+    {
+     "key": "D",
+     "rationale": "far too many for one worker"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.18",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0381",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does the UHC Act pay for individual care mainly through prepayment, such as social health insurance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To keep private providers out of the system"
+    },
+    {
+     "key": "B",
+     "text": "To charge every patient at the point of care"
+    },
+    {
+     "key": "C",
+     "text": "To make families' health spending predictable"
+    },
+    {
+     "key": "D",
+     "text": "To replace all government health spending"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Act finances individual care mainly through prepayment to ensure predictability of health expenditures.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "private providers are part of the system"
+    },
+    {
+     "key": "B",
+     "rationale": "prepayment avoids paying at the bedside"
+    },
+    {
+     "key": "D",
+     "rationale": "population care stays government-funded"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0382",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "evaluating",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During orientation, new rural health unit staff restate the DOH staffing standards in their own words. The public health nurse listens for errors. Which statement shows correct understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Our town of 20,000 needs one sanitation inspector"
+    },
+    {
+     "key": "B",
+     "text": "Our town of 20,000 needs one public health nurse"
+    },
+    {
+     "key": "C",
+     "text": "Our town of 20,000 needs one public health midwife"
+    },
+    {
+     "key": "D",
+     "text": "Our town of 20,000 needs ten physicians"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The standard is one sanitation inspector per 20,000 people, so a town of 20,000 needs one.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it needs two nurses"
+    },
+    {
+     "key": "C",
+     "rationale": "it needs four midwives"
+    },
+    {
+     "key": "D",
+     "rationale": "it needs one physician"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0383",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A province cannot fill a nurse post on a far island that has been empty for years. The provincial health officer weighs four offers. Which offer follows RA 7305?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A longer tour of duty with no extra pay"
+    },
+    {
+     "key": "B",
+     "text": "A remote assignment allowance and priority for promotion"
+    },
+    {
+     "key": "C",
+     "text": "A transfer there with no written reasons"
+    },
+    {
+     "key": "D",
+     "text": "A rule that she may not leave for ten years"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 7305 gives nurses in remote posts a remote assignment allowance of half their basic pay and priority in promotion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Act adds pay for remote posts"
+    },
+    {
+     "key": "C",
+     "rationale": "transfers need written reasons"
+    },
+    {
+     "key": "D",
+     "rationale": "tours are capped at two years unless she stays"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0384",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A carpenter with a long, costly illness is admitted to a provincial hospital, not a DOH hospital. He is not indigent but cannot pay his bill. What should the nurse do first about Malasakit-type help?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the medical social worker to assess his eligibility"
+    },
+    {
+     "key": "B",
+     "text": "Tell him the help is for DOH hospital patients alone"
+    },
+    {
+     "key": "C",
+     "text": "Send him to PhilHealth to decide his case"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to transfer to a private hospital"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Financially incapacitated patients in other public hospitals may still get help, after the medical social worker's assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "other public hospitals are covered too"
+    },
+    {
+     "key": "C",
+     "rationale": "PhilHealth does not decide eligibility"
+    },
+    {
+     "key": "D",
+     "rationale": "transfer does not solve the bill"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0760",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Abby of Sorsogon must design the role of a new barangay health station under the UHC rules. Which design should she build?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It replaces the rural health unit"
+    },
+    {
+     "key": "B",
+     "text": "It supports population-based services and arranges transport"
+    },
+    {
+     "key": "C",
+     "text": "It becomes a hospital ward"
+    },
+    {
+     "key": "D",
+     "text": "It closes once a hospital opens"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The health station is a subunit of the RHU that augments population-based services and coordinates patient transport.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it supports, not replaces, the RHU"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not a ward"
+    },
+    {
+     "key": "D",
+     "rationale": "it is still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.18",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0814",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The rural health unit in Iloilo needs another midwife. Nurse Lora asks who manages the RHU under devolution. Whom should she approach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The DOH central office only"
+    },
+    {
+     "key": "B",
+     "text": "The municipal government"
+    },
+    {
+     "key": "C",
+     "text": "The provincial hospital"
+    },
+    {
+     "key": "D",
+     "text": "The national PhilHealth office"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Under devolution, municipal and city governments manage the RHUs and barangay health stations.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the DOH sets standards, it does not run the RHU"
+    },
+    {
+     "key": "C",
+     "rationale": "provinces run hospitals"
+    },
+    {
+     "key": "D",
+     "rationale": "PhilHealth pays, it does not staff"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1109",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a rural health unit, the nurse cannot compare a child's weight because last month's records were never kept. Which building block of the health system is weakest here?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Health workforce"
+    },
+    {
+     "key": "B",
+     "text": "Health information systems"
+    },
+    {
+     "key": "C",
+     "text": "Service delivery"
+    },
+    {
+     "key": "D",
+     "text": "Leadership and governance"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Records that let staff compare data over time belong to the health information block.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the nurse is present; the records are missing"
+    },
+    {
+     "key": "C",
+     "rationale": "the weighing still happens"
+    },
+    {
+     "key": "D",
+     "rationale": "rules exist; the data do not"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1110",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A province has hospitals, nurses and funds, but no one sets standards or plans where services should go. Which building block is missing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Financing"
+    },
+    {
+     "key": "B",
+     "text": "Health workforce"
+    },
+    {
+     "key": "C",
+     "text": "Service delivery"
+    },
+    {
+     "key": "D",
+     "text": "Leadership and governance"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Setting standards and planning belong to leadership and governance, which steers all other blocks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the funds are there"
+    },
+    {
+     "key": "B",
+     "rationale": "the nurses are there"
+    },
+    {
+     "key": "C",
+     "rationale": "services run without direction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.9",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1111",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A municipal health officer wants a national standard for how her rural health unit should screen for tuberculosis. Which office should she expect it from?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Department of Health"
+    },
+    {
+     "key": "B",
+     "text": "The municipal mayor's office"
+    },
+    {
+     "key": "C",
+     "text": "The barangay health station"
+    },
+    {
+     "key": "D",
+     "text": "The provincial hospital"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH sets national policies and standards and is the technical authority on disease control.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the mayor runs services but does not set national standards"
+    },
+    {
+     "key": "C",
+     "rationale": "the station delivers care"
+    },
+    {
+     "key": "D",
+     "rationale": "the hospital receives referrals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH CHD Cordillera Program Briefer, DOH, 2020",
+     "page": "p.11",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1112",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which of these is a role Executive Order 102 gives the DOH?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hiring every barangay health worker"
+    },
+    {
+     "key": "B",
+     "text": "Running every rural health unit"
+    },
+    {
+     "key": "C",
+     "text": "Direct provider of the malaria program"
+    },
+    {
+     "key": "D",
+     "text": "Collecting local business taxes for health"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The order makes the DOH a direct provider of specific programs such as malaria and tuberculosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "local governments engage their health workers"
+    },
+    {
+     "key": "B",
+     "rationale": "local governments run rural health units"
+    },
+    {
+     "key": "D",
+     "rationale": "not a role in the order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1113",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Carla of the San Isidro rural health unit needs new vaccine carriers for an immunization week. After devolution, which office is primarily responsible for running her facility?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Department of Health's central office"
+    },
+    {
+     "key": "B",
+     "text": "The provincial government"
+    },
+    {
+     "key": "C",
+     "text": "The DOH regional office"
+    },
+    {
+     "key": "D",
+     "text": "The municipal government of the town"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After devolution, municipal and city governments manage rural health units and barangay health stations.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the DOH sets policy, it does not run the unit"
+    },
+    {
+     "key": "B",
+     "rationale": "provinces run provincial and district hospitals"
+    },
+    {
+     "key": "C",
+     "rationale": "regional offices run specialty and regional hospitals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-1114",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "After devolution, which role does the Department of Health keep?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Running every barangay health station"
+    },
+    {
+     "key": "B",
+     "text": "Hiring all rural health unit staff"
+    },
+    {
+     "key": "C",
+     "text": "Policy, regulation and technical guidance"
+    },
+    {
+     "key": "D",
+     "text": "Managing the provincial hospitals"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH keeps policy formulation, regulation, technical guidance, training, planning and evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "towns and cities manage health stations"
+    },
+    {
+     "key": "B",
+     "rationale": "local governments run their rural health units"
+    },
+    {
+     "key": "D",
+     "rationale": "provinces oversee their hospitals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-1115",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In Barangay San Roque, Aling Mercy's toddler needs a laboratory test. The barangay health station cannot do it. Under DOH standards, where should the nurse send them first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The apex hospital of the region"
+    },
+    {
+     "key": "B",
+     "text": "Back to the health station after its next supply"
+    },
+    {
+     "key": "C",
+     "text": "The rural health unit, which does or outsources it"
+    },
+    {
+     "key": "D",
+     "text": "A private clinic outside the network"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The RHU does laboratory work in-house or outsourced; the health station has no laboratory.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the apex hospital takes specialized care"
+    },
+    {
+     "key": "B",
+     "rationale": "health stations have no laboratory services"
+    },
+    {
+     "key": "D",
+     "rationale": "the RHU coordinates care inside the network"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.11",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1116",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under DOH staffing standards, one public health nurse serves how many people?",
+   "options": [
+    {
+     "key": "A",
+     "text": "10,000"
+    },
+    {
+     "key": "B",
+     "text": "5,000"
+    },
+    {
+     "key": "C",
+     "text": "20,000"
+    },
+    {
+     "key": "D",
+     "text": "50,000"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH standard is one public health nurse per 10,000 population.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is the midwife's number"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the physician's number"
+    },
+    {
+     "key": "D",
+     "rationale": "that is the dentist's number"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.16",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1117",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A father in a town with both a public health centre and a private clinic asks where he must register his family under Universal Health Care. What should the nurse tell him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only at the public health centre in town"
+    },
+    {
+     "key": "B",
+     "text": "With a public or private primary care provider"
+    },
+    {
+     "key": "C",
+     "text": "Only at the provincial hospital outpatient desk"
+    },
+    {
+     "key": "D",
+     "text": "Nowhere until a family member gets sick"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The UHC Act lets every Filipino register with a public or private primary care provider of choice.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Act allows a private provider too"
+    },
+    {
+     "key": "C",
+     "rationale": "hospitals are higher-level care"
+    },
+    {
+     "key": "D",
+     "rationale": "registration does not wait for illness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1118",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which of these does the immunization manual count as part of the private sector?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay health station"
+    },
+    {
+     "key": "B",
+     "text": "The provincial hospital"
+    },
+    {
+     "key": "C",
+     "text": "Traditional birth attendants and indigenous healers"
+    },
+    {
+     "key": "D",
+     "text": "The DOH regional office"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The manual lists traditional birth attendants and indigenous healers in the private sector.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "run by the town, so public"
+    },
+    {
+     "key": "B",
+     "rationale": "run by the province, so public"
+    },
+    {
+     "key": "D",
+     "rationale": "a national office, so public"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1119",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The town of Masagana has 40,000 people. Under the DOH staffing standard, how many public health nurses should its rural health unit have?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "8"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    }
+   ],
+   "answer": "B",
+   "rationale": "One public health nurse per 10,000: 40,000 divided by 10,000 is 4.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that uses the physician ratio of 1 per 20,000"
+    },
+    {
+     "key": "C",
+     "rationale": "that uses the midwife ratio of 1 per 5,000"
+    },
+    {
+     "key": "D",
+     "rationale": "that divides by 4,000"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1120",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the municipal immunization program, who are the prime providers of immunization services?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay health workers"
+    },
+    {
+     "key": "B",
+     "text": "The public health nurses"
+    },
+    {
+     "key": "C",
+     "text": "The midwives"
+    },
+    {
+     "key": "D",
+     "text": "The municipal health officer"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH manual names midwives as the prime providers; nurses supervise.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "volunteers assist and track defaulters"
+    },
+    {
+     "key": "B",
+     "rationale": "nurses are the supervisors"
+    },
+    {
+     "key": "D",
+     "rationale": "the officer is the overall manager"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.159",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1121",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A public health nurse spends a weekend on call for flood relief, ready to respond but not called out. How does RA 7305 treat that time?",
+   "options": [
+    {
+     "key": "A",
+     "text": "As regular hours worked, at full pay"
+    },
+    {
+     "key": "B",
+     "text": "As on-call time, paid at 50 percent of her wage"
+    },
+    {
+     "key": "C",
+     "text": "As overtime, at double her wage"
+    },
+    {
+     "key": "D",
+     "text": "As unpaid time, since she was not called out"
+    }
+   ],
+   "answer": "B",
+   "rationale": "On-call time is not counted as hours worked but earns pay equal to fifty percent of the regular wage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "on-call time is not counted as hours worked"
+    },
+    {
+     "key": "C",
+     "rationale": "overtime is time actually worked"
+    },
+    {
+     "key": "D",
+     "rationale": "the Act pays on-call status"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1122",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse accepts a post on a far island station. Which RA 7305 benefit is meant for her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Laundry allowance only"
+    },
+    {
+     "key": "B",
+     "text": "Night-shift differential"
+    },
+    {
+     "key": "C",
+     "text": "Longevity pay after one year"
+    },
+    {
+     "key": "D",
+     "text": "Remote assignment allowance"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nurses who accept remote or isolated posts get a remote assignment allowance of fifty percent of basic pay.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "laundry is for uniformed staff anywhere"
+    },
+    {
+     "key": "B",
+     "rationale": "that is for night work"
+    },
+    {
+     "key": "C",
+     "rationale": "longevity pay needs five years"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1123",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A widowed farmer's daughter needs costly cancer treatment in a DOH hospital, and the family cannot pay the balance. Who in the Malasakit Center decides whether she qualifies for help?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The PhilHealth representative"
+    },
+    {
+     "key": "B",
+     "text": "The hospital's chief nurse"
+    },
+    {
+     "key": "C",
+     "text": "The medical social worker"
+    },
+    {
+     "key": "D",
+     "text": "The barangay captain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Under the Malasakit Centers Act, the medical social worker assesses each patient's eligibility for assistance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "PhilHealth helps with benefits, not eligibility"
+    },
+    {
+     "key": "B",
+     "rationale": "not the role the Act names"
+    },
+    {
+     "key": "D",
+     "rationale": "the barangay is not part of the centre"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1125",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which of these is one of WHO's six building blocks of a health system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Health workforce"
+    },
+    {
+     "key": "B",
+     "text": "Hospital architecture"
+    },
+    {
+     "key": "C",
+     "text": "Patient satisfaction"
+    },
+    {
+     "key": "D",
+     "text": "Medical tourism"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The six blocks are service delivery, health workforce, information, medicines, financing and leadership.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not one of the six"
+    },
+    {
+     "key": "C",
+     "rationale": "an aim, not a block"
+    },
+    {
+     "key": "D",
+     "rationale": "not one of the six"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1126",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does the Department of Health mainly assist local governments instead of running every health centre?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The DOH lost its budget in 1999"
+    },
+    {
+     "key": "B",
+     "text": "Basic services were devolved to towns, cities and provinces"
+    },
+    {
+     "key": "C",
+     "text": "Health centres are run by private firms"
+    },
+    {
+     "key": "D",
+     "text": "WHO took over local health centres"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After devolution the DOH became a provider of specific services and a technical assistance provider to local governments.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason in the order"
+    },
+    {
+     "key": "C",
+     "rationale": "towns and cities run them"
+    },
+    {
+     "key": "D",
+     "rationale": "WHO does not run them"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1127",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the first meeting of a city's health board, the council's health committee chair, a private sector member and a DOH representative take their seats. The nurse taking minutes must record who presides. Who chairs the meeting?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The city health officer"
+    },
+    {
+     "key": "B",
+     "text": "The DOH representative"
+    },
+    {
+     "key": "C",
+     "text": "The health committee chair"
+    },
+    {
+     "key": "D",
+     "text": "The city mayor"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Under the Local Government Code, the city mayor heads the city health board, with the city health officer as vice-chairman.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the health officer is vice-chairman"
+    },
+    {
+     "key": "B",
+     "rationale": "the DOH sends a member, not the head"
+    },
+    {
+     "key": "C",
+     "rationale": "the committee chair is a member"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": "p.23",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1128",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An elderly widower admitted to a DOH hospital cannot pay the balance after PhilHealth. His daughter asks the ward nurse where to go. Where should the nurse refer her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The town's barangay council"
+    },
+    {
+     "key": "B",
+     "text": "The hospital's billing cashier"
+    },
+    {
+     "key": "C",
+     "text": "The hospital's Malasakit Center"
+    },
+    {
+     "key": "D",
+     "text": "The provincial capitol"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Malasakit Centers in DOH hospitals are the one-stop shop for medical and financial assistance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not where hospital help is processed"
+    },
+    {
+     "key": "B",
+     "rationale": "the cashier collects the bill"
+    },
+    {
+     "key": "D",
+     "rationale": "not the one-stop shop"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1141",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A new graduate wants to work as a public health nurse in her hometown's rural health unit. Where should she send her application?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To the DOH central office in Manila"
+    },
+    {
+     "key": "B",
+     "text": "To the provincial health office"
+    },
+    {
+     "key": "C",
+     "text": "To the municipal government that runs the unit"
+    },
+    {
+     "key": "D",
+     "text": "To the barangay health station"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After devolution, the town manages its rural health unit, so the municipal government handles its staffing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the DOH sets standards, not town hiring"
+    },
+    {
+     "key": "B",
+     "rationale": "the province runs hospitals, not the unit"
+    },
+    {
+     "key": "D",
+     "rationale": "the station is not the employer"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 10606, National Health Insurance Act of 2013",
+     "page": null,
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: which law, which level, which office? Health system questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1142",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family cannot pay the rest of a bill in a DOH hospital. Which law set up the place they should go?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Republic Act 11463"
+    },
+    {
+     "key": "B",
+     "text": "Republic Act 7305"
+    },
+    {
+     "key": "C",
+     "text": "Republic Act 7160"
+    },
+    {
+     "key": "D",
+     "text": "Republic Act 10606"
+    }
+   ],
+   "answer": "A",
+   "rationale": "RA 11463, the Malasakit Centers Act, set up the one-stop shop for medical and financial help in DOH hospitals.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the Magna Carta protects workers"
+    },
+    {
+     "key": "C",
+     "rationale": "the Code devolved services"
+    },
+    {
+     "key": "D",
+     "rationale": "the 2013 PhilHealth law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: which law, which level, which office? Health system questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1147",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town of 30,000 people is checking its rural health unit staff against the DOH standard. The municipal health officer asks the nurse how many public health nurses the standard calls for. What should she answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The standard is one public health nurse per 10,000 people, so 30,000 people call for three.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one is for 10,000 people"
+    },
+    {
+     "key": "B",
+     "rationale": "a division slip"
+    },
+    {
+     "key": "D",
+     "rationale": "uses the midwife's ratio"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.16",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1148",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 7305, what night-shift differential does a public health worker earn for each hour of night work?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5 percent"
+    },
+    {
+     "key": "B",
+     "text": "10 percent"
+    },
+    {
+     "key": "C",
+     "text": "25 percent"
+    },
+    {
+     "key": "D",
+     "text": "50 percent"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 7305 sets a night-shift differential of 10 percent of the regular wage per hour.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the hazard rate at grade 20 and above"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the hazard allowance floor"
+    },
+    {
+     "key": "D",
+     "rationale": "that is on-call pay"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1149",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why should a patient's referral to a higher level of care normally pass through the rural health unit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The unit's primary care coordinates referrals"
+    },
+    {
+     "key": "B",
+     "text": "Hospitals refuse any walk-in patient"
+    },
+    {
+     "key": "C",
+     "text": "The barangay must approve every referral"
+    },
+    {
+     "key": "D",
+     "text": "Referrals are cheaper when they are slower"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Primary care is first-contact, continuous and coordinated care that coordinates referrals to other providers.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "emergencies go straight to hospitals"
+    },
+    {
+     "key": "C",
+     "rationale": "barangays do not approve referrals"
+    },
+    {
+     "key": "D",
+     "rationale": "speed is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1152",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the primary purpose of every part of a health system, as WHO defines it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To earn income for providers"
+    },
+    {
+     "key": "B",
+     "text": "To build hospitals"
+    },
+    {
+     "key": "C",
+     "text": "To train doctors"
+    },
+    {
+     "key": "D",
+     "text": "To improve health"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO defines a health system as everything and everyone whose primary purpose is to improve health.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "income is not the defined purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "buildings are only one input"
+    },
+    {
+     "key": "C",
+     "rationale": "training is only one input"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1153",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does RA 7305 give extra allowances to public health workers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To replace their basic monthly salary"
+    },
+    {
+     "key": "B",
+     "text": "To keep qualified workers in government"
+    },
+    {
+     "key": "C",
+     "text": "To pay for their private practice costs"
+    },
+    {
+     "key": "D",
+     "text": "To reward their political support"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The Act aims to improve workers' well-being and encourage qualified people to join and stay in government service.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "allowances add to salary"
+    },
+    {
+     "key": "C",
+     "rationale": "not a purpose of the Act"
+    },
+    {
+     "key": "D",
+     "rationale": "the Act forbids such bias"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1154",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does WHO call leadership and health information cross-cutting building blocks?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They cost the least of all six to run"
+    },
+    {
+     "key": "B",
+     "text": "They set the policy and rules for the others"
+    },
+    {
+     "key": "C",
+     "text": "They are run by private firms in most countries"
+    },
+    {
+     "key": "D",
+     "text": "They replace financing in poorer countries"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO says leadership and information provide the basis for the policy and regulation of all other blocks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cost is not the reason given"
+    },
+    {
+     "key": "C",
+     "rationale": "not about who runs them"
+    },
+    {
+     "key": "D",
+     "rationale": "financing remains a key input"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.9",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1155",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit utility worker on a contract asks whether RA 7305 covers her. What should the public health nurse answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No: it covers doctors and nurses alone"
+    },
+    {
+     "key": "B",
+     "text": "No: it covers permanent staff alone"
+    },
+    {
+     "key": "C",
+     "text": "Yes, but only in DOH hospitals"
+    },
+    {
+     "key": "D",
+     "text": "Yes: all staff, whatever their status"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Act covers medical, allied, administrative and support staff in government facilities, regardless of employment status.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "support staff are covered"
+    },
+    {
+     "key": "B",
+     "rationale": "status does not matter"
+    },
+    {
+     "key": "C",
+     "rationale": "rural health units are covered"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1157",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit has a doctor, nurses and medicines, but its patients wait weeks because the unit opens one day a week. Which building block should the municipal health officer fix?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Financing"
+    },
+    {
+     "key": "B",
+     "text": "Health workforce"
+    },
+    {
+     "key": "C",
+     "text": "Service delivery"
+    },
+    {
+     "key": "D",
+     "text": "Access to essential medicines"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Staff, money and medicines exist, but care is not delivered, so service delivery is the weak block.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no money gap is described"
+    },
+    {
+     "key": "B",
+     "rationale": "the staff are present"
+    },
+    {
+     "key": "D",
+     "rationale": "the medicines are present"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.9",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1158",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family's son was admitted, and PhilHealth covered only part of the bill. What does the law call the part they paid themselves?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Premium contribution"
+    },
+    {
+     "key": "B",
+     "text": "Co-insurance fee"
+    },
+    {
+     "key": "C",
+     "text": "Out-of-pocket expense"
+    },
+    {
+     "key": "D",
+     "text": "Sponsored payment"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Costs not paid or not enough covered by PhilHealth, insurance or discounts are out-of-pocket expenses.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "premiums are paid before care"
+    },
+    {
+     "key": "B",
+     "rationale": "a different payment term"
+    },
+    {
+     "key": "D",
+     "rationale": "sponsors pay premiums"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1160",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A city reports more clinics but also more families paying large bills on their own. Which overall goal of a health system is it failing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Financial risk protection"
+    },
+    {
+     "key": "B",
+     "text": "Responsiveness to people"
+    },
+    {
+     "key": "C",
+     "text": "Improved efficiency of care"
+    },
+    {
+     "key": "D",
+     "text": "Better access to medicines"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Large bills paid by families show weak social and financial risk protection, one of WHO's overall goals.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the problem named is cost, not respect"
+    },
+    {
+     "key": "C",
+     "rationale": "efficiency is about waste"
+    },
+    {
+     "key": "D",
+     "rationale": "that is a building block, not a goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.9",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1161",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A new municipal health officer wants a plan to strengthen her town's health system rather than fix one clinic. Which plan reflects the building-blocks approach best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Build a new clinic in the busy centre of town"
+    },
+    {
+     "key": "B",
+     "text": "Buy more medicines for every health station"
+    },
+    {
+     "key": "C",
+     "text": "Review staff, money, data, medicines, services and leadership"
+    },
+    {
+     "key": "D",
+     "text": "Hire one more doctor for the rural health unit"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The building blocks framework looks at all six components together, not one part alone.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one clinic is one output"
+    },
+    {
+     "key": "B",
+     "rationale": "medicines are one block"
+    },
+    {
+     "key": "D",
+     "rationale": "staff are one block"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1164",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A patient's family needs help with transport and burial costs after a death in a DOH hospital. Which agency at the Malasakit Center handles financial assistance for individuals in crisis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "PhilHealth"
+    },
+    {
+     "key": "B",
+     "text": "The PCSO"
+    },
+    {
+     "key": "C",
+     "text": "The DOH"
+    },
+    {
+     "key": "D",
+     "text": "The DSWD"
+    }
+   ],
+   "answer": "D",
+   "rationale": "At the centre, the DSWD gives financial assistance under its guidelines for individuals in crisis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "PhilHealth helps with benefits"
+    },
+    {
+     "key": "B",
+     "rationale": "the PCSO gives medical help"
+    },
+    {
+     "key": "C",
+     "rationale": "the DOH gives medical help"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1165",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A child at the rural health unit needs a heart operation that no nearby hospital can do. To which facility should the provider network send him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The apex or end-referral hospital"
+    },
+    {
+     "key": "B",
+     "text": "The barangay health station nearby"
+    },
+    {
+     "key": "C",
+     "text": "The district hospital in his town"
+    },
+    {
+     "key": "D",
+     "text": "A private pharmacy in the market"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Patients needing specialised care are referred by the network to the apex or end-referral hospital.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it gives basic care"
+    },
+    {
+     "key": "C",
+     "rationale": "it cannot do this surgery"
+    },
+    {
+     "key": "D",
+     "rationale": "it cannot operate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1166",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse in a town tests sputum and finds TB, but the town has no laboratory able to confirm drug resistance. Which kind of facility does EO 102 have the DOH administer for cases like this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Barangay health stations in every village"
+    },
+    {
+     "key": "B",
+     "text": "Private clinics with laboratories in each town"
+    },
+    {
+     "key": "C",
+     "text": "Reference laboratories serving as referral centres"
+    },
+    {
+     "key": "D",
+     "text": "Day-care centres in each barangay"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH administers selected referral facilities such as tertiary hospitals and reference laboratories.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "towns run health stations"
+    },
+    {
+     "key": "B",
+     "rationale": "private clinics are not DOH-run"
+    },
+    {
+     "key": "D",
+     "rationale": "day care is a barangay service"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1167",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two patients ask for help: a jobless widow with no income, and a schoolteacher whose cancer care will drain her savings. How does the Malasakit law classify them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both are indigent patients"
+    },
+    {
+     "key": "B",
+     "text": "Both are financially incapacitated"
+    },
+    {
+     "key": "C",
+     "text": "Neither may get any help"
+    },
+    {
+     "key": "D",
+     "text": "Widow indigent; teacher financially incapacitated"
+    }
+   ],
+   "answer": "D",
+   "rationale": "No visible income makes a patient indigent; a non-indigent who cannot pay for catastrophic illness is financially incapacitated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the teacher has income"
+    },
+    {
+     "key": "B",
+     "rationale": "the widow has no income"
+    },
+    {
+     "key": "C",
+     "rationale": "both may get help"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1169",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A student nurse says, \"After devolution the DOH no longer has any role in local health.\" Her clinical instructor must judge the statement. Which judgment is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Right: towns run everything in health now"
+    },
+    {
+     "key": "B",
+     "text": "Wrong: the DOH sets standards and assists towns"
+    },
+    {
+     "key": "C",
+     "text": "Right: the DOH now runs nothing but hospitals"
+    },
+    {
+     "key": "D",
+     "text": "Wrong: the DOH runs every rural health unit"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH remains the technical authority and assists local governments; towns deliver the services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the DOH still sets standards"
+    },
+    {
+     "key": "C",
+     "rationale": "it also sets policy and runs programs"
+    },
+    {
+     "key": "D",
+     "rationale": "towns run rural health units"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.1, p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1171",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which law is the Magna Carta of Public Health Workers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RA 7160"
+    },
+    {
+     "key": "B",
+     "text": "RA 7875"
+    },
+    {
+     "key": "C",
+     "text": "RA 9173"
+    },
+    {
+     "key": "D",
+     "text": "RA 7305"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Republic Act 7305 of 1992 is the Magna Carta of Public Health Workers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Local Government Code"
+    },
+    {
+     "key": "B",
+     "rationale": "the first PhilHealth law"
+    },
+    {
+     "key": "C",
+     "rationale": "the Philippine Nursing Act"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1172",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A board member asks the nurse who runs the district hospital in their area after devolution. Which level of government should the nurse name?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The provincial government"
+    },
+    {
+     "key": "B",
+     "text": "The Department of Health"
+    },
+    {
+     "key": "C",
+     "text": "The municipal government"
+    },
+    {
+     "key": "D",
+     "text": "PhilHealth's local office"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Under devolution, provincial governments oversee provincial and district hospitals.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the DOH runs referral centres"
+    },
+    {
+     "key": "C",
+     "rationale": "towns run units and stations"
+    },
+    {
+     "key": "D",
+     "rationale": "PhilHealth pays providers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1173",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A public health nurse works from 10 p.m. to 6 a.m. in a government hospital. What extra pay does RA 7305 give her for each of those hours?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 25 percent hazard allowance"
+    },
+    {
+     "key": "B",
+     "text": "A 10 percent night-shift differential"
+    },
+    {
+     "key": "C",
+     "text": "A 50 percent on-call pay"
+    },
+    {
+     "key": "D",
+     "text": "No extra pay at all"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 7305 gives a night-shift differential of 10 percent of the regular wage for each hour of night work.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hazard pay is for dangerous areas"
+    },
+    {
+     "key": "C",
+     "rationale": "on-call is not hours worked"
+    },
+    {
+     "key": "D",
+     "rationale": "the Act pays night work"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1174",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A province cannot keep nurses in its far towns, and posts stay empty for years. Which part of the UHC Act speaks most directly to this building block?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The health information system rule"
+    },
+    {
+     "key": "B",
+     "text": "The no co-payment rule for wards"
+    },
+    {
+     "key": "C",
+     "text": "The Special Health Fund of the province"
+    },
+    {
+     "key": "D",
+     "text": "The National Health Human Resource Master Plan"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The master plan covers recruiting, keeping and placing the health workforce based on population needs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that block is information"
+    },
+    {
+     "key": "B",
+     "rationale": "that is about cost to patients"
+    },
+    {
+     "key": "C",
+     "rationale": "the fund pools money, not people"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.6",
+     "origin": "philippine"
+    },
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1176",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town's health board sends the mayor's sanggunian a proposed health budget and advice on a new ordinance. What is the board doing, under the Local Government Code?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Running the rural health unit day to day"
+    },
+    {
+     "key": "B",
+     "text": "Setting national health standards for towns"
+    },
+    {
+     "key": "C",
+     "text": "Approving PhilHealth claims for the town"
+    },
+    {
+     "key": "D",
+     "text": "Proposing budgets and advising on health matters"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The local health board proposes budget allocations for health and advises the council on health matters.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the health officer runs the unit"
+    },
+    {
+     "key": "B",
+     "rationale": "that is the DOH's job"
+    },
+    {
+     "key": "C",
+     "rationale": "PhilHealth approves its claims"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": "p.23",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1177",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After a lesson on devolution, a clinical instructor asks four student nurses to restate who runs what. Which student's statement shows correct understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The DOH runs every barangay health station"
+    },
+    {
+     "key": "B",
+     "text": "Towns run units and stations; provinces run hospitals"
+    },
+    {
+     "key": "C",
+     "text": "Provinces run every rural health unit in them"
+    },
+    {
+     "key": "D",
+     "text": "Barangays run the district hospitals near them"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Towns and cities manage units and stations; provinces oversee provincial and district hospitals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "towns run stations"
+    },
+    {
+     "key": "C",
+     "rationale": "towns run units"
+    },
+    {
+     "key": "D",
+     "rationale": "provinces run district hospitals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1178",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which law set up Malasakit Centers in DOH hospitals?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RA 11463"
+    },
+    {
+     "key": "B",
+     "text": "RA 11223"
+    },
+    {
+     "key": "C",
+     "text": "RA 11959"
+    },
+    {
+     "key": "D",
+     "text": "RA 10606"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Republic Act 11463 of 2019 is the Malasakit Centers Act.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the UHC Act"
+    },
+    {
+     "key": "C",
+     "rationale": "the specialty centres law"
+    },
+    {
+     "key": "D",
+     "rationale": "the 2013 PhilHealth law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1179",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which executive order redirected the functions of the Department of Health after devolution?",
+   "options": [
+    {
+     "key": "A",
+     "text": "EO 102 of 1999"
+    },
+    {
+     "key": "B",
+     "text": "EO 51 of 1986"
+    },
+    {
+     "key": "C",
+     "text": "EO 292 of 1987"
+    },
+    {
+     "key": "D",
+     "text": "EO 209 of 1987"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Executive Order 102 of 1999 redirected the DOH's functions and operations after devolution.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a different order"
+    },
+    {
+     "key": "C",
+     "rationale": "the Administrative Code itself"
+    },
+    {
+     "key": "D",
+     "rationale": "a different order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1180",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a Malasakit Center called a one-stop shop?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It sells medicines at one price"
+    },
+    {
+     "key": "B",
+     "text": "It stops all patient bills at once"
+    },
+    {
+     "key": "C",
+     "text": "One place handles requests for help"
+    },
+    {
+     "key": "D",
+     "text": "It is open one day a week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "It is a common site that receives and processes requests for medical and financial assistance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it does not sell medicines"
+    },
+    {
+     "key": "B",
+     "rationale": "it helps with bills"
+    },
+    {
+     "key": "D",
+     "rationale": "not about opening days"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1182",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town of 50,000 people is planning its rural health unit staff. How many public health nurses does the DOH standard call for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "10"
+    },
+    {
+     "key": "D",
+     "text": "50"
+    }
+   ],
+   "answer": "B",
+   "rationale": "At one public health nurse per 10,000 people, 50,000 people call for five nurses.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "uses a wrong ratio"
+    },
+    {
+     "key": "C",
+     "rationale": "uses the midwife's ratio"
+    },
+    {
+     "key": "D",
+     "rationale": "divides by 1,000"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.16",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1185",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does EO 102 call the DOH a capacity-builder of local governments?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Towns run services, and the DOH helps them"
+    },
+    {
+     "key": "B",
+     "text": "The DOH must hire every local health worker"
+    },
+    {
+     "key": "C",
+     "text": "Local governments have no health role at all"
+    },
+    {
+     "key": "D",
+     "text": "The DOH collects the local taxes for health"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After devolution local governments deliver services, so the DOH builds their capacity through technical help and support.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "local governments hire their workers"
+    },
+    {
+     "key": "C",
+     "rationale": "they run services after devolution"
+    },
+    {
+     "key": "D",
+     "rationale": "not a DOH role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    },
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1187",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family asks who runs the day-to-day work of the Malasakit Center in their hospital. What should the nurse answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The head of medical social work"
+    },
+    {
+     "key": "B",
+     "text": "The PhilHealth representative there"
+    },
+    {
+     "key": "C",
+     "text": "The captain of the patient's barangay"
+    },
+    {
+     "key": "D",
+     "text": "The governor of the province"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The head of the medical social work office is the Malasakit Center Operations Manager.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "PhilHealth assists with benefits"
+    },
+    {
+     "key": "C",
+     "rationale": "not part of the centre"
+    },
+    {
+     "key": "D",
+     "rationale": "not part of the centre"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1188",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health station has a nurse and a midwife, and its barangay has 400 households. How many barangay health workers does the DOH standard call for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "10"
+    },
+    {
+     "key": "C",
+     "text": "20"
+    },
+    {
+     "key": "D",
+     "text": "40"
+    }
+   ],
+   "answer": "C",
+   "rationale": "At one health worker per 20 households, 400 households call for 20 health workers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "divides by 100"
+    },
+    {
+     "key": "B",
+     "rationale": "divides by 40"
+    },
+    {
+     "key": "D",
+     "rationale": "divides by 10"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.18",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1190",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A region's HIV cases are rising across many towns at once. The regional nurse coordinator must propose a response that fits the DOH's roles. Which plan fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Each town designs its own HIV testing rules"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the private clinics to respond first"
+    },
+    {
+     "key": "C",
+     "text": "Move all HIV care to one hospital in Manila"
+    },
+    {
+     "key": "D",
+     "text": "A national HIV program run with local governments"
+    }
+   ],
+   "answer": "D",
+   "rationale": "EO 102 makes the DOH a direct provider of programs such as HIV that affect large parts of the population.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "standards are national"
+    },
+    {
+     "key": "B",
+     "rationale": "a public response is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "care stays close to people"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1192",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In what year did the Local Government Code transfer health service delivery to local governments?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1986"
+    },
+    {
+     "key": "B",
+     "text": "1991"
+    },
+    {
+     "key": "C",
+     "text": "1999"
+    },
+    {
+     "key": "D",
+     "text": "2019"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The Local Government Code of 1991 transferred the primary responsibility for health care to local governments.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the year of a new government"
+    },
+    {
+     "key": "C",
+     "rationale": "the year of EO 102"
+    },
+    {
+     "key": "D",
+     "rationale": "the year of the UHC Act"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1195",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are local governments called stewards of the local health system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They write the national health standards themselves"
+    },
+    {
+     "key": "B",
+     "text": "They run every national hospital in the region"
+    },
+    {
+     "key": "C",
+     "text": "They pay all PhilHealth premiums of residents"
+    },
+    {
+     "key": "D",
+     "text": "They make local health ordinances within national rules"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Local governments are stewards: they make and enforce local health policies and ordinances within national standards.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "standards come from the DOH"
+    },
+    {
+     "key": "B",
+     "rationale": "the DOH runs national hospitals"
+    },
+    {
+     "key": "C",
+     "rationale": "premiums have other payers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1198",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town's health station needs a new roof, and the midwife asks who should pay for its upkeep. Whom should the public health nurse point to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The DOH central office"
+    },
+    {
+     "key": "B",
+     "text": "The provincial capitol"
+    },
+    {
+     "key": "C",
+     "text": "The municipal government"
+    },
+    {
+     "key": "D",
+     "text": "The WHO country office"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Municipal and city governments manage their rural health units and barangay health stations.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the DOH sets standards"
+    },
+    {
+     "key": "B",
+     "rationale": "the province runs hospitals"
+    },
+    {
+     "key": "D",
+     "rationale": "WHO gives guidance, not upkeep"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1199",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse at grade 15 is assigned to a mental hospital and a disease-infested area. What minimum hazard allowance does RA 7305 set for her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5 percent of monthly basic salary"
+    },
+    {
+     "key": "B",
+     "text": "10 percent of monthly basic salary"
+    },
+    {
+     "key": "C",
+     "text": "25 percent of monthly basic salary"
+    },
+    {
+     "key": "D",
+     "text": "50 percent of monthly basic salary"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hazard allowance is at least 25 percent of monthly basic salary for grade 19 and below.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is for grade 20 and above"
+    },
+    {
+     "key": "B",
+     "rationale": "that is the night differential"
+    },
+    {
+     "key": "D",
+     "rationale": "that is on-call or remote pay"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.3-4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1202",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two years of births in a town were never recorded, so the nurse cannot plan next year's vaccine needs. Which block of the health system failed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leadership and governance"
+    },
+    {
+     "key": "B",
+     "text": "Service delivery"
+    },
+    {
+     "key": "C",
+     "text": "Health workforce"
+    },
+    {
+     "key": "D",
+     "text": "Health information systems"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Missing records are a failure of the health information block, which every provider must maintain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rules exist; data do not"
+    },
+    {
+     "key": "B",
+     "rationale": "vaccination still happens"
+    },
+    {
+     "key": "C",
+     "rationale": "staff are not said to be missing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.10",
+     "origin": "philippine"
+    },
+    {
+     "name": "Monitoring the Building Blocks of Health Systems, WHO, 2010",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is a health system? The building blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1203",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A town wants families to stop paying large hospital bills themselves. Which policy would best follow the UHC Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No co-payment for care in ward accommodation"
+    },
+    {
+     "key": "B",
+     "text": "Extra fees for every patient in the wards"
+    },
+    {
+     "key": "C",
+     "text": "Closing the town's health centre to save money"
+    },
+    {
+     "key": "D",
+     "text": "Higher prices for generic medicines"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The UHC Act bars co-payment for services in basic or ward accommodation, cutting out-of-pocket costs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fees raise out-of-pocket costs"
+    },
+    {
+     "key": "C",
+     "rationale": "closing care raises costs"
+    },
+    {
+     "key": "D",
+     "rationale": "higher prices raise costs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1204",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural town has one public health centre and several private clinics. The nurse is asked for a plan that reaches more children in a measles campaign. Which plan fits the manual best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask private clinics to stop giving vaccines"
+    },
+    {
+     "key": "B",
+     "text": "Run the campaign at the health centre by itself"
+    },
+    {
+     "key": "C",
+     "text": "Partner with private clinics and groups"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the private clinics to act first"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Partnerships with private clinics, practitioners and non-government groups expand the reach of immunization campaigns.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that would reduce reach"
+    },
+    {
+     "key": "B",
+     "rationale": "partners widen reach"
+    },
+    {
+     "key": "D",
+     "rationale": "a public program leads"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1205",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A city of 60,000 people asks how many sanitation inspectors the DOH standard calls for. What should the nurse answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "12"
+    },
+    {
+     "key": "D",
+     "text": "30"
+    }
+   ],
+   "answer": "A",
+   "rationale": "At one sanitation inspector per 20,000 people, 60,000 people call for three.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "uses the nurse's ratio"
+    },
+    {
+     "key": "C",
+     "rationale": "uses the midwife's ratio"
+    },
+    {
+     "key": "D",
+     "rationale": "a slip in division"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1208",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A trainee mixes up the laws in a report on a nurse's night-shift pay. Which law should the report name?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RA 7160"
+    },
+    {
+     "key": "B",
+     "text": "RA 7305"
+    },
+    {
+     "key": "C",
+     "text": "RA 11223"
+    },
+    {
+     "key": "D",
+     "text": "RA 11463"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Night-shift pay for public health workers is set by RA 7305, the Magna Carta of Public Health Workers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is devolution"
+    },
+    {
+     "key": "C",
+     "rationale": "that is universal health care"
+    },
+    {
+     "key": "D",
+     "rationale": "that is Malasakit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: which law, which level, which office? Health system questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1209",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man in a far sitio asks where, under DOH standards, Filipinos should first go for care. What should the nurse answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nearest tertiary hospital in the city"
+    },
+    {
+     "key": "B",
+     "text": "A health station or rural health unit"
+    },
+    {
+     "key": "C",
+     "text": "The DOH regional office of his area"
+    },
+    {
+     "key": "D",
+     "text": "Any private specialist he can find"
+    }
+   ],
+   "answer": "B",
+   "rationale": "DOH standards make health stations, rural health units and urban health centres the first point of care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hospitals receive referrals"
+    },
+    {
+     "key": "C",
+     "rationale": "the office does not treat patients"
+    },
+    {
+     "key": "D",
+     "rationale": "specialists come after referral"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1210",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay health station refers a patient straight to the provincial hospital, skipping the rural health unit, for a routine check. What is wrong with this referral?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The unit should coordinate access to higher care"
+    },
+    {
+     "key": "B",
+     "text": "Health stations may not refer patients at all"
+    },
+    {
+     "key": "C",
+     "text": "Provincial hospitals turn away referred patients"
+    },
+    {
+     "key": "D",
+     "text": "Routine checks need a specialist doctor"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Primary care coordinates referrals; except in emergencies, access to higher care goes through the primary care provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stations can refer through the unit"
+    },
+    {
+     "key": "C",
+     "rationale": "hospitals accept referrals"
+    },
+    {
+     "key": "D",
+     "rationale": "routine checks are primary care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.10",
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1213",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family asks whether the traditional birth attendant in their sitio counts as part of the health system. How does the immunization manual classify her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "As part of the public sector"
+    },
+    {
+     "key": "B",
+     "text": "As outside the health system"
+    },
+    {
+     "key": "C",
+     "text": "As a DOH employee"
+    },
+    {
+     "key": "D",
+     "text": "As part of the private sector"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The manual lists traditional birth attendants and indigenous healers in the private sector.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she is not a government worker"
+    },
+    {
+     "key": "B",
+     "rationale": "the manual includes her"
+    },
+    {
+     "key": "C",
+     "rationale": "she is not employed by the DOH"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1216",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse sorts how a town pays for care: vector control from the national budget, a man's surgery through PhilHealth. What principle of the UHC Act does this sorting show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Patients pay for both kinds at the bedside"
+    },
+    {
+     "key": "B",
+     "text": "PhilHealth pays for both kinds of care"
+    },
+    {
+     "key": "C",
+     "text": "The town pays for both kinds of care"
+    },
+    {
+     "key": "D",
+     "text": "Population care is public; individual care is prepaid"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Population-based services are national-government funded and free; individual care is financed mainly through prepayment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "prepayment avoids bedside payment"
+    },
+    {
+     "key": "B",
+     "rationale": "population care is government-funded"
+    },
+    {
+     "key": "C",
+     "rationale": "the national government funds population care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1217",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The municipal health board meets to prepare next year's health budget for the town. Who presides over the meeting?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The municipal mayor"
+    },
+    {
+     "key": "B",
+     "text": "The municipal health officer"
+    },
+    {
+     "key": "C",
+     "text": "The DOH representative"
+    },
+    {
+     "key": "D",
+     "text": "The barangay captain"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The Local Government Code makes the municipal mayor the chair of the municipal health board.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the health officer is vice-chair"
+    },
+    {
+     "key": "C",
+     "rationale": "the DOH sends a member"
+    },
+    {
+     "key": "D",
+     "rationale": "not a board member"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": "p.23",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Devolution: why the mayor runs the health centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1218",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay midwife has not had a health check since she joined the service three years ago. Which RA 7305 benefit applies to her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A check only when she falls ill"
+    },
+    {
+     "key": "B",
+     "text": "A check paid from her own salary"
+    },
+    {
+     "key": "C",
+     "text": "A check once every five years"
+    },
+    {
+     "key": "D",
+     "text": "A free examination every year"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Act gives a free compulsory medical exam on entering service and once a year after.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the exam is yearly"
+    },
+    {
+     "key": "B",
+     "rationale": "the exam is free"
+    },
+    {
+     "key": "C",
+     "rationale": "it is yearly, not every five years"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1221",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under DOH standards, how many households does one barangay health worker cover?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "20"
+    },
+    {
+     "key": "C",
+     "text": "50"
+    },
+    {
+     "key": "D",
+     "text": "100"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The health station standard is one barangay health worker per 20 households.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too few for the standard"
+    },
+    {
+     "key": "C",
+     "rationale": "too many for the standard"
+    },
+    {
+     "key": "D",
+     "rationale": "far too many for one worker"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.18",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1222",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is primary care described as coordinated care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It sends every patient on to the hospital"
+    },
+    {
+     "key": "B",
+     "text": "It works without keeping any records"
+    },
+    {
+     "key": "C",
+     "text": "It arranges referrals to other providers"
+    },
+    {
+     "key": "D",
+     "text": "It serves only children and mothers"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Primary care is first-contact and continuous care that coordinates referrals to other providers when necessary.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "referral is only when needed"
+    },
+    {
+     "key": "B",
+     "rationale": "records are part of continuity"
+    },
+    {
+     "key": "D",
+     "rationale": "it covers all ages"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1223",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A typhoon floods several provinces and hospitals ask who will lead the health response across the region. Which agency should the nurse name, under EO 102?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay council"
+    },
+    {
+     "key": "B",
+     "text": "The Department of Health"
+    },
+    {
+     "key": "C",
+     "text": "PhilHealth"
+    },
+    {
+     "key": "D",
+     "text": "The local water district"
+    }
+   ],
+   "answer": "B",
+   "rationale": "EO 102 makes the DOH the lead agency in health emergency preparedness and response.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too small for a regional emergency"
+    },
+    {
+     "key": "C",
+     "rationale": "PhilHealth pays for care"
+    },
+    {
+     "key": "D",
+     "rationale": "not a health agency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1225",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A public health nurse checks her town's vaccine sessions after a reorganisation. She asks who should be giving most of the vaccine doses. Whom does the program manual name as the prime providers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The public health nurses"
+    },
+    {
+     "key": "B",
+     "text": "The municipal health officer"
+    },
+    {
+     "key": "C",
+     "text": "The midwives"
+    },
+    {
+     "key": "D",
+     "text": "The barangay captain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The manual names midwives the prime providers of immunization, with nurses as supervisors.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nurses are the supervisors"
+    },
+    {
+     "key": "B",
+     "rationale": "the officer is the manager"
+    },
+    {
+     "key": "D",
+     "rationale": "not a health worker"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.159",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1227",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother's question is about where her family's primary care is organised. A trainee answers \"the provincial hospital.\" Which facility should he have named?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The apex hospital"
+    },
+    {
+     "key": "B",
+     "text": "The DOH regional office"
+    },
+    {
+     "key": "C",
+     "text": "The Malasakit Center"
+    },
+    {
+     "key": "D",
+     "text": "The rural health unit"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The rural health unit leads primary care in its catchment area.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "for specialised care"
+    },
+    {
+     "key": "B",
+     "rationale": "an office, not a facility for care"
+    },
+    {
+     "key": "C",
+     "rationale": "for help with bills"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.11",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: which law, which level, which office? Health system questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1229",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A region has no hospital able to treat severe burns, and patients travel far for care. Which plan follows the Regional Specialty Centers Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send every burn patient to Manila for good"
+    },
+    {
+     "key": "B",
+     "text": "Close the region's DOH hospital to save funds"
+    },
+    {
+     "key": "C",
+     "text": "A burn care centre in a DOH hospital there"
+    },
+    {
+     "key": "D",
+     "text": "Leave burn care to private clinics alone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Act tells the DOH to set up specialty centres, including burn care, in DOH hospitals in every region.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Act brings care to the region"
+    },
+    {
+     "key": "B",
+     "rationale": "that removes care"
+    },
+    {
+     "key": "D",
+     "rationale": "the Act puts centres in DOH hospitals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11959, Regional Specialty Centers Act, 2023",
+     "page": "p.1, p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1230",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A municipal health officer reviews her immunization team after training. Which finding shows the team works as the program manual describes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She manages, nurses supervise, midwives give vaccines"
+    },
+    {
+     "key": "B",
+     "text": "Nurses manage and the officer gives vaccines"
+    },
+    {
+     "key": "C",
+     "text": "Volunteers give vaccines without supervision"
+    },
+    {
+     "key": "D",
+     "text": "The mayor supervises each session"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The manual makes the municipal health officer the overall manager, nurses supervisors, and midwives prime providers.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "roles are reversed"
+    },
+    {
+     "key": "C",
+     "rationale": "volunteers are supervised"
+    },
+    {
+     "key": "D",
+     "rationale": "the mayor does not run sessions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.159",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1232",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse educator wants one rule that helps students avoid law, level and office traps. Which rule fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pick the highest office whenever unsure"
+    },
+    {
+     "key": "B",
+     "text": "Pick the newest law whenever unsure"
+    },
+    {
+     "key": "C",
+     "text": "Name the job first, then find who does it"
+    },
+    {
+     "key": "D",
+     "text": "Pick the nearest facility whenever unsure"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Matching each job to the law, level and office that does it beats the look-alike options.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "higher is not always right"
+    },
+    {
+     "key": "B",
+     "rationale": "newer is not always right"
+    },
+    {
+     "key": "D",
+     "rationale": "nearer is not always right"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.11",
+     "origin": "philippine"
+    },
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: which law, which level, which office? Health system questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1233",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the Philippine health system called a mixed system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It mixes Western and herbal medicine"
+    },
+    {
+     "key": "B",
+     "text": "It has both hospitals and clinics"
+    },
+    {
+     "key": "C",
+     "text": "It serves both rural and urban people"
+    },
+    {
+     "key": "D",
+     "text": "Both government and private providers deliver care"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Care is delivered by both State and non-State actors, so the system mixes public and private providers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the meaning of mixed here"
+    },
+    {
+     "key": "B",
+     "rationale": "all systems have both"
+    },
+    {
+     "key": "C",
+     "rationale": "all systems serve both"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1236",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A factory nurse runs the clinic inside a garment plant for its workers. Which sector does the immunization manual place this clinic in?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The public sector"
+    },
+    {
+     "key": "B",
+     "text": "The barangay sector"
+    },
+    {
+     "key": "C",
+     "text": "The DOH regional sector"
+    },
+    {
+     "key": "D",
+     "text": "The private sector"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Employer-based out-patient facilities are listed in the private sector.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the employer is private"
+    },
+    {
+     "key": "B",
+     "rationale": "not a sector in the manual"
+    },
+    {
+     "key": "C",
+     "rationale": "not a sector in the manual"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Public and private sectors, and where people actually go for care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1239",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A group of nurses in a government hospital are angry over unpaid allowances. While still on duty, they discuss walking out. Which action best fits RA 7305?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Strike on duty until they are fully paid"
+    },
+    {
+     "key": "B",
+     "text": "Raise it through their union while caring for patients"
+    },
+    {
+     "key": "C",
+     "text": "Stop seeing the patients who cannot pay"
+    },
+    {
+     "key": "D",
+     "text": "Resign together at once in protest"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Workers may organise and seek redress, but on-duty workers cannot strike or stop serving patients.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "on-duty strikes are barred"
+    },
+    {
+     "key": "C",
+     "rationale": "the Act bars bias by capacity to pay"
+    },
+    {
+     "key": "D",
+     "rationale": "resignation abandons patients"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7305, Magna Carta of Public Health Workers, 1992",
+     "page": "p.5, p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Magna Carta of Public Health Workers in community practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1242",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the DOH staffing standard for public health midwives?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One per 5,000 people"
+    },
+    {
+     "key": "B",
+     "text": "One per 1,000 people"
+    },
+    {
+     "key": "C",
+     "text": "One per 10,000 people"
+    },
+    {
+     "key": "D",
+     "text": "One per 20,000 people"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The standard is one public health midwife per 5,000 people.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "far more midwives than the standard"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the nurse's ratio"
+    },
+    {
+     "key": "D",
+     "rationale": "that is the physician's ratio"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.16",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1244",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An older man with a cane waits in the long line at a Malasakit Center. What does the law give him there?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A special lane for senior citizens"
+    },
+    {
+     "key": "B",
+     "text": "A separate fee for faster service"
+    },
+    {
+     "key": "C",
+     "text": "A waiting period of one week"
+    },
+    {
+     "key": "D",
+     "text": "Help only after a mayor's letter"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Each Malasakit Center has a special lane for senior citizens and persons with disabilities.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the centres are free"
+    },
+    {
+     "key": "C",
+     "rationale": "no waiting period is set"
+    },
+    {
+     "key": "D",
+     "rationale": "the centres are non-partisan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11463, Malasakit Centers Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Malasakit Centers and Regional Specialty Centers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1246",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother living beside the barangay health station asks which facility holds her area's primary care catchment. What should the station midwife tell her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The health station itself"
+    },
+    {
+     "key": "B",
+     "text": "The provincial hospital"
+    },
+    {
+     "key": "C",
+     "text": "The apex hospital"
+    },
+    {
+     "key": "D",
+     "text": "The rural health unit"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The rural health unit leads primary care in its catchment area; the station only augments it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it supports the unit"
+    },
+    {
+     "key": "B",
+     "rationale": "hospitals receive referrals"
+    },
+    {
+     "key": "C",
+     "rationale": "for specialised care only"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.11",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Barangay health station, rural health unit, hospital: the levels of facility",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1247",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A researcher asks the provincial nurse which national office leads health and medical research in the Philippines. What should the nurse answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The provincial health board"
+    },
+    {
+     "key": "B",
+     "text": "The rural health unit"
+    },
+    {
+     "key": "C",
+     "text": "The Malasakit Program Office"
+    },
+    {
+     "key": "D",
+     "text": "The Department of Health"
+    }
+   ],
+   "answer": "D",
+   "rationale": "EO 102 names the DOH the lead agency in health and medical research.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the board advises the province"
+    },
+    {
+     "key": "B",
+     "rationale": "the unit delivers primary care"
+    },
+    {
+     "key": "C",
+     "rationale": "that office oversees assistance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EO 102, s. 1999, Redirecting the Functions of the DOH",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Department of Health: what it does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1248",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newly hired public health nurse asks what her main job is in the town's immunization program. What does the program manual say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She manages the whole town program alone"
+    },
+    {
+     "key": "B",
+     "text": "She gives every vaccine dose herself"
+    },
+    {
+     "key": "C",
+     "text": "She supervises the midwives who vaccinate"
+    },
+    {
+     "key": "D",
+     "text": "She sets the national vaccine schedule"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The manual makes nurses supervisors, midwives the prime providers, and the municipal health officer the overall manager.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the health officer manages"
+    },
+    {
+     "key": "B",
+     "rationale": "midwives give most doses"
+    },
+    {
+     "key": "D",
+     "rationale": "the DOH sets the schedule"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.159",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1250",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town of 15,000 people has one physician, two nurses and two midwives. Which staff type falls short of the DOH standard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Physicians"
+    },
+    {
+     "key": "B",
+     "text": "Nurses"
+    },
+    {
+     "key": "C",
+     "text": "Physicians and nurses"
+    },
+    {
+     "key": "D",
+     "text": "Midwives"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fifteen thousand people need three midwives at one per 5,000, but there are only two.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one physician covers 20,000"
+    },
+    {
+     "key": "B",
+     "rationale": "two nurses cover 20,000"
+    },
+    {
+     "key": "C",
+     "rationale": "both meet the standard"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.16, p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The public health nurse and the health centre team",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1251",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A trainee says the DOH chooses which midwives a town hires for its health stations. Who actually makes that decision after devolution?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The DOH central office"
+    },
+    {
+     "key": "B",
+     "text": "The municipal government"
+    },
+    {
+     "key": "C",
+     "text": "The provincial hospital"
+    },
+    {
+     "key": "D",
+     "text": "PhilHealth"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Towns and cities manage their rural health units and barangay health stations, including their staffing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the DOH sets standards"
+    },
+    {
+     "key": "C",
+     "rationale": "the hospital is run by the province"
+    },
+    {
+     "key": "D",
+     "rationale": "PhilHealth pays providers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.158",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: which law, which level, which office? Health system questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

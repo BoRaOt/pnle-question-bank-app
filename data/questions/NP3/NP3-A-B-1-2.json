@@ -1,0 +1,713 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-B-1-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0014",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which work exposure causes black lung disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breathing in coal dust over time"
+    },
+    {
+     "key": "B",
+     "text": "Breathing in fungal spores from soil"
+    },
+    {
+     "key": "C",
+     "text": "Breathing in asbestos fibres"
+    },
+    {
+     "key": "D",
+     "text": "Breathing in cigarette smoke"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Black lung disease, a pneumoconiosis, causes lung scarring from inhaled coal dust; asbestos causes asbestosis and soil spores cause histoplasmosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that causes histoplasmosis"
+    },
+    {
+     "key": "C",
+     "rationale": "that causes asbestosis"
+    },
+    {
+     "key": "D",
+     "rationale": "smoking causes COPD"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.416",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung diseases from dust and work",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0022",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Arturo, 50, is admitted with suspected tuberculosis. The ward has no negative airflow room free. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put him in the general ward with curtains drawn"
+    },
+    {
+     "key": "B",
+     "text": "Ask him to wear a fitted respirator"
+    },
+    {
+     "key": "C",
+     "text": "Mask him and move him away from other patients"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the sputum result before any precautions"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A patient with suspected TB goes into a negative airflow room; if none is free, he wears a surgical mask and is moved away from others, while staff wear fit-tested respirators.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "curtains do not stop airborne spread"
+    },
+    {
+     "key": "B",
+     "rationale": "the fitted respirator is for staff"
+    },
+    {
+     "key": "D",
+     "rationale": "precautions start on suspicion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.407",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tuberculosis in the hospital patient: isolation and nursing care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0127",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Mendoza, 70, with heart failure, wakes up gasping. He needs three pillows, coughs up pink frothy sputum, and has crackles at both lung bases. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fluid backing up into the lungs, a pulmonary edema picture"
+    },
+    {
+     "key": "B",
+     "text": "A new lung infection that needs a sputum culture"
+    },
+    {
+     "key": "C",
+     "text": "An asthma attack set off by lying down"
+    },
+    {
+     "key": "D",
+     "text": "A blood clot blocking a lung artery"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Orthopnea, pink frothy sputum, crackles at the bases and low saturation show fluid backing up into the lungs from heart failure, with respiratory distress.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the pattern points to fluid overload"
+    },
+    {
+     "key": "C",
+     "rationale": "wheeze and triggers are not the picture"
+    },
+    {
+     "key": "D",
+     "rationale": "the findings do not fit a clot"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.448",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary edema and acute respiratory failure: an introduction",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0214",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does pursed-lip breathing help a person with COPD?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It lets out more carbon dioxide so more oxygen enters"
+    },
+    {
+     "key": "B",
+     "text": "It strengthens the heart muscle a little with every breath"
+    },
+    {
+     "key": "C",
+     "text": "It clears thick mucus from the large airways"
+    },
+    {
+     "key": "D",
+     "text": "It prevents infections from settling in the lungs"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pursed-lip breathing slows exhalation, which lets more carbon dioxide be breathed out so that more oxygen can be breathed in, and it eases breathlessness.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it acts on breathing, not the heart"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the aim of huff coughing"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not prevent infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.370",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chronic obstructive lung disease 2: oxygen, breathing techniques, medicines and flare-ups",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0215",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is ventilator-associated pneumonia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pneumonia caught at home before admission"
+    },
+    {
+     "key": "B",
+     "text": "Pneumonia that develops after a ventilator is started"
+    },
+    {
+     "key": "C",
+     "text": "Pneumonia from food entering the lungs"
+    },
+    {
+     "key": "D",
+     "text": "Pneumonia that starts in any hospital ward"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Pneumonia that develops in hospital is hospital-acquired; when it occurs after a ventilator has been started, it is called ventilator-associated pneumonia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is community-acquired"
+    },
+    {
+     "key": "C",
+     "rationale": "that is aspiration pneumonia"
+    },
+    {
+     "key": "D",
+     "rationale": "that is hospital-acquired in general"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.400",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0325",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a patient at risk of aspiration kept upright at least 30 degrees during and after meals?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The position lowers the blood pressure"
+    },
+    {
+     "key": "B",
+     "text": "The position helps the stomach empty faster"
+    },
+    {
+     "key": "C",
+     "text": "The position helps the patient sleep after meals"
+    },
+    {
+     "key": "D",
+     "text": "The position lowers the chance of food entering the lungs"
+    }
+   ],
+   "answer": "D",
+   "rationale": "An upright position of at least 30 degrees, good head position and staying upright after eating lower the risk of aspiration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "posture is used for swallowing safety here"
+    },
+    {
+     "key": "B",
+     "rationale": "that is not the stated reason"
+    },
+    {
+     "key": "C",
+     "rationale": "sleep is not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.403",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0326",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jessa, 31, is going home on treatment for tuberculosis. She lives with her husband and two children. What should the nurse teach about protecting her family?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Boil her plates and cups after every meal"
+    },
+    {
+     "key": "B",
+     "text": "Stop her medicines once the cough is gone"
+    },
+    {
+     "key": "C",
+     "text": "Sleep alone and cover the nose and mouth when coughing"
+    },
+    {
+     "key": "D",
+     "text": "Keep all windows closed at night to block the germs"
+    }
+   ],
+   "answer": "C",
+   "rationale": "At home she lowers the risk of spread by isolating when possible, sleeping alone, avoiding visitors and covering her nose and mouth; coaching on taking every dose is crucial.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the spread is airborne, not by dishes"
+    },
+    {
+     "key": "B",
+     "rationale": "adherence to the full course is crucial"
+    },
+    {
+     "key": "D",
+     "rationale": "airflow does not need to be blocked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.407",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tuberculosis in the hospital patient: isolation and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0327",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which position eases breathlessness in a patient with heart failure and fluid in the lungs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "High Fowler's"
+    },
+    {
+     "key": "B",
+     "text": "Flat supine"
+    },
+    {
+     "key": "C",
+     "text": "Trendelenburg"
+    },
+    {
+     "key": "D",
+     "text": "Left side-lying"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Placing the patient in high Fowler's position eases dyspnea; ordered oxygen keeps saturation above 92 percent.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lying flat worsens orthopnea"
+    },
+    {
+     "key": "C",
+     "rationale": "head-down worsens breathing"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not the position for dyspnea"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.451",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary edema and acute respiratory failure: an introduction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0328",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ramon, 77, was admitted with pneumonia after a stroke. His oral antibiotic is due, and no one has yet checked how safely he swallows. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Crush the tablet into water and give it"
+    },
+    {
+     "key": "B",
+     "text": "Hold the oral dose and arrange a swallow screen first"
+    },
+    {
+     "key": "C",
+     "text": "Give it with a full glass of water"
+    },
+    {
+     "key": "D",
+     "text": "Ask his son to give it to him slowly"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The patient stays NPO until a trained person does a swallow screen; swallowing is checked before any oral food, fluids or medicines to prevent aspiration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluids are also unsafe before screening"
+    },
+    {
+     "key": "C",
+     "rationale": "he may aspirate before screening"
+    },
+    {
+     "key": "D",
+     "rationale": "the risk is the same"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.403",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0329",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Romy, 54, worked for years in a building demolition crew and now has a cough and shortness of breath. The nurse is taking his history. Which question matters most for finding the cause?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Whether he prefers warm or cold drinks for his cough"
+    },
+    {
+     "key": "B",
+     "text": "How many children and grandchildren live with him"
+    },
+    {
+     "key": "C",
+     "text": "What dust he breathed at work and what mask he used"
+    },
+    {
+     "key": "D",
+     "text": "Whether he had chickenpox or measles as a child"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The nurse asks about the possible substance, how long and how often he was exposed, and what protective equipment he had, because some work-related lung diseases appear years later.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this does not reveal the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "family size is not the key cue"
+    },
+    {
+     "key": "D",
+     "rationale": "this is unrelated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.416",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung diseases from dust and work",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0332",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tess, 48, worked in an asbestos factory 20 years ago. She has no symptoms now and asks why her doctor wants follow-up. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She is safe because the exposure stopped long ago"
+    },
+    {
+     "key": "B",
+     "text": "Some work-related lung diseases appear only many years after exposure"
+    },
+    {
+     "key": "C",
+     "text": "Follow-up is needed only if she smokes"
+    },
+    {
+     "key": "D",
+     "text": "Asbestos causes only skin rashes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Some environmentally triggered lung diseases have a rapid onset and others appear years later; asbestos can cause asbestosis and mesothelioma.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "damage can appear years later"
+    },
+    {
+     "key": "C",
+     "rationale": "the asbestos exposure itself is the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "it causes lung disease and cancer"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.416",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung diseases from dust and work",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0346",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Delia, 69, is at the rural health unit with pneumonia. She now breathes fast with marked effort and looks confused. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start the oral antibiotic and send her home"
+    },
+    {
+     "key": "B",
+     "text": "Teach deep breathing and review in a week"
+    },
+    {
+     "key": "C",
+     "text": "Give oxygen and arrange urgent referral to a hospital"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to come back if fever persists"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Adults with pneumonia who are in respiratory distress or sepsis are referred to a higher level of care; supplemental oxygen is considered for those who appear ill.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she meets referral criteria"
+    },
+    {
+     "key": "B",
+     "rationale": "she needs urgent care"
+    },
+    {
+     "key": "D",
+     "rationale": "delay is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.304",
+     "origin": "philippine"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.403",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0760",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mario, 35, a construction worker, comes to the clinic with wheezing and chest tightness that started after a week of cutting concrete without a mask. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a leaflet on safe work habits"
+    },
+    {
+     "key": "B",
+     "text": "Advise him to change jobs"
+    },
+    {
+     "key": "C",
+     "text": "Ask him to return on his day off"
+    },
+    {
+     "key": "D",
+     "text": "Check his breathing rate, effort and saturation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With new respiratory symptoms after exposure, the nurse first assesses breathing rate, effort and oxygen saturation, then explores the exposure and protection used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching comes after the assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the first step"
+    },
+    {
+     "key": "C",
+     "rationale": "his symptoms need checking now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.416, p.360",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung diseases from dust and work",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

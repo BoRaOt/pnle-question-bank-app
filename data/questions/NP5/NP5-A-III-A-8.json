@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-A-8",
+ "questions": [
+  {
+   "id": "Q-NP5-0252",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rina teaches student nurses about chest trauma at an ER in Iloilo. Which teaching point about tension pneumothorax is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for an X-ray before any treatment"
+    },
+    {
+     "key": "B",
+     "text": "Cover the chest with a fully sealed dressing"
+    },
+    {
+     "key": "C",
+     "text": "It is a minor problem that resolves alone"
+    },
+    {
+     "key": "D",
+     "text": "Decompress at once, before imaging"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Tension pneumothorax is an emergency: needle decompression is done straight away, without waiting for imaging.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "treatment is immediate"
+    },
+    {
+     "key": "B",
+     "rationale": "a three-sided dressing is used for open wounds"
+    },
+    {
+     "key": "C",
+     "rationale": "it is an emergency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.394, p.393",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tension pneumothorax and other pneumothorax in critical care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0631",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In the ER, a man with chest trauma has falling blood pressure and absent breath sounds on one side. Nurse Ben leads the team. Which task should he give the nursing assistant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decide if the trachea has shifted"
+    },
+    {
+     "key": "B",
+     "text": "Interpret the oxygen saturation trend"
+    },
+    {
+     "key": "C",
+     "text": "Perform the needle decompression"
+    },
+    {
+     "key": "D",
+     "text": "Bring the chest drain equipment"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Absent breath sounds on one side with low blood pressure and neck vein distension or tracheal shift suggest tension pneumothorax; decompression and assessment stay with trained staff.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "this is nursing judgement"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs trained staff"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.27",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Tension pneumothorax and other pneumothorax in critical care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0646",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man with a stab wound to the chest has an open wound that bubbles with each breath. The nurse has called for help. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pack the wound deeply with gauze"
+    },
+    {
+     "key": "B",
+     "text": "Apply a three-sided occlusive dressing"
+    },
+    {
+     "key": "C",
+     "text": "Seal the wound tightly on all four sides"
+    },
+    {
+     "key": "D",
+     "text": "Leave the wound open to drain"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For an open chest wound, the nurse applies a three-sided occlusive dressing, which lets trapped air escape while preventing more air from entering.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the chest wound step"
+    },
+    {
+     "key": "C",
+     "rationale": "this can trap air"
+    },
+    {
+     "key": "D",
+     "rationale": "air keeps entering"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.394",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tension pneumothorax and other pneumothorax in critical care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,3858 @@
+{
+ "title": "Table of Specifications (TOS)",
+ "note": "The topics and weights of the Philippine Nurse Licensure Examination, Nursing Practice I to V, as printed in the 2025 enhanced Table of Specifications. Weights and item counts are shown where printed; blank where the table prints none.",
+ "lines": [
+  {
+   "id": "NP1",
+   "level": "subject",
+   "parent": null,
+   "name": "Nursing Practice I- Care of Individuals, Families, Population Groups and Community (Community Health Nursing)",
+   "weight": "100%",
+   "items": 100,
+   "questions": 0
+  },
+  {
+   "id": "NP1-A",
+   "level": "part",
+   "parent": "NP1",
+   "name": "Part A- Application of program outcomes (1 and 2) will be embedded/ integrated in situations in community setting where the examinee can perform patient care competencies focusing on providing safe quality care to individuals, families, population groups and the community.",
+   "weight": "80%",
+   "items": 80,
+   "questions": 0
+  },
+  {
+   "id": "NP1-A-I",
+   "level": "topic",
+   "parent": "NP1-A",
+   "name": "I. Care of Individuals in Community Setting (Use of the Nursing Process a framework of care : Assessment, Nursing diagnosis/es, Planning, Evaluation of Patient Outcomes)",
+   "weight": "20%",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP1-A-I-A",
+   "level": "subtopic",
+   "parent": "NP1-A-I",
+   "name": "A. Care of Clients with Non- Communicable Diseases (Risks factors; Prevention and control",
+   "weight": null,
+   "items": 10,
+   "questions": 199
+  },
+  {
+   "id": "NP1-A-I-B",
+   "level": "subtopic",
+   "parent": "NP1-A-I",
+   "name": "B. Care of Clients with Communicable Diseases (CDs) Control, Eradication and Elimination Of Communicable Diseases",
+   "weight": null,
+   "items": 10,
+   "questions": 410
+  },
+  {
+   "id": "NP1-A-II",
+   "level": "topic",
+   "parent": "NP1-A",
+   "name": "II. Care of families in the community using the Nursing process as framework of care 9 assessment, diagnosis, planning, intervention and evaluation)",
+   "weight": "20%",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP1-A-II-A",
+   "level": "subtopic",
+   "parent": "NP1-A-II",
+   "name": "A. Care of Normal Families",
+   "weight": null,
+   "items": 10,
+   "questions": 198
+  },
+  {
+   "id": "NP1-A-II-B",
+   "level": "subtopic",
+   "parent": "NP1-A-II",
+   "name": "B. Care of families at risk",
+   "weight": null,
+   "items": 10,
+   "questions": 208
+  },
+  {
+   "id": "NP1-A-III",
+   "level": "topic",
+   "parent": "NP1-A",
+   "name": "III. Care of Population groups in community setting utilizing the nursing process as framework of care (assessment, diagnosis planning, intervention and evaluation)",
+   "weight": "20 %",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP1-A-III-A",
+   "level": "subtopic",
+   "parent": "NP1-A-III",
+   "name": "A. Care of population groups with other health priorities",
+   "weight": null,
+   "items": 20,
+   "questions": 393
+  },
+  {
+   "id": "NP1-A-IV",
+   "level": "topic",
+   "parent": "NP1-A",
+   "name": "IV . Care of the community utilizing the nursing process as framework of care ( assessment, diagnosis, planning, intervention and evaluation)",
+   "weight": "20%",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP1-A-IV-A",
+   "level": "subtopic",
+   "parent": "NP1-A-IV",
+   "name": "A. Philippine health care delivery system, Department of health",
+   "weight": null,
+   "items": null,
+   "questions": 112
+  },
+  {
+   "id": "NP1-A-IV-B",
+   "level": "subtopic",
+   "parent": "NP1-A-IV",
+   "name": "B. Universal Health Care, Sustainable Development goals",
+   "weight": null,
+   "items": null,
+   "questions": 75
+  },
+  {
+   "id": "NP1-A-IV-C",
+   "level": "subtopic",
+   "parent": "NP1-A-IV",
+   "name": "C. Primary Health care, Primary care",
+   "weight": null,
+   "items": null,
+   "questions": 134
+  },
+  {
+   "id": "NP1-A-IV-D",
+   "level": "subtopic",
+   "parent": "NP1-A-IV",
+   "name": "D. Community Assessment, Community diagnosis, planning, intervention and evaluation",
+   "weight": null,
+   "items": null,
+   "questions": 112
+  },
+  {
+   "id": "NP1-A-IV-E",
+   "level": "subtopic",
+   "parent": "NP1-A-IV",
+   "name": "E. Epidemiology, Vital Statistics, Demography",
+   "weight": null,
+   "items": null,
+   "questions": 199
+  },
+  {
+   "id": "NP1-A-IV-F",
+   "level": "subtopic",
+   "parent": "NP1-A-IV",
+   "name": "F. Care of Community during Disaster",
+   "weight": null,
+   "items": null,
+   "questions": 92
+  },
+  {
+   "id": "NP1-A-IV-G",
+   "level": "subtopic",
+   "parent": "NP1-A-IV",
+   "name": "G. School Nursing, Occupational Health and safety Nursing",
+   "weight": null,
+   "items": null,
+   "questions": 60
+  },
+  {
+   "id": "NP1-A-IV-H",
+   "level": "subtopic",
+   "parent": "NP1-A-IV",
+   "name": "H. Community Organizing- Participatory Action research",
+   "weight": null,
+   "items": null,
+   "questions": 71
+  },
+  {
+   "id": "NP1-A-IV-I",
+   "level": "subtopic",
+   "parent": "NP1-A-IV",
+   "name": "I. Recording and Reporting and Information Technology Community Setting",
+   "weight": null,
+   "items": null,
+   "questions": 49
+  },
+  {
+   "id": "NP1-A-IV-J",
+   "level": "subtopic",
+   "parent": "NP1-A-IV",
+   "name": "J. Referral system",
+   "weight": null,
+   "items": null,
+   "questions": 41
+  },
+  {
+   "id": "NP1-B",
+   "level": "part",
+   "parent": "NP1",
+   "name": "B. Application of the following Program Outcomes (3-10) will be embedded/ integrated into the clinical situations on the 3 major subject areas where deemed most appropriate (focus on Health Education and Research) in the care of individuals, families, population groups and community in practice setting.",
+   "weight": "20%",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP1-B-A",
+   "level": "subtopic",
+   "parent": "NP1-B",
+   "name": "A. Health education in the care of individuals, families, population groups and community",
+   "weight": null,
+   "items": 10,
+   "questions": 209
+  },
+  {
+   "id": "NP1-B-B",
+   "level": "subtopic",
+   "parent": "NP1-B",
+   "name": "B. Utilization of Research in the care of individuals, families, population groups and community",
+   "weight": null,
+   "items": 10,
+   "questions": 205
+  },
+  {
+   "id": "NP2",
+   "level": "subject",
+   "parent": null,
+   "name": "Part 1 - NP II - Care of Mother, Adolescent (Well Clients), At Risk or With Problems (Acute & Chronic); Part 2 - NP II - Human Growth and Development - Care of Neonate, Infant, Toddler, Pre-school, School-age Child and Adolescent (Well-Clients) - Care of At-Risk Neonate, Infant, Toddler, Pre-school, School-age Sick Child, and Adolescent with Alterations in Health Status (Acute & Chronic)",
+   "weight": "100%",
+   "items": 100,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A",
+   "level": "part",
+   "parent": "NP2",
+   "name": "Part A. Care of Mother, Adolescent (Well- Clients), at Risk or with Problems (Acute or Chronic)",
+   "weight": "50%",
+   "items": 50,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-I",
+   "level": "topic",
+   "parent": "NP2-A",
+   "name": "Care of Mother Before Birth",
+   "weight": "8%",
+   "items": 8,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-I-1",
+   "level": "item",
+   "parent": "NP2-A-I",
+   "name": "Normal Pregnancy",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-I-1-a",
+   "level": "subitem",
+   "parent": "NP2-A-I-1",
+   "name": "Signs",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-A-I-1-b",
+   "level": "subitem",
+   "parent": "NP2-A-I-1",
+   "name": "Length",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-I-1-c",
+   "level": "subitem",
+   "parent": "NP2-A-I-1",
+   "name": "Trimesters",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-A-I-1-d",
+   "level": "subitem",
+   "parent": "NP2-A-I-1",
+   "name": "Hygiene",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-A-I-1-e",
+   "level": "subitem",
+   "parent": "NP2-A-I-1",
+   "name": "Physiologic Adaptations",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-A-I-2",
+   "level": "item",
+   "parent": "NP2-A-I",
+   "name": "Emotional/Psycho Social Adaptations",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-A-I-3",
+   "level": "item",
+   "parent": "NP2-A-I",
+   "name": "Dimensions of Maternal Development",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-A-I-4",
+   "level": "item",
+   "parent": "NP2-A-I",
+   "name": "Discomfort of Pregnancy and Relief Measures",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP2-A-I-5",
+   "level": "item",
+   "parent": "NP2-A-I",
+   "name": "Prenatal Management",
+   "weight": null,
+   "items": null,
+   "questions": 10
+  },
+  {
+   "id": "NP2-A-I-6",
+   "level": "item",
+   "parent": "NP2-A-I",
+   "name": "Major Goals of Comprehensive Prenatal Assessment and Evaluation",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-A-I-7",
+   "level": "item",
+   "parent": "NP2-A-I",
+   "name": "Other Concepts Related Before Birth",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-A-II",
+   "level": "topic",
+   "parent": "NP2-A",
+   "name": "Care of Mother During Labor and Birth",
+   "weight": "8%",
+   "items": 8,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-II-1",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Theories of Labor",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-A-II-2",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Signs of Labor",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-II-2-a",
+   "level": "subitem",
+   "parent": "NP2-A-II-2",
+   "name": "Premonitory",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-II-2-b",
+   "level": "subitem",
+   "parent": "NP2-A-II-2",
+   "name": "True",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-II-2-c",
+   "level": "subitem",
+   "parent": "NP2-A-II-2",
+   "name": "False",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP2-A-II-3",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Physiologic Alterations in Labor",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-II-4",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Components of Labor Process (5P's)",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP2-A-II-5",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Stages of Labor",
+   "weight": null,
+   "items": null,
+   "questions": 18
+  },
+  {
+   "id": "NP2-A-II-6",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Duration of Labor",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-II-7",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Labor Concerns",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-II-7-a",
+   "level": "subitem",
+   "parent": "NP2-A-II-7",
+   "name": "Partograph",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP2-A-II-7-b",
+   "level": "subitem",
+   "parent": "NP2-A-II-7",
+   "name": "Leopold's Maneuver",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-II-8",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Cardinal Movements of Fetus During Labor",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-II-9",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Natural Childbirth",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-A-II-10",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Psychoprophylaxis",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-II-11",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Essential Newborn Care",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-A-II-12",
+   "level": "item",
+   "parent": "NP2-A-II",
+   "name": "Other Concepts During Labor and Birth",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-A-III",
+   "level": "topic",
+   "parent": "NP2-A",
+   "name": "Care of Mother Following Birth",
+   "weight": "8%",
+   "items": 8,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-III-1",
+   "level": "item",
+   "parent": "NP2-A-III",
+   "name": "Normal Puerperium",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-A-III-1-a",
+   "level": "subitem",
+   "parent": "NP2-A-III-1",
+   "name": "Physiological Changes",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP2-A-III-1-b",
+   "level": "subitem",
+   "parent": "NP2-A-III-1",
+   "name": "Psychological Support",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-III-1-c",
+   "level": "subitem",
+   "parent": "NP2-A-III-1",
+   "name": "Nursing Care in Early Puerperal Period",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP2-A-III-2",
+   "level": "item",
+   "parent": "NP2-A-III",
+   "name": "Essential Objectives of Nursing",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP2-A-III-2-a",
+   "level": "subitem",
+   "parent": "NP2-A-III-2",
+   "name": "Care in the Puerperium",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP2-A-III-2-b",
+   "level": "subitem",
+   "parent": "NP2-A-III-2",
+   "name": "Family Planning Methods",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP2-A-III-2-c",
+   "level": "subitem",
+   "parent": "NP2-A-III-2",
+   "name": "Natural",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-A-III-2-d",
+   "level": "subitem",
+   "parent": "NP2-A-III-2",
+   "name": "Temporary",
+   "weight": null,
+   "items": null,
+   "questions": 15
+  },
+  {
+   "id": "NP2-A-III-2-e",
+   "level": "subitem",
+   "parent": "NP2-A-III-2",
+   "name": "Permanent",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-A-III-3",
+   "level": "item",
+   "parent": "NP2-A-III",
+   "name": "Other Concepts Following Births",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-IV",
+   "level": "topic",
+   "parent": "NP2-A",
+   "name": "Care of Mother with Complications of Childbearing",
+   "weight": "8%",
+   "items": 8,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-IV-1",
+   "level": "item",
+   "parent": "NP2-A-IV",
+   "name": "During Pregnancy",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-1-a",
+   "level": "subitem",
+   "parent": "NP2-A-IV-1",
+   "name": "Risk Factors",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP2-A-IV-1-b",
+   "level": "subitem",
+   "parent": "NP2-A-IV-1",
+   "name": "Diagnostic Tests",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-A-IV-2",
+   "level": "item",
+   "parent": "NP2-A-IV",
+   "name": "Complications of Pregnancy",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-IV-2-a",
+   "level": "subitem",
+   "parent": "NP2-A-IV-2",
+   "name": "Pregnancy -Induced Hypertension",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-A-IV-2-b",
+   "level": "subitem",
+   "parent": "NP2-A-IV-2",
+   "name": "Gestational Diabetes",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-A-IV-2-c",
+   "level": "subitem",
+   "parent": "NP2-A-IV-2",
+   "name": "Hyperemesis Gravidarum",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-IV-2-d",
+   "level": "subitem",
+   "parent": "NP2-A-IV-2",
+   "name": "Placenta Previa Abortion",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP2-A-IV-2-e",
+   "level": "subitem",
+   "parent": "NP2-A-IV-2",
+   "name": "Abruptio Placenta",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-2-f",
+   "level": "subitem",
+   "parent": "NP2-A-IV-2",
+   "name": "Iron Deficiency Anemia",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-2-g",
+   "level": "subitem",
+   "parent": "NP2-A-IV-2",
+   "name": "Folic Acid Deficiency",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-IV-3",
+   "level": "item",
+   "parent": "NP2-A-IV",
+   "name": "Pre and Co-existing Diseases of Pregnancy",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-A-IV-3-a",
+   "level": "subitem",
+   "parent": "NP2-A-IV-3",
+   "name": "Management of High- Risk Conditions",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-A-IV-3-b",
+   "level": "subitem",
+   "parent": "NP2-A-IV-3",
+   "name": "Government Programs",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-A-IV-3-c",
+   "level": "subitem",
+   "parent": "NP2-A-IV-3",
+   "name": "BEmONC and CEmONC",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-IV-4",
+   "level": "item",
+   "parent": "NP2-A-IV",
+   "name": "During Labor",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-IV-4-a",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Preterm",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-A-IV-4-b",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Precipitate",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-4-c",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Dystocia",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP2-A-IV-4-d",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Preterm PROM",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-IV-4-e",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Uterine Rupture",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-IV-4-f",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Fetal Distress",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-A-IV-4-g",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "IUFD",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP2-A-IV-4-h",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Dystocia",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-IV-4-i",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Hemorrhage",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP2-A-IV-4-j",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Cord Prolapse",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-4-k",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Premature Delivery",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-4-l",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Vena Caval Syndrome",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-IV-4-m",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Amniotic Fluid Embolism",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP2-A-IV-4-n",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Operative Obstetric",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-A-IV-4-o",
+   "level": "subitem",
+   "parent": "NP2-A-IV-4",
+   "name": "Analgesia/Anesthesia in Labor",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-A-IV-5",
+   "level": "item",
+   "parent": "NP2-A-IV",
+   "name": "Postpartum",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-IV-5-a",
+   "level": "subitem",
+   "parent": "NP2-A-IV-5",
+   "name": "Hemorrhage",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP2-A-IV-5-b",
+   "level": "subitem",
+   "parent": "NP2-A-IV-5",
+   "name": "Puerperal Sepsis",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-5-c",
+   "level": "subitem",
+   "parent": "NP2-A-IV-5",
+   "name": "Mastitis",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-5-d",
+   "level": "subitem",
+   "parent": "NP2-A-IV-5",
+   "name": "Thrombophlebitis",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-A-IV-5-e",
+   "level": "subitem",
+   "parent": "NP2-A-IV-5",
+   "name": "Cystitis",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-5-f",
+   "level": "subitem",
+   "parent": "NP2-A-IV-5",
+   "name": "Uterine Prolapse",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-5-g",
+   "level": "subitem",
+   "parent": "NP2-A-IV-5",
+   "name": "Postpartal Psychosis",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-5-h",
+   "level": "subitem",
+   "parent": "NP2-A-IV-5",
+   "name": "Paternal Postpartal Depression",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-IV-5-i",
+   "level": "subitem",
+   "parent": "NP2-A-IV-5",
+   "name": "Reproductive Loss and Grieving",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP2-A-IV-6",
+   "level": "item",
+   "parent": "NP2-A-IV",
+   "name": "Other Concepts Related to Complications During Antepartum, Intrapartum and Postpartum",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-A-V",
+   "level": "topic",
+   "parent": "NP2-A",
+   "name": "Care of Male and Female with Problems on Reproductive Health",
+   "weight": "8%",
+   "items": 8,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-V-1",
+   "level": "item",
+   "parent": "NP2-A-V",
+   "name": "The Menstrual Cycle",
+   "weight": null,
+   "items": null,
+   "questions": 12
+  },
+  {
+   "id": "NP2-A-V-2",
+   "level": "item",
+   "parent": "NP2-A-V",
+   "name": "Fertilization",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-A-V-2-a",
+   "level": "subitem",
+   "parent": "NP2-A-V-2",
+   "name": "Genetic Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 13
+  },
+  {
+   "id": "NP2-A-V-2-b",
+   "level": "subitem",
+   "parent": "NP2-A-V-2",
+   "name": "Fertility Assessment",
+   "weight": null,
+   "items": null,
+   "questions": 11
+  },
+  {
+   "id": "NP2-A-V-3",
+   "level": "item",
+   "parent": "NP2-A-V",
+   "name": "Alternative to Childbirth",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-V-4",
+   "level": "item",
+   "parent": "NP2-A-V",
+   "name": "Other Concepts Related to Reproductive Health 5",
+   "weight": null,
+   "items": null,
+   "questions": 21
+  },
+  {
+   "id": "NP2-A-VI",
+   "level": "topic",
+   "parent": "NP2-A",
+   "name": "Ethico-moral; Management of Resources",
+   "weight": "10%",
+   "items": 10,
+   "questions": 0
+  },
+  {
+   "id": "NP2-A-VI-1",
+   "level": "item",
+   "parent": "NP2-A-VI",
+   "name": "Ethico-moral",
+   "weight": null,
+   "items": null,
+   "questions": 41
+  },
+  {
+   "id": "NP2-A-VI-2",
+   "level": "item",
+   "parent": "NP2-A-VI",
+   "name": "Management of Resources",
+   "weight": null,
+   "items": null,
+   "questions": 19
+  },
+  {
+   "id": "NP2-B",
+   "level": "part",
+   "parent": "NP2",
+   "name": "Part B - NP II - Human Growth and Development, Care of Neonate, Infant, Toddler, Pre-school, School-age, Child and Adolescent (Well-Clients)and Care of At-Risk Neonate, Infant, Toddler, Pre-school, School-age Sick Child, and Adolescent with Alterations in Health Status (Acute & Chronic).",
+   "weight": "50%",
+   "items": 50,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-I",
+   "level": "topic",
+   "parent": "NP2-B",
+   "name": "Human Growth and Development Theories of Growth and Development Freud, Piaget, Bandura, Erikson, and Bowlby.",
+   "weight": "10%",
+   "items": 10,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-I-1",
+   "level": "item",
+   "parent": "NP2-B-I",
+   "name": "Freud",
+   "weight": null,
+   "items": null,
+   "questions": 17
+  },
+  {
+   "id": "NP2-B-I-2",
+   "level": "item",
+   "parent": "NP2-B-I",
+   "name": "Piaget",
+   "weight": null,
+   "items": null,
+   "questions": 16
+  },
+  {
+   "id": "NP2-B-I-3",
+   "level": "item",
+   "parent": "NP2-B-I",
+   "name": "Bandura",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP2-B-I-4",
+   "level": "item",
+   "parent": "NP2-B-I",
+   "name": "Erikson",
+   "weight": null,
+   "items": null,
+   "questions": 14
+  },
+  {
+   "id": "NP2-B-I-5",
+   "level": "item",
+   "parent": "NP2-B-I",
+   "name": "Bowlby",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-B-II",
+   "level": "topic",
+   "parent": "NP2-B",
+   "name": "Care of Neonate, Infant, Toddler, Pre-school, School-age, Child and Adolescent (Well-Clients)",
+   "weight": "15%",
+   "items": 15,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-II-1",
+   "level": "item",
+   "parent": "NP2-B-II",
+   "name": "Health Promotion",
+   "weight": null,
+   "items": null,
+   "questions": 66
+  },
+  {
+   "id": "NP2-B-II-2",
+   "level": "item",
+   "parent": "NP2-B-II",
+   "name": "Disease Prevention",
+   "weight": null,
+   "items": null,
+   "questions": 10
+  },
+  {
+   "id": "NP2-B-II-3",
+   "level": "item",
+   "parent": "NP2-B-II",
+   "name": "Restoration, And Maintenance",
+   "weight": null,
+   "items": null,
+   "questions": 10
+  },
+  {
+   "id": "NP2-B-II-4",
+   "level": "item",
+   "parent": "NP2-B-II",
+   "name": "Rehabilitation",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP2-B-II-5",
+   "level": "item",
+   "parent": "NP2-B-II",
+   "name": "Safety",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-B-II-6",
+   "level": "item",
+   "parent": "NP2-B-II",
+   "name": "Communication",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP2-B-II-7",
+   "level": "item",
+   "parent": "NP2-B-II",
+   "name": "Immunization",
+   "weight": null,
+   "items": null,
+   "questions": 18
+  },
+  {
+   "id": "NP2-B-III",
+   "level": "topic",
+   "parent": "NP2-B",
+   "name": "Care of At-Risk Neonate, Infant, Toddler, Pre-school, School-age Sick Child, and Adolescent with Alterations in Health Status (Acute & Chronic)",
+   "weight": "15%",
+   "items": 15,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-III-1",
+   "level": "item",
+   "parent": "NP2-B-III",
+   "name": "1.Neonatal/ Infancy Stage",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-III-1-a",
+   "level": "subitem",
+   "parent": "NP2-B-III-1",
+   "name": "a. Neonatal Conditions",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-III-1-a-1",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-a",
+   "name": "Prematurity",
+   "weight": null,
+   "items": null,
+   "questions": 15
+  },
+  {
+   "id": "NP2-B-III-1-a-2",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-a",
+   "name": "post maturity",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-B-III-1-a-3",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-a",
+   "name": "Small for Gestational Age (SGA)",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-B-III-1-a-4",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-a",
+   "name": "Large for Gestational Age (LGA)",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-B-III-1-a-5",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-a",
+   "name": "Hyperbilirubinemia",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-B-III-1-a-6",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-a",
+   "name": "meconium aspiration syndrome",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-B-III-1-a-7",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-a",
+   "name": "fetal Alcohol syndrome",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-B-III-1-a-8",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-a",
+   "name": "sepsis",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-B-III-1-b",
+   "level": "subitem",
+   "parent": "NP2-B-III-1",
+   "name": "b. Congenital Anomalies",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-III-1-b-1",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-b",
+   "name": "Autism Spectrum Disorder (ASD)",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP2-B-III-1-b-2",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-b",
+   "name": "Ventricular Septal Defect (VSD)",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP2-B-III-1-b-3",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-b",
+   "name": "Tetralogy of Fallot (TOF)",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-B-III-1-b-4",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-b",
+   "name": "Clubfoot",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-B-III-1-b-5",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-b",
+   "name": "Cleft Lip/Palate",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP2-B-III-1-b-6",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-b",
+   "name": "Imperforate Anus",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-B-III-1-b-7",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-b",
+   "name": "Hirschsprung Disease",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-B-III-1-b-8",
+   "level": "subitem",
+   "parent": "NP2-B-III-1-b",
+   "name": "Hydrocephalus",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP2-B-III-2",
+   "level": "item",
+   "parent": "NP2-B-III",
+   "name": "2. Toddler",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-III-2-1",
+   "level": "subitem",
+   "parent": "NP2-B-III-2",
+   "name": "Poisoning",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP2-B-III-2-2",
+   "level": "subitem",
+   "parent": "NP2-B-III-2",
+   "name": "Cerebral Palsy",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-B-III-2-3",
+   "level": "subitem",
+   "parent": "NP2-B-III-2",
+   "name": "Child Abuse",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-B-III-4",
+   "level": "item",
+   "parent": "NP2-B-III",
+   "name": "4. Pre-school",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-III-4-1",
+   "level": "subitem",
+   "parent": "NP2-B-III-4",
+   "name": "Acute Lymphocytic Leukemia",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-B-III-4-2",
+   "level": "subitem",
+   "parent": "NP2-B-III-4",
+   "name": "Hemophilia",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-B-III-4-3",
+   "level": "subitem",
+   "parent": "NP2-B-III-4",
+   "name": "Wilms's Tumor",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-III-4-4",
+   "level": "subitem",
+   "parent": "NP2-B-III-4",
+   "name": "Asthma",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP2-B-III-5",
+   "level": "item",
+   "parent": "NP2-B-III",
+   "name": "5. School-age",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-III-5-1",
+   "level": "subitem",
+   "parent": "NP2-B-III-5",
+   "name": "Diabetes Mellitus 1",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-B-III-5-2",
+   "level": "subitem",
+   "parent": "NP2-B-III-5",
+   "name": "Rheumatic Fever",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP2-B-III-5-3",
+   "level": "subitem",
+   "parent": "NP2-B-III-5",
+   "name": "Dengue Fever/Dengue Hemorrhagic Fever",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-B-III-6",
+   "level": "item",
+   "parent": "NP2-B-III",
+   "name": "6. Adolescent",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-III-6-1",
+   "level": "subitem",
+   "parent": "NP2-B-III-6",
+   "name": "Sexually Transmitted Diseases (STD) associated with higher cancer risk (Human Papillomavirus HPV)",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP2-B-III-6-2",
+   "level": "subitem",
+   "parent": "NP2-B-III-6",
+   "name": "Anxiety and Depression",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP2-B-IV",
+   "level": "topic",
+   "parent": "NP2-B",
+   "name": "Legal; Collaboration and Teamwork.",
+   "weight": "10%",
+   "items": 10,
+   "questions": 0
+  },
+  {
+   "id": "NP2-B-IV-1",
+   "level": "item",
+   "parent": "NP2-B-IV",
+   "name": "Legal",
+   "weight": null,
+   "items": null,
+   "questions": 31
+  },
+  {
+   "id": "NP2-B-IV-2",
+   "level": "item",
+   "parent": "NP2-B-IV",
+   "name": "Collaboration and Teamwork.",
+   "weight": null,
+   "items": null,
+   "questions": 23
+  },
+  {
+   "id": "NP3",
+   "level": "subject",
+   "parent": null,
+   "name": "Nursing Practice III- Care of Clients with Problems in Surgery, Oxygenation, Fluid and Electrolytes, Infectious, Inflammatory and Immunologic Response, Cellular Aberrations (Acute and Chronic)",
+   "weight": "100",
+   "items": 100,
+   "questions": 0
+  },
+  {
+   "id": "NP3-A",
+   "level": "part",
+   "parent": "NP3",
+   "name": "A. Safe Patient Care Competencies",
+   "weight": "80%",
+   "items": 80,
+   "questions": 0
+  },
+  {
+   "id": "NP3-A-A",
+   "level": "topic",
+   "parent": "NP3-A",
+   "name": "A. Care of patients undergoing Surgery",
+   "weight": "10%",
+   "items": 10,
+   "questions": 0
+  },
+  {
+   "id": "NP3-A-A-1",
+   "level": "item",
+   "parent": "NP3-A-A",
+   "name": "1. Pre-operative",
+   "weight": null,
+   "items": null,
+   "questions": 22
+  },
+  {
+   "id": "NP3-A-A-2",
+   "level": "item",
+   "parent": "NP3-A-A",
+   "name": "2. Intra-operative",
+   "weight": null,
+   "items": null,
+   "questions": 20
+  },
+  {
+   "id": "NP3-A-A-3",
+   "level": "item",
+   "parent": "NP3-A-A",
+   "name": "3. Post-operative",
+   "weight": null,
+   "items": null,
+   "questions": 34
+  },
+  {
+   "id": "NP3-A-B",
+   "level": "topic",
+   "parent": "NP3-A",
+   "name": "B. Care of patients with problems in Oxygenation",
+   "weight": "20%",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP3-A-B-1",
+   "level": "item",
+   "parent": "NP3-A-B",
+   "name": "1. Lower Airways",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP3-A-B-1-1",
+   "level": "subitem",
+   "parent": "NP3-A-B-1",
+   "name": "1.1 Ventilation disorders",
+   "weight": null,
+   "items": null,
+   "questions": 35
+  },
+  {
+   "id": "NP3-A-B-1-2",
+   "level": "subitem",
+   "parent": "NP3-A-B-1",
+   "name": "1.2 Gas-exchange disorders",
+   "weight": null,
+   "items": null,
+   "questions": 13
+  },
+  {
+   "id": "NP3-A-B-1-3",
+   "level": "subitem",
+   "parent": "NP3-A-B-1",
+   "name": "1.3 Perfusion disorders",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP3-A-B-2",
+   "level": "item",
+   "parent": "NP3-A-B",
+   "name": "2. Upper Airways",
+   "weight": null,
+   "items": null,
+   "questions": 20
+  },
+  {
+   "id": "NP3-A-B-3",
+   "level": "item",
+   "parent": "NP3-A-B",
+   "name": "3. Perfusion problems",
+   "weight": null,
+   "items": null,
+   "questions": 106
+  },
+  {
+   "id": "NP3-A-C",
+   "level": "topic",
+   "parent": "NP3-A",
+   "name": "C. Care of patients with problems in Fluids and Electrolytes and Acid-Base Balance",
+   "weight": "20%",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP3-A-C-1",
+   "level": "item",
+   "parent": "NP3-A-C",
+   "name": "1. Fluid and electrolyte imbalances",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP3-A-C-1-1",
+   "level": "subitem",
+   "parent": "NP3-A-C-1",
+   "name": "1.1 Dehydration",
+   "weight": null,
+   "items": null,
+   "questions": 11
+  },
+  {
+   "id": "NP3-A-C-1-2",
+   "level": "subitem",
+   "parent": "NP3-A-C-1",
+   "name": "1.2 Cellular dehydration",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP3-A-C-1-3",
+   "level": "subitem",
+   "parent": "NP3-A-C-1",
+   "name": "1.3 Sodium/potassium imbalances",
+   "weight": null,
+   "items": null,
+   "questions": 17
+  },
+  {
+   "id": "NP3-A-C-1-4",
+   "level": "subitem",
+   "parent": "NP3-A-C-1",
+   "name": "1.4 others",
+   "weight": null,
+   "items": null,
+   "questions": 24
+  },
+  {
+   "id": "NP3-A-C-2",
+   "level": "item",
+   "parent": "NP3-A-C",
+   "name": "2. Acid-base imbalances",
+   "weight": "16%",
+   "items": 16,
+   "questions": 0
+  },
+  {
+   "id": "NP3-A-C-2-1",
+   "level": "subitem",
+   "parent": "NP3-A-C-2",
+   "name": "2.1 Regulation of acid-base balance",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP3-A-C-2-2",
+   "level": "subitem",
+   "parent": "NP3-A-C-2",
+   "name": "2.2 Analysis of arterial blood gases",
+   "weight": null,
+   "items": null,
+   "questions": 15
+  },
+  {
+   "id": "NP3-A-C-2-3",
+   "level": "subitem",
+   "parent": "NP3-A-C-2",
+   "name": "2.3 Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP3-A-C-2-3-a",
+   "level": "subitem",
+   "parent": "NP3-A-C-2-3",
+   "name": "respiratory acidosis and alkalosis",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP3-A-C-2-3-b",
+   "level": "subitem",
+   "parent": "NP3-A-C-2-3",
+   "name": "metabolic acidosis and alkalosis",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP3-A-C-3",
+   "level": "item",
+   "parent": "NP3-A-C",
+   "name": "3. Urinary elimination imbalances",
+   "weight": null,
+   "items": null,
+   "questions": 52
+  },
+  {
+   "id": "NP3-A-D",
+   "level": "topic",
+   "parent": "NP3-A",
+   "name": "D. Care of patients with infectious, inflammatory, and immunologic disorders",
+   "weight": "14 %",
+   "items": 14,
+   "questions": 0
+  },
+  {
+   "id": "NP3-A-D-1",
+   "level": "item",
+   "parent": "NP3-A-D",
+   "name": "1. Infectious",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP3-A-D-1-1",
+   "level": "subitem",
+   "parent": "NP3-A-D-1",
+   "name": "1.1 Hepatitis",
+   "weight": null,
+   "items": null,
+   "questions": 21
+  },
+  {
+   "id": "NP3-A-D-1-2",
+   "level": "subitem",
+   "parent": "NP3-A-D-1",
+   "name": "1.2 HIV-AIDS",
+   "weight": null,
+   "items": null,
+   "questions": 20
+  },
+  {
+   "id": "NP3-A-D-1-3",
+   "level": "subitem",
+   "parent": "NP3-A-D-1",
+   "name": "1.3 Covid",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP3-A-D-1-4",
+   "level": "subitem",
+   "parent": "NP3-A-D-1",
+   "name": "1.4 STDs",
+   "weight": null,
+   "items": null,
+   "questions": 14
+  },
+  {
+   "id": "NP3-A-D-2",
+   "level": "item",
+   "parent": "NP3-A-D",
+   "name": "2. Inflammatory",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP3-A-D-2-1",
+   "level": "subitem",
+   "parent": "NP3-A-D-2",
+   "name": "2.1 Guillain-Barre",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP3-A-D-2-2",
+   "level": "subitem",
+   "parent": "NP3-A-D-2",
+   "name": "2.2 Crohn's disease",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP3-A-D-2-3",
+   "level": "subitem",
+   "parent": "NP3-A-D-2",
+   "name": "2.3 Ulcerative colitis",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP3-A-D-2-4",
+   "level": "subitem",
+   "parent": "NP3-A-D-2",
+   "name": "2.4 Others",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP3-A-D-3",
+   "level": "item",
+   "parent": "NP3-A-D",
+   "name": "3. Immunologic",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP3-A-D-3-1",
+   "level": "subitem",
+   "parent": "NP3-A-D-3",
+   "name": "3.1 Allergy- anaphylactic shock",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP3-A-D-3-2",
+   "level": "subitem",
+   "parent": "NP3-A-D-3",
+   "name": "3.2 Systemic lupus erythematosus",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP3-A-D-3-3",
+   "level": "subitem",
+   "parent": "NP3-A-D-3",
+   "name": "3.3 Multiple sclerosis",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP3-A-D-3-4",
+   "level": "subitem",
+   "parent": "NP3-A-D-3",
+   "name": "3.4 Acute glomerulonephritis",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP3-A-D-3-5",
+   "level": "subitem",
+   "parent": "NP3-A-D-3",
+   "name": "3.5 Transplant rejection",
+   "weight": null,
+   "items": null,
+   "questions": 10
+  },
+  {
+   "id": "NP3-A-D-3-6",
+   "level": "subitem",
+   "parent": "NP3-A-D-3",
+   "name": "3.6 Others",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP3-A-E",
+   "level": "topic",
+   "parent": "NP3-A",
+   "name": "E. Care of patients with cellular aberrations",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP3-A-E-1",
+   "level": "item",
+   "parent": "NP3-A-E",
+   "name": "1. Reproductive tract – breast, uterus, prostate, etc",
+   "weight": null,
+   "items": null,
+   "questions": 57
+  },
+  {
+   "id": "NP3-A-E-2",
+   "level": "item",
+   "parent": "NP3-A-E",
+   "name": "2. Blood- ALL, AML",
+   "weight": null,
+   "items": null,
+   "questions": 22
+  },
+  {
+   "id": "NP3-A-E-3",
+   "level": "item",
+   "parent": "NP3-A-E",
+   "name": "3. Respiratory – lungs",
+   "weight": null,
+   "items": null,
+   "questions": 12
+  },
+  {
+   "id": "NP3-A-E-4",
+   "level": "item",
+   "parent": "NP3-A-E",
+   "name": "4. GIT – liver, colon",
+   "weight": null,
+   "items": null,
+   "questions": 13
+  },
+  {
+   "id": "NP3-A-E-5",
+   "level": "item",
+   "parent": "NP3-A-E",
+   "name": "5. Others",
+   "weight": null,
+   "items": null,
+   "questions": 16
+  },
+  {
+   "id": "NP3-B",
+   "level": "part",
+   "parent": "NP3",
+   "name": "B. Enhancing, Empowering, Enabling Concepts",
+   "weight": "20",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP3-B-I",
+   "level": "topic",
+   "parent": "NP3-B",
+   "name": "A. Health Education",
+   "weight": "10",
+   "items": 10,
+   "questions": 0
+  },
+  {
+   "id": "NP3-B-I-1",
+   "level": "item",
+   "parent": "NP3-B-I",
+   "name": "1. Disease process",
+   "weight": null,
+   "items": null,
+   "questions": 15
+  },
+  {
+   "id": "NP3-B-I-2",
+   "level": "item",
+   "parent": "NP3-B-I",
+   "name": "2. Diet",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP3-B-I-3",
+   "level": "item",
+   "parent": "NP3-B-I",
+   "name": "3. Medications",
+   "weight": null,
+   "items": null,
+   "questions": 15
+  },
+  {
+   "id": "NP3-B-I-4",
+   "level": "item",
+   "parent": "NP3-B-I",
+   "name": "4. Exercise",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP3-B-I-5",
+   "level": "item",
+   "parent": "NP3-B-I",
+   "name": "5. Others",
+   "weight": null,
+   "items": null,
+   "questions": 20
+  },
+  {
+   "id": "NP3-B-II",
+   "level": "topic",
+   "parent": "NP3-B",
+   "name": "A. Quality Improvement",
+   "weight": "10",
+   "items": 10,
+   "questions": 0
+  },
+  {
+   "id": "NP3-B-II-1",
+   "level": "item",
+   "parent": "NP3-B-II",
+   "name": "1 Medications",
+   "weight": null,
+   "items": null,
+   "questions": 16
+  },
+  {
+   "id": "NP3-B-II-2",
+   "level": "item",
+   "parent": "NP3-B-II",
+   "name": "2 Staffing",
+   "weight": null,
+   "items": null,
+   "questions": 11
+  },
+  {
+   "id": "NP3-B-II-3",
+   "level": "item",
+   "parent": "NP3-B-II",
+   "name": "3 Falls",
+   "weight": null,
+   "items": null,
+   "questions": 10
+  },
+  {
+   "id": "NP3-B-II-4",
+   "level": "item",
+   "parent": "NP3-B-II",
+   "name": "4 Research",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP3-B-II-5",
+   "level": "item",
+   "parent": "NP3-B-II",
+   "name": "5 Policies and procedures",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP3-B-II-6",
+   "level": "item",
+   "parent": "NP3-B-II",
+   "name": "6 Others",
+   "weight": null,
+   "items": null,
+   "questions": 19
+  },
+  {
+   "id": "NP4",
+   "level": "subject",
+   "parent": null,
+   "name": "Nursing Practice IV - Care of Client with Problems in Nutrition, and Gastro-Intestinal, Metabolism and Endocrine, Perception and Coordination (Acute and Chronic)",
+   "weight": "100%",
+   "items": 100,
+   "questions": 0
+  },
+  {
+   "id": "NP4-A",
+   "level": "part",
+   "parent": "NP4",
+   "name": "Part A Application of Program Outcomes (PO) 1 and 2 will be embedded/integrated in situations in A. Nutrition and Gastrointestinal B. Metabolism and Endocrine C. Perception and Coordination where the examinees can perform competencies focusing on providing safe quality care to clients with Chronic and Acute conditions.",
+   "weight": "80%",
+   "items": 80,
+   "questions": 0
+  },
+  {
+   "id": "NP4-A-A",
+   "level": "topic",
+   "parent": "NP4-A",
+   "name": "A. Nutrition and Gastro-Intestinal Disturbances",
+   "weight": "25%",
+   "items": 25,
+   "questions": 0
+  },
+  {
+   "id": "NP4-A-A-1",
+   "level": "item",
+   "parent": "NP4-A-A",
+   "name": "1. Malnutrition (Obesity, etc.)",
+   "weight": null,
+   "items": null,
+   "questions": 44
+  },
+  {
+   "id": "NP4-A-A-2",
+   "level": "item",
+   "parent": "NP4-A-A",
+   "name": "2. Oral and Esophageal Disorder",
+   "weight": null,
+   "items": null,
+   "questions": 31
+  },
+  {
+   "id": "NP4-A-A-3",
+   "level": "item",
+   "parent": "NP4-A-A",
+   "name": "3. Absorption and Elimination",
+   "weight": null,
+   "items": null,
+   "questions": 19
+  },
+  {
+   "id": "NP4-A-A-3-1",
+   "level": "subitem",
+   "parent": "NP4-A-A-3",
+   "name": "3.1 Intestinal Mobility",
+   "weight": null,
+   "items": null,
+   "questions": 18
+  },
+  {
+   "id": "NP4-A-A-3-2",
+   "level": "subitem",
+   "parent": "NP4-A-A-3",
+   "name": "3.2 Malabsorption Syndrome",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP4-A-A-3-3",
+   "level": "subitem",
+   "parent": "NP4-A-A-3",
+   "name": "3.3 Structural & Obstructive Bowel Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 38
+  },
+  {
+   "id": "NP4-A-B",
+   "level": "topic",
+   "parent": "NP4-A",
+   "name": "B. Metabolism and Endocrine",
+   "weight": "25%",
+   "items": 25,
+   "questions": 0
+  },
+  {
+   "id": "NP4-A-B-1",
+   "level": "item",
+   "parent": "NP4-A-B",
+   "name": "1. Metabolic Disorders affecting the:",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP4-A-B-1-1",
+   "level": "subitem",
+   "parent": "NP4-A-B-1",
+   "name": "1.1 Liver",
+   "weight": null,
+   "items": null,
+   "questions": 33
+  },
+  {
+   "id": "NP4-A-B-1-2",
+   "level": "subitem",
+   "parent": "NP4-A-B-1",
+   "name": "1.2 Biliary tract",
+   "weight": null,
+   "items": null,
+   "questions": 10
+  },
+  {
+   "id": "NP4-A-B-1-3",
+   "level": "subitem",
+   "parent": "NP4-A-B-1",
+   "name": "1.3 Pancreas (Diabetes Mellitus)",
+   "weight": null,
+   "items": null,
+   "questions": 67
+  },
+  {
+   "id": "NP4-A-B-2",
+   "level": "item",
+   "parent": "NP4-A-B",
+   "name": "2. Endocrine Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP4-A-B-2-1",
+   "level": "subitem",
+   "parent": "NP4-A-B-2",
+   "name": "2.1 Hypo-function (thyroid glands, parathyroids, adrenal glands, pituitary glands)",
+   "weight": null,
+   "items": null,
+   "questions": 37
+  },
+  {
+   "id": "NP4-A-B-2-2",
+   "level": "subitem",
+   "parent": "NP4-A-B-2",
+   "name": "2.2 Hyper-function (thyroid glands, parathyroids, adrenal glands, pituitary glands)",
+   "weight": null,
+   "items": null,
+   "questions": 32
+  },
+  {
+   "id": "NP4-A-C",
+   "level": "topic",
+   "parent": "NP4-A",
+   "name": "C. Perception and Coordination Disturbances",
+   "weight": "30%",
+   "items": 30,
+   "questions": 0
+  },
+  {
+   "id": "NP4-A-C-1",
+   "level": "item",
+   "parent": "NP4-A-C",
+   "name": "1. Neurologic",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP4-A-C-1-1",
+   "level": "subitem",
+   "parent": "NP4-A-C-1",
+   "name": "1.1 Degenerative (Multiple Sclerosis, Parkinson's Disease, Myasthenia gravis)",
+   "weight": null,
+   "items": null,
+   "questions": 39
+  },
+  {
+   "id": "NP4-A-C-1-2",
+   "level": "subitem",
+   "parent": "NP4-A-C-1",
+   "name": "1.2 Cerebrovascular accidents",
+   "weight": null,
+   "items": null,
+   "questions": 22
+  },
+  {
+   "id": "NP4-A-C-1-3",
+   "level": "subitem",
+   "parent": "NP4-A-C-1",
+   "name": "1.3 Alzheimer disease and Dementia",
+   "weight": null,
+   "items": null,
+   "questions": 14
+  },
+  {
+   "id": "NP4-A-C-1-4",
+   "level": "subitem",
+   "parent": "NP4-A-C-1",
+   "name": "1.4 Traumatic Lesions",
+   "weight": null,
+   "items": null,
+   "questions": 24
+  },
+  {
+   "id": "NP4-A-C-1-5",
+   "level": "subitem",
+   "parent": "NP4-A-C-1",
+   "name": "1.5 Neuropathies",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP4-A-C-1-6",
+   "level": "subitem",
+   "parent": "NP4-A-C-1",
+   "name": "1.6 Peripheral Nerve and Spinal Cord diseases",
+   "weight": null,
+   "items": null,
+   "questions": 18
+  },
+  {
+   "id": "NP4-A-C-2",
+   "level": "item",
+   "parent": "NP4-A-C",
+   "name": "2. Musculo-skeletal dysfunction",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP4-A-C-2-1",
+   "level": "subitem",
+   "parent": "NP4-A-C-2",
+   "name": "2.1 Musculo-skeletal Trauma",
+   "weight": null,
+   "items": null,
+   "questions": 24
+  },
+  {
+   "id": "NP4-A-C-2-2",
+   "level": "subitem",
+   "parent": "NP4-A-C-2",
+   "name": "2.2 Metabolic Bone Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP4-A-C-2-3",
+   "level": "subitem",
+   "parent": "NP4-A-C-2",
+   "name": "2.3 Musculoskeletal Infections",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP4-A-C-2-4",
+   "level": "subitem",
+   "parent": "NP4-A-C-2",
+   "name": "2.4 Occupation-related Musculo- disorders",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP4-A-C-2-5",
+   "level": "subitem",
+   "parent": "NP4-A-C-2",
+   "name": "2.5 Musculo-skeletal modalities: Cast, Splints and Braces",
+   "weight": null,
+   "items": null,
+   "questions": 15
+  },
+  {
+   "id": "NP4-A-C-3",
+   "level": "item",
+   "parent": "NP4-A-C",
+   "name": "3. Vision Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP4-A-C-3-1",
+   "level": "subitem",
+   "parent": "NP4-A-C-3",
+   "name": "3.1 Impaired Vision (Cataract, Glaucoma, retinal detachment)",
+   "weight": null,
+   "items": null,
+   "questions": 19
+  },
+  {
+   "id": "NP4-A-C-3-2",
+   "level": "subitem",
+   "parent": "NP4-A-C-3",
+   "name": "3.2 Ocular and Orbital Trauma",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP4-A-C-3-3",
+   "level": "subitem",
+   "parent": "NP4-A-C-3",
+   "name": "3.3 Infections and Inflammatory Conditions",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP4-A-C-3-4",
+   "level": "subitem",
+   "parent": "NP4-A-C-3",
+   "name": "3.4 Consequences of Systemic diseases",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP4-A-C-4",
+   "level": "item",
+   "parent": "NP4-A-C",
+   "name": "4. Hearing and Balance Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP4-A-C-4-1",
+   "level": "subitem",
+   "parent": "NP4-A-C-4",
+   "name": "4.1 Conditions of External Ear, Middle Ear, Inner Ear",
+   "weight": null,
+   "items": null,
+   "questions": 17
+  },
+  {
+   "id": "NP4-B",
+   "level": "part",
+   "parent": "NP4",
+   "name": "Part B D. Program Outcomes No. 3-10",
+   "weight": "20%",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP4-B-A",
+   "level": "subtopic",
+   "parent": "NP4-B",
+   "name": "A. Health Education",
+   "weight": "5%",
+   "items": 5,
+   "questions": 34
+  },
+  {
+   "id": "NP4-B-B",
+   "level": "subtopic",
+   "parent": "NP4-B",
+   "name": "B. Collaboration and Teamwork",
+   "weight": "5%",
+   "items": 5,
+   "questions": 32
+  },
+  {
+   "id": "NP4-B-C",
+   "level": "subtopic",
+   "parent": "NP4-B",
+   "name": "C. Reporting and Recording",
+   "weight": "5%",
+   "items": 5,
+   "questions": 35
+  },
+  {
+   "id": "NP4-B-D",
+   "level": "subtopic",
+   "parent": "NP4-B",
+   "name": "D. Personal and Professional Development",
+   "weight": "5%",
+   "items": 5,
+   "questions": 36
+  },
+  {
+   "id": "NP5",
+   "level": "subject",
+   "parent": null,
+   "name": "Nursing Practice V- Care of Clients with Maladaptive Patterns of Behavior (Acute and Chronic); Care of Clients with Life-Threatening Condition, Acutely Ill/Multi-Organ Problems, High Acuity and Emergency Situation",
+   "weight": "100",
+   "items": 100,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A",
+   "level": "part",
+   "parent": "NP5",
+   "name": "A. Safe Patient Care Competencies",
+   "weight": "80",
+   "items": 80,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-I",
+   "level": "topic",
+   "parent": "NP5-A",
+   "name": "Concepts of Mental Health and Mental Illness",
+   "weight": "20",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-I-A",
+   "level": "subtopic",
+   "parent": "NP5-A-I",
+   "name": "A. State of Mental Health in the Philippines",
+   "weight": "5",
+   "items": 5,
+   "questions": 7
+  },
+  {
+   "id": "NP5-A-I-A-1",
+   "level": "item",
+   "parent": "NP5-A-I-A",
+   "name": "1. Mental Health Care Delivery System",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-I-B",
+   "level": "subtopic",
+   "parent": "NP5-A-I",
+   "name": "B. Psychobiologic Bases of Behavior",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-I-B-1",
+   "level": "item",
+   "parent": "NP5-A-I-B",
+   "name": "1. Neuroscience – Neuroanatomy/Physiology",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP5-A-I-B-2",
+   "level": "item",
+   "parent": "NP5-A-I-B",
+   "name": "2. Concepts and Patterns of Human Behavior",
+   "weight": null,
+   "items": null,
+   "questions": 12
+  },
+  {
+   "id": "NP5-A-I-B-3",
+   "level": "item",
+   "parent": "NP5-A-I-B",
+   "name": "3. Global and Regional Perspectives on Mental Health",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP5-A-I-C",
+   "level": "subtopic",
+   "parent": "NP5-A-I",
+   "name": "C. Therapeutic Models and its Relevance to Nursing Practice",
+   "weight": "5",
+   "items": 5,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-I-C-1",
+   "level": "item",
+   "parent": "NP5-A-I-C",
+   "name": "1. Psychoanalytic Model",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-I-C-2",
+   "level": "item",
+   "parent": "NP5-A-I-C",
+   "name": "2. Developmental Model",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-I-C-2-1",
+   "level": "subitem",
+   "parent": "NP5-A-I-C-2",
+   "name": "2.1. Erik Erikson",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP5-A-I-C-3",
+   "level": "item",
+   "parent": "NP5-A-I-C",
+   "name": "3. Interpersonal Models",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-I-C-3-1",
+   "level": "subitem",
+   "parent": "NP5-A-I-C-3",
+   "name": "3.1. Harry Stack Sullivan",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP5-A-I-C-3-2",
+   "level": "subitem",
+   "parent": "NP5-A-I-C-3",
+   "name": "3.2. Hildegarde Peplau",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP5-A-I-C-4",
+   "level": "item",
+   "parent": "NP5-A-I-C",
+   "name": "4. Cognitive Model",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-I-C-4-1",
+   "level": "subitem",
+   "parent": "NP5-A-I-C-4",
+   "name": "4.1. Jean Piaget",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP5-A-I-C-4-2",
+   "level": "subitem",
+   "parent": "NP5-A-I-C-4",
+   "name": "4.2. Aaron Beck",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP5-A-I-C-5",
+   "level": "item",
+   "parent": "NP5-A-I-C",
+   "name": "5. Cognitive Therapy",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-I-C-6",
+   "level": "item",
+   "parent": "NP5-A-I-C",
+   "name": "6. Stress Models",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-I-D",
+   "level": "subtopic",
+   "parent": "NP5-A-I",
+   "name": "D. Understanding Stress",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-I-D-1",
+   "level": "item",
+   "parent": "NP5-A-I-D",
+   "name": "1. Acute and Long Term Effects of Stress",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP5-A-I-D-2",
+   "level": "item",
+   "parent": "NP5-A-I-D",
+   "name": "2. General Adaptation Syndrome (GAS)",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP5-A-I-D-3",
+   "level": "item",
+   "parent": "NP5-A-I-D",
+   "name": "3. Measuring Stress & Coping Styles",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP5-A-I-E",
+   "level": "subtopic",
+   "parent": "NP5-A-I",
+   "name": "E. Psychopathology: Etiology and Psychodynamics",
+   "weight": "10",
+   "items": 10,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-I-E-1",
+   "level": "item",
+   "parent": "NP5-A-I-E",
+   "name": "1. Disturbances in Thought/Content Process: Schizophrenia And Other Psychosis",
+   "weight": null,
+   "items": null,
+   "questions": 21
+  },
+  {
+   "id": "NP5-A-I-E-2",
+   "level": "item",
+   "parent": "NP5-A-I-E",
+   "name": "2. Anxiety Disorder",
+   "weight": null,
+   "items": null,
+   "questions": 12
+  },
+  {
+   "id": "NP5-A-I-E-3",
+   "level": "item",
+   "parent": "NP5-A-I-E",
+   "name": "3. Mood Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 12
+  },
+  {
+   "id": "NP5-A-I-E-4",
+   "level": "item",
+   "parent": "NP5-A-I-E",
+   "name": "4. Personality Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 19
+  },
+  {
+   "id": "NP5-A-I-E-5",
+   "level": "item",
+   "parent": "NP5-A-I-E",
+   "name": "5. Cognitive Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP5-A-I-E-6",
+   "level": "item",
+   "parent": "NP5-A-I-E",
+   "name": "6. Eating Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP5-A-I-E-7",
+   "level": "item",
+   "parent": "NP5-A-I-E",
+   "name": "7. Sexual Disorders",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-I-E-8",
+   "level": "item",
+   "parent": "NP5-A-I-E",
+   "name": "8. Substance Related",
+   "weight": null,
+   "items": null,
+   "questions": 27
+  },
+  {
+   "id": "NP5-A-I-E-9",
+   "level": "item",
+   "parent": "NP5-A-I-E",
+   "name": "9. Disorders in Childhood Adolescents",
+   "weight": null,
+   "items": null,
+   "questions": 11
+  },
+  {
+   "id": "NP5-A-I-E-10",
+   "level": "item",
+   "parent": "NP5-A-I-E",
+   "name": "10. Domestic Violence",
+   "weight": null,
+   "items": null,
+   "questions": 13
+  },
+  {
+   "id": "NP5-A-II",
+   "level": "topic",
+   "parent": "NP5-A",
+   "name": "Nursing Process in Psychiatric – Mental Health Care",
+   "weight": "30",
+   "items": 30,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-II-A",
+   "level": "subtopic",
+   "parent": "NP5-A-II",
+   "name": "A. Assessment",
+   "weight": "5",
+   "items": 5,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-II-A-1",
+   "level": "item",
+   "parent": "NP5-A-II-A",
+   "name": "1. Subjective Data",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP5-A-II-A-2",
+   "level": "item",
+   "parent": "NP5-A-II-A",
+   "name": "2. Objective Data",
+   "weight": null,
+   "items": null,
+   "questions": 22
+  },
+  {
+   "id": "NP5-A-II-B",
+   "level": "subtopic",
+   "parent": "NP5-A-II",
+   "name": "B. Nursing Diagnosis",
+   "weight": "5",
+   "items": 5,
+   "questions": 14
+  },
+  {
+   "id": "NP5-A-II-B-1",
+   "level": "item",
+   "parent": "NP5-A-II-B",
+   "name": "1. NANDA Taxonomy",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP5-A-II-B-2",
+   "level": "item",
+   "parent": "NP5-A-II-B",
+   "name": "2. Diagnosis DSM IV/V",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP5-A-II-C",
+   "level": "subtopic",
+   "parent": "NP5-A-II",
+   "name": "C. Planning and Implementation of Care",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-II-C-1",
+   "level": "item",
+   "parent": "NP5-A-II-C",
+   "name": "1. Nurse Client Relationship",
+   "weight": "5",
+   "items": 5,
+   "questions": 11
+  },
+  {
+   "id": "NP5-A-II-C-1-1",
+   "level": "subitem",
+   "parent": "NP5-A-II-C-1",
+   "name": "1.1. Orientation Stage",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-II-C-1-2",
+   "level": "subitem",
+   "parent": "NP5-A-II-C-1",
+   "name": "1.2. Working Stage",
+   "weight": null,
+   "items": null,
+   "questions": 17
+  },
+  {
+   "id": "NP5-A-II-C-1-3",
+   "level": "subitem",
+   "parent": "NP5-A-II-C-1",
+   "name": "1.3. Termination Stage",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-II-C-2",
+   "level": "item",
+   "parent": "NP5-A-II-C",
+   "name": "2. Mental Health Gap Action Programme (mhGAP)",
+   "weight": "5",
+   "items": 5,
+   "questions": 16
+  },
+  {
+   "id": "NP5-A-II-C-2-1",
+   "level": "subitem",
+   "parent": "NP5-A-II-C-2",
+   "name": "2.1. Depressive Disorder (DEP)",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-II-C-2-2",
+   "level": "subitem",
+   "parent": "NP5-A-II-C-2",
+   "name": "2.2. Post-Traumatic Stress Disorder (PTSD)",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-II-C-2-3",
+   "level": "subitem",
+   "parent": "NP5-A-II-C-2",
+   "name": "2.3. Psychosis (PSY)",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-II-C-2-4",
+   "level": "subitem",
+   "parent": "NP5-A-II-C-2",
+   "name": "2.4. Epilepsy/Seizures (EPI)",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP5-A-II-C-2-5",
+   "level": "subitem",
+   "parent": "NP5-A-II-C-2",
+   "name": "2.5. Intellectual Disability (ID)",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-II-C-2-6",
+   "level": "subitem",
+   "parent": "NP5-A-II-C-2",
+   "name": "2.6. Suicide (SUI)",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-II-D",
+   "level": "subtopic",
+   "parent": "NP5-A-II",
+   "name": "D. Treatment Modalities",
+   "weight": "5",
+   "items": 5,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-II-D-1",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "1. Somatic Therapies",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-II-D-1-1",
+   "level": "subitem",
+   "parent": "NP5-A-II-D-1",
+   "name": "1.1. Electroconvulsive Therapy",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-II-D-1-2",
+   "level": "subitem",
+   "parent": "NP5-A-II-D-1",
+   "name": "1.2. Alternative Complementary Therapy",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP5-A-II-D-2",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "2. Psychotherapies",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-II-D-3",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "3. Behavioral Therapies",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-II-D-4",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "4. Cognitive Therapies",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-II-D-5",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "5. Milieu Therapy/Therapeutic Melieu",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-II-D-6",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "6. Art Therapy",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP5-A-II-D-7",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "7. Dance/Music Therapy",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-II-D-8",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "8. Attitude Therapies",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-II-D-9",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "9. Psycho Pharmacology",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-II-D-9-1",
+   "level": "subitem",
+   "parent": "NP5-A-II-D-9",
+   "name": "9.1. Antipsychotics",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-II-D-9-2",
+   "level": "subitem",
+   "parent": "NP5-A-II-D-9",
+   "name": "9.2. Anti-anxiety or Anxiolytic",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-II-D-9-3",
+   "level": "subitem",
+   "parent": "NP5-A-II-D-9",
+   "name": "9.3. Anti-depressants",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-II-D-9-4",
+   "level": "subitem",
+   "parent": "NP5-A-II-D-9",
+   "name": "9.4. Lithium or Mood Stabilizer",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP5-A-II-D-10",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "10. Complementary and Alternative Therapy",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP5-A-II-D-11",
+   "level": "item",
+   "parent": "NP5-A-II-D",
+   "name": "11. Nutrition and Diet Therapy",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP5-A-II-E",
+   "level": "subtopic",
+   "parent": "NP5-A-II",
+   "name": "E. Evaluation of Care",
+   "weight": "5",
+   "items": 5,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-II-E-1",
+   "level": "item",
+   "parent": "NP5-A-II-E",
+   "name": "1. Outcome Based",
+   "weight": null,
+   "items": null,
+   "questions": 25
+  },
+  {
+   "id": "NP5-A-III",
+   "level": "topic",
+   "parent": "NP5-A",
+   "name": "Concepts on Acute Biologic Crisis",
+   "weight": "30",
+   "items": 30,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-III-A",
+   "level": "subtopic",
+   "parent": "NP5-A-III",
+   "name": "A. Care of Clients with Altered Ventilatory Function",
+   "weight": "5",
+   "items": 5,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-III-A-1",
+   "level": "item",
+   "parent": "NP5-A-III-A",
+   "name": "1. Pulmonary Embolism",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-A-2",
+   "level": "item",
+   "parent": "NP5-A-III-A",
+   "name": "2. Acute Respiratory Distress Syndrome",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-III-A-3",
+   "level": "item",
+   "parent": "NP5-A-III-A",
+   "name": "3. Acute Lung Injury",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-A-4",
+   "level": "item",
+   "parent": "NP5-A-III-A",
+   "name": "4. Respiratory Failure",
+   "weight": null,
+   "items": null,
+   "questions": 16
+  },
+  {
+   "id": "NP5-A-III-A-5",
+   "level": "item",
+   "parent": "NP5-A-III-A",
+   "name": "5. Pneumonia Ventilator Acquired",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-A-6",
+   "level": "item",
+   "parent": "NP5-A-III-A",
+   "name": "6. Respiratory Pandemics",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-A-7",
+   "level": "item",
+   "parent": "NP5-A-III-A",
+   "name": "7. Pulmonary Hypertension",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-III-A-8",
+   "level": "item",
+   "parent": "NP5-A-III-A",
+   "name": "8. Pneumothorax",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-III-B",
+   "level": "subtopic",
+   "parent": "NP5-A-III",
+   "name": "B. Care of Clients with Altered Tissue Perfusion",
+   "weight": "5",
+   "items": 5,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-III-B-1",
+   "level": "item",
+   "parent": "NP5-A-III-B",
+   "name": "1. Acute Ischemic Heart Disease",
+   "weight": null,
+   "items": null,
+   "questions": 11
+  },
+  {
+   "id": "NP5-A-III-B-2",
+   "level": "item",
+   "parent": "NP5-A-III-B",
+   "name": "2. Heart Failure",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-III-B-3",
+   "level": "item",
+   "parent": "NP5-A-III-B",
+   "name": "3. Cardiogenic Shock",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-B-4",
+   "level": "item",
+   "parent": "NP5-A-III-B",
+   "name": "4. Coronary Arterial Disease",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-III-B-5",
+   "level": "item",
+   "parent": "NP5-A-III-B",
+   "name": "5. Hypertensive Crisis",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-B-6",
+   "level": "item",
+   "parent": "NP5-A-III-B",
+   "name": "6. Cardiomyopathy",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-B-7",
+   "level": "item",
+   "parent": "NP5-A-III-B",
+   "name": "7. Arrhythmias",
+   "weight": null,
+   "items": null,
+   "questions": 14
+  },
+  {
+   "id": "NP5-A-III-C",
+   "level": "subtopic",
+   "parent": "NP5-A-III",
+   "name": "C. Care of Clients with Altered Elimination",
+   "weight": "5",
+   "items": 5,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-III-C-1",
+   "level": "item",
+   "parent": "NP5-A-III-C",
+   "name": "1. Acute GL Bleeding",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-III-C-2",
+   "level": "item",
+   "parent": "NP5-A-III-C",
+   "name": "2. Intra-Abdominal Hypertension",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-III-C-3",
+   "level": "item",
+   "parent": "NP5-A-III-C",
+   "name": "3. Abdominal Compartment Syndrome",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-III-C-4",
+   "level": "item",
+   "parent": "NP5-A-III-C",
+   "name": "4. Liver Failure",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-III-C-5",
+   "level": "item",
+   "parent": "NP5-A-III-C",
+   "name": "5. Acute Pancreatitis",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-III-C-6",
+   "level": "item",
+   "parent": "NP5-A-III-C",
+   "name": "6. Diabetic Ketoacidosis",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP5-A-III-C-7",
+   "level": "item",
+   "parent": "NP5-A-III-C",
+   "name": "7. Hyperglycemia",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-C-8",
+   "level": "item",
+   "parent": "NP5-A-III-C",
+   "name": "8. Hyperosmolar Non-Ketotic Acidosis",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP5-A-III-C-9",
+   "level": "item",
+   "parent": "NP5-A-III-C",
+   "name": "9. Renal Failure (Acute)",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-D",
+   "level": "subtopic",
+   "parent": "NP5-A-III",
+   "name": "D. Care of Clients with Altered Perception",
+   "weight": "5",
+   "items": 5,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-III-D-1",
+   "level": "item",
+   "parent": "NP5-A-III-D",
+   "name": "1. Traumatic Alterations",
+   "weight": null,
+   "items": null,
+   "questions": 11
+  },
+  {
+   "id": "NP5-A-III-D-2",
+   "level": "item",
+   "parent": "NP5-A-III-D",
+   "name": "2. Acute Ischemic Stroke",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-III-D-3",
+   "level": "item",
+   "parent": "NP5-A-III-D",
+   "name": "3. Traumatic Spinal Cord Injury",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-III-D-4",
+   "level": "item",
+   "parent": "NP5-A-III-D",
+   "name": "4. Seizures",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-A-III-E",
+   "level": "subtopic",
+   "parent": "NP5-A-III",
+   "name": "E. Care of Clients with Multi-System Problem",
+   "weight": "5",
+   "items": 5,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-III-E-1",
+   "level": "item",
+   "parent": "NP5-A-III-E",
+   "name": "1. Shock",
+   "weight": null,
+   "items": null,
+   "questions": 27
+  },
+  {
+   "id": "NP5-A-III-E-2",
+   "level": "item",
+   "parent": "NP5-A-III-E",
+   "name": "2. Systemic Inflammatory Responses Syndrome (SIRS)",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP5-A-III-E-3",
+   "level": "item",
+   "parent": "NP5-A-III-E",
+   "name": "3. Multi-Organ Dysfunction Syndrome (MODS)",
+   "weight": null,
+   "items": null,
+   "questions": 10
+  },
+  {
+   "id": "NP5-A-III-F",
+   "level": "subtopic",
+   "parent": "NP5-A-III",
+   "name": "F. Care of Clients with high Acuity & Emergency Situation Medical Emergencies",
+   "weight": "5",
+   "items": 5,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-III-F-1",
+   "level": "item",
+   "parent": "NP5-A-III-F",
+   "name": "1. Airway, Breathing, Circulation (ABC)",
+   "weight": null,
+   "items": null,
+   "questions": 8
+  },
+  {
+   "id": "NP5-A-III-F-1-1",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-1",
+   "name": "1.1. Foreign Body Obstruction",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-III-F-1-2",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-1",
+   "name": "1.2. Inhalation Injury",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-F-1-3",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-1",
+   "name": "1.3. Thoracic Emergency",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-A-III-F-1-4",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-1",
+   "name": "1.4. Trauma",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP5-A-III-F-1-5",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-1",
+   "name": "1.5. Cardiac Arrest",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-F-1-6",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-1",
+   "name": "1.6. External Hemorrhage",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-A-III-F-2",
+   "level": "item",
+   "parent": "NP5-A-III-F",
+   "name": "2. Disability",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP5-A-III-F-2-1",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-2",
+   "name": "2.1. Head Injury",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP5-A-III-F-2-2",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-2",
+   "name": "2.2. Stroke",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP5-A-III-F-3",
+   "level": "item",
+   "parent": "NP5-A-III-F",
+   "name": "3. Environmental Emergency",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP5-A-III-F-3-1",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-3",
+   "name": "3.1. Heat Related Emergencies",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP5-A-III-F-3-2",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-3",
+   "name": "3.2. Submersion Injuries",
+   "weight": null,
+   "items": null,
+   "questions": 2
+  },
+  {
+   "id": "NP5-A-III-F-3-3",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-3",
+   "name": "3.3. Poisoning",
+   "weight": null,
+   "items": null,
+   "questions": 7
+  },
+  {
+   "id": "NP5-A-III-F-3-4",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-3",
+   "name": "3.4. Drowning and Near Drowning",
+   "weight": null,
+   "items": null,
+   "questions": 1
+  },
+  {
+   "id": "NP5-A-III-F-3-5",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-3",
+   "name": "3.5. Diving",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP5-A-III-F-3-6",
+   "level": "subitem",
+   "parent": "NP5-A-III-F-3",
+   "name": "3.6. Lightning",
+   "weight": null,
+   "items": null,
+   "questions": 0
+  },
+  {
+   "id": "NP5-B",
+   "level": "part",
+   "parent": "NP5",
+   "name": "B. Enhancing, Empowering, Enabling Concepts",
+   "weight": "20",
+   "items": 20,
+   "questions": 0
+  },
+  {
+   "id": "NP5-B-I",
+   "level": "topic",
+   "parent": "NP5-B",
+   "name": "A. Nurse Client Communication",
+   "weight": "5",
+   "items": 5,
+   "questions": 0
+  },
+  {
+   "id": "NP5-B-I-1",
+   "level": "item",
+   "parent": "NP5-B-I",
+   "name": "1. Components of Therapeutic Communication",
+   "weight": null,
+   "items": null,
+   "questions": 23
+  },
+  {
+   "id": "NP5-B-I-2",
+   "level": "item",
+   "parent": "NP5-B-I",
+   "name": "2. Modes of Communication",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-B-I-3",
+   "level": "item",
+   "parent": "NP5-B-I",
+   "name": "3. Types of Communication",
+   "weight": null,
+   "items": null,
+   "questions": 5
+  },
+  {
+   "id": "NP5-B-II",
+   "level": "topic",
+   "parent": "NP5-B",
+   "name": "A. Documentation in Psychiatric Nursing Practice",
+   "weight": "5",
+   "items": 5,
+   "questions": 5
+  },
+  {
+   "id": "NP5-B-II-1",
+   "level": "item",
+   "parent": "NP5-B-II",
+   "name": "1. Elements of Documentation",
+   "weight": null,
+   "items": null,
+   "questions": 12
+  },
+  {
+   "id": "NP5-B-II-2",
+   "level": "item",
+   "parent": "NP5-B-II",
+   "name": "2. Methods of Charting",
+   "weight": null,
+   "items": null,
+   "questions": 6
+  },
+  {
+   "id": "NP5-B-III",
+   "level": "topic",
+   "parent": "NP5-B",
+   "name": "A. Concepts on Collaboration and Teamwork",
+   "weight": "5",
+   "items": 5,
+   "questions": 24
+  },
+  {
+   "id": "NP5-B-IV",
+   "level": "topic",
+   "parent": "NP5-B",
+   "name": "A. Equipment used for acute, high acuity and emergency cases",
+   "weight": "5",
+   "items": 5,
+   "questions": 0
+  },
+  {
+   "id": "NP5-B-IV-1",
+   "level": "item",
+   "parent": "NP5-B-IV",
+   "name": "1. CPR Machine",
+   "weight": null,
+   "items": null,
+   "questions": 3
+  },
+  {
+   "id": "NP5-B-IV-2",
+   "level": "item",
+   "parent": "NP5-B-IV",
+   "name": "2. Ventilator",
+   "weight": null,
+   "items": null,
+   "questions": 15
+  },
+  {
+   "id": "NP5-B-IV-3",
+   "level": "item",
+   "parent": "NP5-B-IV",
+   "name": "3. Dialysis Machine",
+   "weight": null,
+   "items": null,
+   "questions": 9
+  },
+  {
+   "id": "NP5-B-IV-4",
+   "level": "item",
+   "parent": "NP5-B-IV",
+   "name": "4. ABG Analysis Machine",
+   "weight": null,
+   "items": null,
+   "questions": 4
+  },
+  {
+   "id": "NP5-B-IV-5",
+   "level": "item",
+   "parent": "NP5-B-IV",
+   "name": "5. TPN",
+   "weight": null,
+   "items": null,
+   "questions": 12
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-a-4",
+ "questions": [
+  {
+   "id": "Q-NP2-0082",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother with diabetes asks why her big, healthy-looking baby keeps having heel-prick blood tests. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Babies of diabetic mothers can have low blood sugar without signs"
+    },
+    {
+     "key": "B",
+     "text": "The tests check whether he has inherited diabetes"
+    },
+    {
+     "key": "C",
+     "text": "Large babies need frequent tests to check for anaemia"
+    },
+    {
+     "key": "D",
+     "text": "The tests are only done if he refuses to feed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Infants of diabetic mothers are at risk of low blood sugar after birth and may show no signs, so they are tested per protocol.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the concern is low sugar after birth"
+    },
+    {
+     "key": "C",
+     "rationale": "the test is for glucose, not anaemia"
+    },
+    {
+     "key": "D",
+     "rationale": "testing does not wait for poor feeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1137, p.1084",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The large-for-dates baby and the baby of a mother with diabetes",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0377",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After a difficult birth, Nurse Ben examines a 4.4-kg baby for birth injury. Which finding shows the clavicles were not injured?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A lump with crepitus over one of the clavicles"
+    },
+    {
+     "key": "B",
+     "text": "The right arm hangs limp while the left moves"
+    },
+    {
+     "key": "C",
+     "text": "Smooth clavicles with both arms moving equally"
+    },
+    {
+     "key": "D",
+     "text": "Crying each time one shoulder is moved"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Large babies are at risk of clavicle injury; clavicles without crepitus, lumps or masses and equal arm movement show no injury.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "crepitus or a lump suggests a fracture"
+    },
+    {
+     "key": "B",
+     "rationale": "one limp arm suggests injury"
+    },
+    {
+     "key": "D",
+     "rationale": "pain on moving one side suggests injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1120, p.1020",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The large-for-dates baby and the baby of a mother with diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0380",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A term baby weighs 4.3 kg at birth. How should the nurse describe this size?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Small for gestational age"
+    },
+    {
+     "key": "B",
+     "text": "Macrosomia"
+    },
+    {
+     "key": "C",
+     "text": "Appropriate for gestational age"
+    },
+    {
+     "key": "D",
+     "text": "Post-term"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Macrosomia is a size larger than expected for gestational age, with weight over 4,000 grams.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "SGA is below the 10th percentile"
+    },
+    {
+     "key": "C",
+     "rationale": "4.3 kg is above the expected range"
+    },
+    {
+     "key": "D",
+     "rationale": "post-term is about weeks, not weight"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1120, p.1163",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The large-for-dates baby and the baby of a mother with diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0395",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "One hour after birth, the large baby of a mother with diabetes is jittery. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wrap him tightly to stop the shaking"
+    },
+    {
+     "key": "B",
+     "text": "Note it and recheck at the next routine check"
+    },
+    {
+     "key": "C",
+     "text": "Check his blood glucose and feed him"
+    },
+    {
+     "key": "D",
+     "text": "Bathe him to calm him"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Jitteriness is the most common sign of low blood sugar in these babies; the first step is a glucose check and feeding or glucose per protocol.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "wrapping does not treat low sugar"
+    },
+    {
+     "key": "B",
+     "rationale": "delay risks a worse low"
+    },
+    {
+     "key": "D",
+     "rationale": "bathing adds heat loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1137, p.1083",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The large-for-dates baby and the baby of a mother with diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

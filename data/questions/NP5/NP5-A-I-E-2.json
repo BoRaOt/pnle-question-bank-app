@@ -1,0 +1,669 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-E-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0013",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is agoraphobia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fear of a single object such as spiders"
+    },
+    {
+     "key": "B",
+     "text": "Intense fear of being watched and judged by others"
+    },
+    {
+     "key": "C",
+     "text": "Fear of germs that leads to repeated washing"
+    },
+    {
+     "key": "D",
+     "text": "Intense fear of places where escape might be hard or help unavailable"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Agoraphobia is strong fear of places or situations from which escape may be hard or where help may not come, unlike a specific phobia of one object.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a specific phobia"
+    },
+    {
+     "key": "B",
+     "rationale": "that is social anxiety disorder"
+    },
+    {
+     "key": "C",
+     "rationale": "that is OCD"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.558",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Phobias",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0020",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients on a psychiatric ward need the nurse. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sonia, 35, who reports worrying every day about bills and her children's school fees"
+    },
+    {
+     "key": "B",
+     "text": "Mila, 40, who taps her fingers while waiting for a visitor"
+    },
+    {
+     "key": "C",
+     "text": "Ruben, 52, who misses some details unless they are pointed out"
+    },
+    {
+     "key": "D",
+     "text": "Lito, 30, who is screaming and running about"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Panic, the highest level of anxiety, brings loss of contact with reality and behaviour such as running or screaming, so this client needs the nurse first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ongoing worry is not an emergency"
+    },
+    {
+     "key": "B",
+     "rationale": "this is mild anxiety"
+    },
+    {
+     "key": "C",
+     "rationale": "this is moderate anxiety"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.215, p.214",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Generalised anxiety and panic",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0117",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ocampo, 60, is given a benzodiazepine for severe anxiety. Which safety teaching is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She may raise the dose whenever she feels worried"
+    },
+    {
+     "key": "B",
+     "text": "It is safe to take with a glass of alcohol at bedtime"
+    },
+    {
+     "key": "C",
+     "text": "It takes several weeks before any effect is felt"
+    },
+    {
+     "key": "D",
+     "text": "It can cause drowsiness and dependence"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Benzodiazepines act quickly by boosting GABA but can be habit-forming and cause drowsiness, so clients are warned about sedation and dependence.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this raises the risk of dependence"
+    },
+    {
+     "key": "B",
+     "rationale": "alcohol adds to sedation"
+    },
+    {
+     "key": "C",
+     "rationale": "benzodiazepines act quickly"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.561",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anxiety: the four levels",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0304",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which of these is an example of a protective factor for mental health?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A history of anxiety in close relatives"
+    },
+    {
+     "key": "B",
+     "text": "Exposure to a traumatic event in childhood"
+    },
+    {
+     "key": "C",
+     "text": "Support from family and friends"
+    },
+    {
+     "key": "D",
+     "text": "Shyness and behavioural inhibition as a child"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Protective factors lower the chance of a mental health condition; examples given are support from family and friends, religious practice, belonging to a social group, physical activity and healthy eating.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "family history is a risk factor, not a protective one"
+    },
+    {
+     "key": "B",
+     "rationale": "early trauma raises risk"
+    },
+    {
+     "key": "D",
+     "rationale": "this temperament is listed as a risk factor for anxiety"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.33",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.215",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is a mental disorder? Thinking about cause: body, mind and surroundings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0317",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Cora sees that Aling Tess, 44, before surgery is fidgeting and biting her nails but answers questions clearly. Which teaching approach fits her level of anxiety?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Delay all teaching until she is completely calm"
+    },
+    {
+     "key": "B",
+     "text": "Call the doctor to order a sedative first"
+    },
+    {
+     "key": "C",
+     "text": "Go ahead with teaching, since mild anxiety sharpens attention"
+    },
+    {
+     "key": "D",
+     "text": "Give only one-word instructions in a firm voice"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Mild anxiety is part of everyday life and helps a person perceive reality in sharp focus; it shows as restlessness, fidgeting or nail biting, so teaching can proceed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild anxiety does not block learning"
+    },
+    {
+     "key": "B",
+     "rationale": "mild anxiety does not need medicine"
+    },
+    {
+     "key": "D",
+     "rationale": "that suits severe or panic levels"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.214",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anxiety: the four levels",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0318",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the main feature of generalised anxiety disorder?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sudden attacks of intense fear with a pounding heart"
+    },
+    {
+     "key": "B",
+     "text": "Intense fear of being judged in social situations"
+    },
+    {
+     "key": "C",
+     "text": "Fear of a single object such as dogs"
+    },
+    {
+     "key": "D",
+     "text": "Lasting, excessive worry about ordinary daily matters"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Generalised anxiety disorder is anxiety marked by lasting, excessive worry about ordinary daily events and activities, and it can develop in children or adults.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this describes panic attacks"
+    },
+    {
+     "key": "B",
+     "rationale": "this is social anxiety disorder"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a specific phobia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.554",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Generalised anxiety and panic",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0319",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ana, 22, has a severe fear of flying and asks for a pill so she can avoid future trips. The doctor suggests therapy instead. Which treatment is most often used for a specific phobia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A short course of electroconvulsive therapy"
+    },
+    {
+     "key": "B",
+     "text": "Gradual exposure therapy"
+    },
+    {
+     "key": "C",
+     "text": "Long-term antipsychotic medicine at night"
+    },
+    {
+     "key": "D",
+     "text": "Avoiding all air travel for life"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Exposure therapy is widely used for phobias, especially specific phobias, and gradually exposes the person to the feared object or situation; CBT or medicine may also be used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not a phobia treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "phobias are not psychotic disorders"
+    },
+    {
+     "key": "D",
+     "rationale": "avoidance keeps the fear going"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.559, p.558",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Phobias",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0320",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Arturo, 63, is pacing, shouting and cannot follow anything the nurse says after hearing bad news in the ER. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave him alone to calm down"
+    },
+    {
+     "key": "B",
+     "text": "Ask him to plan his own coping strategies"
+    },
+    {
+     "key": "C",
+     "text": "Explain all his treatment options to him in full detail now"
+    },
+    {
+     "key": "D",
+     "text": "Stay with him and speak in short, simple sentences"
+    }
+   ],
+   "answer": "D",
+   "rationale": "At severe or panic levels the person cannot process information; the nurse stays with the client and uses firm, short, simple statements in a slow, low-pitched voice to help them feel safe.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the nurse should remain with a client in panic"
+    },
+    {
+     "key": "B",
+     "rationale": "at this level he cannot take part in planning"
+    },
+    {
+     "key": "C",
+     "rationale": "he cannot take in information at this level"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.236, p.215",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anxiety: the four levels",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0321",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a person with obsessive-compulsive disorder perform rituals?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To gain attention and sympathy from family members"
+    },
+    {
+     "key": "B",
+     "text": "To ease anxiety from unwanted thoughts"
+    },
+    {
+     "key": "C",
+     "text": "Because they enjoy the repeated actions"
+    },
+    {
+     "key": "D",
+     "text": "Because voices command them to act"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In OCD, uncomfortable thoughts cause anxiety, and ritual behaviour gives some relief, but the anxiety usually returns later; the person often has insight but feels powerless.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rituals are driven by anxiety, not attention"
+    },
+    {
+     "key": "C",
+     "rationale": "rituals bring relief, not pleasure"
+    },
+    {
+     "key": "D",
+     "rationale": "command voices are a psychotic symptom"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.562",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.226",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obsessions and compulsions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0322",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lourdes, 27, survived a typhoon that destroyed her home two months ago. She has nightmares, flashbacks and avoids the coast, and cannot work. The nurse has listened and checked her safety. What is the next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her a sleeping pill and send her home"
+    },
+    {
+     "key": "B",
+     "text": "Tell her the symptoms will go away without help"
+    },
+    {
+     "key": "C",
+     "text": "Refer her to a specialist for assessment"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to describe the storm and her losses in full detail today"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The guide says PTSD may be present when frightening dreams, flashbacks or intrusive memories, avoidance and hyperarousal cause major difficulty for at least a month; if suspected, consult a specialist.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this does not address possible PTSD"
+    },
+    {
+     "key": "B",
+     "rationale": "symptoms over a month that disrupt function need assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "forcing detail is not the next step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.155",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Stress after trauma",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0323",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients are waiting at a mental health clinic. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rico, whose hands are bleeding from washing"
+    },
+    {
+     "key": "B",
+     "text": "Lani, who checks the door lock twice before leaving"
+    },
+    {
+     "key": "C",
+     "text": "Bert, who says his unwanted thoughts embarrass him at work"
+    },
+    {
+     "key": "D",
+     "text": "Gemma, who asks about an SSRI refill next week"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Rituals such as constant handwashing can cause raw, broken skin and disrupt daily life; a physical injury from compulsions is the most urgent need among these clients.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "occasional checking is not urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "distressing but not a physical risk"
+    },
+    {
+     "key": "D",
+     "rationale": "a refill request can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.563, p.562",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obsessions and compulsions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0324",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group of symptoms describes post-traumatic stress disorder?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fixed false beliefs of being followed"
+    },
+    {
+     "key": "B",
+     "text": "Persistent worry about many everyday events at home and work"
+    },
+    {
+     "key": "C",
+     "text": "Re-living, avoiding and feeling on edge"
+    },
+    {
+     "key": "D",
+     "text": "Low mood with loss of pleasure for two weeks"
+    }
+   ],
+   "answer": "C",
+   "rationale": "PTSD involves intrusive thoughts and memories such as flashbacks or nightmares, avoidance of reminders, negative changes in mood and thinking, and hyperarousal or reactivity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is a delusion"
+    },
+    {
+     "key": "B",
+     "rationale": "this is generalised anxiety"
+    },
+    {
+     "key": "D",
+     "rationale": "this is depression"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.575",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.230",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stress after trauma",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

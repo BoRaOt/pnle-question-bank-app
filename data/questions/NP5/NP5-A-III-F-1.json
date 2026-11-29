@@ -1,0 +1,438 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-F-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0076",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does the WHO basic emergency care course define triage?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sorting patients by how sick they are"
+    },
+    {
+     "key": "B",
+     "text": "Sending every patient to the doctor before any nurse sees them"
+    },
+    {
+     "key": "C",
+     "text": "Treating patients strictly in the order they arrive at the door"
+    },
+    {
+     "key": "D",
+     "text": "Recording the names of all patients for the hospital billing office"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The WHO basic emergency care course describes triage as an orderly way of sorting patients by how ill they are so that available resources best match patient needs; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "triage is a sorting process"
+    },
+    {
+     "key": "C",
+     "rationale": "acuity decides order"
+    },
+    {
+     "key": "D",
+     "rationale": "this is registration"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.13",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Sorting patients in the emergency room",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0178",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Susan, 55, arrives at the ER unresponsive after a fall. During the primary survey, the nurse finds her airway open. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check her for rashes and hidden injuries first"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the doctor before doing more checks"
+    },
+    {
+     "key": "C",
+     "text": "Go straight to taking her full medical history"
+    },
+    {
+     "key": "D",
+     "text": "Move on to check her breathing"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The ABCDE approach is followed in order, fixing each problem as it is found; once the airway is open, the nurse moves on to breathing, then circulation, disability and exposure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "exposure comes later"
+    },
+    {
+     "key": "B",
+     "rationale": "the nurse continues the survey"
+    },
+    {
+     "key": "C",
+     "rationale": "the survey continues in order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.27",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The primary survey: airway, breathing, circulation, disability, exposure",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0737",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the WHO triage chart for sick children, what does the nurse look for first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vaccination status, then weight"
+    },
+    {
+     "key": "B",
+     "text": "Emergency signs, then priority signs"
+    },
+    {
+     "key": "C",
+     "text": "Laboratory results, then signs"
+    },
+    {
+     "key": "D",
+     "text": "Priority signs, then emergency signs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The WHO pocket book for hospital care of children starts with triage: check for emergency signs and give emergency treatment until stable, then check for priority signs; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these come later in history"
+    },
+    {
+     "key": "C",
+     "rationale": "signs are checked at the bedside first"
+    },
+    {
+     "key": "D",
+     "rationale": "emergency signs come first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.24",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Sorting patients in the emergency room",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0738",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During the primary survey of Mr. Joel Cruz, 38, the nurse finds he has no breath sounds on one side and low blood pressure. Which finding should the nurse check for and report next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His last meal time, which is part of the history taken later"
+    },
+    {
+     "key": "B",
+     "text": "A mild rash on his legs, suggesting an allergy to his clothing"
+    },
+    {
+     "key": "C",
+     "text": "His blood sugar, since diabetes causes absent breath sounds"
+    },
+    {
+     "key": "D",
+     "text": "Distended neck veins or a shifted trachea, suggesting tension pneumothorax"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The WHO basic emergency care guide says that with absent breath sounds on one side and hypotension, the nurse looks for swollen neck veins or a trachea pushed to one side, signs of tension pneumothorax; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this can wait"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the priority"
+    },
+    {
+     "key": "C",
+     "rationale": "it does not"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.27",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The primary survey: airway, breathing, circulation, disability, exposure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0740",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ramil, 40, is brought to the ER barely breathing, with very small pupils. His friend says he uses drugs. During the first survey, which medicine should the nurse prepare?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Paracetamol, since he may have a fever from drug use"
+    },
+    {
+     "key": "B",
+     "text": "Epinephrine, since he may be having an allergic reaction now"
+    },
+    {
+     "key": "C",
+     "text": "Naloxone, since these signs suggest opioid overdose"
+    },
+    {
+     "key": "D",
+     "text": "Diazepam, since he may be about to have a seizure"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The WHO basic emergency care guide says that small pupils with slow breathing suggest opioid overdose, and naloxone is given; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fever is not the problem"
+    },
+    {
+     "key": "B",
+     "rationale": "allergy signs are absent"
+    },
+    {
+     "key": "D",
+     "rationale": "no seizure is present"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.28",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Sorting patients in the emergency room",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0765",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Baby Nica, 9 months old, arrives at the ER with central cyanosis and severe breathing difficulty. What should the triage nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weigh her and check her vaccination card"
+    },
+    {
+     "key": "B",
+     "text": "Ask for a full history before any treatment"
+    },
+    {
+     "key": "C",
+     "text": "Send her to the waiting area for her turn"
+    },
+    {
+     "key": "D",
+     "text": "Call for help and begin emergency treatment at once"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In the WHO triage chart, if any emergency sign such as central cyanosis or severe respiratory distress is present, the nurse calls for help, assesses and resuscitates, and gives treatment; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this can wait"
+    },
+    {
+     "key": "B",
+     "rationale": "treatment comes first"
+    },
+    {
+     "key": "C",
+     "rationale": "she has emergency signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.29",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Sorting patients in the emergency room",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0766",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Nilo, 62, is found with abnormal breathing and does not respond. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take a blood pressure reading before acting"
+    },
+    {
+     "key": "B",
+     "text": "Start bag-valve-mask breaths and follow CPR protocols"
+    },
+    {
+     "key": "C",
+     "text": "Place him in a chair to ease his breathing"
+    },
+    {
+     "key": "D",
+     "text": "Wait for oxygen before giving any breaths"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The WHO basic emergency care guide says that if a person is unconscious with abnormal breathing, the nurse starts bag-valve-mask ventilation and follows CPR protocols, and should not delay ventilation while oxygen is prepared.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "breathing is the priority"
+    },
+    {
+     "key": "C",
+     "rationale": "he is unresponsive"
+    },
+    {
+     "key": "D",
+     "rationale": "ventilation should not be delayed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.27",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The primary survey: airway, breathing, circulation, disability, exposure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0832",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn is triaging four children at a district hospital ER. Which child should she report and treat first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The child with cold skin, slow capillary refill and a weak, fast pulse"
+    },
+    {
+     "key": "B",
+     "text": "The child with a mild cough who is playing in the waiting area"
+    },
+    {
+     "key": "C",
+     "text": "The child with a small cut on the knee that has stopped bleeding"
+    },
+    {
+     "key": "D",
+     "text": "The child who needs a vaccine and is otherwise well and alert"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The WHO triage chart lists cold skin with capillary refill over 3 seconds and a weak, fast pulse as an emergency circulation sign, so this child is treated first; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not an emergency sign"
+    },
+    {
+     "key": "C",
+     "rationale": "this is minor"
+    },
+    {
+     "key": "D",
+     "rationale": "this is routine care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.29",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Sorting patients in the emergency room",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-C-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0010",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "It is visiting hour on a busy psychiatric ward, and Nurse Paz has four clients waiting. Using Peplau's anxiety levels, which client should she attend to first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ruben, who is restless and keeps tapping his foot on the floor"
+    },
+    {
+     "key": "B",
+     "text": "Jomar, dazed, trembling and about to walk into traffic outside"
+    },
+    {
+     "key": "C",
+     "text": "Sonia, who asks the nurse for help because she feels uneasy about visitors"
+    },
+    {
+     "key": "D",
+     "text": "Mila, who misses some details of the talk but can still problem-solve with help"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In Peplau's severe level the perceptual field is greatly reduced and the person cannot make safe or logical decisions, so they need intervention before clients with mild or moderate anxiety.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is mild, everyday anxiety"
+    },
+    {
+     "key": "C",
+     "rationale": "she can still ask for help"
+    },
+    {
+     "key": "D",
+     "rationale": "moderate anxiety still allows learning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.68",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peplau's interpersonal model: phases and the nurse's roles",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0437",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which term did Sullivan introduce for the main person, such as a parent, with whom a child first interacts?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Significant other"
+    },
+    {
+     "key": "B",
+     "text": "Primary nurse"
+    },
+    {
+     "key": "C",
+     "text": "Caregiver role model"
+    },
+    {
+     "key": "D",
+     "text": "Superego"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Sullivan coined the term significant other for the main person, such as a parent, with whom humans have their first interpersonal interaction, a relationship he saw as crucial.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a nursing care model"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not his term"
+    },
+    {
+     "key": "D",
+     "rationale": "this is Freud's moral part of the mind"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.65",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sullivan's interpersonal model",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0438",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben meets Jessa, 29, for the first time on the ward. Using Peplau's phases, what should he do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid speaking until she trusts him"
+    },
+    {
+     "key": "B",
+     "text": "Work deeply on her past trauma"
+    },
+    {
+     "key": "C",
+     "text": "Clarify roles and build trust"
+    },
+    {
+     "key": "D",
+     "text": "Plan for her discharge and goodbye"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In Peplau's model the nurse and client first come to understand what each of them is responsible for, usually in the orientation phase, while safety and trust grow.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "trust is built by talking"
+    },
+    {
+     "key": "B",
+     "rationale": "this belongs to the working phase"
+    },
+    {
+     "key": "D",
+     "rationale": "this belongs to termination"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.69",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peplau's interpersonal model: phases and the nurse's roles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0456",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Edgar, 47, has moderate anxiety, and an anti-anxiety medicine is ordered as needed. The nurse has sat with him and spoken calmly. Which action fits the care plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Increase the dose on his request"
+    },
+    {
+     "key": "B",
+     "text": "Offer the ordered medicine if needed"
+    },
+    {
+     "key": "C",
+     "text": "Give the medicine every hour to prevent anxiety"
+    },
+    {
+     "key": "D",
+     "text": "Withhold all medicine since anxiety is psychological"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In moderate anxiety the nurse sits with the client, speaks calmly, gives a quiet setting, helps problem-solve and offers anti-anxiety medicine as ordered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dose changes need an order"
+    },
+    {
+     "key": "C",
+     "rationale": "it is ordered as needed"
+    },
+    {
+     "key": "D",
+     "rationale": "ordered medicine is part of the plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.67",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sullivan's interpersonal model",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0457",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains Peplau's main contribution to nursing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She first described the id, ego and superego"
+    },
+    {
+     "key": "B",
+     "text": "She created the hierarchy of needs"
+    },
+    {
+     "key": "C",
+     "text": "She described eight stages of the life span"
+    },
+    {
+     "key": "D",
+     "text": "She made the relationship central"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Peplau first made the nurse-client relationship the base of nursing practice, moving nursing from acting on clients to working alongside them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that was Freud"
+    },
+    {
+     "key": "B",
+     "rationale": "that was Maslow"
+    },
+    {
+     "key": "C",
+     "rationale": "that was Erikson"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.66",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Peplau's interpersonal model: phases and the nurse's roles",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

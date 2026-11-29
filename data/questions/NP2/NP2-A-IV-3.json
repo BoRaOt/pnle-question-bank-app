@@ -1,0 +1,330 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-3",
+ "questions": [
+  {
+   "id": "Q-NP2-0127",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rina has asthma and is pregnant. She asks if she should stop her inhaler to protect the baby. The nurse has listened. What should she teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop all asthma medicines until after the birth to protect the baby"
+    },
+    {
+     "key": "B",
+     "text": "Use the inhaler only once a month, even if she is wheezing"
+    },
+    {
+     "key": "C",
+     "text": "Asthma usually improves in pregnancy, so medicine is not needed"
+    },
+    {
+     "key": "D",
+     "text": "Keeping asthma controlled lowers risk; use the inhaler for attacks"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Risks can be decreased when asthma is well controlled; albuterol is the primary treatment for acute exacerbations in pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping raises risk"
+    },
+    {
+     "key": "B",
+     "rationale": "use follows symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "asthma may worsen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.566",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes, thyroid disease and asthma that were there before pregnancy",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0684",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nena has heart disease and plans a pregnancy. She asks if she can keep all her heart medicines as they are. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She should stop all of her heart medicines on her own now"
+    },
+    {
+     "key": "B",
+     "text": "Her provider may need to change some medicines before pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "Any heart medicine is safe in pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "She should double her doses during pregnancy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Preconception counselling includes the need to change cardiac medications based on risks to fetal growth and development.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she should not stop them alone"
+    },
+    {
+     "key": "C",
+     "rationale": "not all are safe"
+    },
+    {
+     "key": "D",
+     "rationale": "doubling is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.566",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart disease in pregnancy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0685",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Joy has type 2 diabetes treated with tablets and is now pregnant. The nurse explained her care. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will stop all diabetes treatment until the birth"
+    },
+    {
+     "key": "B",
+     "text": "My provider will likely move me to insulin"
+    },
+    {
+     "key": "C",
+     "text": "I will double my tablets since I am eating for two"
+    },
+    {
+     "key": "D",
+     "text": "My sugar does not matter in pregnancy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Patients on oral diabetic medicines are likely moved to insulin in the first trimester because oral medicines such as metformin cross the placenta.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "treatment continues in pregnancy"
+    },
+    {
+     "key": "C",
+     "rationale": "doubling tablets is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "glucose control matters greatly"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.561",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetes, thyroid disease and asthma that were there before pregnancy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0687",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At her first prenatal visit, Maria has not been tested for HIV, syphilis or hepatitis B. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Offer testing for all three as early as possible"
+    },
+    {
+     "key": "B",
+     "text": "Wait until she is in labour to test her"
+    },
+    {
+     "key": "C",
+     "text": "Test only if she reports symptoms"
+    },
+    {
+     "key": "D",
+     "text": "Test her baby after birth instead"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO: all pregnant women should be tested for HIV, syphilis and HBsAg at least once and as early as possible in pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "labour is too late"
+    },
+    {
+     "key": "C",
+     "rationale": "testing does not wait for symptoms"
+    },
+    {
+     "key": "D",
+     "rationale": "the mother is tested in pregnancy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Guidelines for the Prevention, Diagnosis, Care…, WHO, 2024",
+     "page": "p.44",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Infections in pregnancy: HIV, hepatitis B, syphilis, tuberculosis, urinary infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0703",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Fe has heart disease and is 30 weeks pregnant. She is now short of breath at rest with swollen legs. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her this is normal pregnancy tiredness"
+    },
+    {
+     "key": "B",
+     "text": "Ask her to walk more to build strength"
+    },
+    {
+     "key": "C",
+     "text": "Report possible heart failure to the provider"
+    },
+    {
+     "key": "D",
+     "text": "Give her a salty snack for energy"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pregnant women with heart disease are monitored for arrhythmias and signs of heart failure; these signs are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are heart failure signs"
+    },
+    {
+     "key": "B",
+     "rationale": "activity adds strain"
+    },
+    {
+     "key": "D",
+     "rationale": "salt worsens swelling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.566",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart disease in pregnancy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0704",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At 30 weeks, Nena has burning on urination and back pain. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nothing, since frequent urination is normal now"
+    },
+    {
+     "key": "B",
+     "text": "Only her back pain, since burning is common late"
+    },
+    {
+     "key": "C",
+     "text": "Only her weight gain since the last visit"
+    },
+    {
+     "key": "D",
+     "text": "Her urinary symptoms, which may mean an infection"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Dysuria and intermittent back pain suggest UTI, which can progress to pyelonephritis and preterm contractions; it is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "burning is not simple frequency"
+    },
+    {
+     "key": "B",
+     "rationale": "burning matters too"
+    },
+    {
+     "key": "C",
+     "rationale": "the symptoms matter more"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.526, p.536",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infections in pregnancy: HIV, hepatitis B, syphilis, tuberculosis, urinary infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-C-2-3-a",
+ "questions": [
+  {
+   "id": "Q-NP3-0139",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Robles, 24, is panting very fast during a panic attack. Her fingers tingle. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give oxygen at high flow"
+    },
+    {
+     "key": "B",
+     "text": "Leave her to calm down alone"
+    },
+    {
+     "key": "C",
+     "text": "Stay with her and coach slow, calm breathing"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to breathe faster to clear the lungs"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hyperventilation from anxiety or panic blows off too much CO2 and causes respiratory alkalosis; slowing the breathing addresses the cause.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she is blowing off CO2"
+    },
+    {
+     "key": "B",
+     "rationale": "she needs support"
+    },
+    {
+     "key": "D",
+     "rationale": "this worsens it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Respiratory alkalosis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0145",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruping, 64, has COPD and is using a BiPAP mask for high carbon dioxide. His wife asks how the mask helps. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It puts carbon dioxide back into his lungs"
+    },
+    {
+     "key": "B",
+     "text": "It gives a medicine that thins his mucus"
+    },
+    {
+     "key": "C",
+     "text": "It slows his breathing so he can rest"
+    },
+    {
+     "key": "D",
+     "text": "It deepens his breathing so more carbon dioxide leaves"
+    }
+   ],
+   "answer": "D",
+   "rationale": "BiPAP and CPAP give noninvasive positive pressure, increasing the depth of breathing, removing CO2 and oxygenating the patient.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it removes CO2"
+    },
+    {
+     "key": "B",
+     "rationale": "it gives pressure, not medicine"
+    },
+    {
+     "key": "C",
+     "rationale": "it supports breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.342",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Respiratory acidosis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0455",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivan has four patients. Which one most likely has respiratory acidosis needing him first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman breathing fast from anxiety before her test"
+    },
+    {
+     "key": "B",
+     "text": "A man who has been vomiting for two days"
+    },
+    {
+     "key": "C",
+     "text": "A woman with watery diarrhoea since this morning"
+    },
+    {
+     "key": "D",
+     "text": "A drowsy man breathing 8 a minute after an opioid"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Slow, shallow breathing from opioids lowers CO2 removal and causes acute respiratory acidosis; drowsiness signals rising CO2.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this suggests alkalosis"
+    },
+    {
+     "key": "B",
+     "rationale": "this suggests metabolic alkalosis"
+    },
+    {
+     "key": "C",
+     "rationale": "this suggests metabolic acidosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.342",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Respiratory acidosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0457",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Cris, 60, took a large number of aspirin tablets. His first blood gas shows respiratory alkalosis. What should the nurse report as a risk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The aspirin will only raise his pH further"
+    },
+    {
+     "key": "B",
+     "text": "The overdose has no acid-base effect"
+    },
+    {
+     "key": "C",
+     "text": "The picture can progress to metabolic acidosis"
+    },
+    {
+     "key": "D",
+     "text": "The gas means he will recover soon"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Overdoses of salicylates can cause respiratory alkalosis first, often progressing to metabolic acidosis later.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it can turn to acidosis"
+    },
+    {
+     "key": "B",
+     "rationale": "it does affect pH"
+    },
+    {
+     "key": "D",
+     "rationale": "the risk continues"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Respiratory alkalosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0460",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Navarro, 45, on a ventilator, has a blood gas showing pH 7.50 and PaCO2 30. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Increase his breathing rate on his own"
+    },
+    {
+     "key": "B",
+     "text": "Report possible respiratory alkalosis to the team"
+    },
+    {
+     "key": "C",
+     "text": "Give IV bicarbonate"
+    },
+    {
+     "key": "D",
+     "text": "Document only, since it is normal"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A pH above 7.45 with PaCO2 below 35 is respiratory alkalosis; mechanical ventilation is one cause, so it is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "settings are changed by order"
+    },
+    {
+     "key": "C",
+     "rationale": "it adds base"
+    },
+    {
+     "key": "D",
+     "rationale": "it is abnormal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Respiratory alkalosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0470",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Andres, 76, has COPD and becomes confused and sleepy, with headaches since this morning. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess his breathing and get an urgent review"
+    },
+    {
+     "key": "B",
+     "text": "Give a sleeping pill so he can rest"
+    },
+    {
+     "key": "C",
+     "text": "Turn up his oxygen to high flow"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the next routine blood test"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Rising CO2 can cause headache, sluggishness, confusion and progress to seizures and coma; the nurse assesses breathing and seeks urgent help.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sedation worsens CO2"
+    },
+    {
+     "key": "C",
+     "rationale": "high flow may raise CO2"
+    },
+    {
+     "key": "D",
+     "rationale": "he needs action now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.342",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Respiratory acidosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0471",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Weng, 50, has severe pain after a fall and is breathing fast. Her blood gas shows respiratory alkalosis. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Have her breathe faster to clear CO2"
+    },
+    {
+     "key": "B",
+     "text": "Give her a bicarbonate tablet from stock"
+    },
+    {
+     "key": "C",
+     "text": "Treat her pain as ordered"
+    },
+    {
+     "key": "D",
+     "text": "Encourage her to hold her breath often"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pain, fear and anxiety can cause hyperventilation and respiratory alkalosis, so the cause is treated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this worsens it"
+    },
+    {
+     "key": "B",
+     "rationale": "not the treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "not a safe treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Respiratory alkalosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

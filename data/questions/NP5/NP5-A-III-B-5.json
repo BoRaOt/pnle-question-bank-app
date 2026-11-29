@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-B-5",
+ "questions": [
+  {
+   "id": "Q-NP5-0059",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, 58, has a very high blood pressure, a severe headache and blurred vision, but tests show no organ damage. How should the nurse classify this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hypertensive urgency"
+    },
+    {
+     "key": "B",
+     "text": "Normal blood pressure"
+    },
+    {
+     "key": "C",
+     "text": "Malignant hypertension"
+    },
+    {
+     "key": "D",
+     "text": "Stable angina"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In hypertensive urgency the person may have chest pain, breathlessness, blurred vision or headache but no target organ damage; malignant hypertension adds organ damage.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is very high"
+    },
+    {
+     "key": "C",
+     "rationale": "that involves organ damage"
+    },
+    {
+     "key": "D",
+     "rationale": "this is chest pain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.454",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hypertensive crisis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0659",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ernie, 62, has very high blood pressure with new kidney failure and fluid in the lungs. The nurse has called the provider. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prepare for close monitoring and IV medicines as ordered"
+    },
+    {
+     "key": "B",
+     "text": "Lower his pressure to normal within minutes on her own"
+    },
+    {
+     "key": "C",
+     "text": "Send him home with oral pills"
+    },
+    {
+     "key": "D",
+     "text": "Wait until tomorrow for blood tests"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Malignant hypertension harms target organs, as in kidney failure or fluid in the lungs, and needs emergency care with close monitoring.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lowering is ordered and controlled"
+    },
+    {
+     "key": "C",
+     "rationale": "organ damage needs urgent care"
+    },
+    {
+     "key": "D",
+     "rationale": "this is an emergency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.454",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hypertensive crisis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0662",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What separates a hypertensive emergency from a hypertensive urgency?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The time of day the reading was taken"
+    },
+    {
+     "key": "B",
+     "text": "The presence of target organ damage"
+    },
+    {
+     "key": "C",
+     "text": "Whether the client has a headache"
+    },
+    {
+     "key": "D",
+     "text": "The age of the client"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hypertensive urgency has symptoms but no harm to target organs; malignant hypertension adds harm such as kidney failure or fluid in the lungs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the key"
+    },
+    {
+     "key": "C",
+     "rationale": "both can have headaches"
+    },
+    {
+     "key": "D",
+     "rationale": "age is not the key"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.454",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hypertensive crisis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0677",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why might some clients have severe symptoms of a hypertensive crisis at lower readings than others?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Readings below 180/120 can never be serious"
+    },
+    {
+     "key": "B",
+     "text": "Symptoms and organ effects vary between individuals"
+    },
+    {
+     "key": "C",
+     "text": "Lower readings mean the cuff is wrong"
+    },
+    {
+     "key": "D",
+     "text": "Only children have symptoms at low readings"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The American Heart Association, cited in a US text, notes readings may reach a high threshold, yet some patients have severe symptoms at lower readings, so symptoms guide urgency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "some have severe symptoms at lower readings"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "adults can too"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.454",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hypertensive crisis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

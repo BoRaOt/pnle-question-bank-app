@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-A",
+ "questions": [
+  {
+   "id": "Q-NP5-0021",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a mental health nursing assessment rely more on subjective data than many physical assessments do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Objective data are never useful in mental health"
+    },
+    {
+     "key": "B",
+     "text": "Subjective data are faster to record in the chart"
+    },
+    {
+     "key": "C",
+     "text": "The client's account shows the response"
+    },
+    {
+     "key": "D",
+     "text": "Clients with mental illness cannot be examined physically"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Mental health assessments focus more on subjective data; before giving an antidepressant, the nurse asks how the client feels to judge whether the medicine is working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vital signs and labs still matter"
+    },
+    {
+     "key": "B",
+     "rationale": "speed is not the reason given"
+    },
+    {
+     "key": "D",
+     "rationale": "physical assessment complements it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.84",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The psychiatric interview and history",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0124",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Linda begins an admission interview with Mang Rudy, 46, in a busy hallway of a Manila hospital. He looks around nervously. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Begin the full physical exam in the hallway"
+    },
+    {
+     "key": "B",
+     "text": "Continue quickly so he can rest sooner"
+    },
+    {
+     "key": "C",
+     "text": "Ask his relatives to answer for him in the hallway"
+    },
+    {
+     "key": "D",
+     "text": "Move to a private, safe room before asking more"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The assessment begins by creating a setting that ensures the client's privacy and safety, then asking what brought them to care before moving into details.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "privacy is still lacking"
+    },
+    {
+     "key": "B",
+     "rationale": "privacy and safety come first"
+    },
+    {
+     "key": "C",
+     "rationale": "he should speak for himself in private"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.110",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The psychiatric interview and history",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0463",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the chief complaint written in the person's own words?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It replaces the need for a mental status exam"
+    },
+    {
+     "key": "B",
+     "text": "It saves the nurse from writing a nursing diagnosis"
+    },
+    {
+     "key": "C",
+     "text": "It is needed only for clients who cannot speak"
+    },
+    {
+     "key": "D",
+     "text": "It shows their own reason for coming"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The psychosocial assessment begins by obtaining, in the client's own words, why they are seeking care; this primary reason is called the chief complaint.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "both are needed"
+    },
+    {
+     "key": "B",
+     "rationale": "a diagnosis is still needed"
+    },
+    {
+     "key": "C",
+     "rationale": "most clients can state it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.88",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The psychiatric interview and history",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0483",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At admission, Lito, 34, lists several pills he takes for diabetes and high blood pressure. He is starting a psychiatric medicine. Why should the nurse record these illnesses?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They replace the need for a medication history"
+    },
+    {
+     "key": "B",
+     "text": "They are not relevant to mental health care"
+    },
+    {
+     "key": "C",
+     "text": "The new medicine may affect them"
+    },
+    {
+     "key": "D",
+     "text": "They will be treated only after discharge"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The physical assessment includes asking about existing health conditions that may be affected by medicines used to treat the mental health condition.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "both are needed"
+    },
+    {
+     "key": "B",
+     "rationale": "they matter for medicines"
+    },
+    {
+     "key": "D",
+     "rationale": "comorbidities are assessed now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.109",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The psychiatric interview and history",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0810",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the ANA assessment standard ask nurses to examine their own values and biases?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To share personal views with the client"
+    },
+    {
+     "key": "B",
+     "text": "To decide which clients deserve care"
+    },
+    {
+     "key": "C",
+     "text": "Because only biased nurses need this step"
+    },
+    {
+     "key": "D",
+     "text": "Personal views can colour what is found"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Under the ANA assessment standard, the nurse notices how personal values, beliefs and biases can colour the assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "self-awareness is not self-disclosure"
+    },
+    {
+     "key": "B",
+     "rationale": "all clients deserve care"
+    },
+    {
+     "key": "C",
+     "rationale": "every nurse has attitudes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.84",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The psychiatric interview and history",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

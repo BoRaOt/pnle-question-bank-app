@@ -1,0 +1,1091 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-B-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0012",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which finding suggests obstructive sleep apnea in a hospital patient?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wheezing that wakes the patient at dawn"
+    },
+    {
+     "key": "B",
+     "text": "Snoring with pauses in breathing during sleep"
+    },
+    {
+     "key": "C",
+     "text": "A dry cough after lying flat"
+    },
+    {
+     "key": "D",
+     "text": "Shortness of breath only on stairs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The nurse may notice that a patient with undiagnosed obstructive sleep apnea snores, stops breathing between snores and has low saturation while asleep.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that suggests asthma"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not a sign of sleep apnea"
+    },
+    {
+     "key": "D",
+     "rationale": "exertional breathlessness points elsewhere"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.714",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obstructive sleep apnea",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0020",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ernesto, 70, takes clopidogrel after a heart attack. He comes in with a nosebleed that keeps flowing after he has leaned forward and pinched the soft part of his nose for 15 minutes. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Arrange urgent medical care, as packing may be needed"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to tilt his head back and keep pinching"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to stop his clopidogrel at once on his own"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to keep pinching for another hour at home"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bleeding that continues after leaning forward and pinching for up to 15 minutes needs urgent medical care such as nasal packing; clopidogrel is one medicine linked to nosebleeds.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "tilting back is not taught; he needs urgent care"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping the drug is the prescriber's decision"
+    },
+    {
+     "key": "D",
+     "rationale": "bleeding after 15 minutes needs urgent care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.818",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nosebleed",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0028",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jun, 24, came to the clinic with a sore throat. On checking, the nurse finds white patches on his tonsils, a fever and swollen neck lymph nodes. What should the nurse report to the physician?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of a cold virus that needs fluids only"
+    },
+    {
+     "key": "B",
+     "text": "Signs of allergy that need an antihistamine"
+    },
+    {
+     "key": "C",
+     "text": "Signs of dry air that need a humidifier"
+    },
+    {
+     "key": "D",
+     "text": "Signs that point to strep throat, which needs antibiotics"
+    }
+   ],
+   "answer": "D",
+   "rationale": "White patches on the tonsils with fever and enlarged nodes suggest strep throat, which must be treated with antibiotics to prevent heart and kidney complications.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "white patches with fever point to strep"
+    },
+    {
+     "key": "B",
+     "rationale": "allergy does not cause fever and patches"
+    },
+    {
+     "key": "C",
+     "rationale": "a humidifier eases pain but misses the infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.814",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The common cold, sinusitis and allergic rhinitis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0116",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must a patient not eat or drink right after a bronchoscopy until checked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The gag reflex may not have returned yet"
+    },
+    {
+     "key": "B",
+     "text": "The lungs need time to absorb the dye"
+    },
+    {
+     "key": "C",
+     "text": "Food can loosen the biopsy site stitches"
+    },
+    {
+     "key": "D",
+     "text": "Fluids would spoil the sputum culture"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After bronchoscopy the throat is numbed, so the nurse checks that the gag reflex has returned before any food or fluid to prevent aspiration.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "bronchoscopy does not use an absorbed dye"
+    },
+    {
+     "key": "C",
+     "rationale": "no stitches are placed in the airway"
+    },
+    {
+     "key": "D",
+     "rationale": "the sample is already collected during the test"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.707",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tests of the lungs: sputum, chest X-ray, bronchoscopy, lung function, thoracentesis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0125",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 45, had throat and lip swelling from a severe allergic reaction and was given adrenaline in the emergency room. She feels better and asks to go home at once. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She can leave now because one dose clears the reaction"
+    },
+    {
+     "key": "B",
+     "text": "She should lie flat at home to rest her airway"
+    },
+    {
+     "key": "C",
+     "text": "Its effect can wear off within minutes, so she must be watched"
+    },
+    {
+     "key": "D",
+     "text": "She should drink warm water to soothe the swelling"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Swelling from a severe allergic reaction can block the airway; adrenaline can wear off in minutes, so staff must be ready to give more doses.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the effect may fade and more doses may be needed"
+    },
+    {
+     "key": "B",
+     "rationale": "sitting upright is used for airway swelling"
+    },
+    {
+     "key": "D",
+     "rationale": "this does not treat airway swelling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.30",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Laryngitis, laryngeal obstruction and care of a person with a laryngectomy",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0213",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does bacterial tonsillitis caused by Streptococcus usually need antibiotics?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To make the tonsils shrink before surgery"
+    },
+    {
+     "key": "B",
+     "text": "To relieve pain faster than pain relievers"
+    },
+    {
+     "key": "C",
+     "text": "To prevent complications such as rheumatic fever"
+    },
+    {
+     "key": "D",
+     "text": "To stop the viral infection from spreading"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Viral tonsillitis usually settles with rest and fluids, but streptococcal tonsillitis may need antibiotics to prevent complications such as rheumatic fever.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "antibiotics are not a surgical step"
+    },
+    {
+     "key": "B",
+     "rationale": "pain relief is not their purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "viral tonsillitis settles on its own"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.816",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sore throat, tonsillitis and care after tonsil removal",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0230",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 58, has obstructive sleep apnea and had knee surgery today. His plan includes watching his breathing and oxygen closely tonight. Which finding shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He snores loudly but says he slept well"
+    },
+    {
+     "key": "B",
+     "text": "His saturation stays at his target while he sleeps"
+    },
+    {
+     "key": "C",
+     "text": "He asks for more pain medicine at night"
+    },
+    {
+     "key": "D",
+     "text": "He sleeps flat with no oxygen device on"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Patients with sleep apnea are at risk after surgery and are watched for adequate oxygenation; saturation that stays on target during sleep shows the monitoring and support are working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "snoring with pauses is a warning, not success"
+    },
+    {
+     "key": "C",
+     "rationale": "this does not show safe breathing"
+    },
+    {
+     "key": "D",
+     "rationale": "removing support is not the goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1159",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obstructive sleep apnea",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0304",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is stridor treated as a possible emergency?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It means fluid is filling the small air sacs"
+    },
+    {
+     "key": "B",
+     "text": "It means the upper airway is narrowed and airflow is blocked"
+    },
+    {
+     "key": "C",
+     "text": "It means mucus is moving in the large airways"
+    },
+    {
+     "key": "D",
+     "text": "It means inflamed pleural surfaces rub against each other with each breath"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Stridor is a harsh, high-pitched inspiratory sound from a narrowed upper airway; because airflow is obstructed it can be life-threatening.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that describes fine crackles"
+    },
+    {
+     "key": "C",
+     "rationale": "that describes rhonchi"
+    },
+    {
+     "key": "D",
+     "rationale": "that describes a pleural rub"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.368",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing breathing: what to ask, look for and listen to",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0305",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is hand hygiene stressed so much for the common cold?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Antibiotics work only when hands are clean"
+    },
+    {
+     "key": "B",
+     "text": "Colds spread only by touching surfaces"
+    },
+    {
+     "key": "C",
+     "text": "No specific antiviral treats the usual cause of colds"
+    },
+    {
+     "key": "D",
+     "text": "Hand washing shortens the cold once the symptoms have started"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Rhinoviruses, the most common cause of colds, have no specific antiviral treatment, so hand hygiene and respiratory etiquette are key to cutting transmission.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "antibiotics do not treat cold viruses"
+    },
+    {
+     "key": "B",
+     "rationale": "droplets also spread respiratory viruses"
+    },
+    {
+     "key": "D",
+     "rationale": "it prevents spread, not illness length"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.803",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The common cold, sinusitis and allergic rhinitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0306",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Kyle, 19, returned to the ward four hours after a tonsillectomy. The nurse notices that he swallows again and again while lying quietly. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Look in his mouth and throat for bright red bleeding"
+    },
+    {
+     "key": "B",
+     "text": "Offer him a cold red fruit drink to soothe the throat"
+    },
+    {
+     "key": "C",
+     "text": "Give him a straw so he can sip more easily"
+    },
+    {
+     "key": "D",
+     "text": "Encourage him to clear his throat and cough"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Excessive swallowing or bright red blood from the nose or mouth after tonsillectomy can mean bleeding from the surgical site, so the nurse checks for it at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "red drinks can be mistaken for blood"
+    },
+    {
+     "key": "C",
+     "rationale": "straws can damage the surgical site"
+    },
+    {
+     "key": "D",
+     "rationale": "coughing and throat clearing can cause bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2010",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sore throat, tonsillitis and care after tonsil removal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0307",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the first aid position for a person with a nosebleed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lie flat on the back with both legs raised on pillows"
+    },
+    {
+     "key": "B",
+     "text": "Lean forward and pinch the soft sides of the nose"
+    },
+    {
+     "key": "C",
+     "text": "Tilt the head back and look up at the ceiling"
+    },
+    {
+     "key": "D",
+     "text": "Lie back with a cold pack on the back of the neck"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The person leans forward at the waist and pinches the soft sides of the nose with thumb and index finger for up to 15 minutes while breathing through the mouth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this position is for fainting, not nosebleed"
+    },
+    {
+     "key": "C",
+     "rationale": "blood then runs down the throat"
+    },
+    {
+     "key": "D",
+     "rationale": "lying back is not the taught position"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.818",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nosebleed",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0308",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Carmela, 30, has sneezing and an itchy runny nose every time the same season comes. Her oral antihistamine was started by her physician. What should the nurse teach next about when to take it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take it only after symptoms have lasted a full week"
+    },
+    {
+     "key": "B",
+     "text": "Take it at bedtime only, whatever the symptoms"
+    },
+    {
+     "key": "C",
+     "text": "Take it once the nose starts to bleed"
+    },
+    {
+     "key": "D",
+     "text": "Take it as soon as the symptoms begin"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Oral antihistamines are most effective when started at the first onset of symptoms because they block histamine at its receptors and prevent new symptoms.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it works best at the start"
+    },
+    {
+     "key": "B",
+     "rationale": "timing is tied to symptom onset"
+    },
+    {
+     "key": "C",
+     "rationale": "bleeding is not the cue for an antihistamine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1041",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The common cold, sinusitis and allergic rhinitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0309",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy has a nursing aide on her team tonight. One patient had a hernia repair this morning and is doing well; another, admitted an hour ago, now has new stridor and lip swelling. Which task may Joy give to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Routine vital signs of the first patient"
+    },
+    {
+     "key": "B",
+     "text": "Vital signs of the patient with new stridor every 15 minutes"
+    },
+    {
+     "key": "C",
+     "text": "Judging whether the swelling in the second patient is getting worse"
+    },
+    {
+     "key": "D",
+     "text": "Teaching the second patient what to do if swelling returns"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Routine vital signs of a stable client may be delegated to assistive personnel; care of an unstable client, assessment and teaching stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "vital signs of an unstable client are not delegated"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs nursing judgment"
+    },
+    {
+     "key": "D",
+     "rationale": "aides do not teach new content"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.52",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.368",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Laryngitis, laryngeal obstruction and care of a person with a laryngectomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0310",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mercy, 55, uses a breathing machine at night for sleep apnea. She is being prepared for elective gallbladder surgery next week. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop using the machine a week before surgery"
+    },
+    {
+     "key": "B",
+     "text": "Bring her sleep apnea machine to the hospital"
+    },
+    {
+     "key": "C",
+     "text": "Leave the machine at home to avoid infection"
+    },
+    {
+     "key": "D",
+     "text": "Use the machine only on the day she goes home"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A patient who has sleep apnea is advised to bring the sleep apnea machine, because it will be part of the hospital care plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the device is part of her care plan"
+    },
+    {
+     "key": "C",
+     "rationale": "it is brought and used in hospital"
+    },
+    {
+     "key": "D",
+     "rationale": "it is used throughout her stay"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1072",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obstructive sleep apnea",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0312",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Tony, 52, ate shrimp at a party and now has hives, a hoarse voice and a high-pitched noise when breathing in. The physician orders adrenaline. Which route matches basic emergency guidance for airway swelling from allergy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An oral tablet with water"
+    },
+    {
+     "key": "B",
+     "text": "A nasal spray into each nostril"
+    },
+    {
+     "key": "C",
+     "text": "Intramuscular injection"
+    },
+    {
+     "key": "D",
+     "text": "An inhaled puff from a spacer"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For airway obstruction, severe wheezing or shock from a severe allergic reaction, basic emergency care gives intramuscular adrenaline, then oxygen and IV fluids.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "swallowing is unsafe and too slow with airway swelling"
+    },
+    {
+     "key": "B",
+     "rationale": "a nasal spray is not the route for this emergency"
+    },
+    {
+     "key": "D",
+     "rationale": "inhalers are used in asthma, not for this reaction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.30",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Laryngitis, laryngeal obstruction and care of a person with a laryngectomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0339",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are red and purple drinks avoided in the first days after a tonsillectomy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They irritate the raw throat more than other drinks"
+    },
+    {
+     "key": "B",
+     "text": "They contain sugar that slows the healing of the throat"
+    },
+    {
+     "key": "C",
+     "text": "They can be mistaken for blood if the patient vomits"
+    },
+    {
+     "key": "D",
+     "text": "They stain the teeth and tongue during the recovery"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clear, cold fluids are given in small amounts; red, purple and brown drinks are avoided because they could be confused with blood if vomiting occurs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "colour, not irritation, is the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "sugar is not the stated reason"
+    },
+    {
+     "key": "D",
+     "rationale": "staining is not a safety concern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2010",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sore throat, tonsillitis and care after tonsil removal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0340",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In basic emergency care, how is a patient with allergic airway swelling and no injury placed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Flat on the back"
+    },
+    {
+     "key": "B",
+     "text": "Sitting upright"
+    },
+    {
+     "key": "C",
+     "text": "On the left side"
+    },
+    {
+     "key": "D",
+     "text": "Face down"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For allergic airway swelling without trauma, the airway is repositioned with the patient sitting upright and oxygen is given.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat makes breathing harder"
+    },
+    {
+     "key": "C",
+     "rationale": "a side position is not the advice here"
+    },
+    {
+     "key": "D",
+     "rationale": "face down is not used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.30",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Laryngitis, laryngeal obstruction and care of a person with a laryngectomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0766",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, 64, comes to the clinic with repeated nosebleeds this month. While taking her history, the nurse asks about her medicines. Which medicine is linked to nosebleeds?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Paracetamol taken for headaches"
+    },
+    {
+     "key": "B",
+     "text": "Metformin for her blood sugar"
+    },
+    {
+     "key": "C",
+     "text": "Aspirin taken every day"
+    },
+    {
+     "key": "D",
+     "text": "Vitamin C tablets from the drugstore"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Medicines linked to nosebleeds include aspirin, clopidogrel, other NSAIDs and anticoagulants, so the nurse asks about them and reports them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "paracetamol is not on the list of linked medicines"
+    },
+    {
+     "key": "B",
+     "rationale": "metformin is not linked to nosebleeds"
+    },
+    {
+     "key": "D",
+     "rationale": "vitamin C is not linked to nosebleeds"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.818",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nosebleed",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0795",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Torres, 65, has a tracheostomy and gurgling secretions. The nurse is about to suction him. Which action is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give extra oxygen first, then suction up to 15 seconds"
+    },
+    {
+     "key": "B",
+     "text": "Apply suction while inserting the catheter into the tube"
+    },
+    {
+     "key": "C",
+     "text": "Suction for 30 seconds so the airway is cleared fully"
+    },
+    {
+     "key": "D",
+     "text": "Suction every hour by routine, even if he sounds clear"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hyperoxygenation is done before suctioning, suction is used only when needed and for up to 15 seconds, to avoid hypoxemia, dysrhythmias and atelectasis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "suction is applied on withdrawal"
+    },
+    {
+     "key": "C",
+     "rationale": "long suctioning causes hypoxemia"
+    },
+    {
+     "key": "D",
+     "rationale": "suction only when needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.637",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tracheostomy care: cleaning, suctioning and emergencies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0796",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Carlo is checking the room of a patient who had a tracheostomy placed two days ago. Several items are at the bedside. Which item must be kept within reach for an emergency?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A spare urinary catheter"
+    },
+    {
+     "key": "B",
+     "text": "A cup of drinking water"
+    },
+    {
+     "key": "C",
+     "text": "A blood pressure cuff"
+    },
+    {
+     "key": "D",
+     "text": "The obturator used to place the tube"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The obturator used to place the tracheostomy tube must be at the bedside, often taped at the head of the bed, in case the tube must be reinserted in an emergency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is unrelated to the airway"
+    },
+    {
+     "key": "B",
+     "rationale": "it has no emergency airway role"
+    },
+    {
+     "key": "C",
+     "rationale": "it is useful but not for tube reinsertion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.632",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tracheostomy care: cleaning, suctioning and emergencies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,2230 @@
+{
+ "subject": "NP1",
+ "tos_line": "NP1-A-IV-J",
+ "questions": [
+  {
+   "id": "Q-NP1-0075",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man from Bohol goes home from hospital after a heart attack with new medicines. The community nurse visits but has no discharge notes. What is the main risk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No risk, since he is home now"
+    },
+    {
+     "key": "B",
+     "text": "An unsafe transition with gaps in care"
+    },
+    {
+     "key": "C",
+     "text": "A risk to the hospital's records"
+    },
+    {
+     "key": "D",
+     "text": "A risk if he lives alone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Transitional care ensures a safe, coordinated move between settings; missing information breaks it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "home is not automatically safe"
+    },
+    {
+     "key": "C",
+     "rationale": "the risk is to the patient"
+    },
+    {
+     "key": "D",
+     "rationale": "the risk exists whoever he lives with"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.842",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0266",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A client in Bohol wants to see a heart specialist at the provincial hospital. Under the UHC Act, how should Nurse Ana guide her in the usual case?",
+   "options": [
+    {
+     "key": "A",
+     "text": "By going straight to any specialist at any time"
+    },
+    {
+     "key": "B",
+     "text": "Only through a private clinic"
+    },
+    {
+     "key": "C",
+     "text": "By asking the barangay captain"
+    },
+    {
+     "key": "D",
+     "text": "Through the primary care provider, except in emergencies"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Except in emergencies or serious cases, access to higher levels of care is coordinated by the primary care provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "direct access skips the primary care provider"
+    },
+    {
+     "key": "B",
+     "rationale": "public facilities refer too"
+    },
+    {
+     "key": "C",
+     "rationale": "the captain does not refer"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0400",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nelia returns to her barangay from the district hospital with a feedback note recommending a blood pressure check in one week. What should the health station nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Schedule her check for next week"
+    },
+    {
+     "key": "B",
+     "text": "File the note and wait for her to return"
+    },
+    {
+     "key": "C",
+     "text": "Refer her back to the hospital at once"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to find a private clinic nearby"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Two-way referral exists so the client is followed up in the community as the feedback recommends.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "follow-up should be planned, not left"
+    },
+    {
+     "key": "C",
+     "rationale": "the hospital already sent her back"
+    },
+    {
+     "key": "D",
+     "rationale": "her own station follows her up"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.64",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0401",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should a referral note list the treatments already given and the time of each?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So the referring nurse can bill the hospital"
+    },
+    {
+     "key": "B",
+     "text": "So the family can keep a souvenir copy"
+    },
+    {
+     "key": "C",
+     "text": "So the receiving team can give timely, fitting care"
+    },
+    {
+     "key": "D",
+     "text": "So the barangay can count its referrals"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Sharing what was done lets the receiving providers give appropriate and timely care without gaps.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "billing is not the purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "the note is a clinical record"
+    },
+    {
+     "key": "D",
+     "rationale": "counting is not why it is written"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.172",
+     "origin": "who"
+    },
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.844",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0403",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After teaching a client who was discharged yesterday, the nurse asks him to explain his plan. Which reply shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I take the new tablet each morning and return Friday"
+    },
+    {
+     "key": "B",
+     "text": "Yes, nurse, I understand everything you said today"
+    },
+    {
+     "key": "C",
+     "text": "My daughter will remember all of it for me"
+    },
+    {
+     "key": "D",
+     "text": "I will read the paper later when I have time"
+    }
+   ],
+   "answer": "A",
+   "rationale": "He explains in his own words what to do and when, which is what teach-back checks.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "agreement is not explanation"
+    },
+    {
+     "key": "C",
+     "rationale": "he cannot say the plan himself"
+    },
+    {
+     "key": "D",
+     "rationale": "he has not yet understood it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.850",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0404",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a home visit after discharge, the nurse finds the client took his medicines correctly but missed his follow-up because he had no money for the fare. Which problem should the nurse refer to community resources?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His daily medicine schedule"
+    },
+    {
+     "key": "B",
+     "text": "The fare he cannot pay"
+    },
+    {
+     "key": "C",
+     "text": "His understanding of his illness"
+    },
+    {
+     "key": "D",
+     "text": "His wife's cooking at home"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A transport barrier is a socioeconomic factor in poor transitions; nurses refer to community-based resources.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he takes them correctly"
+    },
+    {
+     "key": "C",
+     "rationale": "no gap in understanding is shown"
+    },
+    {
+     "key": "D",
+     "rationale": "not the barrier described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.848, p.842",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0405",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During teach-back, Aling Dina mixes up which tablet is for her heart and which is for her sugar. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "End the visit and note her confusion"
+    },
+    {
+     "key": "B",
+     "text": "Take her tablets home to the station"
+    },
+    {
+     "key": "C",
+     "text": "Teach again in plain words, then recheck"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to stop the sugar tablet"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When teach-back shows a gap, re-teach in plain language and check again.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the gap is left open"
+    },
+    {
+     "key": "B",
+     "rationale": "removing her medicines is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping a medicine is not the nurse's guess"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.850, p.848",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0406",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother is taking her toddler home from the district hospital after a week's stay. Which teaching point best fits the education part of transitional care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The long history of the hospital"
+    },
+    {
+     "key": "B",
+     "text": "How to fill in the billing form"
+    },
+    {
+     "key": "C",
+     "text": "The names of all the ward staff"
+    },
+    {
+     "key": "D",
+     "text": "When to bring him back to care"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Client and family education includes recognising warning signs and knowing how to navigate the system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not needed for safe care at home"
+    },
+    {
+     "key": "B",
+     "rationale": "billing is not health teaching"
+    },
+    {
+     "key": "C",
+     "rationale": "names do not guide care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.842",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0416",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the DOH MNCHN manual call for the referral route out and back to be clearly mapped?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So clients get continuous service and follow-up"
+    },
+    {
+     "key": "B",
+     "text": "To keep hospitals full"
+    },
+    {
+     "key": "C",
+     "text": "So fewer mothers use the health station"
+    },
+    {
+     "key": "D",
+     "text": "To lower the number of hospital beds"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Two-way referral ensures continuity of service and follow-up of clients in the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "the station stays part of the route"
+    },
+    {
+     "key": "D",
+     "rationale": "beds are not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.64",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0763",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What should a referral record contain, according to the WHO pregnancy care guide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The patient's name and nothing else on it"
+    },
+    {
+     "key": "B",
+     "text": "The patient's payslip"
+    },
+    {
+     "key": "C",
+     "text": "Who refers, when, the reasons and findings"
+    },
+    {
+     "key": "D",
+     "text": "The nurse's opinion of the family"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A referral record names who is referring, the date and time, the main reasons for referral and major findings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a name alone is not enough"
+    },
+    {
+     "key": "B",
+     "rationale": "income is not referral data"
+    },
+    {
+     "key": "D",
+     "rationale": "opinions are not findings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.172",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0816",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man in a remote barangay of Apayao needs hospital care. What is the barangay health station's main role in this referral?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Operate on him at the station"
+    },
+    {
+     "key": "B",
+     "text": "Coordinate his transport to the right facility"
+    },
+    {
+     "key": "C",
+     "text": "Keep him there until he recovers"
+    },
+    {
+     "key": "D",
+     "text": "Send him home to wait"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A main function of the BHS is to coordinate patient transport to the appropriate referral facility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the station does not operate"
+    },
+    {
+     "key": "C",
+     "rationale": "keeping him delays care"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1278",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay health station midwife finds a pregnant woman's blood pressure high. The station has no doctor and no laboratory. What is the station's role in this referral?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat her at the station until she delivers"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to find a hospital by herself"
+    },
+    {
+     "key": "C",
+     "text": "Arrange her transport to the right facility"
+    },
+    {
+     "key": "D",
+     "text": "Send her home and recheck in a month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The health station's main functions include coordinating patient transport to the appropriate referral facility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the station cannot manage this alone"
+    },
+    {
+     "key": "B",
+     "rationale": "the system, not the patient, navigates"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays needed care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1279",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the DOH want a two-way referral system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To ensure continuity of service and follow-up in the community"
+    },
+    {
+     "key": "B",
+     "text": "To keep patients in the hospital longer"
+    },
+    {
+     "key": "C",
+     "text": "To let patients skip the health centre"
+    },
+    {
+     "key": "D",
+     "text": "To reduce the number of referral forms"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The MNCHN manual says two-way referral ensures continuity of service and follow-up of clients in the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the aim is to bring them back"
+    },
+    {
+     "key": "C",
+     "rationale": "the primary care provider steers"
+    },
+    {
+     "key": "D",
+     "rationale": "paperwork is not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.64",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1280",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A midwife is sending a pregnant woman who convulsed at home to the hospital after giving emergency care. Which item is most important to include in the referral note?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The woman's religion and occupation"
+    },
+    {
+     "key": "B",
+     "text": "Each treatment given, with its time"
+    },
+    {
+     "key": "C",
+     "text": "The name of the boat's owner"
+    },
+    {
+     "key": "D",
+     "text": "The family's monthly income"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The receiving team needs to know what was already given and when, to continue care safely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a field that guides her care"
+    },
+    {
+     "key": "C",
+     "rationale": "transport details do not guide care"
+    },
+    {
+     "key": "D",
+     "rationale": "income is not on the note"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1281",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health station refers a client to the district hospital. What should the hospital send back to the station?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nothing; the client tells the station"
+    },
+    {
+     "key": "B",
+     "text": "A bill for the station to pay"
+    },
+    {
+     "key": "C",
+     "text": "A feedback note with diagnoses and follow-up"
+    },
+    {
+     "key": "D",
+     "text": "A new referral slip for the next client"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The feedback record returns diagnoses, care given, recommendations and the follow-up visit.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "word of mouth loses details"
+    },
+    {
+     "key": "B",
+     "rationale": "billing is not the return note"
+    },
+    {
+     "key": "D",
+     "rationale": "unrelated to this client"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.172",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1282",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a home visit three days after discharge, the nurse finds a client taking both her old tablets and a new tablet from the hospital for the same problem. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to stop all her tablets"
+    },
+    {
+     "key": "B",
+     "text": "Compare the new orders with her old medicines"
+    },
+    {
+     "key": "C",
+     "text": "Let her keep taking both until her check-up"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to choose whichever she prefers"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Medication reconciliation compares the new orders with everything she has been taking before any change.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping everything is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "a possible double dose continues"
+    },
+    {
+     "key": "D",
+     "rationale": "the choice is not hers alone to guess"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.844",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1283",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Before leaving a recently discharged client, how can the nurse best confirm the client understood her new plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask if she has any questions"
+    },
+    {
+     "key": "B",
+     "text": "Give her a printed leaflet"
+    },
+    {
+     "key": "C",
+     "text": "Ask her to explain the plan in her own words"
+    },
+    {
+     "key": "D",
+     "text": "Have her sign a form saying she understood"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Teach-back asks the client to explain in her own words what she needs to know or do.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a no-questions reply does not show understanding"
+    },
+    {
+     "key": "B",
+     "rationale": "a leaflet alone does not check it"
+    },
+    {
+     "key": "D",
+     "rationale": "a signature does not prove understanding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.850",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1286",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In a health care provider network, where are patients who need specialised care referred?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay health station"
+    },
+    {
+     "key": "B",
+     "text": "The PhilHealth regional office nearby"
+    },
+    {
+     "key": "C",
+     "text": "The municipal health board"
+    },
+    {
+     "key": "D",
+     "text": "The apex or end-referral hospital"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Patients needing specialised care are referred by the network to the apex or end-referral hospital.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the station is the first level"
+    },
+    {
+     "key": "B",
+     "rationale": "PhilHealth pays, it does not treat"
+    },
+    {
+     "key": "C",
+     "rationale": "the board sets local policy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1287",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A midwife is about to send a woman with heavy bleeding to the hospital by boat after giving emergency care. Besides the referral note, who should go with her if possible?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A trained health worker and a blood donor relative"
+    },
+    {
+     "key": "B",
+     "text": "The boat driver and his young helper"
+    },
+    {
+     "key": "C",
+     "text": "The barangay captain and a councilor"
+    },
+    {
+     "key": "D",
+     "text": "No one, so the boat stays light"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO advises accompanying her with a trained health worker and a relative who can donate blood.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the driver cannot give care"
+    },
+    {
+     "key": "C",
+     "rationale": "the captain has no clinical role here"
+    },
+    {
+     "key": "D",
+     "rationale": "she needs a companion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1288",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Isko comes home from the provincial hospital with a new list of medicines. On the first home visit, what should the community nurse do first about his medicines?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him to finish all his old tablets first"
+    },
+    {
+     "key": "B",
+     "text": "Compare the new list with his old tablets"
+    },
+    {
+     "key": "C",
+     "text": "Let his daughter decide what he should take"
+    },
+    {
+     "key": "D",
+     "text": "Wait for his check-up to sort it out"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Medication reconciliation compares new orders with everything he has been taking.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "old tablets may be stopped or changed"
+    },
+    {
+     "key": "C",
+     "rationale": "the family cannot guess safely"
+    },
+    {
+     "key": "D",
+     "rationale": "errors can happen before then"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.844",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1289",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a barangay health station, a three-week-old baby is brought in. Which finding sorts this visit into refer now rather than manage and teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sleeping well between feeds"
+    },
+    {
+     "key": "B",
+     "text": "A temperature of 37.0 degrees Celsius"
+    },
+    {
+     "key": "C",
+     "text": "Yellow palms and soles"
+    },
+    {
+     "key": "D",
+     "text": "A mild rash on the cheeks only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Yellow palms and soles at any age is a DOH newborn emergency sign: refer now.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a reassuring finding"
+    },
+    {
+     "key": "B",
+     "rationale": "within the normal range"
+    },
+    {
+     "key": "D",
+     "rationale": "not a listed emergency sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.61",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: refer, manage, or teach? Community first-action questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1294",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man registered with his urban health centre has had a mild cough for two weeks and wants to see a lung specialist at the apex hospital. No danger sign is found. Who should coordinate his access to the specialist?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The apex hospital's emergency room staff"
+    },
+    {
+     "key": "B",
+     "text": "The barangay captain of his area"
+    },
+    {
+     "key": "C",
+     "text": "His own primary care provider"
+    },
+    {
+     "key": "D",
+     "text": "Any private pharmacy near his house"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Outside emergencies, access to higher levels of care is coordinated by the primary care provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not an emergency"
+    },
+    {
+     "key": "B",
+     "rationale": "not a health care coordinator"
+    },
+    {
+     "key": "D",
+     "rationale": "pharmacies do not coordinate referrals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1302",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During teach-back, a mother mixes up her child's two medicines. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "End the visit and note the error"
+    },
+    {
+     "key": "B",
+     "text": "Take the medicines away"
+    },
+    {
+     "key": "C",
+     "text": "Re-teach in plain words, then check again"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to stop one medicine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When teach-back shows a gap, the nurse re-teaches in plain language and checks again.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the gap stays open"
+    },
+    {
+     "key": "B",
+     "rationale": "unsafe to remove medicines"
+    },
+    {
+     "key": "D",
+     "rationale": "not the nurse's guess"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.850, p.848",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1303",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay health station has no doctor. A midwife finds a pregnant woman who needs a doctor's assessment. What is the station's main role in her referral?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat her at the station until she delivers"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to find a hospital on her own"
+    },
+    {
+     "key": "C",
+     "text": "Send her home to rest"
+    },
+    {
+     "key": "D",
+     "text": "Coordinate her transport to the right facility"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The station augments the rural health unit and coordinates transport to the appropriate referral facility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the station cannot manage this alone"
+    },
+    {
+     "key": "B",
+     "rationale": "the system navigates for her"
+    },
+    {
+     "key": "C",
+     "rationale": "rest delays needed care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1311",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A midwife is sending a bleeding mother to the hospital. Besides the driver, who should go with her if possible?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her two small children and a neighbour"
+    },
+    {
+     "key": "B",
+     "text": "The barangay secretary and the driver's helper"
+    },
+    {
+     "key": "C",
+     "text": "No one, to save room"
+    },
+    {
+     "key": "D",
+     "text": "A trained health worker and blood donor"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO advises a health worker trained in delivery care and a relative who can donate blood.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "children cannot help in the emergency"
+    },
+    {
+     "key": "B",
+     "rationale": "no clinical role"
+    },
+    {
+     "key": "C",
+     "rationale": "a companion is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1319",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family going home after a child's hospital stay asks the nurse what they must know. Which teaching point fits transitional care best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The warning signs that mean return"
+    },
+    {
+     "key": "B",
+     "text": "The history of the hospital"
+    },
+    {
+     "key": "C",
+     "text": "The ward staff's names"
+    },
+    {
+     "key": "D",
+     "text": "How to file a complaint with the hospital"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Client and family education includes recognising warning signs and navigating the system.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not needed for safe care"
+    },
+    {
+     "key": "C",
+     "rationale": "names do not guide care"
+    },
+    {
+     "key": "D",
+     "rationale": "not the teaching need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.842",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1320",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The provincial nurse coordinator helps choose the end-referral hospital for complicated births in the province. What does the MNCHN manual advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The cheapest private clinic in the whole area"
+    },
+    {
+     "key": "B",
+     "text": "A CEmONC hospital within an hour's travel"
+    },
+    {
+     "key": "C",
+     "text": "Any barangay health station"
+    },
+    {
+     "key": "D",
+     "text": "A hospital in another region"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The manual designates a CEmONC-capable hospital within 1 hour of travel for most of the priority population.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cost is not the test"
+    },
+    {
+     "key": "C",
+     "rationale": "stations cannot give CEmONC"
+    },
+    {
+     "key": "D",
+     "rationale": "too far for most mothers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.43, p.48",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1328",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A municipal health officer asks the nurse to improve referral for mothers and newborns in the town. Which plan fits the MNCHN manual best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell mothers to go straight to the city hospital"
+    },
+    {
+     "key": "B",
+     "text": "Map the route out and back, with transport"
+    },
+    {
+     "key": "C",
+     "text": "Build a new hospital in every barangay"
+    },
+    {
+     "key": "D",
+     "text": "Stop referrals and treat everything locally"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The manual asks for a clearly mapped route to other facilities and back, with transport and communication.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "skips the network and navigator"
+    },
+    {
+     "key": "C",
+     "rationale": "not the manual's step"
+    },
+    {
+     "key": "D",
+     "rationale": "some cases need higher care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.64, p.48",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1332",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A midwife is sending a woman in labour to the district hospital by boat. What should she do to prepare the receiving facility?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Call them by radio or phone if possible"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the hospital to call her first"
+    },
+    {
+     "key": "C",
+     "text": "Send a message after the woman arrives"
+    },
+    {
+     "key": "D",
+     "text": "Ask the woman to explain on arrival"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO advises informing the referral centre by radio or phone if possible.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they do not know she is coming"
+    },
+    {
+     "key": "C",
+     "rationale": "too late to prepare"
+    },
+    {
+     "key": "D",
+     "rationale": "the patient may be unable to explain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1335",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse writes a referral note for a child being sent to the district hospital. Which item must be on it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Each treatment given, with its time"
+    },
+    {
+     "key": "B",
+     "text": "The family's religion and its church"
+    },
+    {
+     "key": "C",
+     "text": "The child's grades in school last year"
+    },
+    {
+     "key": "D",
+     "text": "The family's monthly rent"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO's referral record lists the treatments given and the time of each.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not a field that guides care"
+    },
+    {
+     "key": "C",
+     "rationale": "not a field that guides care"
+    },
+    {
+     "key": "D",
+     "rationale": "not on the note"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.172",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1338",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit is writing its standard steps for urgent referrals of women in labour. Which set fits the WHO guide best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send her first and write the note much later"
+    },
+    {
+     "key": "B",
+     "text": "Stabilise, call ahead, send companion, supplies, note"
+    },
+    {
+     "key": "C",
+     "text": "Call an ambulance and leave her alone"
+    },
+    {
+     "key": "D",
+     "text": "Refer by phone only, with no note"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After emergency management: transport, call ahead, a trained companion, supplies and the referral note.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the note goes with her"
+    },
+    {
+     "key": "C",
+     "rationale": "she needs a companion"
+    },
+    {
+     "key": "D",
+     "rationale": "the note carries what was done"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38, p.172",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1345",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Bing returns from the provincial hospital. Her feedback note asks for a blood pressure check in one week. What should the barangay health station do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "File the note and wait"
+    },
+    {
+     "key": "B",
+     "text": "Send her back to the hospital"
+    },
+    {
+     "key": "C",
+     "text": "Ask her to find a private clinic instead"
+    },
+    {
+     "key": "D",
+     "text": "Plan and do the follow-up in one week"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Two-way referral exists so the client is followed up in the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "follow-up must be planned"
+    },
+    {
+     "key": "B",
+     "rationale": "the hospital sent her back"
+    },
+    {
+     "key": "C",
+     "rationale": "her own station follows her up"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.64",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1349",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit sends patients to hospitals but never receives any word back, so no one follows them up at home. How should its supervisor judge the unit's referral system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Complete: sending is enough"
+    },
+    {
+     "key": "B",
+     "text": "Complete if patients do not complain"
+    },
+    {
+     "key": "C",
+     "text": "Incomplete: patients should stay in hospital"
+    },
+    {
+     "key": "D",
+     "text": "Incomplete: it is not two-way"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A two-way referral system brings clients back for follow-up; one-way sending is incomplete.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the return half is missing"
+    },
+    {
+     "key": "B",
+     "rationale": "complaints are not the test"
+    },
+    {
+     "key": "C",
+     "rationale": "the goal is return to the community"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.64",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1358",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A station receives back a note from the hospital listing the diagnoses, the treatments given, the recommended follow-up visit and preventive measures. What is this note?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The feedback record"
+    },
+    {
+     "key": "B",
+     "text": "The referral record"
+    },
+    {
+     "key": "C",
+     "text": "The birth certificate"
+    },
+    {
+     "key": "D",
+     "text": "The PhilHealth claim form"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The feedback record returns diagnoses, treatments, recommendations and the follow-up visit.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that goes with the patient to the hospital"
+    },
+    {
+     "key": "C",
+     "rationale": "not a care record"
+    },
+    {
+     "key": "D",
+     "rationale": "a payment form"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.172",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1360",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito is home from the hospital with a new tablet, and he still has his old tablets for the same problem. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him to take both kinds of tablets"
+    },
+    {
+     "key": "B",
+     "text": "Throw away the old tablets"
+    },
+    {
+     "key": "C",
+     "text": "Compare the new orders with his medicines"
+    },
+    {
+     "key": "D",
+     "text": "Let his son decide"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Medication reconciliation compares new orders with everything he has been taking.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a double dose may follow"
+    },
+    {
+     "key": "B",
+     "rationale": "decide only after checking"
+    },
+    {
+     "key": "D",
+     "rationale": "the family cannot guess safely"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.844",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1365",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A hospital discharges a patient with no written plan, no follow-up date and no word to his health station. Which judgment fits the textbook on transitions?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A good transition: he went home safely"
+    },
+    {
+     "key": "B",
+     "text": "A poor transition: the handover never reached home"
+    },
+    {
+     "key": "C",
+     "text": "A good transition if he feels well"
+    },
+    {
+     "key": "D",
+     "text": "A poor transition only if he dies"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Communication breakdown and missing follow-up and discharge instructions cause poor transitions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "going home is not enough"
+    },
+    {
+     "key": "C",
+     "rationale": "feeling well is not the test"
+    },
+    {
+     "key": "D",
+     "rationale": "harm need not be fatal to count"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.847-848",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1367",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A province wants every hospital discharge to reach the patient's barangay health station. Which plan fits the Universal Health Care Act and good transitional care best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Patients carry their own memory of the stay"
+    },
+    {
+     "key": "B",
+     "text": "The hospital keeps all records private"
+    },
+    {
+     "key": "C",
+     "text": "Stations wait for patients to visit"
+    },
+    {
+     "key": "D",
+     "text": "Shared records, with follow-up booked"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Act asks for patient records accessible throughout the system; transitions need communication and follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "memory is not a record"
+    },
+    {
+     "key": "B",
+     "rationale": "records must be accessible"
+    },
+    {
+     "key": "C",
+     "rationale": "follow-up must be planned"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.842",
+     "origin": "us_open"
+    },
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.5-6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1368",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man with a complex condition needs a specialist that only the region's top facility has. Where does the health care provider network refer him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay health station"
+    },
+    {
+     "key": "B",
+     "text": "The town's private pharmacy"
+    },
+    {
+     "key": "C",
+     "text": "The apex or end-referral hospital"
+    },
+    {
+     "key": "D",
+     "text": "The provincial health board office"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Patients needing specialised care are referred by the network to the apex or end-referral hospital.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the station is the first level"
+    },
+    {
+     "key": "B",
+     "rationale": "pharmacies do not take referrals"
+    },
+    {
+     "key": "D",
+     "rationale": "boards set policy, not care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1380",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse finishes teaching a client who was discharged yesterday. How should she check that he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask whether he has any questions left"
+    },
+    {
+     "key": "B",
+     "text": "Ask him to explain it in his own words"
+    },
+    {
+     "key": "C",
+     "text": "Give him a leaflet to read at home later"
+    },
+    {
+     "key": "D",
+     "text": "Have him sign a form"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Teach-back asks the client to explain in his own words what he needs to know or do.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "silence does not show understanding"
+    },
+    {
+     "key": "C",
+     "rationale": "reading is not checking"
+    },
+    {
+     "key": "D",
+     "rationale": "a signature does not prove it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.850",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care transitions: following the patient after referral or discharge",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1382",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the DOH want referral to be two-way?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To keep the hospitals full"
+    },
+    {
+     "key": "B",
+     "text": "To let patients skip the health centre"
+    },
+    {
+     "key": "C",
+     "text": "To cut the number of forms"
+    },
+    {
+     "key": "D",
+     "text": "Continuity of service and follow-up at home"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Two-way referral ensures continuity of service and follow-up of clients in the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "the primary care provider steers"
+    },
+    {
+     "key": "C",
+     "rationale": "paperwork is not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.64",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a referral system? Levels of care and two-way referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1390",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-J",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A pregnant woman has a convulsion during a home visit, and the hospital is a boat ride away. What should the team do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put her on the boat at once without care"
+    },
+    {
+     "key": "B",
+     "text": "Wait to see if it happens again"
+    },
+    {
+     "key": "C",
+     "text": "Call her husband home from work first"
+    },
+    {
+     "key": "D",
+     "text": "Give emergency management, then refer urgently"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO advises emergency management first, then urgent referral after discussing with the woman and relatives.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she needs care before the trip"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting delays urgent care"
+    },
+    {
+     "key": "C",
+     "rationale": "the family is told, but care comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38, p.22",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Making a good referral: when, where and what to send",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

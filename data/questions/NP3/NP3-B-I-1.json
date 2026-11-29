@@ -1,0 +1,816 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-B-I-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0081",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which domain of learning covers physical skills such as giving an injection?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Psychomotor"
+    },
+    {
+     "key": "B",
+     "text": "Cognitive, the domain of knowledge"
+    },
+    {
+     "key": "C",
+     "text": "Affective, the domain of attitudes"
+    },
+    {
+     "key": "D",
+     "text": "Social, the domain of group work"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The three domains are cognitive (knowledge), affective (attitudes and values) and psychomotor (physical skills and coordination).",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it covers knowledge"
+    },
+    {
+     "key": "C",
+     "rationale": "it covers values"
+    },
+    {
+     "key": "D",
+     "rationale": "not one of the three"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.76",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Patient teaching in hospital: the process",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0082",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should nurses avoid medical jargon when teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Jargon is too short to be useful"
+    },
+    {
+     "key": "B",
+     "text": "Plain words are less accurate"
+    },
+    {
+     "key": "C",
+     "text": "Jargon impresses the family"
+    },
+    {
+     "key": "D",
+     "text": "Patients understand plain words better"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Limited health literacy affects understanding of medical terms, so nurses use plain language, visual aids and teach-back.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "C",
+     "rationale": "not a goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Explaining a disease in plain words",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0083",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does involving a patient in planning care help with long-term illness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It helps the patient follow the plan"
+    },
+    {
+     "key": "B",
+     "text": "It lets the nurse skip later teaching sessions"
+    },
+    {
+     "key": "C",
+     "text": "It removes the need for medicine"
+    },
+    {
+     "key": "D",
+     "text": "It means the family makes every care decision"
+    }
+   ],
+   "answer": "A",
+   "rationale": "One way to promote adherence is for the patient to play an active role in forming the care plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "teaching continues in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "the patient decides"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.718",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching self-management of a long-term illness",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0185",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 60, is in severe pain after surgery and the nurse wants to teach him wound care. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach now while he is awake"
+    },
+    {
+     "key": "B",
+     "text": "Relieve his pain, then teach"
+    },
+    {
+     "key": "C",
+     "text": "Give a strong opioid and teach at once"
+    },
+    {
+     "key": "D",
+     "text": "Skip teaching and give him a leaflet"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Pain is a barrier to learning, so pain is managed before teaching, timed around opioids that can impair thinking.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain blocks learning"
+    },
+    {
+     "key": "C",
+     "rationale": "opioids impair thinking"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.59",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Patient teaching in hospital: the process",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0186",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 58, newly diagnosed with heart failure, looks confused when the nurse explains \"decreased ejection fraction\". What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Repeat the same medical terms more slowly and clearly"
+    },
+    {
+     "key": "B",
+     "text": "Hand him a medical textbook on heart failure"
+    },
+    {
+     "key": "C",
+     "text": "Move on to the next topic"
+    },
+    {
+     "key": "D",
+     "text": "Explain it in plain words and draw a picture"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Effective teaching uses basic, nonmedical terms and images, at the client's pace.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "still jargon in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "too complex in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "he needs understanding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.68",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Explaining a disease in plain words",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0187",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 66, with COPD, gets tired doing household chores. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do all chores in the morning rush"
+    },
+    {
+     "key": "B",
+     "text": "Stop all activity at home"
+    },
+    {
+     "key": "C",
+     "text": "Pace activities and plan rest periods"
+    },
+    {
+     "key": "D",
+     "text": "Hold her breath when lifting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nurses teach energy conservation techniques to clients with COPD to manage fatigue and activity intolerance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "causes fatigue in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "activity is kept with pacing"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.764",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching self-management of a long-term illness",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0289",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana must teach four patients today. Who is least ready to learn right now?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man asking how to use his brand-new inhaler"
+    },
+    {
+     "key": "B",
+     "text": "A woman who wants to learn about her diet"
+    },
+    {
+     "key": "C",
+     "text": "A man practising with his new insulin pen"
+    },
+    {
+     "key": "D",
+     "text": "A woman crying after just learning she has cancer"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Grief after a new life-threatening diagnosis is a barrier, and teaching may need to wait; motivation and emotional state shape readiness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he is ready"
+    },
+    {
+     "key": "B",
+     "rationale": "she is ready"
+    },
+    {
+     "key": "C",
+     "rationale": "he is ready"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.59",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Patient teaching in hospital: the process",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0290",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse explained diabetes to Aling Nena, 62, in plain words. Which response shows real understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She explains in her own words how sugar harms her"
+    },
+    {
+     "key": "B",
+     "text": "She nods and says that she understands it all"
+    },
+    {
+     "key": "C",
+     "text": "She asks for the leaflet so she can read it later"
+    },
+    {
+     "key": "D",
+     "text": "She repeats a medical term exactly as it was said"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Teach-back, where the client explains or demonstrates what was taught, is used to confirm understanding.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "nodding is not proof"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not proof"
+    },
+    {
+     "key": "D",
+     "rationale": "repetition is not understanding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.38",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Explaining a disease in plain words",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0691",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mercy, 50, is anxious about going home with a new drain. What should the nurse do before teaching drain care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her all the details quickly before discharge"
+    },
+    {
+     "key": "B",
+     "text": "Tell her not to worry and begin teaching at once"
+    },
+    {
+     "key": "C",
+     "text": "Teach only her husband"
+    },
+    {
+     "key": "D",
+     "text": "Calm her and let her share her worries"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For an anxious client, the nurse creates a calm environment and uses therapeutic communication before teaching.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "anxiety blocks learning"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not supportive"
+    },
+    {
+     "key": "C",
+     "rationale": "she is the learner"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.59",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Patient teaching in hospital: the process",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0692",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Ramos, 40, has a lot of questions about her new asthma diagnosis. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Limit information and repeat it over several sessions"
+    },
+    {
+     "key": "B",
+     "text": "Cover everything in one long session today"
+    },
+    {
+     "key": "C",
+     "text": "Answer the questions she asks and stop there"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to search online at home"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Teaching techniques include limiting the amount of information per session, repeating it across sessions and going at the client's pace.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "too much at once"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching is planned"
+    },
+    {
+     "key": "D",
+     "rationale": "not safe advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.68",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Explaining a disease in plain words",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0693",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught Mang Fidel, 70, with heart failure, about home monitoring. Which statement shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I weigh myself only when my shoes feel tight.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I drink extra water when my legs swell.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I weigh myself each morning and write it down.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I stop my medicines when I feel fine.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clients with heart failure track daily weights in a journal and bring it to follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "daily weights are taught"
+    },
+    {
+     "key": "B",
+     "rationale": "worsens overload in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "adherence matters in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.601",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching self-management of a long-term illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0711",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Chua, 45, speaks only Hokkien and needs teaching about his new medicine. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask his young grandson to translate for him"
+    },
+    {
+     "key": "B",
+     "text": "Use a trained interpreter and translated material"
+    },
+    {
+     "key": "C",
+     "text": "Speak louder in English"
+    },
+    {
+     "key": "D",
+     "text": "Give English leaflets only"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Language barriers are addressed with professional interpreters and printed materials in the client's preferred language.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "professional interpreters are advised"
+    },
+    {
+     "key": "C",
+     "rationale": "volume does not fix language"
+    },
+    {
+     "key": "D",
+     "rationale": "he cannot read them"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Patient teaching in hospital: the process",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0712",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Basa, 55, has a new stoma. He looks away and stays quiet whenever stoma care comes up. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Create a safe space where he can ask freely"
+    },
+    {
+     "key": "B",
+     "text": "Avoid the topic for now to spare his feelings"
+    },
+    {
+     "key": "C",
+     "text": "Teach only his wife, who will do the stoma care"
+    },
+    {
+     "key": "D",
+     "text": "Show disgust at the stoma"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Teaching includes creating a psychologically safe environment where the client can ask questions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "teaching is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "he is the learner"
+    },
+    {
+     "key": "D",
+     "rationale": "harmful in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.68",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Explaining a disease in plain words",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0713",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Pacita, 64, with diabetes, was taught to check her blood sugar. Which finding shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She says the steps look easy"
+    },
+    {
+     "key": "B",
+     "text": "She asks the nurse to do it for her"
+    },
+    {
+     "key": "C",
+     "text": "She does a correct return demonstration with the meter"
+    },
+    {
+     "key": "D",
+     "text": "She reads the leaflet aloud"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Return demonstration is the patient's ability to demonstrate a psychomotor skill after the nurse has presented it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a demonstration"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not independent"
+    },
+    {
+     "key": "D",
+     "rationale": "reading is not doing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.749",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching self-management of a long-term illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0787",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ilagan, 50, newly diagnosed with high blood pressure, feels well and asks why he needs care. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It can cause harm even without symptoms"
+    },
+    {
+     "key": "B",
+     "text": "It goes away once he feels well"
+    },
+    {
+     "key": "C",
+     "text": "It comes from salty food, so pills are not needed"
+    },
+    {
+     "key": "D",
+     "text": "Medicines are needed on days he feels dizzy"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Most people with hypertension have no symptoms, leading to poor adherence, so the DOH guideline asks providers to explain the consequences of untreated hypertension.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it does not"
+    },
+    {
+     "key": "C",
+     "rationale": "many factors in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "taken daily in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.255",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Teaching self-management of a long-term illness",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-III-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0017",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How long is the puerperium, the recovery period after birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About the first 24 hours"
+    },
+    {
+     "key": "B",
+     "text": "About the first 6 weeks"
+    },
+    {
+     "key": "C",
+     "text": "About the first 6 months"
+    },
+    {
+     "key": "D",
+     "text": "About the first year"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The first 6 weeks of recovery after birth is the postpartum period, also called the puerperium; the first 24 hours is the immediate postpartum.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "24 hours is the immediate postpartum"
+    },
+    {
+     "key": "C",
+     "rationale": "6 months is too long"
+    },
+    {
+     "key": "D",
+     "rationale": "a year is too long"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.893",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is the puerperium?",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0221",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ella and a BHW will see new mothers at home in their barangay this week. Which part of the visit may the BHW do on her own?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Examining the mother's perineum and stitches for signs of infection"
+    },
+    {
+     "key": "B",
+     "text": "Deciding if the mother's bleeding is still normal"
+    },
+    {
+     "key": "C",
+     "text": "Following up a mother to remind her of her clinic visit"
+    },
+    {
+     "key": "D",
+     "text": "Judging whether the mother is becoming depressed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "BHWs may follow up clients and resupply commodities; examining, judging bleeding and screening mood need clinical reasoning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "examination needs a trained provider"
+    },
+    {
+     "key": "B",
+     "rationale": "judging bleeding needs reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "screening needs reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.31",
+     "origin": "philippine"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is the puerperium?",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0625",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila, 2 days after birth, asks how long her body will take to recover. The nurse has listened to her. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her body will be fully back to normal by tomorrow"
+    },
+    {
+     "key": "B",
+     "text": "Most changes return toward normal over about 6 weeks"
+    },
+    {
+     "key": "C",
+     "text": "Her body will never return to how it was"
+    },
+    {
+     "key": "D",
+     "text": "Recovery takes about two years for most women"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The puerperium is the first 6 weeks of recovery; the uterus returns to its prepregnant size over about 6 weeks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "recovery takes weeks"
+    },
+    {
+     "key": "C",
+     "rationale": "most changes return"
+    },
+    {
+     "key": "D",
+     "rationale": "two years is too long"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.899, p.893",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is the puerperium?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0653",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A healthy mother had an uncomplicated birth at the district hospital 10 hours ago. She asks to go home now. The nurse has checked her and the baby. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Discharge her at once since she says she feels well"
+    },
+    {
+     "key": "B",
+     "text": "Discharge the mother now but keep the baby for a day"
+    },
+    {
+     "key": "C",
+     "text": "Tell her she should leave and return in six weeks"
+    },
+    {
+     "key": "D",
+     "text": "Explain that she and the baby stay at least 24 hours"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After an uncomplicated vaginal birth in a facility, healthy mothers and newborns should receive care in the facility for at least 24 hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "early discharge is not advised"
+    },
+    {
+     "key": "B",
+     "rationale": "mother and baby stay together"
+    },
+    {
+     "key": "C",
+     "rationale": "contacts are needed sooner"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations: Intrapartum Care for a Positive…, 2018",
+     "page": "p.16",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is the puerperium?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

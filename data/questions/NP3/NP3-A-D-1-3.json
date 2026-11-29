@@ -1,0 +1,276 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-1-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0159",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Sion, 55, has mild COVID-19 and asks for antibiotics \"to be safe\". What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Antibiotics prevent the virus from spreading"
+    },
+    {
+     "key": "B",
+     "text": "Antibiotics should be taken for any fever"
+    },
+    {
+     "key": "C",
+     "text": "Antibiotics are not used for mild COVID-19"
+    },
+    {
+     "key": "D",
+     "text": "Antibiotics should be shared with family members"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO recommends that antibiotic therapy or prophylaxis not be used in mild COVID-19, as widespread use raises resistance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they do not act on viruses"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "sharing is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Management of COVID-19: Living Guideline, WHO, 2023",
+     "page": "p.36",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "COVID-19 2: nursing care, oxygen and positioning",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0254",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the DOH classification, what makes COVID-19 severe rather than moderate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fever and cough but no pneumonia at all"
+    },
+    {
+     "key": "B",
+     "text": "Loss of the senses of smell and taste"
+    },
+    {
+     "key": "C",
+     "text": "Pneumonia with normal breathing and saturation"
+    },
+    {
+     "key": "D",
+     "text": "Pneumonia with distress or a need for oxygen"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH defines severe COVID-19 as pneumonia with any one of respiratory distress, low saturation, fast breathing or a need for oxygen.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is mild"
+    },
+    {
+     "key": "B",
+     "rationale": "that is a mild symptom"
+    },
+    {
+     "key": "C",
+     "rationale": "that is moderate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.308",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "COVID-19 1: spread, signs and severity",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0519",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Nestor, 63, has COVID-19 and is isolating at home. His daughter asks how to keep the rest of the family safe. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep all windows closed to trap the virus"
+    },
+    {
+     "key": "B",
+     "text": "Let him share the bedroom to monitor him"
+    },
+    {
+     "key": "C",
+     "text": "Isolate him in an airy room; wear masks"
+    },
+    {
+     "key": "D",
+     "text": "Spray him with alcohol before meals"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH guideline advises self-isolation in well-ventilated, ideally single rooms, natural ventilation and face masks in crowded or enclosed spaces.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ventilation is advised"
+    },
+    {
+     "key": "B",
+     "rationale": "isolation is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.311",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "COVID-19 1: spread, signs and severity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0521",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does WHO suggest awake prone positioning for some severely ill COVID-19 patients on oxygen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It helps the patient sleep through the night"
+    },
+    {
+     "key": "B",
+     "text": "It prevents pressure sores on the back"
+    },
+    {
+     "key": "C",
+     "text": "It replaces the need for oxygen"
+    },
+    {
+     "key": "D",
+     "text": "Lying face down can improve breathing"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO makes a conditional recommendation for awake prone positioning in severely ill hospitalized COVID-19 patients who need oxygen or non-invasive ventilation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "oxygen continues in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Management of COVID-19: Living Guideline, WHO, 2023",
+     "page": "p.42",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "COVID-19 2: nursing care, oxygen and positioning",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0524",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOH guideline, how is a pulse oximeter reading properly recorded in COVID-19?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take the first number shown on the screen at once"
+    },
+    {
+     "key": "B",
+     "text": "Hold it 10 to 20 seconds, patient still and silent"
+    },
+    {
+     "key": "C",
+     "text": "Read it while the patient walks about the room"
+    },
+    {
+     "key": "D",
+     "text": "Read it while the patient talks with the family"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH notes that the finger is kept in the oximeter for about 10 to 20 seconds, with the patient still and not talking.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "wait for a steady reading"
+    },
+    {
+     "key": "C",
+     "rationale": "the patient should be still"
+    },
+    {
+     "key": "D",
+     "rationale": "the patient should not be talking"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.308",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "COVID-19 2: nursing care, oxygen and positioning",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

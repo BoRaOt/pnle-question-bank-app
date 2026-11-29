@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-5-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0747",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-b",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which findings suggest postpartum endometritis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fever, lower abdominal pain, a tender uterus and foul lochia"
+    },
+    {
+     "key": "B",
+     "text": "A firm uterus and bright red lochia on the first day"
+    },
+    {
+     "key": "C",
+     "text": "Full, firm breasts on day 3 as the milk comes in"
+    },
+    {
+     "key": "D",
+     "text": "Mild perineal soreness along a small stitched tear"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Postpartum endometritis: fever or chills, lower abdominal pain, purulent foul-smelling lochia and a tender uterus.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "these are expected"
+    },
+    {
+     "key": "C",
+     "rationale": "engorgement is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "mild soreness is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.271",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Infection after birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0750",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-b",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Rina is planning care for a woman with postpartum endometritis. Which plan fits WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for her to feel better on her own before any treatment"
+    },
+    {
+     "key": "B",
+     "text": "Antibiotics as ordered, fluids, monitoring, and referral if worse"
+    },
+    {
+     "key": "C",
+     "text": "Stop breastfeeding and give her nothing until the fever goes"
+    },
+    {
+     "key": "D",
+     "text": "Discharge her home today with no follow-up arranged"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Postpartum endometritis is a major cause of maternal death; delayed or inadequate treatment can lead to abscess, peritonitis and septic shock; give antibiotics.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delay is dangerous"
+    },
+    {
+     "key": "C",
+     "rationale": "treatment is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "follow-up is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.274",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Infection after birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0762",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must postpartum endometritis be treated without delay?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It can lead to abscess, peritonitis and septic shock"
+    },
+    {
+     "key": "B",
+     "text": "It always clears on its own"
+    },
+    {
+     "key": "C",
+     "text": "It only affects the baby"
+    },
+    {
+     "key": "D",
+     "text": "It is a normal part of healing after birth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Delayed or inadequate treatment of postpartum endometritis may result in pelvic abscess, peritonitis, septic shock, DVT and infertility.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it does not clear alone"
+    },
+    {
+     "key": "C",
+     "rationale": "it affects the mother"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.274",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Infection after birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

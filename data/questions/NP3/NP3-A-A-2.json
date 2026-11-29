@@ -1,0 +1,1091 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-A-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0002",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the WHO Surgical Safety Checklist, when is the \"time out\" done?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Before the patient enters the hospital"
+    },
+    {
+     "key": "B",
+     "text": "After induction, just before the incision"
+    },
+    {
+     "key": "C",
+     "text": "After the patient is in recovery"
+    },
+    {
+     "key": "D",
+     "text": "During the night before surgery"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The time out is a brief pause before the incision to confirm the patient, procedure and site, between induction and skin incision.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a checklist phase"
+    },
+    {
+     "key": "C",
+     "rationale": "that is after surgery"
+    },
+    {
+     "key": "D",
+     "rationale": "not a phase"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.18",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The surgical safety checklist: three pauses",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0009",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae has four patients being positioned for surgery. Who needs extra padding and checks first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A young adult for a short arm procedure"
+    },
+    {
+     "key": "B",
+     "text": "A child having a small cut stitched"
+    },
+    {
+     "key": "C",
+     "text": "A thin older man for a long operation"
+    },
+    {
+     "key": "D",
+     "text": "A woman for a quick skin biopsy"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Careful positioning with padding avoids pressure injuries, nerve damage and circulatory problems, with neurovascular checks during surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lower risk in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "minor in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "minor in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1110",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Positioning on the operating table and counting sponges and instruments",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0102",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which part of a sterile field is considered contaminated?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The centre of the sterile drape"
+    },
+    {
+     "key": "B",
+     "text": "Anything below waist level"
+    },
+    {
+     "key": "C",
+     "text": "Items the nurse has watched closely"
+    },
+    {
+     "key": "D",
+     "text": "The top of the sterile tray"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Areas considered contaminated include the edge within 1 inch, anything below the table surface, below waist or above shoulder level, and anything not monitored.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is sterile"
+    },
+    {
+     "key": "C",
+     "rationale": "watched items stay sterile"
+    },
+    {
+     "key": "D",
+     "rationale": "it is sterile"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.121",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sterile technique in the operating room",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0105",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A new nurse asks which role keeps the sterile field and passes instruments to the surgeon. What should the preceptor teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "That is the scrub nurse's role"
+    },
+    {
+     "key": "B",
+     "text": "That is the circulating nurse's role"
+    },
+    {
+     "key": "C",
+     "text": "That is the anaesthetist's role"
+    },
+    {
+     "key": "D",
+     "text": "That is the PACU nurse's role"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The scrub nurse maintains sterility, prepares sterile instruments and passes them to the surgeon; the circulating nurse coordinates the room.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the circulator coordinates the room"
+    },
+    {
+     "key": "C",
+     "rationale": "not their role"
+    },
+    {
+     "key": "D",
+     "rationale": "not their role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1105",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The operating room team and who does what",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0109",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During surgery under general anaesthesia, Mr. Diaz, 30, suddenly has a rising temperature, muscle rigidity and a fast heart rate. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assume normal warming from blankets"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the operation to end"
+    },
+    {
+     "key": "C",
+     "text": "Suspect malignant hyperthermia; alert the team"
+    },
+    {
+     "key": "D",
+     "text": "Give him a cold drink"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Malignant hyperthermia is a rare, life-threatening reaction to volatile anaesthetics and succinylcholine, with rising temperature, rigidity and tachycardia; dantrolene and stopping triggers are used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the signs suggest MH"
+    },
+    {
+     "key": "B",
+     "rationale": "needs swift action"
+    },
+    {
+     "key": "D",
+     "rationale": "he is anaesthetised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1127",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dangers during surgery: bleeding, low temperature, and the rare overheating reaction",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0202",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When is general anaesthesia commonly chosen over local or regional anaesthesia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "For removing a small skin mole"
+    },
+    {
+     "key": "B",
+     "text": "For extensive surgeries"
+    },
+    {
+     "key": "C",
+     "text": "For a minor tooth extraction"
+    },
+    {
+     "key": "D",
+     "text": "For any patient who is anxious"
+    }
+   ],
+   "answer": "B",
+   "rationale": "General anaesthesia is commonly used for extensive surgeries, while local or regional anaesthesia may be preferred for specific body areas.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "local is enough"
+    },
+    {
+     "key": "C",
+     "rationale": "local is often used"
+    },
+    {
+     "key": "D",
+     "rationale": "not the stated reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.164",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anaesthesia: general, regional, local and sedation",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0205",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At sign in, before anaesthesia, the team checks a patient's allergies. Why is this question part of the checklist?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So the patient feels welcome"
+    },
+    {
+     "key": "B",
+     "text": "To avoid a drug he reacts to"
+    },
+    {
+     "key": "C",
+     "text": "So the bill is correct"
+    },
+    {
+     "key": "D",
+     "text": "So the surgeon can choose the incision"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Before induction, the checklist asks whether the patient has a known allergy, along with identity, site, consent and the pulse oximeter.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.5",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The surgical safety checklist: three pauses",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0652",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Ines, 78, is admitted for elective hip surgery. Which risk should the nurse look for first in her assessment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her favourite foods at home"
+    },
+    {
+     "key": "B",
+     "text": "Slow healing and dehydration risk"
+    },
+    {
+     "key": "C",
+     "text": "Her preference for a room"
+    },
+    {
+     "key": "D",
+     "text": "Her visitors' schedule"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Older adults have higher surgical risk from delayed immunity and wound healing, slower renal excretion, less muscle mass, dehydration risk and less reserve.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a risk check"
+    },
+    {
+     "key": "C",
+     "rationale": "not a risk check"
+    },
+    {
+     "key": "D",
+     "rationale": "not a risk check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.192",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kinds of surgery and the three phases of care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0657",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the circulating nurse do in the operating room?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Passes sterile instruments to the surgeon"
+    },
+    {
+     "key": "B",
+     "text": "Coordinates the room and supplies"
+    },
+    {
+     "key": "C",
+     "text": "Gives the anaesthetic drugs"
+    },
+    {
+     "key": "D",
+     "text": "Performs the incision"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The circulating nurse prepares the room and equipment, monitors aseptic compliance, manages communication and materials and advocates for the patient.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the scrub nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "that is anaesthesia"
+    },
+    {
+     "key": "D",
+     "rationale": "that is the surgeon"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1105",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The operating room team and who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0658",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In the operating room at sign out, the circulating nurse leads the last checks before the patient leaves. Which check does she confirm aloud?",
+   "options": [
+    {
+     "key": "A",
+     "text": "That the patient has eaten"
+    },
+    {
+     "key": "B",
+     "text": "That the family has paid"
+    },
+    {
+     "key": "C",
+     "text": "That all the counts are complete"
+    },
+    {
+     "key": "D",
+     "text": "That the next patient is ready"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Before the patient leaves, the nurse verbally confirms the procedure name, completion of instrument, sponge and needle counts, specimen labelling and equipment problems.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a checklist item"
+    },
+    {
+     "key": "B",
+     "rationale": "not a checklist item"
+    },
+    {
+     "key": "D",
+     "rationale": "not a checklist item"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.104",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The surgical safety checklist: three pauses",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0659",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a procedure, Nurse Ana turns away from her sterile tray to answer the phone. How should she treat the tray?",
+   "options": [
+    {
+     "key": "A",
+     "text": "As contaminated, since it was not watched"
+    },
+    {
+     "key": "B",
+     "text": "As sterile, since she only turned briefly"
+    },
+    {
+     "key": "C",
+     "text": "As sterile if no one touched it"
+    },
+    {
+     "key": "D",
+     "text": "As sterile if she washes her hands"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Supplies or a field that the nurse has not directly monitored, as when turning away or leaving the room, are considered contaminated.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "unwatched fields count as contaminated"
+    },
+    {
+     "key": "C",
+     "rationale": "not monitored counts"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not enough"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.121",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sterile technique in the operating room",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0660",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During surgery, the circulating nurse sees a scrub nurse touch a non-sterile area with a gloved hand. What should the circulating nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Say nothing to avoid delay"
+    },
+    {
+     "key": "B",
+     "text": "Wait until after surgery to report"
+    },
+    {
+     "key": "C",
+     "text": "Speak up so the glove is changed"
+    },
+    {
+     "key": "D",
+     "text": "Ask the patient if it is alright"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The circulating nurse monitors the team's compliance with aseptic technique and advocates for patient safety.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sterility comes first"
+    },
+    {
+     "key": "B",
+     "rationale": "the break needs action now"
+    },
+    {
+     "key": "D",
+     "rationale": "not the patient's decision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1105",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The operating room team and who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0661",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What causes a spinal headache after spinal anaesthesia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too much fluid in the blood"
+    },
+    {
+     "key": "B",
+     "text": "A reaction to the skin cleaner"
+    },
+    {
+     "key": "C",
+     "text": "Low blood sugar after fasting"
+    },
+    {
+     "key": "D",
+     "text": "Fluid leaking where the needle went in"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A spinal headache develops from cerebrospinal fluid leakage after anaesthesia is injected into the subarachnoid space; it may need an epidural blood patch.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.175",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anaesthesia: general, regional, local and sedation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0662",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a long operation on Mr. Reyes, 70, the team has finished positioning him. What should the nurse do next to protect him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave the patient in one position unchecked"
+    },
+    {
+     "key": "B",
+     "text": "Check padding, circulation and nerve status"
+    },
+    {
+     "key": "C",
+     "text": "Remove all padding to save time"
+    },
+    {
+     "key": "D",
+     "text": "Tie the limbs tightly with no padding"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Proper padding and support with vigilant monitoring of vital signs and neurovascular status are maintained throughout surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "monitoring is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "padding protects in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not safe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1110",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Positioning on the operating table and counting sponges and instruments",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0663",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rey and an aide prepare a patient who will be in a long operation with an open abdomen. Which task fits the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bring the requested warming blankets"
+    },
+    {
+     "key": "B",
+     "text": "Decide the patient's warming plan"
+    },
+    {
+     "key": "C",
+     "text": "Adjust the anaesthetic gases"
+    },
+    {
+     "key": "D",
+     "text": "Assess the patient's core temperature trend"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Open cavities and long exposure cause heat loss, so warming blankets and forced-air warming are used; aides can fetch supplies but not judge or adjust care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this needs judgment"
+    },
+    {
+     "key": "C",
+     "rationale": "not their role"
+    },
+    {
+     "key": "D",
+     "rationale": "assessment needs a nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1127",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dangers during surgery: bleeding, low temperature, and the rare overheating reaction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0664",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 58, had a local anaesthetic for a minor procedure. She now has an itchy rash and hives. What should the nurse teach and report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her local anaesthetics never cause reactions"
+    },
+    {
+     "key": "B",
+     "text": "Tell the team, as allergy can occur"
+    },
+    {
+     "key": "C",
+     "text": "Give more anaesthetic to ease the itch"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to scratch to relieve it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Local anaesthesia is generally safe, but risks include allergic reactions ranging from mild skin irritation to anaphylaxis, and systemic toxicity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they can in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.172",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anaesthesia: general, regional, local and sedation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0684",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a busy operating suite, the operation on Aling Nena has just ended. Who usually helps move her to recovery and documents the procedure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The scrub nurse alone"
+    },
+    {
+     "key": "B",
+     "text": "The patient's relative"
+    },
+    {
+     "key": "C",
+     "text": "The circulating nurse"
+    },
+    {
+     "key": "D",
+     "text": "The hospital guard"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Post-surgery, the circulating nurse assists in transferring the patient to the recovery area and documents the procedure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the stated role"
+    },
+    {
+     "key": "B",
+     "rationale": "not their role"
+    },
+    {
+     "key": "D",
+     "rationale": "not their role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1105",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The operating room team and who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0685",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Leo is putting on sterile gloves. What should he do next to keep them sterile?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep his hands above the waist"
+    },
+    {
+     "key": "B",
+     "text": "Rest his gloved hands at his sides"
+    },
+    {
+     "key": "C",
+     "text": "Touch the outer cuff of the second glove bare-handed"
+    },
+    {
+     "key": "D",
+     "text": "Adjust his mask with the gloves"
+    }
+   ],
+   "answer": "A",
+   "rationale": "During sterile gloving, hands are kept from being lowered below the waist.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "below waist is contaminated"
+    },
+    {
+     "key": "C",
+     "rationale": "not the technique"
+    },
+    {
+     "key": "D",
+     "rationale": "contaminates gloves in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.437",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sterile technique in the operating room",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0686",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under WHO guidance, when should sponges be counted at a minimum?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Once the patient has left the room"
+    },
+    {
+     "key": "B",
+     "text": "When one item seems to go missing"
+    },
+    {
+     "key": "C",
+     "text": "Not at all, if the surgeon is experienced"
+    },
+    {
+     "key": "D",
+     "text": "Before the procedure starts and before wound closure"
+    }
+   ],
+   "answer": "D",
+   "rationale": "At a minimum, sponges are counted before the procedure starts, before closure of a cavity within a cavity and before wound closure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "counts are done before closure"
+    },
+    {
+     "key": "B",
+     "rationale": "counts are routine"
+    },
+    {
+     "key": "C",
+     "rationale": "counts are always done"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.79",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Positioning on the operating table and counting sponges and instruments",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0756",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the end of an operation, the sponge count does not match. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell the team and recount at once"
+    },
+    {
+     "key": "B",
+     "text": "Say nothing to avoid delay"
+    },
+    {
+     "key": "C",
+     "text": "Close the wound and check later"
+    },
+    {
+     "key": "D",
+     "text": "Record the count as correct"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Counts are done before wound closure; if a count cannot be performed or reconciled, an X-ray is taken before the patient leaves the room if possible.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the team must know"
+    },
+    {
+     "key": "C",
+     "rationale": "the count must be resolved"
+    },
+    {
+     "key": "D",
+     "rationale": "dishonest and unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.79",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Positioning on the operating table and counting sponges and instruments",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-b-5",
+ "questions": [
+  {
+   "id": "Q-NP2-0181",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Cora is about to bottle-feed her newborn with a cleft lip and palate using a special long nipple. She has washed her hands. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lay the baby flat on her back so the milk flows faster"
+    },
+    {
+     "key": "B",
+     "text": "Aim the nipple straight into the cleft to fill the gap"
+    },
+    {
+     "key": "C",
+     "text": "Hold the baby upright and aim the nipple at the side without the cleft"
+    },
+    {
+     "key": "D",
+     "text": "Give the whole feed quickly before the baby gets tired"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The newborn with a cleft is fed upright, with the nipple aimed at the unaffected side of the palate, using a long or special nipple.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat raises aspiration risk"
+    },
+    {
+     "key": "B",
+     "rationale": "aiming at the cleft leaks milk"
+    },
+    {
+     "key": "D",
+     "rationale": "fast flow risks choking"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1125",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2161",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cleft lip and cleft palate 1: feeding before repair",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0182",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After her baby's cleft repair, a mother asks why so many check-ups are planned. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The check-ups are only to look at the scar"
+    },
+    {
+     "key": "B",
+     "text": "The check-ups end once the wound has healed"
+    },
+    {
+     "key": "C",
+     "text": "Hearing and speech are checked because ear infections are common"
+    },
+    {
+     "key": "D",
+     "text": "The check-ups are only for the baby's weight"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After repair, follow-up monitors hearing, since middle-ear infections are common, and speech development.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the scar is not the only concern"
+    },
+    {
+     "key": "B",
+     "rationale": "follow-up continues after healing"
+    },
+    {
+     "key": "D",
+     "rationale": "growth matters but is not the only reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.289",
+     "origin": "who"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2157",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cleft lip and cleft palate 2: care after repair",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0407",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A baby with cleft palate has been fed by cup and spoon with expressed milk for two weeks. Which finding shows feeding is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weight is the same as it was at birth two weeks ago"
+    },
+    {
+     "key": "B",
+     "text": "Steady weight gain with no milk coming from the nose"
+    },
+    {
+     "key": "C",
+     "text": "Coughing and choking at most feeds"
+    },
+    {
+     "key": "D",
+     "text": "Feeds take more than an hour each"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Close monitoring of feeding and growth shows success: steady gain without regurgitation through the nose or aspiration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no gain means intake is poor"
+    },
+    {
+     "key": "C",
+     "rationale": "coughing suggests aspiration"
+    },
+    {
+     "key": "D",
+     "rationale": "very long feeds tire the baby"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.289, p.288",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Cleft lip and cleft palate 1: feeding before repair",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0408",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has given the parents written wound-care steps after their son's cleft lip repair. Which statement shows they understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "We will rub ointment from the market on the scar"
+    },
+    {
+     "key": "B",
+     "text": "We will skip the handout since we watched once"
+    },
+    {
+     "key": "C",
+     "text": "We will change the care steps if the scar looks fine"
+    },
+    {
+     "key": "D",
+     "text": "We will clean the wound only as the handout says"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Postoperative wound care follows the provider's orders, and families are given written handouts to follow at home.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "unprescribed products are not part of the orders"
+    },
+    {
+     "key": "B",
+     "rationale": "written steps help them recall"
+    },
+    {
+     "key": "C",
+     "rationale": "care follows orders, not looks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2161",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cleft lip and cleft palate 2: care after repair",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0410",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy watches a newborn with cleft palate during a feed in the nursery. Which finding should she report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Swallowing well after milk is given"
+    },
+    {
+     "key": "B",
+     "text": "Resting briefly in the middle of a feed"
+    },
+    {
+     "key": "C",
+     "text": "Falling asleep content after the feed"
+    },
+    {
+     "key": "D",
+     "text": "Coughing and fast breathing after each feed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Infants with cleft palate can easily aspirate milk; coughing and fast breathing after feeds suggest aspiration and are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "swallowing well is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "brief rests are normal"
+    },
+    {
+     "key": "C",
+     "rationale": "contentment shows a good feed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2160",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cleft lip and cleft palate 1: feeding before repair",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0425",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a special care nursery, four babies with clefts are due for review. Which baby should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A baby with a small jaw whose breathing is blocked during sleep"
+    },
+    {
+     "key": "B",
+     "text": "A baby with a cleft lip only who breastfeeds well"
+    },
+    {
+     "key": "C",
+     "text": "A baby with cleft palate feeding by cup without coughing"
+    },
+    {
+     "key": "D",
+     "text": "A baby whose parents are learning to use a special nipple"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A small, set-back jaw with airway obstruction during sleep (Pierre Robin) causes low oxygen and needs specialist care; the others are stable.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "an isolated cleft lip usually feeds normally"
+    },
+    {
+     "key": "C",
+     "rationale": "cup feeding without coughing is going well"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching parents is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.288, p.289",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Cleft lip and cleft palate 1: feeding before repair",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0426",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A toddler who had a cleft palate repair keeps pulling at his ear and is unusually irritable. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell the mother it is teething"
+    },
+    {
+     "key": "B",
+     "text": "Report it as a possible ear infection"
+    },
+    {
+     "key": "C",
+     "text": "Note it as normal after surgery"
+    },
+    {
+     "key": "D",
+     "text": "Give him a bottle to soothe him"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Ear infections are common with cleft palate; ear pulling or rubbing with unusual irritability may signal infection and is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teething does not explain ear pulling with irritability"
+    },
+    {
+     "key": "C",
+     "rationale": "ear infection is a known risk, not normal"
+    },
+    {
+     "key": "D",
+     "rationale": "soothing does not address infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1096",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2160",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cleft lip and cleft palate 2: care after repair",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

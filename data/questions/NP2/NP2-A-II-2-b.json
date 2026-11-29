@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-2-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0115",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-2-b",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Joy came to the lying-in clinic with contractions. After a period of observation, the nurse taught her about false labour. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Any contraction means I am in true labour"
+    },
+    {
+     "key": "B",
+     "text": "Contractions that hurt are always true labour"
+    },
+    {
+     "key": "C",
+     "text": "Walking around makes false labour pains grow stronger and come closer"
+    },
+    {
+     "key": "D",
+     "text": "Labour means my cervix is changing, not only that I feel contractions"
+    }
+   ],
+   "answer": "D",
+   "rationale": "True labour is contractions that lead to dilation and effacement; contractions without cervical change are Braxton Hicks, and no cervical change on recheck means she is not in labour.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "contractions alone do not mean labour"
+    },
+    {
+     "key": "B",
+     "rationale": "Braxton Hicks can be painful"
+    },
+    {
+     "key": "C",
+     "rationale": "false labour does not keep strengthening"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.674, p.673",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "True labor or false labor?",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0585",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-2-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At 37 weeks, Liza has contractions with no change in her cervix after observation. She will go home. Which teaching point fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink fluids, empty the bladder, move about and rest to ease them"
+    },
+    {
+     "key": "B",
+     "text": "Stay in bed without moving at all until true labour starts"
+    },
+    {
+     "key": "C",
+     "text": "Avoid fluids at home so that the contractions stop"
+    },
+    {
+     "key": "D",
+     "text": "Hold her urine as long as she can between trips"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Comfort measures for Braxton Hicks include position changes, oral hydration, emptying the bladder, bowel health and rest; low water intake and a full bladder can trigger them.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "rest is balanced with position change"
+    },
+    {
+     "key": "C",
+     "rationale": "low fluid intake can trigger them"
+    },
+    {
+     "key": "D",
+     "rationale": "a full bladder can trigger them"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.674",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "True labor or false labor?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0616",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-2-b",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A student nurse is caring for a woman with contractions in the labour room. Which statement by the student shows she knows how to tell true from false labour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will judge it by how much pain she says she has"
+    },
+    {
+     "key": "B",
+     "text": "I will recheck her cervix later to see if it has changed"
+    },
+    {
+     "key": "C",
+     "text": "I will judge it only by how regular her contractions are"
+    },
+    {
+     "key": "D",
+     "text": "I will send her home once she says the pain is mild"
+    }
+   ],
+   "answer": "B",
+   "rationale": "To tell labour from Braxton Hicks contractions, the nurse takes a history, checks vital signs and examines the cervix; reassessment for cervical change indicates whether labour has begun.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Braxton Hicks can be painful"
+    },
+    {
+     "key": "C",
+     "rationale": "Braxton Hicks can be regular"
+    },
+    {
+     "key": "D",
+     "rationale": "pain level alone does not decide"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.674",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "True labor or false labor?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

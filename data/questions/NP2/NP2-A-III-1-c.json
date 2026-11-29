@@ -1,0 +1,448 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-III-1-c",
+ "questions": [
+  {
+   "id": "Q-NP2-0121",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a busy postpartum ward this morning, Nurse Joy checks four mothers. Whose finding needs her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A mother with sore nipples while learning to latch"
+    },
+    {
+     "key": "B",
+     "text": "A mother with pink-brown lochia on day 5"
+    },
+    {
+     "key": "C",
+     "text": "A mother who passes more urine than usual"
+    },
+    {
+     "key": "D",
+     "text": "A mother whose headache worsens with blurred vision"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Headache with blurred vision is a danger sign; sore nipples, lochia serosa and diuresis are expected.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sore nipples are common early"
+    },
+    {
+     "key": "B",
+     "rationale": "serosa is expected on day 5"
+    },
+    {
+     "key": "C",
+     "rationale": "diuresis is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.91",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.907",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Checking the mother after birth, head to toe",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0124",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-c",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea plans care for Aling Rose in the first 24 hours after a normal birth. Which plan fits WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One full check of the mother on the day of her discharge"
+    },
+    {
+     "key": "B",
+     "text": "Checks of the mother only if she reports a complaint"
+    },
+    {
+     "key": "C",
+     "text": "Regular checks of bleeding, uterus, temperature and pulse; early BP; a void by six hours"
+    },
+    {
+     "key": "D",
+     "text": "Blood pressure once a day, with no other routine checks"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO: assess vaginal bleeding, uterine contraction, fundal height, temperature and pulse regularly in the first 24 hours; measure BP shortly after birth; document a void within six hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one check is not enough"
+    },
+    {
+     "key": "B",
+     "rationale": "routine checks are for all"
+    },
+    {
+     "key": "D",
+     "rationale": "more than BP is checked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations: Intrapartum Care for a Positive…, 2018",
+     "page": "p.16",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The first day after birth: bleeding, pain, passing urine, getting up",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0219",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-c",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On day 2, Lorna says her nipples hurt when she breastfeeds. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to stop breastfeeding until they heal"
+    },
+    {
+     "key": "B",
+     "text": "Give the baby formula for a week"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to feed only on the less sore side"
+    },
+    {
+     "key": "D",
+     "text": "Watch a feed and help her improve the latch"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nipple pain is most often due to latching problems; the nurse assists with latching.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping lowers supply"
+    },
+    {
+     "key": "B",
+     "rationale": "formula is not the first step"
+    },
+    {
+     "key": "C",
+     "rationale": "both breasts are used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.922",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breastfeeding in the first weeks: supply, sore nipples, engorgement",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0630",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a REEDA check of a healing episiotomy, the nurse sees the wound edges have come apart and there is pus. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it for evaluation"
+    },
+    {
+     "key": "B",
+     "text": "Record it as normal healing"
+    },
+    {
+     "key": "C",
+     "text": "Tell the mother to wait for it to close"
+    },
+    {
+     "key": "D",
+     "text": "Clean it with alcohol and close it with tape"
+    }
+   ],
+   "answer": "A",
+   "rationale": "REEDA assesses redness, oedema, ecchymosis, discharge and approximation; separated edges with purulent discharge are abnormal and are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pus is not normal healing"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting delays care"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the nurse's repair"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.908",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.91",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Checking the mother after birth, head to toe",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0631",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-c",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught Nena, who had an epidural, about getting up for the first time after birth. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will call for help before I first get up to walk"
+    },
+    {
+     "key": "B",
+     "text": "I will get up and walk alone as soon as I can"
+    },
+    {
+     "key": "C",
+     "text": "I will stay in bed for three days"
+    },
+    {
+     "key": "D",
+     "text": "I will walk alone to the toilet at night"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After an epidural it may be hours before walking without help; the nurse assesses fall risk and assists the first time. Early walking helps prevent DVT.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the first walk needs help"
+    },
+    {
+     "key": "C",
+     "rationale": "early walking is encouraged"
+    },
+    {
+     "key": "D",
+     "rationale": "walking alone risks a fall"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.694, p.909",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The first day after birth: bleeding, pain, passing urine, getting up",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0633",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-c",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On day 4, Mila's breasts are hard, aching and hot, and she is breastfeeding. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to stop feeding until the swelling goes"
+    },
+    {
+     "key": "B",
+     "text": "Teach hand expression and offer cold packs"
+    },
+    {
+     "key": "C",
+     "text": "Bind her breasts tightly"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to feed less often"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Engorgement is relieved with hand expression and cold packs; milk works by supply and demand.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping worsens engorgement"
+    },
+    {
+     "key": "C",
+     "rationale": "binding is for those not breastfeeding"
+    },
+    {
+     "key": "D",
+     "rationale": "feeding less worsens it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.898",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breastfeeding in the first weeks: supply, sore nipples, engorgement",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0655",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-c",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn checked a mother using BUBBLE-EE on day 1. Which finding shows her care plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Boggy fundus pushed over to one side of the abdomen"
+    },
+    {
+     "key": "B",
+     "text": "Firm midline fundus, emptying bladder and moderate lochia"
+    },
+    {
+     "key": "C",
+     "text": "Lochia soaking a whole pad within an hour"
+    },
+    {
+     "key": "D",
+     "text": "One calf swollen, red and warm to the touch"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Expected: firm, midline fundus; bladder emptying; lochia not soaking a pad in an hour; no DVT signs. Boggy, deviated fundus, heavy lochia and calf swelling are abnormal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a boggy deviated fundus is abnormal"
+    },
+    {
+     "key": "C",
+     "rationale": "soaking a pad in an hour is excessive"
+    },
+    {
+     "key": "D",
+     "rationale": "calf swelling suggests DVT"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.907, p.904",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Checking the mother after birth, head to toe",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0656",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On day 3, Joy has a mild fever and full, warm breasts, with no red patch. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A breast abscess that will need surgery soon"
+    },
+    {
+     "key": "B",
+     "text": "A sign that she should stop breastfeeding now"
+    },
+    {
+     "key": "C",
+     "text": "A sign of infection inside her uterus"
+    },
+    {
+     "key": "D",
+     "text": "Likely the milk coming in, which can feel feverish"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Some lactating persons have a rise in temperature and feel feverish as their milk comes in around day 2 or 3; a red, hot area on the breast would need assessment for infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no red area or mass suggests abscess"
+    },
+    {
+     "key": "B",
+     "rationale": "breastfeeding should continue"
+    },
+    {
+     "key": "C",
+     "rationale": "breast findings point to milk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.898",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breastfeeding in the first weeks: supply, sore nipples, engorgement",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

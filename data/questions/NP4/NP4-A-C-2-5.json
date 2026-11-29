@@ -1,0 +1,841 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-2-5",
+ "questions": [
+  {
+   "id": "Q-NP4-0152",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which set lists the five P's of a neurovascular check of an injured limb?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pain, pressure, pulse, posture, position"
+    },
+    {
+     "key": "B",
+     "text": "Pulse, pupils, pressure, pain, posture"
+    },
+    {
+     "key": "C",
+     "text": "Pallor, pus, puffiness, pain, pyrexia"
+    },
+    {
+     "key": "D",
+     "text": "Pain, pulse, pallor, paresthesia, paralysis"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Neurovascular checks of an injured limb look at pain, pulse, pallor, paresthesia and paralysis to find poor blood supply or nerve damage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pressure, posture and position are not among the five"
+    },
+    {
+     "key": "B",
+     "rationale": "pupils belong to the neuro check of the head"
+    },
+    {
+     "key": "C",
+     "rationale": "pus and fever are infection signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.505",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing bones, joints, muscles and the circulation and nerves of a limb",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0168",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ten days after a cast was put on her leg, Ms. Ramos, 28, notices a bad smell and a stain coming from the cast. How should the nurse read this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal sweat under a new cast"
+    },
+    {
+     "key": "B",
+     "text": "Expected drying of the plaster"
+    },
+    {
+     "key": "C",
+     "text": "A possible infection under the cast"
+    },
+    {
+     "key": "D",
+     "text": "A sign the bone is healing well"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A foul smell or a stain of discharge coming from a cast may mean infection of the skin or wound underneath, and it is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sweat does not cause a stain and foul smell"
+    },
+    {
+     "key": "B",
+     "rationale": "drying happens in the first days, without smell"
+    },
+    {
+     "key": "D",
+     "rationale": "smell and discharge are not healing signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1377",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Casts 1: application and the first 48 hours",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0169",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Lagman, 30, has a stable leg cast and wants to shower. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Checking the toes for colour and feeling after the shower"
+    },
+    {
+     "key": "B",
+     "text": "Deciding whether the cast edges show skin breakdown"
+    },
+    {
+     "key": "C",
+     "text": "Judging whether her new itching is an infection sign"
+    },
+    {
+     "key": "D",
+     "text": "Wrapping the cast in plastic before her shower"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Wrapping a cast for a shower may be handed to an aide; neurovascular checks and judging skin or infection signs need nursing judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "limb checks are nursing assessments"
+    },
+    {
+     "key": "B",
+     "rationale": "judging skin breakdown needs assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "judging infection signs needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Casts 2: living with a cast, and removal",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0170",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on an orthopaedic ward in Tarlac has four clients. Which client should be seen first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client in traction whose foot below the traction is cold and numb"
+    },
+    {
+     "key": "B",
+     "text": "A client in traction whose weights hang freely off the end of the bed"
+    },
+    {
+     "key": "C",
+     "text": "A client in traction who asks how long it will last"
+    },
+    {
+     "key": "D",
+     "text": "A client in skin traction whose muscle spasms have eased"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pulses, sensation and movement below the traction site are checked often, and a cold, numb foot is a neurovascular change to report at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "freely hanging weights are correct"
+    },
+    {
+     "key": "C",
+     "rationale": "a question can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "eased spasms are the aim of skin traction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1375, p.1374, p.1372",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traction: skin and skeletal",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0171",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Medina, 26, had a splint strapped on her forearm an hour ago. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mild ache at the injury site"
+    },
+    {
+     "key": "B",
+     "text": "New numbness and tingling in her fingers"
+    },
+    {
+     "key": "C",
+     "text": "Fingers warm and pink with quick refill"
+    },
+    {
+     "key": "D",
+     "text": "Asking how long she must wear the splint"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Numbness or tingling in the limb may mean nerve damage and is part of the neurovascular check that is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a mild ache is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "warm, pink fingers with quick refill are normal"
+    },
+    {
+     "key": "D",
+     "rationale": "a question is not a warning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.505",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Splints, braces and external fixators",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0368",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the start of her shift on a bone and joint ward in Davao, a nurse gets reports on four clients. Whom should she check on first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with a healing wrist fracture who wants a shower"
+    },
+    {
+     "key": "B",
+     "text": "A client with a splinted arm whose fingers are numb and have no pulse"
+    },
+    {
+     "key": "C",
+     "text": "A client who had cast removal and has dry, flaky skin"
+    },
+    {
+     "key": "D",
+     "text": "A client with a sprain who asks how to use her brace"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Numb fingers with no pulse below an injury show compromised circulation and nerve function and need prompt action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a shower request is not urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "dry skin after cast removal is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "brace teaching can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1376",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.505",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing bones, joints, muscles and the circulation and nerves of a limb",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0386",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tiu, 50, is going home with a plaster cast on his arm that is not waterproof. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let the cast get wet; it will dry by morning"
+    },
+    {
+     "key": "B",
+     "text": "Soak the cast in water to soften the itch"
+    },
+    {
+     "key": "C",
+     "text": "Wrap the cast in plastic when showering to keep it dry"
+    },
+    {
+     "key": "D",
+     "text": "Remove the cast to bathe and put it back on"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A cast that is not water-safe is wrapped in plastic before a shower so the plaster does not get wet and lose its shape.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "wet plaster can soften and lose its shape"
+    },
+    {
+     "key": "B",
+     "rationale": "soaking damages plaster and irritates skin"
+    },
+    {
+     "key": "D",
+     "rationale": "the cast is not removed by the client"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1378",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Casts 1: application and the first 48 hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0387",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a fracture clinic in Pampanga has four clients with casts. Which client should be seen first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client who says the skin under the cast itches"
+    },
+    {
+     "key": "B",
+     "text": "A client who asks when the cast will be removed"
+    },
+    {
+     "key": "C",
+     "text": "A client whose skin is dry after cast removal"
+    },
+    {
+     "key": "D",
+     "text": "A client whose toes are numb and pale below a new cast"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Numb, pale toes below a cast suggest nerve compression or poor circulation, such as compartment syndrome, and are reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "itching is common under a cast"
+    },
+    {
+     "key": "B",
+     "rationale": "a question can wait"
+    },
+    {
+     "key": "C",
+     "rationale": "dry skin after removal is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1377",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Casts 2: living with a cast, and removal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0389",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During rounds, the nurse finds the traction weights of Mr. Abad, 40, resting on the floor. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take off the weights so he can rest for a while"
+    },
+    {
+     "key": "B",
+     "text": "Restore the weights so they hang freely off the floor"
+    },
+    {
+     "key": "C",
+     "text": "Add more weight so the pull is stronger"
+    },
+    {
+     "key": "D",
+     "text": "Leave them, since the boot is still in place"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Weights must hang freely, not touch the floor or bed; resting weights disrupt the traction and lower its effect.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "removing weights stops the prescribed pull"
+    },
+    {
+     "key": "C",
+     "rationale": "the weight is prescribed by the provider"
+    },
+    {
+     "key": "D",
+     "rationale": "resting weights still disrupt the traction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1374, p.1372",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traction: skin and skeletal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0390",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 44, has an external fixator on his leg. The nurse has washed her hands and set out supplies for pin care. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rub each pin site firmly with a dry towel"
+    },
+    {
+     "key": "B",
+     "text": "Pull the crusts off the pins with forceps"
+    },
+    {
+     "key": "C",
+     "text": "Clean each pin site with soap and water and pat it dry"
+    },
+    {
+     "key": "D",
+     "text": "Cover the pins with ointment and tape"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pin sites are cleaned daily with soap and water and dabbed dry, because rubbing creates friction and skin breakdown; they are watched for infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rubbing causes friction and skin breakdown"
+    },
+    {
+     "key": "B",
+     "rationale": "pulling at the sites can injure skin"
+    },
+    {
+     "key": "D",
+     "rationale": "the care described is soap, water and drying"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Splints, braces and external fixators",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0391",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 37, has skeletal traction with pins in his leg. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weights hanging freely above the floor"
+    },
+    {
+     "key": "B",
+     "text": "His leg in line with the pull of the traction"
+    },
+    {
+     "key": "C",
+     "text": "Mild tiredness from staying in bed"
+    },
+    {
+     "key": "D",
+     "text": "Redness, swelling and drainage at one pin site"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Pin sites are watched for infection signs such as redness, drainage, swelling or pain, and care uses strict aseptic technique.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "free weights are correct"
+    },
+    {
+     "key": "B",
+     "rationale": "alignment with the pull is correct"
+    },
+    {
+     "key": "C",
+     "rationale": "mild tiredness is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1375",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traction: skin and skeletal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0392",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 38, is going home with an external fixator on his leg. What is the priority teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clean the pin sites daily and report redness, drainage or pain"
+    },
+    {
+     "key": "B",
+     "text": "Remove the fixator frame to shower each day"
+    },
+    {
+     "key": "C",
+     "text": "Rub the pin sites hard to keep them clean"
+    },
+    {
+     "key": "D",
+     "text": "Ignore pin drainage unless he has a fever"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Meticulous daily pin care and watching for infection signs such as redness, drainage, swelling or pain are the most important parts of fixator care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the frame stays in place"
+    },
+    {
+     "key": "C",
+     "rationale": "rubbing causes skin breakdown"
+    },
+    {
+     "key": "D",
+     "rationale": "drainage is an infection sign to report"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Splints, braces and external fixators",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0401",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bautista, 45, has a new forearm cast. The nurse notes swelling above and below the cast and she cannot move her fingers well. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal swelling expected in the first week"
+    },
+    {
+     "key": "B",
+     "text": "A circulation problem that needs reporting"
+    },
+    {
+     "key": "C",
+     "text": "Weak muscles from not using the arm"
+    },
+    {
+     "key": "D",
+     "text": "A sign the cast is drying properly"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Swelling above or below a cast with limited movement can signal circulation problems or complications and is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this swelling is a warning sign"
+    },
+    {
+     "key": "C",
+     "rationale": "muscle wasting takes weeks, not hours"
+    },
+    {
+     "key": "D",
+     "rationale": "drying does not cause swelling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1377",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Casts 1: application and the first 48 hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0402",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Lolo Pedro, 76, has a hip fracture and is in skin (Buck's) traction until surgery. Which finding best shows the traction is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He moves freely in bed and slides to the foot of the bed"
+    },
+    {
+     "key": "B",
+     "text": "His weights rest on the bed to keep them steady"
+    },
+    {
+     "key": "C",
+     "text": "His muscle spasms have eased and the skin under the boot is intact"
+    },
+    {
+     "key": "D",
+     "text": "His foot below the boot is numb but he has no pain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Skin traction is used to reduce muscle spasms and align the bone before surgery; eased spasms with intact skin show it is working safely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sliding down changes the line of pull"
+    },
+    {
+     "key": "B",
+     "rationale": "weights resting on the bed disrupt traction"
+    },
+    {
+     "key": "D",
+     "rationale": "numbness is a neurovascular warning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1372, p.1375",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traction: skin and skeletal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0706",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 65, has a new leg cast after a fracture. The nurse is busy with an admission. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Checking the toes for colour, warmth and feeling"
+    },
+    {
+     "key": "B",
+     "text": "Deciding whether her new tingling needs a report"
+    },
+    {
+     "key": "C",
+     "text": "Placing the casted leg on pillows as the nurse directed"
+    },
+    {
+     "key": "D",
+     "text": "Judging whether the cast is too tight"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Positioning a limb as directed may be handed to an aide; neurovascular checks and judging findings need the nurse's assessment and judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "limb checks are nursing assessments"
+    },
+    {
+     "key": "B",
+     "rationale": "judging a new symptom needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "judging cast fit needs assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1376",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing bones, joints, muscles and the circulation and nerves of a limb",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

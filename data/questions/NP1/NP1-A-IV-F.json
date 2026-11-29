@@ -1,0 +1,5044 @@
+{
+ "subject": "NP1",
+ "tos_line": "NP1-A-IV-F",
+ "questions": [
+  {
+   "id": "Q-NP1-0069",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A typhoon floods a coastal town in Leyte. Homes are weak, many families are poor, and the town has no evacuation plan. What made the flood a disaster here?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Floods are disasters in every case and place"
+    },
+    {
+     "key": "B",
+     "text": "The strong wind alone caused the disaster"
+    },
+    {
+     "key": "C",
+     "text": "The size of the town caused it"
+    },
+    {
+     "key": "D",
+     "text": "Hazard plus vulnerability plus low capacity"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Disasters come from exposure to a hazard, vulnerable conditions and too little capacity to cope.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hazards are not always disasters"
+    },
+    {
+     "key": "B",
+     "rationale": "the hazard alone is not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "size is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a disaster? Hazard, exposure, vulnerability and capacity",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0080",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Gino of Leyte must design the first health actions for a crowded evacuation centre after a typhoon. Which should he build first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A daily dance and exercise program for all evacuees"
+    },
+    {
+     "key": "B",
+     "text": "A new library corner for the children"
+    },
+    {
+     "key": "C",
+     "text": "A survey of the residents' hobbies"
+    },
+    {
+     "key": "D",
+     "text": "Safe water and sanitation for everyone"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Insufficient or contaminated water is usually the first and main cause of illness among displaced people.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "exercise can wait"
+    },
+    {
+     "key": "B",
+     "rationale": "a library is not a health priority"
+    },
+    {
+     "key": "C",
+     "rationale": "hobbies are not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0170",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town in Albay builds dikes and stops new houses in a landslide zone. Under RA 10121, which kind of measure is the zoning rule?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Disaster prevention"
+    },
+    {
+     "key": "B",
+     "text": "Disaster response"
+    },
+    {
+     "key": "C",
+     "text": "Disaster recovery"
+    },
+    {
+     "key": "D",
+     "text": "Relief distribution"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Disaster prevention is outright avoidance of adverse impacts, for example land-use rules that bar settlement in high-risk zones.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "response happens during or after the event"
+    },
+    {
+     "key": "C",
+     "rationale": "recovery comes after"
+    },
+    {
+     "key": "D",
+     "rationale": "relief is part of response"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The disaster cycle: prevention, preparedness, response, recovery",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0261",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does RA 10821 declare about children in disasters?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Children are cared for only after adults"
+    },
+    {
+     "key": "B",
+     "text": "Only children with parents are helped"
+    },
+    {
+     "key": "C",
+     "text": "The State protects their rights before, during and after"
+    },
+    {
+     "key": "D",
+     "text": "Children's needs wait until recovery"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Children's Emergency Relief and Protection Act protects children's rights before, during and after disasters.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "children get priority"
+    },
+    {
+     "key": "B",
+     "rationale": "unaccompanied children are protected too"
+    },
+    {
+     "key": "D",
+     "rationale": "needs are met during the emergency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting children in disasters",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0271",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A flood hits a barangay in Pampanga. Who takes the lead in responding at that level under RA 10121?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The national council in Manila, taking over from the LGU"
+    },
+    {
+     "key": "B",
+     "text": "Private companies"
+    },
+    {
+     "key": "C",
+     "text": "The nearest hospital"
+    },
+    {
+     "key": "D",
+     "text": "The local disaster risk reduction council"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Local DRRM councils take the lead; the national and intermediary councils support the LGUs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the national council supports, not replaces"
+    },
+    {
+     "key": "B",
+     "rationale": "companies may help but do not lead"
+    },
+    {
+     "key": "C",
+     "rationale": "hospitals treat, they do not lead"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0481",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does the Philippine disaster law call a typhoon that hits a town a disaster only when it exceeds the town's own ability to cope?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Because the strength of the wind decides whether it is a disaster"
+    },
+    {
+     "key": "B",
+     "text": "Because every hazard that reaches people is already called a disaster"
+    },
+    {
+     "key": "C",
+     "text": "Because it must disrupt more than the town can handle alone"
+    },
+    {
+     "key": "D",
+     "text": "Because a disaster needs a national declaration before it counts"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The law defines a disaster as a serious disruption that exceeds the community's ability to cope using its own resources.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "wind strength describes the hazard, not the disaster"
+    },
+    {
+     "key": "B",
+     "rationale": "a hazard becomes a disaster only when coping fails"
+    },
+    {
+     "key": "D",
+     "rationale": "no declaration is part of the definition"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a disaster? Hazard, exposure, vulnerability and capacity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0482",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A coastal barangay floods every rainy season. The nurse and the council compare four proposals for the coming year. Which one is disaster prevention rather than preparedness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An evacuation drill at the school every quarter"
+    },
+    {
+     "key": "B",
+     "text": "Stockpiles of drinking water and medicines at the station"
+    },
+    {
+     "key": "C",
+     "text": "A list of the households with bedridden members"
+    },
+    {
+     "key": "D",
+     "text": "A ban on new houses along the high-risk shoreline"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Prevention avoids harm outright, as land-use rules that allow no settlement in high-risk zones do.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "drills ready people for the event: preparedness"
+    },
+    {
+     "key": "B",
+     "rationale": "stockpiling is a preparedness activity"
+    },
+    {
+     "key": "C",
+     "rationale": "a list of who needs help prepares the evacuation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The disaster cycle: prevention, preparedness, response, recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0483",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After a year of work in a riverside barangay, the nurse checks whether the community's capacity grew. Which finding shows that capacity increased?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A trained volunteer response team now exists"
+    },
+    {
+     "key": "B",
+     "text": "Fewer families now live on the riverbank"
+    },
+    {
+     "key": "C",
+     "text": "The typhoons this year were weaker than before"
+    },
+    {
+     "key": "D",
+     "text": "More houses are now built of light materials"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Capacity is the community's strengths and resources, such as trained people, skills and systems, that reduce risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fewer families on the bank is lower exposure"
+    },
+    {
+     "key": "C",
+     "rationale": "weaker storms are a change in the hazard"
+    },
+    {
+     "key": "D",
+     "rationale": "light materials raise vulnerability"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a disaster? Hazard, exposure, vulnerability and capacity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0484",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "analyzing",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A storm floods barangays in two different municipalities of the same province. The rural health unit nurse must report to the council leading the response. Which council should she report to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Barangay Development Council of each barangay"
+    },
+    {
+     "key": "B",
+     "text": "The provincial disaster council"
+    },
+    {
+     "key": "C",
+     "text": "The municipal council of her own town"
+    },
+    {
+     "key": "D",
+     "text": "The national disaster council"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When two or more cities or municipalities are affected, the provincial council takes the lead.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a barangay council leads only when one barangay is hit"
+    },
+    {
+     "key": "C",
+     "rationale": "a town leads only when the hit is inside it"
+    },
+    {
+     "key": "D",
+     "rationale": "the national council leads when two or more regions are hit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0485",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An evacuation centre in a barangay hall holds 250 people. Using the minimum of 20 litres per person per day for health and hygiene, how much safe water does the centre need each day?",
+   "options": [
+    {
+     "key": "A",
+     "text": "750 litres"
+    },
+    {
+     "key": "B",
+     "text": "3,750 litres"
+    },
+    {
+     "key": "C",
+     "text": "5,000 litres"
+    },
+    {
+     "key": "D",
+     "text": "12,500 litres"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Two hundred fifty people times twenty litres is five thousand litres of safe water a day.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that uses 3 litres, the drinking-and-food share only"
+    },
+    {
+     "key": "B",
+     "rationale": "that uses 15 litres, the top of survival only"
+    },
+    {
+     "key": "D",
+     "rationale": "that uses 50 litres per person"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0486",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay health worker asks Nurse Aida why an injured man who is not expected to survive at the scene is tagged black. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Black tags go to victims who arrived at the scene last"
+    },
+    {
+     "key": "B",
+     "text": "Black tags mark victims who refused care at the scene"
+    },
+    {
+     "key": "C",
+     "text": "Black-tagged victims are treated first at the hospital"
+    },
+    {
+     "key": "D",
+     "text": "Scarce supplies must save as many lives as possible"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Under mass-casualty conditions, limited resources are allocated to save as many lives as possible.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "arrival order does not decide the colour"
+    },
+    {
+     "key": "B",
+     "rationale": "refusing care is not a triage category"
+    },
+    {
+     "key": "C",
+     "rationale": "black means expectant, not first treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0487",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the Children's Emergency Relief and Protection Act, which agency formulates the Comprehensive Emergency Program for Children?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Department of Health"
+    },
+    {
+     "key": "B",
+     "text": "Department of Social Welfare and Development"
+    },
+    {
+     "key": "C",
+     "text": "Department of Education"
+    },
+    {
+     "key": "D",
+     "text": "Office of Civil Defense"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The law gives the Department of Social Welfare and Development the task of formulating the program.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Health provides children's health, medical and nutrition needs"
+    },
+    {
+     "key": "C",
+     "rationale": "Education resumes classes after the disaster"
+    },
+    {
+     "key": "D",
+     "rationale": "Civil Defense runs the national disaster program"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting children in disasters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0488",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben arrives at a covered court where 80 displaced families are just settling in after a landslide. Which action should he take first as families arrive?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess each family as it enters the shelter"
+    },
+    {
+     "key": "B",
+     "text": "Plan a feeding program for the second week"
+    },
+    {
+     "key": "C",
+     "text": "Hold a lecture on disaster preparedness"
+    },
+    {
+     "key": "D",
+     "text": "Start a census of the barangay's houses"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Assessing people as they enter finds the sick and injured early, before other shelter work.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a later-week program is not the first step"
+    },
+    {
+     "key": "C",
+     "rationale": "preparedness teaching belongs before the next event"
+    },
+    {
+     "key": "D",
+     "rationale": "a house census is not a shelter priority"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.935",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0489",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a shelter after an earthquake, Nurse Rhea has checked that the hall is safe and sees a young mother, uninjured, trembling and crying in a corner. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hand her a list of hotlines and move on to others"
+    },
+    {
+     "key": "B",
+     "text": "Ask her to describe the earthquake in full detail"
+    },
+    {
+     "key": "C",
+     "text": "Tell her she should be thankful no one died"
+    },
+    {
+     "key": "D",
+     "text": "Approach her and ask what she needs right now"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After looking, the next step is to listen: approach, ask about needs and concerns, and help her feel calm.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "linking before listening skips her actual needs"
+    },
+    {
+     "key": "B",
+     "rationale": "a detailed retelling is debriefing, not recommended"
+    },
+    {
+     "key": "C",
+     "rationale": "it judges how she should feel"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.25",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0492",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "analyzing",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "At a crowded evacuation centre, Nurse Rhea has two volunteers trained in psychological first aid. Which survivor should she keep for herself rather than assign to a volunteer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man who says he may hurt the neighbour he blames"
+    },
+    {
+     "key": "B",
+     "text": "A grandfather who is sad and wants company"
+    },
+    {
+     "key": "C",
+     "text": "A teenager who keeps asking where to get news of her family"
+    },
+    {
+     "key": "D",
+     "text": "A mother who is anxious but caring for her children"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A person who may hurt others needs advanced help at once; the others suit trained volunteers.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sadness and wanting company suit psychological first aid"
+    },
+    {
+     "key": "C",
+     "rationale": "linking her to information is a volunteer's task"
+    },
+    {
+     "key": "D",
+     "rationale": "she can still care for her children"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.12, p.10",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0505",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At an evacuation centre, Nurse Lyn finds a girl of six crying alone; she says her parents were taken to the hospital and no relative is with her. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her safe and refer her to social welfare"
+    },
+    {
+     "key": "B",
+     "text": "Let a kind neighbour who offers to help take her home"
+    },
+    {
+     "key": "C",
+     "text": "Ask her to wait at the gate for her parents"
+    },
+    {
+     "key": "D",
+     "text": "Post her photo on social media to find her family"
+    }
+   ],
+   "answer": "A",
+   "rationale": "An unaccompanied child is protected and referred to the social welfare team for family tracing and reunification.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "handing her to an unverified adult risks harm"
+    },
+    {
+     "key": "C",
+     "rationale": "leaving her alone at the gate exposes her to danger"
+    },
+    {
+     "key": "D",
+     "rationale": "posting her photo exposes a child's data publicly"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting children in disasters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0506",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After a flood, Nurse Rey has secured a water supply and toilets at a gym used as an evacuation centre. Families with children are now coming in. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess each arriving family; set up handwashing"
+    },
+    {
+     "key": "B",
+     "text": "Plan a livelihood program for the families"
+    },
+    {
+     "key": "C",
+     "text": "Start a census of damaged houses in the barangay"
+    },
+    {
+     "key": "D",
+     "text": "Hold a disaster preparedness seminar for families"
+    }
+   ],
+   "answer": "A",
+   "rationale": "With water and sanitation in place, arrivals are assessed and handwashing is set up to prevent communicable disease.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "livelihood belongs to rehabilitation, later"
+    },
+    {
+     "key": "C",
+     "rationale": "a house census is not the shelter nurse's next task"
+    },
+    {
+     "key": "D",
+     "rationale": "preparedness teaching belongs before the next event"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.935",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0507",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under Republic Act 10121, which official serves as vice chairperson for disaster preparedness of the national disaster council?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Secretary of Social Welfare and Development"
+    },
+    {
+     "key": "B",
+     "text": "Secretary of Science and Technology"
+    },
+    {
+     "key": "C",
+     "text": "Secretary of the Interior and Local Government"
+    },
+    {
+     "key": "D",
+     "text": "Director-General of the National Economic and Development Authority"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Secretary of the Interior and Local Government is vice chairperson for disaster preparedness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Social Welfare is vice chair for response"
+    },
+    {
+     "key": "B",
+     "rationale": "Science and Technology is vice chair for prevention and mitigation"
+    },
+    {
+     "key": "D",
+     "rationale": "NEDA is vice chair for rehabilitation and recovery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0508",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A covered court in a fishing town shelters 320 evacuees. At the survival minimum of 7.5 litres per person per day, how much water is needed daily?",
+   "options": [
+    {
+     "key": "A",
+     "text": "960 litres"
+    },
+    {
+     "key": "B",
+     "text": "2,400 litres"
+    },
+    {
+     "key": "C",
+     "text": "4,800 litres"
+    },
+    {
+     "key": "D",
+     "text": "6,400 litres"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Three hundred twenty people times seven and a half litres is two thousand four hundred litres a day.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that uses 3 litres, drinking and food only"
+    },
+    {
+     "key": "C",
+     "rationale": "that uses 15 litres, the top of survival"
+    },
+    {
+     "key": "D",
+     "rationale": "that uses 20 litres, the minimum for health"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0509",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn trains barangay volunteers in psychological first aid before typhoon season. Which instruction should she give?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stay near, listen without pressing, link to help"
+    },
+    {
+     "key": "B",
+     "text": "Ask survivors to describe the whole disaster in detail"
+    },
+    {
+     "key": "C",
+     "text": "Tell survivors they should feel lucky to be alive"
+    },
+    {
+     "key": "D",
+     "text": "Promise survivors their houses will be rebuilt soon"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Psychological first aid means look, listen and link, without pressing people to tell their story or making promises.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "detailed retelling is debriefing, not recommended"
+    },
+    {
+     "key": "C",
+     "rationale": "it judges how they should feel"
+    },
+    {
+     "key": "D",
+     "rationale": "false promises are to be avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.25, p.10",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0510",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a building collapse, Nurse Rey has one stretcher team. He finds a man not breathing with a crushed chest, a woman with a large open thigh wound who is alert, and a boy of 15 with a blocked airway. Whom should the team carry first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The man with the crushed chest"
+    },
+    {
+     "key": "B",
+     "text": "The woman with the open thigh wound"
+    },
+    {
+     "key": "C",
+     "text": "The boy with the blocked airway"
+    },
+    {
+     "key": "D",
+     "text": "Whoever is nearest the blocked exit"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A blocked airway is an immediate, saveable threat to life: red, carried first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not breathing with a crushed chest is expectant: black"
+    },
+    {
+     "key": "B",
+     "rationale": "an alert victim with a large wound is yellow"
+    },
+    {
+     "key": "D",
+     "rationale": "distance does not decide priority"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0511",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Three days after a typhoon, relief goods have reached every family in a coastal barangay. The council now plans to rebuild the health station on higher ground. Which phase has the barangay entered?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Preparedness"
+    },
+    {
+     "key": "B",
+     "text": "Response"
+    },
+    {
+     "key": "C",
+     "text": "Prevention"
+    },
+    {
+     "key": "D",
+     "text": "Recovery"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Restoring and improving facilities after the disaster, building back better, is recovery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "preparedness happens before an event"
+    },
+    {
+     "key": "B",
+     "rationale": "response met immediate needs with relief"
+    },
+    {
+     "key": "C",
+     "rationale": "prevention avoids harm before it happens"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The disaster cycle: prevention, preparedness, response, recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0758",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which statement describes psychological first aid correctly, according to WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A long debriefing of the whole event"
+    },
+    {
+     "key": "B",
+     "text": "A therapy only psychiatrists may give"
+    },
+    {
+     "key": "C",
+     "text": "Medicine to calm every survivor"
+    },
+    {
+     "key": "D",
+     "text": "Supportive help, not professional counselling"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO says PFA is not something only professionals can do, and it is not professional counselling or debriefing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "PFA is not debriefing"
+    },
+    {
+     "key": "B",
+     "rationale": "anyone trained may give it"
+    },
+    {
+     "key": "C",
+     "rationale": "PFA is not medicine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.10",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0823",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After a bus crash in Benguet, Nurse Lito tags victims. One man has a blocked airway. Nurse Lito weighs four tags. Which tag is right?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Red, for immediate treatment"
+    },
+    {
+     "key": "B",
+     "text": "Yellow, for delayed treatment"
+    },
+    {
+     "key": "C",
+     "text": "Green, for minor injury"
+    },
+    {
+     "key": "D",
+     "text": "Black, for no care"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Red-tagged patients have immediate life-threatening conditions such as an airway obstruction.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "yellow can wait, an airway cannot"
+    },
+    {
+     "key": "C",
+     "rationale": "a blocked airway is not minor"
+    },
+    {
+     "key": "D",
+     "rationale": "he is alive and treatable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1687",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a riverside barangay, most families live in houses of light materials, and many have not heard the warning system. Which disaster factor do these two facts describe?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hazard"
+    },
+    {
+     "key": "B",
+     "text": "Exposure"
+    },
+    {
+     "key": "C",
+     "text": "Vulnerability"
+    },
+    {
+     "key": "D",
+     "text": "Capacity"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Light materials and lack of public awareness are features that make people easily damaged: vulnerability.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the hazard is the flood itself"
+    },
+    {
+     "key": "B",
+     "rationale": "exposure is being in the hazard's path"
+    },
+    {
+     "key": "D",
+     "rationale": "capacity is a strength, not a weakness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.5",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a disaster? Hazard, exposure, vulnerability and capacity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1688",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before the rainy season, the barangay trains volunteers in first aid and rescue. Which disaster factor does this training improve?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hazard"
+    },
+    {
+     "key": "B",
+     "text": "Exposure"
+    },
+    {
+     "key": "C",
+     "text": "Vulnerability"
+    },
+    {
+     "key": "D",
+     "text": "Capacity"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Training builds knowledge and skills, a strength that reduces risk: capacity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no training changes the typhoon"
+    },
+    {
+     "key": "B",
+     "rationale": "training does not move people out of harm's way"
+    },
+    {
+     "key": "C",
+     "rationale": "vulnerability is a weakness, not the skill added"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a disaster? Hazard, exposure, vulnerability and capacity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1689",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two months before typhoon season, the municipal nurse trains barangay health workers on evacuation and stockpiles oral rehydration salts at each station. Which phase of disaster management is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prevention"
+    },
+    {
+     "key": "B",
+     "text": "Mitigation"
+    },
+    {
+     "key": "C",
+     "text": "Preparedness"
+    },
+    {
+     "key": "D",
+     "text": "Response"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Training and stockpiling before an expected event build readiness to respond: preparedness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "prevention removes the hazard's harm outright"
+    },
+    {
+     "key": "B",
+     "rationale": "mitigation lessens harm, as with stronger buildings"
+    },
+    {
+     "key": "D",
+     "rationale": "response happens during or right after the event"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.922",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The disaster cycle: prevention, preparedness, response, recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1690",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Three months after a flood, the municipality rebuilds its barangay health station on higher ground with stronger walls. Which phase is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Preparedness"
+    },
+    {
+     "key": "B",
+     "text": "Response"
+    },
+    {
+     "key": "C",
+     "text": "Mitigation"
+    },
+    {
+     "key": "D",
+     "text": "Recovery"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Restoring and improving a damaged facility after the disaster, building back better, is recovery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "preparedness readies people before an event"
+    },
+    {
+     "key": "B",
+     "rationale": "response meets immediate needs right after"
+    },
+    {
+     "key": "C",
+     "rationale": "mitigation is planned before the next hazard"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The disaster cycle: prevention, preparedness, response, recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1691",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Flash floods hit four barangays of one municipality, and no other town is affected. The provincial health nurse asks which council should lead the response. Which council leads?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Barangay Development Council"
+    },
+    {
+     "key": "B",
+     "text": "The municipal disaster council"
+    },
+    {
+     "key": "C",
+     "text": "The provincial disaster council"
+    },
+    {
+     "key": "D",
+     "text": "The regional disaster council"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Two or more barangays of one municipality are affected, so the city or municipal council takes the lead.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one barangay council leads only when one barangay is hit"
+    },
+    {
+     "key": "C",
+     "rationale": "the province leads when two or more towns are hit"
+    },
+    {
+     "key": "D",
+     "rationale": "the region leads when two or more provinces are hit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1692",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the national disaster council, which department serves as vice chairperson for disaster response?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Department of the Interior and Local Government"
+    },
+    {
+     "key": "B",
+     "text": "Department of Science and Technology"
+    },
+    {
+     "key": "C",
+     "text": "Department of Social Welfare and Development"
+    },
+    {
+     "key": "D",
+     "text": "Department of Health"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The law makes the Secretary of Social Welfare and Development the vice chairperson for disaster response.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Interior department is vice chair for preparedness"
+    },
+    {
+     "key": "B",
+     "rationale": "Science and Technology is vice chair for prevention and mitigation"
+    },
+    {
+     "key": "D",
+     "rationale": "Health is a member, not a vice chair"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1693",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After an earthquake, the nurse finds four victims at a collapsed school. Which victim should she tag red?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A teacher with a sprained ankle who can walk"
+    },
+    {
+     "key": "B",
+     "text": "A pupil in shock from heavy bleeding"
+    },
+    {
+     "key": "C",
+     "text": "A guard with an open forearm fracture, alert"
+    },
+    {
+     "key": "D",
+     "text": "A pupil with no pulse and a crushed chest"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Shock is an immediate threat to life that needs care now: red, the highest priority.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a walking victim with a sprain is green"
+    },
+    {
+     "key": "C",
+     "rationale": "an alert victim with an open fracture can wait: yellow"
+    },
+    {
+     "key": "D",
+     "rationale": "no pulse with a crushed chest is black"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1694",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a bus crash, a passenger has a closed fracture of the wrist and walks to the collection area unaided. Which tag fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Red"
+    },
+    {
+     "key": "B",
+     "text": "Yellow"
+    },
+    {
+     "key": "C",
+     "text": "Green"
+    },
+    {
+     "key": "D",
+     "text": "Black"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A minor injury such as a closed fracture in a victim who can walk is green, the walking wounded.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "red is for immediate threats to life"
+    },
+    {
+     "key": "B",
+     "rationale": "yellow is for major injuries like open fractures"
+    },
+    {
+     "key": "D",
+     "rationale": "black is for the dead or those not expected to survive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1695",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On the first night at a gym used as an evacuation centre, the nurse finds families scooping water from an uncovered drum and toilets overflowing. What should be her first priority for the whole centre?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hold a health talk on healthy food for children"
+    },
+    {
+     "key": "B",
+     "text": "Secure safe drinking water and working sanitation"
+    },
+    {
+     "key": "C",
+     "text": "Give vitamin A to every child under five"
+    },
+    {
+     "key": "D",
+     "text": "List the residents who need maintenance medicines"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Unsafe or scarce water is the first cause of illness in displaced people, so it comes first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching food choices can wait until basics are safe"
+    },
+    {
+     "key": "C",
+     "rationale": "supplements help later but do not stop a water-borne outbreak"
+    },
+    {
+     "key": "D",
+     "rationale": "a list helps some residents, not the whole centre"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1696",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "An evacuation centre now holds 400 people. To meet the minimum for basic health and hygiene, about how much safe water should each person get per day?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3 litres"
+    },
+    {
+     "key": "B",
+     "text": "7.5 litres"
+    },
+    {
+     "key": "C",
+     "text": "20 litres"
+    },
+    {
+     "key": "D",
+     "text": "50 litres"
+    }
+   ],
+   "answer": "C",
+   "rationale": "About 20 litres per person per day is the minimum for basic health and hygiene.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "3 litres covers only drinking and food"
+    },
+    {
+     "key": "B",
+     "rationale": "7.5 litres is the low end of survival"
+    },
+    {
+     "key": "D",
+     "rationale": "50 litres is far above the emergency minimum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1697",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In an evacuation centre, a girl of nine is staying with her aunt because her parents are missing after the flood. How does the children's emergency law classify her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Orphaned child"
+    },
+    {
+     "key": "B",
+     "text": "Unaccompanied child"
+    },
+    {
+     "key": "C",
+     "text": "Separated child"
+    },
+    {
+     "key": "D",
+     "text": "Child with special needs"
+    }
+   ],
+   "answer": "C",
+   "rationale": "She is away from both parents but still with a relative, so she is a separated child.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "orphaned means no family or relatives can care for her"
+    },
+    {
+     "key": "B",
+     "rationale": "unaccompanied means no relative or responsible adult is with her"
+    },
+    {
+     "key": "D",
+     "rationale": "special needs refers to a developmental or physical disability"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting children in disasters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1698",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A school must serve as an evacuation centre for a week. Which space should the town use first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The classrooms of the youngest pupils"
+    },
+    {
+     "key": "B",
+     "text": "The gymnasium and other open spaces"
+    },
+    {
+     "key": "C",
+     "text": "The principal's office and library"
+    },
+    {
+     "key": "D",
+     "text": "The classrooms of the oldest pupils"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The law puts gyms, auditoriums and open spaces first and classrooms only as a last resort.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "classrooms are a last resort for any grade"
+    },
+    {
+     "key": "C",
+     "rationale": "offices are not named as first-use spaces"
+    },
+    {
+     "key": "D",
+     "rationale": "older pupils' rooms are still classrooms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting children in disasters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1699",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother at an evacuation centre keeps crying after losing her house in a flood. The nurse sits with her. Which response follows psychological first aid?",
+   "options": [
+    {
+     "key": "A",
+     "text": "You should feel lucky that your family survived."
+    },
+    {
+     "key": "B",
+     "text": "Tell me every detail of that night so you can let it out."
+    },
+    {
+     "key": "C",
+     "text": "I'm so sorry about your home. What do you need most right now?"
+    },
+    {
+     "key": "D",
+     "text": "Don't worry, the town will rebuild your house next week."
+    }
+   ],
+   "answer": "C",
+   "rationale": "Acknowledging the loss and asking about needs listens without pressure and leads to practical help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "telling people how to feel judges them"
+    },
+    {
+     "key": "B",
+     "rationale": "pressing for a detailed retelling is debriefing"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a false promise"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.10",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1700",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Four survivors are at a shelter after a storm. Who needs immediate advanced help rather than psychological first aid alone?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man who keeps asking about his missing brother"
+    },
+    {
+     "key": "B",
+     "text": "A woman who says she wants to end her life"
+    },
+    {
+     "key": "C",
+     "text": "A teenager who is quiet and does not want to talk"
+    },
+    {
+     "key": "D",
+     "text": "A grandmother who cries when she sees her ruined garden"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A person who may hurt themselves needs more advanced help at once, as a priority to save life.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he needs linking to information about loved ones"
+    },
+    {
+     "key": "C",
+     "rationale": "silence is common; offer presence, not pressure"
+    },
+    {
+     "key": "D",
+     "rationale": "crying over a loss is a usual reaction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.12",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1701",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At hour three, the nurse has one ambulance and three injured on the shore road: a man in shock from bleeding, an alert woman with an open arm fracture, and a walking teenager with cuts. Whom should she send first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The alert woman with the open arm fracture"
+    },
+    {
+     "key": "B",
+     "text": "The walking teenager with cuts, to clear the scene"
+    },
+    {
+     "key": "C",
+     "text": "The man in shock, pale and confused"
+    },
+    {
+     "key": "D",
+     "text": "Whoever is nearest to the ambulance"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Shock is an immediate threat to life: red, so he is transported first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an alert open fracture can wait: yellow"
+    },
+    {
+     "key": "B",
+     "rationale": "clearing the scene does not save the sickest saveable life"
+    },
+    {
+     "key": "D",
+     "rationale": "distance does not decide priority"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": null,
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": null,
+     "origin": "us_open"
+    },
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": null,
+     "origin": "who"
+    },
+    {
+     "name": "DOH AO 2020-0032, National Policy on WASH in Emergencies and Disasters",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": null,
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Worked case: the first 24 hours after a typhoon in a coastal barangay",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1702",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At hour 16, flooding spreads and damage is reported in a second barangay of the same town. Which council now takes the lead?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Barangay Development Council of San Roque"
+    },
+    {
+     "key": "B",
+     "text": "The municipal disaster council"
+    },
+    {
+     "key": "C",
+     "text": "The provincial disaster council"
+    },
+    {
+     "key": "D",
+     "text": "The national disaster council"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Two or more barangays of one town are affected, so the city or municipal council leads.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a barangay leads only when it alone is hit"
+    },
+    {
+     "key": "C",
+     "rationale": "the province leads when two or more towns are hit"
+    },
+    {
+     "key": "D",
+     "rationale": "the national council leads when two or more regions are hit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: the first 24 hours after a typhoon in a coastal barangay",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1703",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under Republic Act 10121, which official chairs the country's top disaster risk reduction and management council?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Secretary of the Interior and Local Government"
+    },
+    {
+     "key": "B",
+     "text": "The Secretary of National Defense"
+    },
+    {
+     "key": "C",
+     "text": "The Secretary of Social Welfare and Development"
+    },
+    {
+     "key": "D",
+     "text": "The Secretary of Health"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The law makes the Secretary of National Defense the chairperson of the national council.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Interior secretary is vice chair for preparedness"
+    },
+    {
+     "key": "C",
+     "rationale": "Social Welfare is vice chair for response"
+    },
+    {
+     "key": "D",
+     "rationale": "Health is a member"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1704",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a mass-casualty drill, the nurse tags a man yellow for a large wound. Twenty minutes later he becomes pale, confused and his bleeding increases. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the yellow tag, since tags are final"
+    },
+    {
+     "key": "B",
+     "text": "Tag him black because he is getting worse"
+    },
+    {
+     "key": "C",
+     "text": "Move him to the green area to free space"
+    },
+    {
+     "key": "D",
+     "text": "Retag him red after reassessing his condition"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Victims are reassessed and recategorized; signs of shock make him red, immediate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tags change when the condition changes"
+    },
+    {
+     "key": "B",
+     "rationale": "black is for the dead or not expected to survive"
+    },
+    {
+     "key": "C",
+     "rationale": "green is for minor injuries"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    },
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.932",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1705",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mila is setting up a chapel in a riverside town as an evacuation centre for 90 people. At the minimum of 20 litres per person a day, how many litres of safe water are needed daily?",
+   "options": [
+    {
+     "key": "A",
+     "text": "270 litres"
+    },
+    {
+     "key": "B",
+     "text": "900 litres"
+    },
+    {
+     "key": "C",
+     "text": "1,800 litres"
+    },
+    {
+     "key": "D",
+     "text": "4,500 litres"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Ninety people times twenty litres is one thousand eight hundred litres a day.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that uses 3 litres per person, drinking only"
+    },
+    {
+     "key": "B",
+     "rationale": "that uses 10 litres per person"
+    },
+    {
+     "key": "D",
+     "rationale": "that uses 50 litres per person"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1706",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a shelter, a young father sits silent and does not want to talk about the flood that took his house. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stay with him quietly and offer water or food"
+    },
+    {
+     "key": "B",
+     "text": "Ask him to describe the night in detail"
+    },
+    {
+     "key": "C",
+     "text": "Tell him that he should feel lucky to be alive"
+    },
+    {
+     "key": "D",
+     "text": "Leave him alone until he asks for help"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Psychological first aid does not press for the story; quiet presence and practical help come first.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pressing for detail is debriefing, not recommended"
+    },
+    {
+     "key": "C",
+     "rationale": "it judges how he should feel"
+    },
+    {
+     "key": "D",
+     "rationale": "leaving him gives no support or link to help"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.21",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1733",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a school hearing screen, a boy responds to every tone in his right ear but to none of the 2000 hertz tones in his left ear. His mother says he hears the television well. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record a pass because he hears well at home"
+    },
+    {
+     "key": "B",
+     "text": "Refer him for a full hearing assessment and follow up"
+    },
+    {
+     "key": "C",
+     "text": "Tell his mother he has permanent hearing loss"
+    },
+    {
+     "key": "D",
+     "text": "Retest him in two years with the class"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A missed tone in either ear is a refer result; he is referred and followed up, not diagnosed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hearing at home does not replace a failed ear"
+    },
+    {
+     "key": "C",
+     "rationale": "a refer result is not a diagnosis"
+    },
+    {
+     "key": "D",
+     "rationale": "routine rescreening delays care for a refer result"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.35",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Traps: disaster triage, school screening and reporting duty",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1734",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit confirms a case of an immediately notifiable disease on a Monday morning. When must it be reported to the local surveillance unit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "By Friday of that week"
+    },
+    {
+     "key": "B",
+     "text": "At the end of the month"
+    },
+    {
+     "key": "C",
+     "text": "Within 24 hours of detection"
+    },
+    {
+     "key": "D",
+     "text": "Only if the family consents"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Category I, immediately notifiable diseases, are reported within twenty-four hours from detection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "every Friday is the Category II schedule"
+    },
+    {
+     "key": "B",
+     "rationale": "monthly is the routine report schedule"
+    },
+    {
+     "key": "D",
+     "rationale": "the law requires the report; privacy allows it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "2020 Revised IRR of RA 11332, DOH",
+     "page": "p.14",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: disaster triage, school screening and reporting duty",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1739",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under Republic Act 10121, which council leads when a typhoon damages barangays in two different provinces of one region?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The municipal disaster council"
+    },
+    {
+     "key": "B",
+     "text": "The provincial disaster council"
+    },
+    {
+     "key": "C",
+     "text": "The national disaster council"
+    },
+    {
+     "key": "D",
+     "text": "The regional disaster council"
+    }
+   ],
+   "answer": "D",
+   "rationale": "When two or more provinces are affected, the regional council takes the lead.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a town leads when two or more of its barangays are hit"
+    },
+    {
+     "key": "B",
+     "rationale": "a province leads when two or more of its towns are hit"
+    },
+    {
+     "key": "C",
+     "rationale": "the national council leads when two or more regions are hit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1740",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a market fire, Nurse Ben finds four injured people, including a woman with hand burns who is walking and talking and a man who is pale, confused and has a weak pulse after heavy bleeding. Whom should he tag red?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The man with bleeding and signs of shock"
+    },
+    {
+     "key": "B",
+     "text": "The walking woman with burns on her hands"
+    },
+    {
+     "key": "C",
+     "text": "A bystander coughing lightly from the smoke"
+    },
+    {
+     "key": "D",
+     "text": "A vendor with a sprained ankle who can walk"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Shock is an immediate threat to life: red. The walking woman can wait.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a walking, talking victim is not the immediate threat"
+    },
+    {
+     "key": "C",
+     "rationale": "light coughing without distress can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "a sprain is a minor injury: green"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1744",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under Republic Act 10121, what makes an event a disaster?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is declared by the President of the Philippines"
+    },
+    {
+     "key": "B",
+     "text": "It causes at least ten deaths in one barangay"
+    },
+    {
+     "key": "C",
+     "text": "It exceeds the community's ability to cope with its own resources"
+    },
+    {
+     "key": "D",
+     "text": "It is caused by a natural rather than a human hazard"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The law defines a disaster as a serious disruption that exceeds the community's ability to cope using its own resources.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a declaration is a separate step, not the definition"
+    },
+    {
+     "key": "B",
+     "rationale": "no death count is part of the definition"
+    },
+    {
+     "key": "D",
+     "rationale": "hazards may be natural or human-induced"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a disaster? Hazard, exposure, vulnerability and capacity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1747",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the same typhoon become a disaster in one town but not in another?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The wind is stronger in the poorer town"
+    },
+    {
+     "key": "B",
+     "text": "Towns with no barangay council suffer more"
+    },
+    {
+     "key": "C",
+     "text": "Exposure, vulnerability and capacity differ between the towns"
+    },
+    {
+     "key": "D",
+     "text": "Disasters happen where the typhoon makes landfall"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A disaster comes from a hazard meeting exposed, vulnerable people with too little capacity; those differ by town.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the hazard can be the same in both"
+    },
+    {
+     "key": "B",
+     "rationale": "councils exist everywhere; capacity varies"
+    },
+    {
+     "key": "D",
+     "rationale": "towns away from landfall can be affected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Emergency and Disaster Risk Management Framework, WHO, 2019",
+     "page": "p.17",
+     "origin": "who"
+    },
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a disaster? Hazard, exposure, vulnerability and capacity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1749",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a hillside barangay, many houses stand at the foot of a slope known to slide in heavy rain. Which disaster factor does their location describe?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hazard"
+    },
+    {
+     "key": "B",
+     "text": "Exposure"
+    },
+    {
+     "key": "C",
+     "text": "Capacity"
+    },
+    {
+     "key": "D",
+     "text": "Recovery"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Being in the likely path of the landslide is exposure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the hazard is the landslide itself"
+    },
+    {
+     "key": "C",
+     "rationale": "capacity is a strength that lowers risk"
+    },
+    {
+     "key": "D",
+     "rationale": "recovery is a phase, not a factor"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a disaster? Hazard, exposure, vulnerability and capacity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1751",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a shelter, a grandmother sits silent after losing her house in a flood. She does not want to talk. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask her to describe the flood in detail"
+    },
+    {
+     "key": "B",
+     "text": "Tell her she should feel lucky to be alive"
+    },
+    {
+     "key": "C",
+     "text": "Stay quietly near her and offer water or food"
+    },
+    {
+     "key": "D",
+     "text": "Leave her alone and check again next week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Without pressing, the nurse stays present and offers practical support.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "detailed retelling is debriefing"
+    },
+    {
+     "key": "B",
+     "rationale": "it judges her feelings"
+    },
+    {
+     "key": "D",
+     "rationale": "a week is too long without support"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.21",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1755",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On the first night at an evacuation centre, Nurse Celia sees families scooping water from an open drum and the toilets overflowing. What should be her first priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weigh all the children under five"
+    },
+    {
+     "key": "B",
+     "text": "Teach the mothers about breastfeeding"
+    },
+    {
+     "key": "C",
+     "text": "List the residents needing maintenance drugs"
+    },
+    {
+     "key": "D",
+     "text": "Secure safe water and working sanitation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Unsafe water and sanitation are the first causes of illness in displaced people.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weighing comes after water is safe"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching is right, but in the wrong order"
+    },
+    {
+     "key": "C",
+     "rationale": "a drug list helps a few, not the whole centre"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1757",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town lists four activities after a typhoon: relief packs on day 1, a measles screening at the shelter in week 2, new livelihood loans in month 3, and a stronger health station in month 6. Which is the earliest activity that belongs to recovery and rehabilitation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Relief packs on day 1"
+    },
+    {
+     "key": "B",
+     "text": "New livelihood loans in month 3"
+    },
+    {
+     "key": "C",
+     "text": "Measles screening in week 2"
+    },
+    {
+     "key": "D",
+     "text": "None until livelihood and the station are rebuilt"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Restoring livelihood is rehabilitation; relief and shelter screening are response-phase care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "relief meets immediate needs: response"
+    },
+    {
+     "key": "C",
+     "rationale": "shelter screening protects health during the emergency"
+    },
+    {
+     "key": "D",
+     "rationale": "livelihood loans already rebuild normal functioning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.5, p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The disaster cycle: prevention, preparedness, response, recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1758",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After repeated floods, a barangay nurse helps the council draft a plan to prevent flood losses in the coming years. Which item is prevention, not preparedness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An evacuation drill each rainy season"
+    },
+    {
+     "key": "B",
+     "text": "A stockpile of water and medicines"
+    },
+    {
+     "key": "C",
+     "text": "A list of families needing help to leave"
+    },
+    {
+     "key": "D",
+     "text": "No new houses in the flood zone"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Land-use rules that allow no settlement in high-risk zones avoid the harm outright: prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "drills ready people: preparedness"
+    },
+    {
+     "key": "B",
+     "rationale": "stockpiles are preparedness"
+    },
+    {
+     "key": "C",
+     "rationale": "evacuation lists are preparedness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The disaster cycle: prevention, preparedness, response, recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1761",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A landslide blocks the only road in one barangay of a town; no other barangay is hit. The provincial nurse is asked which body leads the response. What should she answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The municipal disaster council"
+    },
+    {
+     "key": "B",
+     "text": "The Barangay Development Council"
+    },
+    {
+     "key": "C",
+     "text": "The provincial disaster council"
+    },
+    {
+     "key": "D",
+     "text": "The Office of Civil Defense"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When one barangay is affected, its Barangay Development Council leads; higher levels support.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the town leads when two or more barangays are hit"
+    },
+    {
+     "key": "C",
+     "rationale": "the province leads when two or more towns are hit"
+    },
+    {
+     "key": "D",
+     "rationale": "civil defense administers the national program"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1763",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A municipal health nurse says the national council should take over every response so the barangays need not prepare. How should her supervisor judge this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wrong: local units respond first and higher levels support"
+    },
+    {
+     "key": "B",
+     "text": "Right: the national council leads every disaster"
+    },
+    {
+     "key": "C",
+     "text": "Right: barangays have no role once a disaster starts"
+    },
+    {
+     "key": "D",
+     "text": "Wrong: only the province may lead a response"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The law makes local government units the first responders, with national and intermediate councils in support.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the national council leads only when two or more regions are hit"
+    },
+    {
+     "key": "C",
+     "rationale": "the barangay council leads when one barangay is hit"
+    },
+    {
+     "key": "D",
+     "rationale": "the lead depends on how many areas are hit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1766",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A barangay official says the children's emergency program starts only after the DOH approves it. How should the nurse judge this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wrong: DSWD's program starts once a calamity is declared"
+    },
+    {
+     "key": "B",
+     "text": "Right: the DOH writes and approves the program"
+    },
+    {
+     "key": "C",
+     "text": "Right: the program starts after the school year ends"
+    },
+    {
+     "key": "D",
+     "text": "Wrong: the barangay alone writes the program"
+    }
+   ],
+   "answer": "A",
+   "rationale": "DSWD formulates the Comprehensive Emergency Program for Children, implemented right after a state of calamity is declared.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "DOH provides health needs, not the program"
+    },
+    {
+     "key": "C",
+     "rationale": "the school year has no link"
+    },
+    {
+     "key": "D",
+     "rationale": "DSWD formulates it, not the barangay"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting children in disasters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1768",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a home visit before typhoon season, Nurse Cora notes that a family's house is made of light materials and they did not hear the last warning. What do these findings show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Exposure"
+    },
+    {
+     "key": "B",
+     "text": "Capacity"
+    },
+    {
+     "key": "C",
+     "text": "Hazard"
+    },
+    {
+     "key": "D",
+     "text": "Vulnerability"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Poor construction and lack of public information make people easily damaged: vulnerability.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "exposure is being in the hazard's path"
+    },
+    {
+     "key": "B",
+     "rationale": "capacity is a strength, not a weakness"
+    },
+    {
+     "key": "C",
+     "rationale": "the hazard is the typhoon"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.5",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a disaster? Hazard, exposure, vulnerability and capacity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1769",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lea checks that a church shelter is safe and then sees a man pacing and crying near the door. What should she do next in psychological first aid?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him a list of hotlines and leave"
+    },
+    {
+     "key": "B",
+     "text": "Ask him to tell the whole story"
+    },
+    {
+     "key": "C",
+     "text": "Refer him to a psychiatrist at once"
+    },
+    {
+     "key": "D",
+     "text": "Approach him and ask what he needs"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After looking comes listening: approach, ask about needs, help him feel calm.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "linking before listening skips his needs"
+    },
+    {
+     "key": "B",
+     "rationale": "a detailed story is debriefing"
+    },
+    {
+     "key": "C",
+     "rationale": "distress alone is not an urgent referral"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.25",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1770",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After a bombing drill, the incident team sees that most tagged victims are green. A new volunteer worries the tagging was wrong. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is expected: green is usually the largest group"
+    },
+    {
+     "key": "B",
+     "text": "It is wrong: most victims should be red"
+    },
+    {
+     "key": "C",
+     "text": "It is wrong: yellow is always the largest group"
+    },
+    {
+     "key": "D",
+     "text": "It is expected: black is usually the largest group"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In multi-casualty disasters, green-tagged patients usually make up the greatest number.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "red is for immediate threats, usually fewer"
+    },
+    {
+     "key": "C",
+     "rationale": "yellow is not the usual majority"
+    },
+    {
+     "key": "D",
+     "rationale": "black is for the dead or not expected to survive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1772",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A town's health office plans its mass-casualty triage training for barangay responders. Which plan matches the goal of triage?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat each victim fully before moving to the next"
+    },
+    {
+     "key": "B",
+     "text": "Treat victims in the order they arrive at the collection area"
+    },
+    {
+     "key": "C",
+     "text": "Sort victims by severity and reassess, to save the most lives"
+    },
+    {
+     "key": "D",
+     "text": "Send all victims to the hospital before any sorting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Triage sorts by severity to do the greatest good for the greatest number, with minimal field treatment and reassessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "full treatment of one delays the rest"
+    },
+    {
+     "key": "B",
+     "rationale": "arrival order ignores severity"
+    },
+    {
+     "key": "D",
+     "rationale": "transport before sorting skips the first step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.932",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1774",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the difference between disaster prevention and disaster mitigation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prevention happens after a disaster; mitigation before it"
+    },
+    {
+     "key": "B",
+     "text": "Prevention is done by the DOH; mitigation by the barangay"
+    },
+    {
+     "key": "C",
+     "text": "Prevention is for floods; mitigation is for earthquakes"
+    },
+    {
+     "key": "D",
+     "text": "Prevention avoids the harm outright; mitigation lessens it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The law defines prevention as outright avoidance of harm and mitigation as lessening or limiting it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "both happen before the event"
+    },
+    {
+     "key": "B",
+     "rationale": "the law assigns no such split"
+    },
+    {
+     "key": "C",
+     "rationale": "both apply to any hazard"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The disaster cycle: prevention, preparedness, response, recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1778",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay hall holds 150 evacuees. At the minimum of 20 litres per person per day, how much safe water is needed daily?",
+   "options": [
+    {
+     "key": "A",
+     "text": "450 litres"
+    },
+    {
+     "key": "B",
+     "text": "1,125 litres"
+    },
+    {
+     "key": "C",
+     "text": "3,000 litres"
+    },
+    {
+     "key": "D",
+     "text": "7,500 litres"
+    }
+   ],
+   "answer": "C",
+   "rationale": "One hundred fifty people times twenty litres is three thousand litres a day.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that uses 3 litres, drinking only"
+    },
+    {
+     "key": "B",
+     "rationale": "that uses 7.5 litres, the survival minimum"
+    },
+    {
+     "key": "D",
+     "rationale": "that uses 50 litres per person"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1780",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under Republic Act 10121, who chairs a city or municipal disaster risk reduction and management council?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The municipal health officer"
+    },
+    {
+     "key": "B",
+     "text": "The local civil defense officer"
+    },
+    {
+     "key": "C",
+     "text": "The president of the barangay captains' league"
+    },
+    {
+     "key": "D",
+     "text": "The local chief executive"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The local chief executive, the governor or mayor, chairs the local council.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the health office head is a member"
+    },
+    {
+     "key": "B",
+     "rationale": "civil defense officers chair the regional councils"
+    },
+    {
+     "key": "C",
+     "rationale": "barangay captains are not named as chairs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1783",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Floods damage three barangays of one municipality, and the mayor's office calls the rural health unit nurse to a meeting. Which council is leading the response?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Each Barangay Development Council separately"
+    },
+    {
+     "key": "B",
+     "text": "The provincial disaster council"
+    },
+    {
+     "key": "C",
+     "text": "The municipal disaster council"
+    },
+    {
+     "key": "D",
+     "text": "The regional disaster council"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When two or more barangays are affected, the city or municipal council leads.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "barangay councils lead only when one barangay is hit"
+    },
+    {
+     "key": "B",
+     "rationale": "the province leads when two or more towns are hit"
+    },
+    {
+     "key": "D",
+     "rationale": "the region leads when two or more provinces are hit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1784",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why may a victim with extensive burns be tagged black in a mass-casualty event but treated first in a normal emergency room?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Burns are never treated during disasters"
+    },
+    {
+     "key": "B",
+     "text": "Black tags go to victims found first"
+    },
+    {
+     "key": "C",
+     "text": "Normal emergency rooms use black tags too"
+    },
+    {
+     "key": "D",
+     "text": "Scarce resources must save the most lives"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Limited resources must save as many lives as possible; usual triage has no expectant group.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "burns are treated when they are survivable with the resources"
+    },
+    {
+     "key": "B",
+     "rationale": "arrival order does not decide the tag"
+    },
+    {
+     "key": "C",
+     "rationale": "usual triage has no expectant category"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1788",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay council asks Nurse Cora which of four projects would most directly build the community's capacity before the rainy season. Which should she name?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Counting the houses on the riverbank"
+    },
+    {
+     "key": "B",
+     "text": "Buying rain gauges for the weather bureau"
+    },
+    {
+     "key": "C",
+     "text": "Listing houses made of light materials"
+    },
+    {
+     "key": "D",
+     "text": "Training volunteers in first aid and rescue"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Capacity is the strengths and resources that reduce risk, such as trained people and skills.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "counting houses measures exposure"
+    },
+    {
+     "key": "B",
+     "rationale": "rain gauges watch the hazard"
+    },
+    {
+     "key": "C",
+     "rationale": "a list identifies vulnerability, it builds no strength"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is a disaster? Hazard, exposure, vulnerability and capacity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1790",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "At a shelter, Nurse Lea hears a trained volunteer assure a survivor that his house will be rebuilt next month. How should she judge this response?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wrong: it is a false promise"
+    },
+    {
+     "key": "B",
+     "text": "Right: it gives the survivor hope"
+    },
+    {
+     "key": "C",
+     "text": "Right: reassurance is the main goal"
+    },
+    {
+     "key": "D",
+     "text": "Wrong: volunteers may not speak to survivors"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The guide says not to make false promises or give false reassurance.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "hope must not rest on false information"
+    },
+    {
+     "key": "C",
+     "rationale": "practical help and honest information are the aims"
+    },
+    {
+     "key": "D",
+     "rationale": "trained volunteers may give PFA"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.22, p.10",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1792",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to the WHO technical note on water in emergencies, about how much safe water per person per day is the minimum for basic health and hygiene?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3 litres"
+    },
+    {
+     "key": "B",
+     "text": "7.5 litres"
+    },
+    {
+     "key": "C",
+     "text": "20 litres"
+    },
+    {
+     "key": "D",
+     "text": "50 litres"
+    }
+   ],
+   "answer": "C",
+   "rationale": "About twenty litres per person per day is the minimum for health and hygiene.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "3 litres covers drinking and food only"
+    },
+    {
+     "key": "B",
+     "rationale": "7.5 litres is the low end of survival"
+    },
+    {
+     "key": "D",
+     "rationale": "50 litres is far above the emergency minimum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1793",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Hours after a typhoon, the rural health unit nurse reaches a shelter of 200 families where children drink from an open pail. A mother asks for milk and a man for his tablets. What comes first for the whole shelter?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Safe water and sanitation"
+    },
+    {
+     "key": "B",
+     "text": "Milk for the mother's baby"
+    },
+    {
+     "key": "C",
+     "text": "The man's maintenance tablets"
+    },
+    {
+     "key": "D",
+     "text": "A census of the families"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Unsafe water is the first cause of illness in displaced people; it comes first for the whole shelter.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "one infant's need is right but for one person"
+    },
+    {
+     "key": "C",
+     "rationale": "one man's need is right but for one person"
+    },
+    {
+     "key": "D",
+     "rationale": "a census can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Worked case: the first 24 hours after a typhoon in a coastal barangay",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1795",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A municipal nurse inspects a school used as an evacuation centre. Which finding most needs correction under the DOH policy on water and sanitation in emergencies?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A child-friendly corner with mats"
+    },
+    {
+     "key": "B",
+     "text": "One shared toilet room for women and men"
+    },
+    {
+     "key": "C",
+     "text": "Handwashing stations near the kitchen"
+    },
+    {
+     "key": "D",
+     "text": "A priority lane for older people"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Evacuation centres need gender-sensitive latrines and bathing cubicles; a shared room is the gap.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a child-friendly space is required"
+    },
+    {
+     "key": "C",
+     "rationale": "handwashing facilities are required"
+    },
+    {
+     "key": "D",
+     "rationale": "priority lanes are required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH AO 2020-0032, National Policy on WASH in Emergencies and Disasters",
+     "page": "p.8",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1797",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Mila of a provincial health office is planning the health response for future evacuation centres. Which plan follows the DOH Health Cluster?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plan medical care and leave the rest to families"
+    },
+    {
+     "key": "B",
+     "text": "Plan relief goods and leave health to hospitals"
+    },
+    {
+     "key": "C",
+     "text": "Plan mental health care for after the centre closes"
+    },
+    {
+     "key": "D",
+     "text": "Plan WASH, nutrition, mental health support and medical care"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH-led Health Cluster covers WASH, nutrition in emergencies, mental health and psychosocial services, and medical and public health.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "medical care alone leaves out three services"
+    },
+    {
+     "key": "B",
+     "rationale": "relief goods alone are not the health response"
+    },
+    {
+     "key": "C",
+     "rationale": "mental health is part of the response, not only later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH AO 2020-0032, National Policy on WASH in Emergencies and Disasters",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health in the evacuation centre",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1799",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a school used as a shelter, Nurse Celia finds a boy of eight alone; a man she does not know offers to take him home. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let the man take him if the boy agrees"
+    },
+    {
+     "key": "B",
+     "text": "Ask the boy to wait by the school gate"
+    },
+    {
+     "key": "C",
+     "text": "Keep him safe; refer for family tracing"
+    },
+    {
+     "key": "D",
+     "text": "Post the boy's photo on social media"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An unaccompanied child is protected and referred for family tracing and reunification.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the man is unverified"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting alone exposes him to harm"
+    },
+    {
+     "key": "D",
+     "rationale": "posting his photo exposes a child's data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting children in disasters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1803",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A typhoon damages towns in two different provinces of the same region. A regional health office nurse asks which council now coordinates. What is the answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The national disaster council"
+    },
+    {
+     "key": "B",
+     "text": "Each provincial disaster council"
+    },
+    {
+     "key": "C",
+     "text": "The regional disaster council"
+    },
+    {
+     "key": "D",
+     "text": "Each municipal disaster council"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When two or more provinces are affected, the regional council takes the lead.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the national council leads when two or more regions are hit"
+    },
+    {
+     "key": "B",
+     "rationale": "provinces lead when two or more of their towns are hit"
+    },
+    {
+     "key": "D",
+     "rationale": "towns lead when their barangays are hit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Philippine disaster law and who leads at each level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1806",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the WHO guide advise against asking survivors to recount the disaster in detail?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Survivors forget the details quickly"
+    },
+    {
+     "key": "B",
+     "text": "Only psychiatrists may hear the story"
+    },
+    {
+     "key": "C",
+     "text": "The story must be told to the police first"
+    },
+    {
+     "key": "D",
+     "text": "Psychological debriefing has been found ineffective"
+    }
+   ],
+   "answer": "D",
+   "rationale": "PFA is an alternative to psychological debriefing, which has been found ineffective and is not recommended.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "memory is not the reason given"
+    },
+    {
+     "key": "B",
+     "rationale": "PFA is not only for professionals"
+    },
+    {
+     "key": "C",
+     "rationale": "the police are not part of PFA"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.10",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1807",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ramon tagged a woman yellow for a large wound. Fifteen minutes later she is pale, confused and her pulse is weak. What should he do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the yellow tag already on her"
+    },
+    {
+     "key": "B",
+     "text": "Reassess and retag her red"
+    },
+    {
+     "key": "C",
+     "text": "Retag her black as she is getting worse"
+    },
+    {
+     "key": "D",
+     "text": "Move her to the green area"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Victims are reassessed; signs of shock make her red.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tags change as the condition changes"
+    },
+    {
+     "key": "C",
+     "rationale": "black is for those not expected to survive"
+    },
+    {
+     "key": "D",
+     "rationale": "green is for minor injuries"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    },
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.932",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1812",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit is planning psychosocial support for the next typhoon. Which plan follows the WHO guide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Train volunteers in look, listen and link"
+    },
+    {
+     "key": "B",
+     "text": "Hold group debriefings where all retell the event"
+    },
+    {
+     "key": "C",
+     "text": "Let only psychiatrists talk to survivors"
+    },
+    {
+     "key": "D",
+     "text": "Wait three months, then screen everyone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Trained helpers give PFA with look, listen and link, and refer those who need advanced support at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "debriefing is not recommended"
+    },
+    {
+     "key": "C",
+     "rationale": "PFA is not only for professionals"
+    },
+    {
+     "key": "D",
+     "rationale": "PFA is given early, not months later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.25, p.12",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Psychosocial support after a disaster",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1813",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two months before the rainy season, the municipal nurse holds an evacuation drill at a riverside school and checks the medicine stockpile. Which phase is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Response"
+    },
+    {
+     "key": "B",
+     "text": "Rehabilitation"
+    },
+    {
+     "key": "C",
+     "text": "Preparedness"
+    },
+    {
+     "key": "D",
+     "text": "Mitigation"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Drills and stockpiles before an expected event are preparedness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "response happens during or right after the event"
+    },
+    {
+     "key": "B",
+     "rationale": "rehabilitation restores normal functioning after"
+    },
+    {
+     "key": "D",
+     "rationale": "mitigation lessens harm, as with stronger buildings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The disaster cycle: prevention, preparedness, response, recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1815",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After landfall, only Barangay San Isidro reports damage. The town's disaster officer wants to take over the response. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The town council leads every response"
+    },
+    {
+     "key": "B",
+     "text": "The barangay council leads; the town supports"
+    },
+    {
+     "key": "C",
+     "text": "The province should lead from the start"
+    },
+    {
+     "key": "D",
+     "text": "No council leads until damage is assessed"
+    }
+   ],
+   "answer": "B",
+   "rationale": "One barangay affected: its Barangay Development Council leads; higher levels support.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the town leads when two or more barangays are hit"
+    },
+    {
+     "key": "C",
+     "rationale": "the province leads when two or more towns are hit"
+    },
+    {
+     "key": "D",
+     "rationale": "the lead is set by the area hit, not delayed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: the first 24 hours after a typhoon in a coastal barangay",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1816",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In the first day after a typhoon, the nurse meets a man pale with heavy bleeding, a girl of five alone in the shelter, and a man who says he wants to die. Which one needs the nurse first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The girl alone in the shelter"
+    },
+    {
+     "key": "B",
+     "text": "The man who says he wants to die"
+    },
+    {
+     "key": "C",
+     "text": "The man in shock from blood loss"
+    },
+    {
+     "key": "D",
+     "text": "All three at the same time"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Shock from bleeding is an immediate threat to life and comes first; the others need urgent help next.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a lone child needs protection and referral, after the life threat"
+    },
+    {
+     "key": "B",
+     "rationale": "he needs urgent referral, but bleeding kills sooner"
+    },
+    {
+     "key": "D",
+     "rationale": "one nurse cannot act on all three at once"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    },
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.12",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Worked case: the first 24 hours after a typhoon in a coastal barangay",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1818",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "At hour 16, a second barangay of the same town reports flooding. The barangay captain says his council still leads. How should the nurse judge this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wrong: the municipal council now leads"
+    },
+    {
+     "key": "B",
+     "text": "Right: the first barangay keeps the lead"
+    },
+    {
+     "key": "C",
+     "text": "Wrong: the national council now leads"
+    },
+    {
+     "key": "D",
+     "text": "Right: each barangay leads its own response"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Two or more barangays affected: the city or municipal council takes the lead.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the lead moves up when more barangays are hit"
+    },
+    {
+     "key": "C",
+     "rationale": "the national council leads for two or more regions"
+    },
+    {
+     "key": "D",
+     "rationale": "the town coordinates when two or more are hit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: the first 24 hours after a typhoon in a coastal barangay",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1820",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the Children's Emergency Relief and Protection Act, what is a separated child?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A child with no parent, relative or responsible adult"
+    },
+    {
+     "key": "B",
+     "text": "A child away from both parents but possibly with other relatives"
+    },
+    {
+     "key": "C",
+     "text": "A child whose family cannot be found or care for her"
+    },
+    {
+     "key": "D",
+     "text": "A child with a developmental or physical disability"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Separated children are away from both parents or their usual caregiver but not necessarily from other relatives.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that describes an unaccompanied child"
+    },
+    {
+     "key": "C",
+     "rationale": "that describes an orphaned child"
+    },
+    {
+     "key": "D",
+     "rationale": "that describes a child with special needs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting children in disasters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1821",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a triage drill, a man screams with a bent but closed arm fracture while another lies quiet, pale and gurgling. Whom does the nurse tag red?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The screaming man with the bent arm"
+    },
+    {
+     "key": "B",
+     "text": "Both men equally"
+    },
+    {
+     "key": "C",
+     "text": "Neither until a doctor comes"
+    },
+    {
+     "key": "D",
+     "text": "The quiet man with the gurgling breaths"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A blocked airway is red; a closed fracture can wait, and screaming shows an open airway.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the loudest is not always red"
+    },
+    {
+     "key": "B",
+     "rationale": "sorting means different tags"
+    },
+    {
+     "key": "C",
+     "rationale": "triage does not wait for a doctor"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traps: disaster triage, school screening and reporting duty",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1823",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town plans to house evacuees in a school's classrooms although the gymnasium is still half empty. What should the municipal nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Classrooms first, since they have doors"
+    },
+    {
+     "key": "B",
+     "text": "The principal's office and library first"
+    },
+    {
+     "key": "C",
+     "text": "Classrooms of the oldest pupils first"
+    },
+    {
+     "key": "D",
+     "text": "Gym and open spaces first; classrooms last"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The law puts gyms and open spaces first and classrooms only as a last resort.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "classrooms are the last resort"
+    },
+    {
+     "key": "B",
+     "rationale": "offices are not named as first-use spaces"
+    },
+    {
+     "key": "C",
+     "rationale": "any classroom is still a classroom"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting children in disasters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1825",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse delays reporting a measles case because the mother asks for privacy. How should her supervisor judge this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Right: privacy comes first here"
+    },
+    {
+     "key": "B",
+     "text": "Right: reports need the family's consent"
+    },
+    {
+     "key": "C",
+     "text": "Wrong: she should post the case publicly"
+    },
+    {
+     "key": "D",
+     "text": "Wrong: the law requires the report on time"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Notifiable diseases must be reported accurately and immediately; privacy law allows it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "privacy does not block a legal duty"
+    },
+    {
+     "key": "B",
+     "rationale": "consent is not required for legal reporting"
+    },
+    {
+     "key": "C",
+     "rationale": "reporting goes through official channels, not public posting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11332, Mandatory Reporting of Notifiable Diseases Act, 2019",
+     "page": "p.4",
+     "origin": "philippine"
+    },
+    {
+     "name": "2020 Revised IRR of RA 11332, DOH",
+     "page": "p.14",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: disaster triage, school screening and reporting duty",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1826",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Celia runs the health area of an evacuation centre with limited supplies. Which group should she give priority for health and nutrition services under the children's emergency law?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Adult men who will rebuild the houses"
+    },
+    {
+     "key": "B",
+     "text": "Teenagers who are helping with relief work"
+    },
+    {
+     "key": "C",
+     "text": "Older children who are attending school"
+    },
+    {
+     "key": "D",
+     "text": "Pregnant women, lactating mothers, newborns and under-fives"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The law gives priority to pregnant women, lactating mothers, newborns, children under five and children with special needs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "working adults are not the priority group named"
+    },
+    {
+     "key": "B",
+     "rationale": "teen helpers are not the named group"
+    },
+    {
+     "key": "C",
+     "rationale": "school-age children are not the first priority named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting children in disasters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1830",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A child of six is found not breathing but with a pulse at a collapsed school. Using JumpSTART, what should the responder do before assigning a tag?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Open the airway; give five rescue breaths"
+    },
+    {
+     "key": "B",
+     "text": "Tag the child black at once"
+    },
+    {
+     "key": "C",
+     "text": "Carry the child to the ambulance first"
+    },
+    {
+     "key": "D",
+     "text": "Check the child's capillary refill first"
+    }
+   ],
+   "answer": "A",
+   "rationale": "JumpSTART: open the airway and give five rescue breaths; breathing resumes is red, continued apnea is black.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "tagging black skips the rescue breaths"
+    },
+    {
+     "key": "C",
+     "rationale": "transport before the breaths skips the first step"
+    },
+    {
+     "key": "D",
+     "rationale": "breathing comes before circulation checks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.934",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Triage in a mass-casualty event",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1834",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On the night a river overflows, the barangay rescues families by boat and distributes food and dry clothes at the chapel. Which phase of disaster management is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Recovery"
+    },
+    {
+     "key": "B",
+     "text": "Response"
+    },
+    {
+     "key": "C",
+     "text": "Preparedness"
+    },
+    {
+     "key": "D",
+     "text": "Prevention"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Emergency services and relief during or right after the disaster are response.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "recovery restores and rebuilds later"
+    },
+    {
+     "key": "C",
+     "rationale": "preparedness happens before the event"
+    },
+    {
+     "key": "D",
+     "rationale": "prevention avoids the harm in advance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10121, Philippine Disaster Risk Reduction and Management Act, 2010",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The disaster cycle: prevention, preparedness, response, recovery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1837",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why may a nurse report a notifiable disease without the patient's consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nurses may share any patient's health data"
+    },
+    {
+     "key": "B",
+     "text": "Consent is never needed from adult patients"
+    },
+    {
+     "key": "C",
+     "text": "A law requires it; privacy law allows it"
+    },
+    {
+     "key": "D",
+     "text": "The barangay captain has approved the report"
+    }
+   ],
+   "answer": "C",
+   "rationale": "RA 11332 requires reporting, and the Data Privacy Act allows processing provided for by law.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sharing is limited to legal grounds"
+    },
+    {
+     "key": "B",
+     "rationale": "consent is often needed"
+    },
+    {
+     "key": "D",
+     "rationale": "a captain's approval is not a ground"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11332, Mandatory Reporting of Notifiable Diseases Act, 2019",
+     "page": "p.4",
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: disaster triage, school screening and reporting duty",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1839",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A coastal town is writing its health plan for the first 24 hours after a typhoon. Which order of nursing priorities fits the lessons?",
+   "options": [
+    {
+     "key": "A",
+     "text": "PFA, then triage, then water, then children"
+    },
+    {
+     "key": "B",
+     "text": "Water, then triage, then PFA, then children"
+    },
+    {
+     "key": "C",
+     "text": "Triage, then water and sanitation, then children, then PFA"
+    },
+    {
+     "key": "D",
+     "text": "Children, then PFA, then water, then triage"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Life-threatening injuries come first, then the shelter's water and sanitation, then child protection and psychosocial care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "PFA before triage puts the right action in the wrong order"
+    },
+    {
+     "key": "B",
+     "rationale": "water before triage delays life-saving care"
+    },
+    {
+     "key": "D",
+     "rationale": "triage last delays life-saving care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.932",
+     "origin": "us_open"
+    },
+    {
+     "name": "WHO Psychological First Aid: Guide for Field Workers, 2011",
+     "page": "p.25",
+     "origin": "who"
+    },
+    {
+     "name": "WHO Technical Note 9, How much water is needed in emergencies",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Worked case: the first 24 hours after a typhoon in a coastal barangay",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1842",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-F",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A girl reads well with her left eye but only 1 of 5 symbols with her right. The teacher wants to pass her. What should the nurse say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pass her: one good eye is enough"
+    },
+    {
+     "key": "B",
+     "text": "Tell the parents she is blind in one eye"
+    },
+    {
+     "key": "C",
+     "text": "Retest her next year with the class"
+    },
+    {
+     "key": "D",
+     "text": "Refer her: each eye must pass on its own"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Each eye is tested alone; reading less than half with one eye is a refer result, not a diagnosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one good eye is not a pass"
+    },
+    {
+     "key": "B",
+     "rationale": "a refer result is not a diagnosis"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Vision and Hearing Screening for School-Age Children, 2024",
+     "page": "p.28, p.21",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Traps: disaster triage, school screening and reporting duty",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

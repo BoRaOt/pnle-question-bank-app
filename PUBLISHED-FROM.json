@@ -1,0 +1,281 @@
+{
+ "app": "PNLE Question Bank",
+ "source_commit": "866b135664afcdedfbdc15a9828fa6b275e64e23",
+ "date": "2026-11-29",
+ "tool_version": "app_export 1.0",
+ "questions": 5918,
+ "per_subject": {
+  "NP1": 2767,
+  "NP2": 829,
+  "NP3": 796,
+  "NP4": 715,
+  "NP5": 811
+ },
+ "retired_duplicates": 43,
+ "excluded": {
+  "count": 43,
+  "why": "left out because a quality check failed; they are fixed in the private bank before a later export",
+  "list": [
+   {
+    "id": "Q-NP1-0145",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-0250",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-0331",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-0350",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-0351",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-0352",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-0398",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1009",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1024",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1066",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1089",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1093",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1268",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1269",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1300",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1314",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1315",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1337",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1353",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1359",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-1383",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP1-2293",
+    "checks_failed": [
+     "originality check"
+    ]
+   },
+   {
+    "id": "Q-NP4-0672",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0001",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0003",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0090",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0094",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0103",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0105",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0205",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0404",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0405",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0406",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0407",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0409",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0424",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0425",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0426",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0584",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0603",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0606",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0624",
+    "checks_failed": [
+     "wording rules"
+    ]
+   },
+   {
+    "id": "Q-NP5-0837",
+    "checks_failed": [
+     "wording rules"
+    ]
+   }
+  ]
+ },
+ "not_written": 0,
+ "pictures": 0
+}

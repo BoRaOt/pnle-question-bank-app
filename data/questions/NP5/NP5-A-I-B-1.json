@@ -1,0 +1,384 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-B-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0102",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains why antipsychotics that block dopamine reduce hallucinations?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Excess dopamine is linked to psychosis"
+    },
+    {
+     "key": "B",
+     "text": "Blocking dopamine raises serotonin directly"
+    },
+    {
+     "key": "C",
+     "text": "Dopamine controls only body movement and posture"
+    },
+    {
+     "key": "D",
+     "text": "Low dopamine causes psychosis"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Raised dopamine activity is tied to psychosis and mania, while low dopamine is tied to depression, attention problems and Parkinson's disease.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not the mechanism"
+    },
+    {
+     "key": "C",
+     "rationale": "it has many roles, including reward"
+    },
+    {
+     "key": "D",
+     "rationale": "low dopamine is linked to depression and Parkinson's"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.125",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemical messengers and mental disorder",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0202",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains the role of the amygdala in mental health?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It produces cortisol directly"
+    },
+    {
+     "key": "B",
+     "text": "It controls voluntary movement of the limbs"
+    },
+    {
+     "key": "C",
+     "text": "It interprets vision"
+    },
+    {
+     "key": "D",
+     "text": "It handles fear and emotional memory"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The amygdala forms and encodes memories, especially emotionally charged ones such as trauma, and high stress can heighten its fear startle response.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the adrenal glands release cortisol"
+    },
+    {
+     "key": "B",
+     "rationale": "that is the motor cortex"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the occipital lobe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.127",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The brain and behaviour: lobes, the emotional brain and the stress axis",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0411",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gary is teaching Lorie, 35, with long-term stress, about her body's stress response at a clinic in Cavite. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cortisol lowers blood sugar during stress"
+    },
+    {
+     "key": "B",
+     "text": "Cortisol released in stress mobilises glucose for energy"
+    },
+    {
+     "key": "C",
+     "text": "The stress response uses only the nerves, not hormones"
+    },
+    {
+     "key": "D",
+     "text": "Cortisol is released by the thyroid gland"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In the stress axis, ACTH travels to the adrenal glands, which release cortisol; cortisol mobilises glucose for energy and enhances the body's stress response.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it raises available glucose"
+    },
+    {
+     "key": "C",
+     "rationale": "it involves the hormone axis"
+    },
+    {
+     "key": "D",
+     "rationale": "it comes from the adrenal glands"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.130",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The brain and behaviour: lobes, the emotional brain and the stress axis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0412",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are medicines that raise serotonin used in depression?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lower serotonin may lead to depressive states"
+    },
+    {
+     "key": "B",
+     "text": "Serotonin blocks dopamine in the brain"
+    },
+    {
+     "key": "C",
+     "text": "High serotonin causes depression"
+    },
+    {
+     "key": "D",
+     "text": "Serotonin controls only digestion"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Serotonin helps regulate mood, sleep and pain; when it falls, depression, weight gain, sedation and pain may follow.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "high levels cause anxiety, not depression"
+    },
+    {
+     "key": "D",
+     "rationale": "it also regulates mood and sleep"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.125",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemical messengers and mental disorder",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0414",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which lobe of the brain takes part in reasoning, movement, emotion and speech?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Parietal lobe"
+    },
+    {
+     "key": "B",
+     "text": "Temporal lobe"
+    },
+    {
+     "key": "C",
+     "text": "Frontal lobe"
+    },
+    {
+     "key": "D",
+     "text": "Occipital lobe"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The frontal lobe takes part in reasoning, movement, emotion and language; it holds the motor cortex, the prefrontal cortex and Broca's area.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it processes body sensation"
+    },
+    {
+     "key": "B",
+     "rationale": "it processes hearing and memory"
+    },
+    {
+     "key": "D",
+     "rationale": "it processes vision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.101",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The brain and behaviour: lobes, the emotional brain and the stress axis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0428",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Oscar, 55, has a frontal lobe injury after a road accident. His family reports he now acts on impulse and makes poor decisions. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ignore it, since only movement is affected"
+    },
+    {
+     "key": "B",
+     "text": "Keep him safe and supervise risky activities"
+    },
+    {
+     "key": "C",
+     "text": "Teach him complex new routines at once"
+    },
+    {
+     "key": "D",
+     "text": "Tell the family his behaviour is deliberate"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The frontal lobe handles reasoning and higher-level cognition through the prefrontal cortex, so injury can impair judgement, and safety and supervision come first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the frontal lobe also controls reasoning"
+    },
+    {
+     "key": "C",
+     "rationale": "higher reasoning is impaired"
+    },
+    {
+     "key": "D",
+     "rationale": "it reflects brain injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.101",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The brain and behaviour: lobes, the emotional brain and the stress axis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0429",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which neurotransmitter is the main inhibitory amino acid in the brain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Acetylcholine"
+    },
+    {
+     "key": "B",
+     "text": "Glutamate"
+    },
+    {
+     "key": "C",
+     "text": "GABA"
+    },
+    {
+     "key": "D",
+     "text": "Dopamine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "GABA (gamma-aminobutyric acid) is a chief inhibitory amino acid messenger in the brain that damps down sensory impulses.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it activates the neuromuscular junction"
+    },
+    {
+     "key": "B",
+     "rationale": "it is mostly excitatory"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a monoamine linked to reward"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.125",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemical messengers and mental disorder",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-B-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0060",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a provincial hospital ICU, four clients are on vasoactive drips. Which client should the nurse check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cel, on a beta-blocker, with a pulse of 72"
+    },
+    {
+     "key": "B",
+     "text": "Bea, whose vasopressor site is swollen"
+    },
+    {
+     "key": "C",
+     "text": "Dan, on an inotrope, with a steady blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "Ana, on a nitrate, with a mild headache"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Vasopressors can cause extravasation and tissue necrosis at the IV site, so they are given through a large vein and the site is checked closely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is normal"
+    },
+    {
+     "key": "C",
+     "rationale": "this is stable"
+    },
+    {
+     "key": "D",
+     "rationale": "an expected side effect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1411",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Emergency heart medicines",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0156",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is cardiogenic shock?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shock from pump failure"
+    },
+    {
+     "key": "B",
+     "text": "Shock from infection"
+    },
+    {
+     "key": "C",
+     "text": "Shock from heavy blood loss"
+    },
+    {
+     "key": "D",
+     "text": "Shock from a spinal injury"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Cardiogenic shock is a life-threatening disorder in which injury to the heart muscle stops it pumping effectively, causing severe hypotension and poor perfusion.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is septic"
+    },
+    {
+     "key": "C",
+     "rationale": "that is hypovolaemic"
+    },
+    {
+     "key": "D",
+     "rationale": "that is neurogenic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1414",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiogenic shock",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0657",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can extra IV fluids harm a client in cardiogenic shock?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fluids cause bleeding"
+    },
+    {
+     "key": "B",
+     "text": "Fluids always raise blood pressure safely"
+    },
+    {
+     "key": "C",
+     "text": "Fluids slow the heart rate"
+    },
+    {
+     "key": "D",
+     "text": "Blood backs up into the lungs"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In cardiogenic shock, blood backs up into the pulmonary system, causing fluid overload and hypoxia, so treatment focuses on lowering cardiac workload rather than adding volume.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "they can overload a failing pump"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1414",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiogenic shock",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0676",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lando, 60, in cardiogenic shock, is started on an inotrope by IV infusion. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it as a quick push and leave"
+    },
+    {
+     "key": "B",
+     "text": "Give it through a small hand vein"
+    },
+    {
+     "key": "C",
+     "text": "Stop monitoring once it starts"
+    },
+    {
+     "key": "D",
+     "text": "Use a large vein and monitor closely"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Inotropes improve cardiac output by increasing contractility; they are given in a large vein, preferably central, with close heart rate, rhythm and blood pressure monitoring.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is titrated with close monitoring"
+    },
+    {
+     "key": "B",
+     "rationale": "a large vein is preferred"
+    },
+    {
+     "key": "C",
+     "rationale": "close monitoring is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1410",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiogenic shock",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-4",
+ "questions": [
+  {
+   "id": "Q-NP4-0253",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse do a whisper test during an ear assessment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To look at the eardrum"
+    },
+    {
+     "key": "B",
+     "text": "To check the client's balance"
+    },
+    {
+     "key": "C",
+     "text": "To screen the client's hearing"
+    },
+    {
+     "key": "D",
+     "text": "To find wax in the ear canal"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A simple whisper test or a tuning fork is used to assess hearing; the eardrum and canal are viewed with an otoscope.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the eardrum is seen with an otoscope"
+    },
+    {
+     "key": "B",
+     "rationale": "balance is tested in other ways"
+    },
+    {
+     "key": "D",
+     "rationale": "wax is seen with an otoscope"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.763, p.762",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the ears and testing hearing",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0417",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During an ear check at a health centre in Lucena, an older man says one ear feels full and he hears less. The nurse sees hard wax blocking the canal. What should the nurse report or arrange?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wax removal by a trained health worker"
+    },
+    {
+     "key": "B",
+     "text": "An urgent ear operation"
+    },
+    {
+     "key": "C",
+     "text": "No action, since wax is normal"
+    },
+    {
+     "key": "D",
+     "text": "Cotton swabs for him to clean deeply at home"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Impacted earwax causes hearing loss and fullness; it is softened and removed by a trained health professional, and cotton swabs are not pushed into the ear.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "surgery is not the first step for wax"
+    },
+    {
+     "key": "C",
+     "rationale": "impacted wax causing symptoms needs care"
+    },
+    {
+     "key": "D",
+     "rationale": "cotton swabs push wax deeper"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.762",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the ears and testing hearing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0427",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Pedro, 78, has poor hearing and reads lips. What should the nurse do when talking with him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shout from the doorway so he hears every word"
+    },
+    {
+     "key": "B",
+     "text": "Speak quickly so the talk does not tire him"
+    },
+    {
+     "key": "C",
+     "text": "Face him and speak clearly with the mouth uncovered"
+    },
+    {
+     "key": "D",
+     "text": "Talk while writing notes with the face turned away"
+    }
+   ],
+   "answer": "C",
+   "rationale": "With a client who hears poorly, the nurse faces them, speaks clearly at a moderate pace, keeps the mouth uncovered for lip reading and uses written notes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "shouting from afar blocks lip reading"
+    },
+    {
+     "key": "B",
+     "rationale": "fast speech is harder to follow"
+    },
+    {
+     "key": "D",
+     "rationale": "a turned face blocks lip reading"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.772",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Talking with a person who hears poorly, hearing aids, and ear medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0429",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 75, has trouble hearing on the left. The nurse finds wax blocking that canal; the right ear is clear. How should the nurse classify the hearing loss in his left ear?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Conductive hearing loss"
+    },
+    {
+     "key": "B",
+     "text": "Sensorineural hearing loss"
+    },
+    {
+     "key": "C",
+     "text": "Hearing loss from ageing"
+    },
+    {
+     "key": "D",
+     "text": "Hearing loss from medicines"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Conductive hearing loss comes from blockage in the outer or middle ear, such as impacted wax or a perforated eardrum.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sensorineural loss comes from the inner ear or nerve"
+    },
+    {
+     "key": "C",
+     "rationale": "loss with ageing is sensorineural"
+    },
+    {
+     "key": "D",
+     "rationale": "medicine damage is sensorineural"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.265",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Talking with a person who hears poorly, hearing aids, and ear medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

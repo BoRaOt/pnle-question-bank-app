@@ -1,0 +1,1312 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-C-1-4",
+ "questions": [
+  {
+   "id": "Q-NP3-0033",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can kidney failure cause low calcium?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The failing kidneys make extra calcium"
+    },
+    {
+     "key": "B",
+     "text": "Low phosphorus pulls calcium out of blood"
+    },
+    {
+     "key": "C",
+     "text": "High phosphorus pushes calcium down"
+    },
+    {
+     "key": "D",
+     "text": "Kidney failure raises the vitamin D level"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Phosphorus is inversely related to calcium, so the high phosphorus of renal failure can result in hypocalcemia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they do not make calcium"
+    },
+    {
+     "key": "B",
+     "rationale": "the reverse is true"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not raise it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.511",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Phosphate and chloride imbalances",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0039",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Elmer, 55, has long-term alcohol use and low magnesium. He is going home. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid vegetables until he is better"
+    },
+    {
+     "key": "B",
+     "text": "Eat leafy greens, nuts and legumes"
+    },
+    {
+     "key": "C",
+     "text": "Use magnesium antacids as often as he likes"
+    },
+    {
+     "key": "D",
+     "text": "Drink a little beer daily for its minerals"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Alcohol use disorder often causes low magnesium; dietary sources include green leafy vegetables, citrus, peanut butter, almonds and legumes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are good sources"
+    },
+    {
+     "key": "C",
+     "rationale": "excess can cause high magnesium"
+    },
+    {
+     "key": "D",
+     "rationale": "alcohol causes the problem"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.512",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Magnesium imbalances",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0044",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lucero, 58, has cirrhosis with ascites and leg oedema. He wants to use a salt substitute and a herbal \"water pill\" from the market. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use both freely, since they are natural"
+    },
+    {
+     "key": "B",
+     "text": "Use the herbal pill instead of his diuretic"
+    },
+    {
+     "key": "C",
+     "text": "Check with his provider before using either product"
+    },
+    {
+     "key": "D",
+     "text": "Double his prescribed diuretic"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Treatment of fluid retention follows the cause, with sodium and fluid limits and prescribed diuretics; salt substitutes may contain potassium, so any product is checked with the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they may be harmful"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not a substitute"
+    },
+    {
+     "key": "D",
+     "rationale": "dose changes need an order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.501",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.244",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Oedema and fluid shifting into the wrong space",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0045",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan, 46, is a day after thyroid surgery. She reports tingling around her lips and in her fingers, and her face twitches when tapped. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report possible low calcium and put seizure precautions in place"
+    },
+    {
+     "key": "B",
+     "text": "Give her a warm drink and recheck later"
+    },
+    {
+     "key": "C",
+     "text": "Encourage her to talk to relieve stiffness"
+    },
+    {
+     "key": "D",
+     "text": "Apply ice to the incision"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Numbness and tingling of the lips and fingers and facial twitching on tapping (Chvostek's sign) are signs of acute hypocalcemia; seizure precautions are the main intervention.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this may be hypocalcemia"
+    },
+    {
+     "key": "C",
+     "rationale": "not the issue"
+    },
+    {
+     "key": "D",
+     "rationale": "not the priority"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.511",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.332",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Calcium imbalances",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0050",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Agustin, 66, with fluid overload, was given a diuretic and placed on fluid and sodium limits two days ago. Which finding shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His ankles are more swollen than before"
+    },
+    {
+     "key": "B",
+     "text": "His lung crackles are fewer and his weight is down"
+    },
+    {
+     "key": "C",
+     "text": "His blood pressure is higher and his pulse bounding"
+    },
+    {
+     "key": "D",
+     "text": "He is more short of breath lying down"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Fluid overload shows as edema, ascites, dyspnea and crackles; fewer crackles and weight loss after diuretics and restrictions show improvement.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "worsening edema means it is not working"
+    },
+    {
+     "key": "C",
+     "rationale": "these are excess signs"
+    },
+    {
+     "key": "D",
+     "rationale": "dyspnea points to overload"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.501",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fluid overload",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0138",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 66, takes digoxin and furosemide. His morning electrolyte panel shows a potassium below the normal range. What should the nurse do before the digoxin dose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hold it and report the low potassium"
+    },
+    {
+     "key": "B",
+     "text": "Give it, since potassium does not matter"
+    },
+    {
+     "key": "C",
+     "text": "Give a double dose of furosemide"
+    },
+    {
+     "key": "D",
+     "text": "Give it with a banana"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Low potassium increases digoxin's effect and can cause toxicity, and a low result is reported to the provider immediately.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "low potassium raises toxicity"
+    },
+    {
+     "key": "C",
+     "rationale": "this lowers potassium more"
+    },
+    {
+     "key": "D",
+     "rationale": "the dose should wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.232",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading the electrolyte panel",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0144",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jun, 28, has burns over a large part of his body after a kitchen fire. His airway and breathing have been checked. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Apply butter to the burns"
+    },
+    {
+     "key": "B",
+     "text": "Start fluid resuscitation as ordered"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the blisters to break"
+    },
+    {
+     "key": "D",
+     "text": "Give food by mouth first"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In burns, the ABCDE order is followed; after airway and breathing, circulation and fluid resuscitation take priority.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not part of care"
+    },
+    {
+     "key": "C",
+     "rationale": "this delays urgent care"
+    },
+    {
+     "key": "D",
+     "rationale": "feeding is not the priority"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.539",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Burns and fluid loss: an introduction",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0150",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Cathy reviews daily weights with a new nurse. Which statement by the new nurse shows correct understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Any scale will do as long as it is digital.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I weigh him on the same scale, at the same time, in similar clothes.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I weigh him whenever he is free.\""
+    },
+    {
+     "key": "D",
+     "text": "\"A one-kilogram change in a day is not worth reporting.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "Accurate daily weights use the same scale, the same time of day and similar clothing; a one-kilogram change in 24 hours is significant.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the same scale is used"
+    },
+    {
+     "key": "C",
+     "rationale": "timing must be the same"
+    },
+    {
+     "key": "D",
+     "rationale": "it is significant"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.523",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Measuring fluid balance: intake, output and daily weight",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0236",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do sodium and chloride levels tend to move in the same direction?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chloride is made from sodium"
+    },
+    {
+     "key": "B",
+     "text": "Both are stored in bones"
+    },
+    {
+     "key": "C",
+     "text": "The kidneys remove both only at night"
+    },
+    {
+     "key": "D",
+     "text": "Negative chloride is attracted to positive sodium"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Chloride is an anion attracted to sodium, a cation, so the two electrolytes have a direct relationship.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.336",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Phosphate and chloride imbalances",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0241",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ana, 30, lost a lot of fluid from vomiting and her blood pressure is low. Which IV fluid should the nurse expect to start first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.45% saline"
+    },
+    {
+     "key": "B",
+     "text": "3% saline"
+    },
+    {
+     "key": "C",
+     "text": "Plain sterile water"
+    },
+    {
+     "key": "D",
+     "text": "0.9% normal saline"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Isotonic solutions such as 0.9 percent saline stay in the vessels and are used for fluid volume deficit to raise blood pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is hypotonic"
+    },
+    {
+     "key": "B",
+     "rationale": "it is hypertonic"
+    },
+    {
+     "key": "C",
+     "rationale": "not an IV fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.504",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "IV fluids: isotonic, hypotonic and hypertonic",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0242",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Ditas, 80, with kidney failure, takes a magnesium laxative daily. She is now lethargic with weak reflexes and a slow pulse. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a double dose for her constipation"
+    },
+    {
+     "key": "B",
+     "text": "Encourage her to sleep more"
+    },
+    {
+     "key": "C",
+     "text": "Hold the laxative and report possible high magnesium"
+    },
+    {
+     "key": "D",
+     "text": "Give a magnesium supplement"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypermagnesemia from renal failure or magnesium laxatives causes bradycardia, lethargy and hyporeflexia; magnesium-containing drugs are stopped.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this worsens the level"
+    },
+    {
+     "key": "B",
+     "rationale": "lethargy is a warning"
+    },
+    {
+     "key": "D",
+     "rationale": "she has too much"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.512",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Magnesium imbalances",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0247",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During rounds, Nurse Grace presses on Mr. Vidal's shin and the dent stays for a while. His ankles have swollen more since yesterday. What should she report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal skin elasticity"
+    },
+    {
+     "key": "B",
+     "text": "Worsening pitting oedema"
+    },
+    {
+     "key": "C",
+     "text": "Non-pitting oedema"
+    },
+    {
+     "key": "D",
+     "text": "A bruise on the shin"
+    }
+   ],
+   "answer": "B",
+   "rationale": "If pressing over a bony area leaves an indentation, the oedema is pitting; worsening swelling is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a lasting dent is not normal"
+    },
+    {
+     "key": "C",
+     "rationale": "a dent means pitting"
+    },
+    {
+     "key": "D",
+     "rationale": "a dent is not a bruise"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.531",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Oedema and fluid shifting into the wrong space",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0248",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Quijano, 70, has cancer that spread to his bones and has been in bed for weeks. He now has nausea, constipation, thirst and muscle weakness. What is the priority concern?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low calcium from a poor diet"
+    },
+    {
+     "key": "B",
+     "text": "High potassium from cancer"
+    },
+    {
+     "key": "C",
+     "text": "Low sodium from days of vomiting"
+    },
+    {
+     "key": "D",
+     "text": "High calcium released from the bones"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Prolonged immobility and many cancers release calcium from bone; hypercalcemia causes nausea, vomiting, constipation, thirst and muscle weakness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the picture fits high calcium"
+    },
+    {
+     "key": "B",
+     "rationale": "not this pattern"
+    },
+    {
+     "key": "C",
+     "rationale": "not this pattern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.511",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Calcium imbalances",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0420",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Sergio, 75, with heart failure, is receiving IV saline. He becomes short of breath, has crackles and bounding pulses. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Speed up the IV to raise his pressure"
+    },
+    {
+     "key": "B",
+     "text": "Lay him flat to rest"
+    },
+    {
+     "key": "C",
+     "text": "Give him water to drink"
+    },
+    {
+     "key": "D",
+     "text": "Slow the IV and notify the provider"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Too much isotonic fluid can cause fluid volume excess; dyspnea, crackles and bounding pulses are signs, so the infusion is slowed and the provider notified.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this worsens overload"
+    },
+    {
+     "key": "B",
+     "rationale": "flat lying worsens dyspnea"
+    },
+    {
+     "key": "C",
+     "rationale": "more fluid adds to overload"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.504, p.523",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fluid overload",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0421",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Fe, 72, has heart failure with swelling of both feet. What should the nurse check next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weight trend and breath sounds"
+    },
+    {
+     "key": "B",
+     "text": "Her eye pressure and vision"
+    },
+    {
+     "key": "C",
+     "text": "Her hearing in both ears"
+    },
+    {
+     "key": "D",
+     "text": "Her standing height today"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Trends in weight, intake and output, vital signs, lung sounds and edema are used to assess fluid balance.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not related to fluid"
+    },
+    {
+     "key": "C",
+     "rationale": "not related to fluid"
+    },
+    {
+     "key": "D",
+     "rationale": "not useful here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.523",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Oedema and fluid shifting into the wrong space",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0431",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Bining, 67, has high calcium from long bed rest. Her physician orders treatment. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her on strict bed rest"
+    },
+    {
+     "key": "B",
+     "text": "Help her do weight-bearing activity as tolerated"
+    },
+    {
+     "key": "C",
+     "text": "Give extra milk and calcium foods"
+    },
+    {
+     "key": "D",
+     "text": "Restrict all fluids"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Treatment for hypercalcemia includes less dietary calcium, phosphate supplements, dialysis if needed and weight-bearing exercise as tolerated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "immobility worsens it"
+    },
+    {
+     "key": "C",
+     "rationale": "calcium intake is decreased"
+    },
+    {
+     "key": "D",
+     "rationale": "not part of the plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.511",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Calcium imbalances",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0432",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Cortez, 41, has low magnesium from long-term proton pump inhibitor use. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The stomach medicine can lower magnesium"
+    },
+    {
+     "key": "B",
+     "text": "The stomach medicine raises her magnesium"
+    },
+    {
+     "key": "C",
+     "text": "No medicine can change her magnesium level"
+    },
+    {
+     "key": "D",
+     "text": "She should stop all foods with magnesium"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Chronic proton pump inhibitor use can cause hypomagnesemia by impairing nutrient absorption, as can loop diuretics.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it lowers it"
+    },
+    {
+     "key": "C",
+     "rationale": "some drugs lower it"
+    },
+    {
+     "key": "D",
+     "rationale": "she needs more"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.512",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Magnesium imbalances",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0433",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which condition commonly causes a high phosphorus level?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Acute alcohol abuse"
+    },
+    {
+     "key": "B",
+     "text": "Starvation"
+    },
+    {
+     "key": "C",
+     "text": "Resolving diabetic ketoacidosis"
+    },
+    {
+     "key": "D",
+     "text": "Kidney disease"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hyperphosphatemia can be caused by kidney disease, crush injuries or overuse of phosphate enemas; alcohol abuse, starvation and resolving DKA lower it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it lowers phosphorus"
+    },
+    {
+     "key": "B",
+     "rationale": "it lowers phosphorus"
+    },
+    {
+     "key": "C",
+     "rationale": "it lowers phosphorus"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.512",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Phosphate and chloride imbalances",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0434",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ocampo, 52, has low calcium from vitamin D deficiency. What should the nurse expect in the treatment plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A diet low in calcium"
+    },
+    {
+     "key": "B",
+     "text": "Phosphate supplements daily"
+    },
+    {
+     "key": "C",
+     "text": "More calcium and vitamin D"
+    },
+    {
+     "key": "D",
+     "text": "Strict bed rest for weeks"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypocalcemia is treated with more dietary calcium and vitamin D, oral or IV calcium, and lowering phosphorus if it is high.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she needs more calcium"
+    },
+    {
+     "key": "B",
+     "rationale": "they lower calcium"
+    },
+    {
+     "key": "D",
+     "rationale": "not part of the plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.511",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Calcium imbalances",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0436",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can a large burn cause hypovolemic shock?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The burn raises the blood volume"
+    },
+    {
+     "key": "B",
+     "text": "The burn stops the kidneys only"
+    },
+    {
+     "key": "C",
+     "text": "The burn heats the blood"
+    },
+    {
+     "key": "D",
+     "text": "The body's response causes fluid loss and shifts"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With larger burns, a systemic inflammatory response causes fluid loss and shifts throughout the body, which can lead to hypovolemic or septic shock.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it lowers it"
+    },
+    {
+     "key": "B",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "C",
+     "rationale": "not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.543",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Burns and fluid loss: an introduction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0438",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nora, 62, after surgery, has made only a little dark urine. Her hourly average is below 30 mL. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until tomorrow to see if it improves"
+    },
+    {
+     "key": "B",
+     "text": "Restrict her fluids"
+    },
+    {
+     "key": "C",
+     "text": "Report the low urine output to the provider"
+    },
+    {
+     "key": "D",
+     "text": "Give her a diuretic from stock"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An average urine output below 30 mL an hour, or 0.5 mL/kg/hour, of concentrated urine should be reported to the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it should be reported"
+    },
+    {
+     "key": "B",
+     "rationale": "this worsens a deficit"
+    },
+    {
+     "key": "D",
+     "rationale": "needs an order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.523",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Measuring fluid balance: intake, output and daily weight",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0443",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Saling, 64, has kidney failure and her ankles and lungs show fluid overload. Which action should the nurse take first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Raise the head of the bed and check her breathing"
+    },
+    {
+     "key": "B",
+     "text": "Encourage her to drink to flush the kidneys"
+    },
+    {
+     "key": "C",
+     "text": "Massage her ankles to move the fluid"
+    },
+    {
+     "key": "D",
+     "text": "Teach a low-salt diet for the future"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Fluid overload can cause dyspnea and crackles from fluid in the lungs; breathing comes first, then restrictions and diuretics as ordered.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fluids are restricted"
+    },
+    {
+     "key": "C",
+     "rationale": "not the first action"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching follows the immediate need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.501",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fluid overload",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0444",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Swelling in the feet and ankles of a person with heart failure is excess fluid in which space?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Inside the cells"
+    },
+    {
+     "key": "B",
+     "text": "The interstitial space between cells"
+    },
+    {
+     "key": "C",
+     "text": "Inside the blood vessels"
+    },
+    {
+     "key": "D",
+     "text": "In the spinal canal"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Interstitial fluid lies outside the blood vessels and between cells; swollen feet and ankles in heart failure are excess interstitial fluid called oedema.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is intracellular"
+    },
+    {
+     "key": "C",
+     "rationale": "that is intravascular"
+    },
+    {
+     "key": "D",
+     "rationale": "that is transcellular fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.496",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Oedema and fluid shifting into the wrong space",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0769",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Mallari, 60, with fluid overload, is on furosemide. Her drug orders are due at 9 a.m. Which check matters most before the dose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her blood sugar only"
+    },
+    {
+     "key": "B",
+     "text": "Her pupil size"
+    },
+    {
+     "key": "C",
+     "text": "Potassium and blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "Her height"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For a loop diuretic like furosemide, the nurse checks blood pressure, monitors potassium and other electrolytes, and watches for dehydration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the key check for this drug"
+    },
+    {
+     "key": "B",
+     "rationale": "not related to this drug"
+    },
+    {
+     "key": "D",
+     "rationale": "not related to this drug"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.239",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Fluid overload",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

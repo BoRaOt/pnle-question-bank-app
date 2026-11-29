@@ -1,0 +1,173 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-C-6",
+ "questions": [
+  {
+   "id": "Q-NP5-0109",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Liza and Ana, both 30, lost their jobs on the same day. Liza sees it as a chance to start a business; Ana sees it as ruin. The nurse has listened to both. Which explanation fits a transactional view of stress?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Their stress differs because each appraises the event differently"
+    },
+    {
+     "key": "B",
+     "text": "Liza is in denial about her job loss"
+    },
+    {
+     "key": "C",
+     "text": "Stress is only the event itself, the same for both"
+    },
+    {
+     "key": "D",
+     "text": "Stress is only the body's reaction, not the thought"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The transactional view stresses how a person appraises a stressor; a primary appraisal judges threat or challenge, and a secondary appraisal judges the coping options.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "she is appraising it as a challenge"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a stimulus view"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a response view"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.496, p.497",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stress models: stimulus, response and transaction",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0443",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 46, under long-term work stress, now drinks several glasses of gin and takes a relative's sleeping pills each night to cope. What should the nurse address first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The danger of mixing alcohol and sedatives"
+    },
+    {
+     "key": "B",
+     "text": "Suggest he switch to stronger pills"
+    },
+    {
+     "key": "C",
+     "text": "Focus only on his job problems"
+    },
+    {
+     "key": "D",
+     "text": "Praise him for finding ways to relax"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Misusing alcohol or other substances is a maladaptive coping response, and drinking while taking sedative-hypnotics raises the risk of overdose.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this adds risk"
+    },
+    {
+     "key": "C",
+     "rationale": "the immediate risk comes first"
+    },
+    {
+     "key": "D",
+     "rationale": "these are maladaptive and unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.215",
+     "origin": "us_open"
+    },
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.644",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stress models: stimulus, response and transaction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0461",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Tess teaches a group of call-centre workers in Makati about kinds of stress. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only unpleasant events cause stress"
+    },
+    {
+     "key": "B",
+     "text": "All stress harms health"
+    },
+    {
+     "key": "C",
+     "text": "Stress has no effect on the body"
+    },
+    {
+     "key": "D",
+     "text": "Moderate, good stress can improve performance"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Selye called good stress eustress; it is linked with positive feelings, health and performance, and moderate stress can be beneficial in challenging situations.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pleasant events can too"
+    },
+    {
+     "key": "B",
+     "rationale": "some stress is positive"
+    },
+    {
+     "key": "C",
+     "rationale": "it has many effects"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.499",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stress models: stimulus, response and transaction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

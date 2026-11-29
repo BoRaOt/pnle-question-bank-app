@@ -1,0 +1,870 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-I-2",
+ "questions": [
+  {
+   "id": "Q-NP2-0055",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Carlo, 9, has asthma and asks the nurse what is happening in his lungs. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a factual explanation in words he understands"
+    },
+    {
+     "key": "B",
+     "text": "Tell him he is too young to understand"
+    },
+    {
+     "key": "C",
+     "text": "Explain using abstract ideas about health and freedom"
+    },
+    {
+     "key": "D",
+     "text": "Tell only his parents and not him"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Concrete operational children think logically about real things; nurses give factual explanations in words they understand.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "he can understand concrete facts"
+    },
+    {
+     "key": "C",
+     "rationale": "abstract thinking comes later"
+    },
+    {
+     "key": "D",
+     "rationale": "he should be included"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1730",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 2: how a school-age child and an adolescent think",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0057",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse on a paediatric ward checks four young children whose parents are away. Which child needs her help first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 10-month-old who cries when his father leaves"
+    },
+    {
+     "key": "B",
+     "text": "A 2-year-old who clings to his mother at visiting time"
+    },
+    {
+     "key": "C",
+     "text": "A 12-month-old who is wary of a new nurse"
+    },
+    {
+     "key": "D",
+     "text": "A 15-month-old who ignores her mother's return and seems indifferent"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Detachment, when the child seems indifferent to the parent's return, can have lasting effects without help; crying and clinging are expected protest.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "crying at parting is expected protest"
+    },
+    {
+     "key": "B",
+     "rationale": "clinging is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "wariness of strangers is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1918, p.1917",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The five theories side by side, age by age",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0058",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a well-baby visit, the nurse notes four infants' play. Which should she refer for a closer look?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 12-month-old who never looks for a toy she sees hidden"
+    },
+    {
+     "key": "B",
+     "text": "A 5-month-old who puts every toy he holds straight into his mouth"
+    },
+    {
+     "key": "C",
+     "text": "A 9-month-old who bangs two blocks together"
+    },
+    {
+     "key": "D",
+     "text": "A 10-month-old who likes peek-a-boo"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Object permanence develops by about nine months; a 12-month-old who never searches for a hidden toy needs assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "mouthing toys is expected from three to four months"
+    },
+    {
+     "key": "C",
+     "rationale": "banging objects is a 9-month skill"
+    },
+    {
+     "key": "D",
+     "rationale": "peek-a-boo is expected play"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1741, p.1792",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 1: how a baby and a preschooler think",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0152",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which theorist divided children's thinking into sensorimotor, pre-operational, concrete operational and formal operational stages?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sigmund Freud"
+    },
+    {
+     "key": "B",
+     "text": "Erik Erikson"
+    },
+    {
+     "key": "C",
+     "text": "Jean Piaget"
+    },
+    {
+     "key": "D",
+     "text": "John Bowlby"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Piaget divided cognitive development into four stages: sensorimotor, pre-operational, concrete operational and formal operational.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Freud's stages are psychosexual"
+    },
+    {
+     "key": "B",
+     "rationale": "Erikson's stages are psychosocial"
+    },
+    {
+     "key": "D",
+     "rationale": "Bowlby described attachment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1728",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why learn development theories? What each one explains",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0156",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rina, 15, has type 1 diabetes and her doctor plans to change her insulin routine. Which approach fits her stage of thinking?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the new routine only to her parents"
+    },
+    {
+     "key": "B",
+     "text": "Tell her the new routine without explanation"
+    },
+    {
+     "key": "C",
+     "text": "Wait until she is 18 to explain it"
+    },
+    {
+     "key": "D",
+     "text": "Involve her in discussing and deciding the new routine"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Formal operational adolescents can think abstractly; nurses give information at their level and encourage them to take part in decisions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she should be involved"
+    },
+    {
+     "key": "B",
+     "rationale": "she can understand reasons"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting excludes her now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1730",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 2: how a school-age child and an adolescent think",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0159",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ella explains Piaget's pre-operational stage to the mother of Tom, 4, before his stitches. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will explain the procedure in full medical detail"
+    },
+    {
+     "key": "B",
+     "text": "I will use logic to prove there is nothing to fear"
+    },
+    {
+     "key": "C",
+     "text": "I will use simple words and let him play to understand"
+    },
+    {
+     "key": "D",
+     "text": "I will say nothing so he does not worry"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pre-operational children are pre-logical and learn through play; simple, age-level explanations help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "detail is beyond his stage"
+    },
+    {
+     "key": "B",
+     "rationale": "logic does not reach a pre-logical child"
+    },
+    {
+     "key": "D",
+     "rationale": "silence adds fear"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1729",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 1: how a baby and a preschooler think",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0257",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse is planning a teaching group that uses what-if questions about risky choices. Which child should be assigned to it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 14-year-old"
+    },
+    {
+     "key": "B",
+     "text": "A 4-year-old"
+    },
+    {
+     "key": "C",
+     "text": "A 7-year-old"
+    },
+    {
+     "key": "D",
+     "text": "A 2-year-old"
+    }
+   ],
+   "answer": "A",
+   "rationale": "From about 12 years, children can think about abstract and hypothetical situations they have never met.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "preschoolers are pre-logical"
+    },
+    {
+     "key": "C",
+     "rationale": "school-age children reason about concrete things"
+    },
+    {
+     "key": "D",
+     "rationale": "toddlers learn through the senses"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1730",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 2: how a school-age child and an adolescent think",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0260",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A 6-month-old will stay on the ward for a week. Which plan fits Piaget's sensorimotor stage?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him board puzzles with simple rules to solve on his own"
+    },
+    {
+     "key": "B",
+     "text": "Give colourful toys to see, touch and hear, and talk and sing to him"
+    },
+    {
+     "key": "C",
+     "text": "Keep his cot empty and the room dim so that he can rest"
+    },
+    {
+     "key": "D",
+     "text": "Play recorded stories for him with no one else present"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In the sensorimotor stage infants learn through their senses and movement; nurses give colourful toys, talk, read and sing, and keep the space safe.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rule-based puzzles suit older children"
+    },
+    {
+     "key": "C",
+     "rationale": "an empty cot removes stimulation"
+    },
+    {
+     "key": "D",
+     "rationale": "people talking matters most"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1729",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 1: how a baby and a preschooler think",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0500",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Lisa says her 4-year-old thinks his baby sister's fever is his fault because he was naughty. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him firmly to stop making up stories"
+    },
+    {
+     "key": "B",
+     "text": "Give him a detailed explanation of how germs spread and work"
+    },
+    {
+     "key": "C",
+     "text": "Reassure him gently that the illness is not his fault"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it because he will forget it soon"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pre-operational children may believe they caused a family member's illness; nurses reassure them it is not their fault and give simple explanations.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not made up; it is how he thinks"
+    },
+    {
+     "key": "B",
+     "rationale": "detailed science is beyond his stage"
+    },
+    {
+     "key": "D",
+     "rationale": "his worry needs reassurance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1729",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why learn development theories? What each one explains",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0503",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why might a 3-year-old fear being sucked down the bathtub drain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The child has learned this fear from a bad dream at night"
+    },
+    {
+     "key": "B",
+     "text": "The child knows logically that he will fit"
+    },
+    {
+     "key": "C",
+     "text": "The child is copying an older sibling"
+    },
+    {
+     "key": "D",
+     "text": "Pre-operational children do not understand how the physical world works"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Pre-operational children are pre-logical and may fear going down the drain even though they are too big.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dreams are not the explanation given"
+    },
+    {
+     "key": "B",
+     "rationale": "they cannot yet reason this way"
+    },
+    {
+     "key": "C",
+     "rationale": "copying is not the explanation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1729",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 1: how a baby and a preschooler think",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0505",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Leo, 8, will have surgery tomorrow in a provincial hospital. Which teaching plan fits his stage of thinking?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain the surgery only through a story about magic"
+    },
+    {
+     "key": "B",
+     "text": "Show the equipment and give clear facts about what will happen"
+    },
+    {
+     "key": "C",
+     "text": "Tell him nothing to avoid fear"
+    },
+    {
+     "key": "D",
+     "text": "Discuss the ethics of surgery with him"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Concrete operational children need factual explanations in words they understand; seeing equipment and knowing sensations prepares them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "magic fits younger thinking"
+    },
+    {
+     "key": "C",
+     "rationale": "no preparation adds fear"
+    },
+    {
+     "key": "D",
+     "rationale": "ethics is abstract thinking"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1730, p.1907",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 2: how a school-age child and an adolescent think",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0508",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A child says that eight ounces of water is still the same amount when poured into a taller glass. Which ability does this show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Object permanence, in the sensorimotor stage"
+    },
+    {
+     "key": "B",
+     "text": "Animism, in the pre-operational stage"
+    },
+    {
+     "key": "C",
+     "text": "Conservation, in the concrete operational stage"
+    },
+    {
+     "key": "D",
+     "text": "Abstract thinking, in the formal operational stage"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Concrete operational children learn conservation: an amount stays the same whatever the shape of its container.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "object permanence is knowing hidden things exist"
+    },
+    {
+     "key": "B",
+     "rationale": "animism is giving objects life"
+    },
+    {
+     "key": "D",
+     "rationale": "abstract thinking goes beyond concrete amounts"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1730",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 2: how a school-age child and an adolescent think",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0511",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse has explained an IV line to Ana, 4, in simple words. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her a written leaflet about the IV line to read"
+    },
+    {
+     "key": "B",
+     "text": "Explain the chemistry of the IV fluid to her in detail"
+    },
+    {
+     "key": "C",
+     "text": "Ask her to sign a form saying she agrees to it"
+    },
+    {
+     "key": "D",
+     "text": "Let Ana play with a doll and the safe parts of the kit"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Pre-operational children learn through play; nurses encourage play with safe toys and give simple explanations.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she cannot read a leaflet yet"
+    },
+    {
+     "key": "B",
+     "rationale": "chemistry is beyond her stage"
+    },
+    {
+     "key": "C",
+     "rationale": "children this age do not consent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1729",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The five theories side by side, age by age",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0512",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which of Piaget's stages covers birth to about two years of age?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sensorimotor"
+    },
+    {
+     "key": "B",
+     "text": "Pre-operational"
+    },
+    {
+     "key": "C",
+     "text": "Concrete operational"
+    },
+    {
+     "key": "D",
+     "text": "Formal operational"
+    }
+   ],
+   "answer": "A",
+   "rationale": "From birth to about two years, infants learn through the senses and movement in the sensorimotor stage.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pre-operational is two to seven"
+    },
+    {
+     "key": "C",
+     "rationale": "concrete operational is seven to eleven"
+    },
+    {
+     "key": "D",
+     "rationale": "formal operational is from about twelve"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1729",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Using theory to guide nursing care of a child",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0518",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four children are waiting for injections on the ward. Which child should the nurse prepare first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 10-year-old who asks what the medicine does"
+    },
+    {
+     "key": "B",
+     "text": "A 15-year-old who wants to know the side effects"
+    },
+    {
+     "key": "C",
+     "text": "A 4-year-old who says the shot is punishment for being bad"
+    },
+    {
+     "key": "D",
+     "text": "A 7-year-old who asks how long the injection will take"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Preschoolers often see pain as punishment for wrongdoing; they need reassurance that they did nothing wrong.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "asking about the medicine is age-typical"
+    },
+    {
+     "key": "B",
+     "rationale": "asking about effects is age-typical"
+    },
+    {
+     "key": "D",
+     "rationale": "asking about time is age-typical"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1936",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 1: how a baby and a preschooler think",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0519",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "At about what age does Piaget's formal operational stage begin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 12 years"
+    },
+    {
+     "key": "B",
+     "text": "About 2 years"
+    },
+    {
+     "key": "C",
+     "text": "About 7 years"
+    },
+    {
+     "key": "D",
+     "text": "About 18 years"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Formal operational thinking begins at about 12 years, when children can think about abstract events.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "2 years ends the sensorimotor stage"
+    },
+    {
+     "key": "C",
+     "rationale": "7 years starts concrete operations"
+    },
+    {
+     "key": "D",
+     "rationale": "it begins well before adulthood"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1730",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget 2: how a school-age child and an adolescent think",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

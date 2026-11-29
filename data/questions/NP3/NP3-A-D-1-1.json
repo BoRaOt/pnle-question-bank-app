@@ -1,0 +1,1155 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-1-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0051",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the chain of infection, what must an infected host have for a disease to spread to another person?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A strong immune system of its own"
+    },
+    {
+     "key": "B",
+     "text": "A fever above normal at all times"
+    },
+    {
+     "key": "C",
+     "text": "A portal of exit"
+    },
+    {
+     "key": "D",
+     "text": "A long stay in the same ward bed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A disease is communicable if the infected host has a portal of exit, a means of transmission and a portal of entry into another susceptible host.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "immunity does not make a disease spread"
+    },
+    {
+     "key": "B",
+     "rationale": "fever is not a link in the chain"
+    },
+    {
+     "key": "D",
+     "rationale": "a hospital stay is not a link in the chain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.950",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infection in the hospital patient: who is at risk and how it is recognised",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0057",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rica, 26, a new staff nurse, is asked to care for a patient with hepatitis B. She has never had the hepatitis B vaccine. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refuse to care for the patient"
+    },
+    {
+     "key": "B",
+     "text": "Ask about getting vaccinated through her workplace"
+    },
+    {
+     "key": "C",
+     "text": "Wear two masks to stop airborne spread"
+    },
+    {
+     "key": "D",
+     "text": "Avoid touching the patient's skin at all"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Health workers are at risk from needle sticks, and agencies must offer the hepatitis B vaccine to workers exposed to blood; it is not spread by casual contact.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "standard precautions and vaccination protect her"
+    },
+    {
+     "key": "C",
+     "rationale": "hepatitis B is spread by blood and body fluids"
+    },
+    {
+     "key": "D",
+     "rationale": "casual contact does not spread it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.968",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hepatitis 3: type B",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0152",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How is hepatitis A mainly spread?",
+   "options": [
+    {
+     "key": "A",
+     "text": "By the faecal-oral route"
+    },
+    {
+     "key": "B",
+     "text": "By blood transfusion"
+    },
+    {
+     "key": "C",
+     "text": "By mosquito bites"
+    },
+    {
+     "key": "D",
+     "text": "By breathing in droplets"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hepatitis A is spread mainly by the faecal-oral route, when food or water contaminated with an infected person's faeces is swallowed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is the main route of hepatitis B and C"
+    },
+    {
+     "key": "C",
+     "rationale": "not a route of hepatitis A"
+    },
+    {
+     "key": "D",
+     "rationale": "not the main route"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Hepatitis A (fact sheet), WHO",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hepatitis 2: types A and E",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0158",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 49, recovering from hepatitis, has little appetite and feels tired. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stay in bed all day until fully well"
+    },
+    {
+     "key": "B",
+     "text": "Alternate rest with activity and eat a balanced diet"
+    },
+    {
+     "key": "C",
+     "text": "Drink beer to improve her appetite"
+    },
+    {
+     "key": "D",
+     "text": "Skip meals until her appetite returns"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Care in hepatitis includes alternating rest and activity for fatigue, fluids to prevent dehydration and optimizing nutrition; alcohol is avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rest is balanced with activity"
+    },
+    {
+     "key": "C",
+     "rationale": "alcohol harms the liver"
+    },
+    {
+     "key": "D",
+     "rationale": "nutrition is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.970",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care in hepatitis: rest, diet, skin, precautions and teaching",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0163",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Carmen, 52, has hepatitis and a headache. She plans to take paracetamol tablets from home. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the provider, as liver-harming medicines are avoided"
+    },
+    {
+     "key": "B",
+     "text": "Take a double dose to clear the headache"
+    },
+    {
+     "key": "C",
+     "text": "Paracetamol is safe in any liver disease"
+    },
+    {
+     "key": "D",
+     "text": "Take it with alcohol to help her sleep"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In hepatitis, medicines that harm the liver, such as acetaminophen (paracetamol), are avoided unless the provider advises.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this raises liver harm"
+    },
+    {
+     "key": "C",
+     "rationale": "it is one of the medicines avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "alcohol also harms the liver"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1642",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hepatitis 1: what the liver does and what hepatitis means",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0253",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can hepatitis D infect only people who already have hepatitis B?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is the same virus under another name"
+    },
+    {
+     "key": "B",
+     "text": "It needs the type B virus to multiply"
+    },
+    {
+     "key": "C",
+     "text": "It spreads only through food"
+    },
+    {
+     "key": "D",
+     "text": "It infects only vaccinated people"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hepatitis D is a small defective virus that needs hepatitis B for packaging and entry into cells, so it infects only people with HBV.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a separate virus"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Guidelines for the Prevention, Diagnosis, Care…, WHO, 2024",
+     "page": "p.162",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hepatitis 4: types C and D, and long-term damage",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0264",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Belle leads a team with an aide. A patient with hepatitis B needs a blood draw, a bed bath and teaching about spread at home. Which task can the aide do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach the patient how hepatitis B spreads at home"
+    },
+    {
+     "key": "B",
+     "text": "Draw the blood sample for the liver panel"
+    },
+    {
+     "key": "C",
+     "text": "Give the bed bath using standard precautions"
+    },
+    {
+     "key": "D",
+     "text": "Decide whether isolation is still needed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Assistive personnel cannot teach or do tasks needing clinical judgment, but routine personal care can be delegated; hepatitis B is not spread by casual contact.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "first teaching is the nurse's task"
+    },
+    {
+     "key": "B",
+     "rationale": "it needs a trained licensed worker"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.968",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hepatitis 3: type B",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0505",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which signs point to a localized infection, such as in a wound?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A red rash spread all over the body"
+    },
+    {
+     "key": "B",
+     "text": "Low blood sugar and shaking hands"
+    },
+    {
+     "key": "C",
+     "text": "Redness, swelling, warmth, pain and pus"
+    },
+    {
+     "key": "D",
+     "text": "Slow pulse and low temperature"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Localized infections usually show inflammation: redness, swelling, warmth, pain and purulent drainage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a widespread rash suggests a systemic infection"
+    },
+    {
+     "key": "B",
+     "rationale": "not signs of local infection"
+    },
+    {
+     "key": "D",
+     "rationale": "not the signs of local infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.284",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infection in the hospital patient: who is at risk and how it is recognised",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0506",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Quijano, 45, has hepatitis B. His blood test now shows a long prothrombin time, and he has bleeding gums. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Risk from poor liver clotting function"
+    },
+    {
+     "key": "B",
+     "text": "Normal recovery from hepatitis"
+    },
+    {
+     "key": "C",
+     "text": "Gum disease that is unrelated to the liver"
+    },
+    {
+     "key": "D",
+     "text": "A side effect of the soft toothbrush"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Coagulation tests such as PT and INR can rise in hepatitis because of the liver's role in clotting, increasing the risk of bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this suggests worsening"
+    },
+    {
+     "key": "C",
+     "rationale": "the liver affects clotting"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1640",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hepatitis 1: what the liver does and what hepatitis means",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0507",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught a family in Malabon how to prevent hepatitis A after a neighbour fell ill. Which statement shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"We will share one towel to save water.\""
+    },
+    {
+     "key": "B",
+     "text": "\"We will only boil water when someone is sick.\""
+    },
+    {
+     "key": "C",
+     "text": "\"We will wash hands before meals and after using the toilet.\""
+    },
+    {
+     "key": "D",
+     "text": "\"We will avoid hugging the sick neighbour.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Prevention of hepatitis A includes safe water, sanitation and hand hygiene such as regular handwashing before meals and after using the toilet.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sharing does not prevent spread"
+    },
+    {
+     "key": "B",
+     "rationale": "safe water is needed every day"
+    },
+    {
+     "key": "D",
+     "rationale": "the route is faecal-oral, not touch"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Hepatitis A (fact sheet), WHO",
+     "page": "p.4",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hepatitis 2: types A and E",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0509",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 50, has chronic hepatitis B. His wife asks how she can protect herself. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to sleep in another house"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to boil his plates and cups"
+    },
+    {
+     "key": "C",
+     "text": "Tell her no protection is possible"
+    },
+    {
+     "key": "D",
+     "text": "Advise her to be tested and vaccinated"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hepatitis B spreads through blood and body fluids, including sexual contact, and is prevented by a safe and effective vaccine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "casual contact does not spread it"
+    },
+    {
+     "key": "B",
+     "rationale": "not a route of spread"
+    },
+    {
+     "key": "C",
+     "rationale": "a vaccine is available"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Hepatitis B (fact sheet), WHO",
+     "page": "p.2",
+     "origin": "who"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.968",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hepatitis 3: type B",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0510",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 55, used to inject drugs and has just been told he has hepatitis C. He asks if it will just go away. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Most people infected become chronic carriers, so follow-up matters"
+    },
+    {
+     "key": "B",
+     "text": "It always clears in a few weeks"
+    },
+    {
+     "key": "C",
+     "text": "It can be cured by a vaccine"
+    },
+    {
+     "key": "D",
+     "text": "It spreads mainly through food"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hepatitis C spreads through infected blood; while some cases resolve, most infected individuals become chronic carriers.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "most become chronic"
+    },
+    {
+     "key": "C",
+     "rationale": "no vaccine is named for it"
+    },
+    {
+     "key": "D",
+     "rationale": "it spreads through blood"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.968",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hepatitis 4: types C and D, and long-term damage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0511",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Ditas, 58, has hepatitis and bruises easily. What should the nurse teach about her daily care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use a firm brush to clean her gums well"
+    },
+    {
+     "key": "B",
+     "text": "Shave with a razor blade for a close shave"
+    },
+    {
+     "key": "C",
+     "text": "Use a soft-bristled toothbrush and an electric shaver"
+    },
+    {
+     "key": "D",
+     "text": "Floss hard to prevent gum disease"
+    }
+   ],
+   "answer": "C",
+   "rationale": "To prevent bleeding in liver disease, clients use an electric shaver and a soft-bristled toothbrush or sponge swabs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it may cause bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "blades can cause cuts"
+    },
+    {
+     "key": "D",
+     "rationale": "can cause gum bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1644",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care in hepatitis: rest, diet, skin, precautions and teaching",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0512",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 48, has started antiviral treatment for chronic hepatitis B. He plans to stop once he feels better. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Most people must continue this treatment for life"
+    },
+    {
+     "key": "B",
+     "text": "Treatment can stop once the jaundice clears"
+    },
+    {
+     "key": "C",
+     "text": "He can switch to herbal liver tea instead"
+    },
+    {
+     "key": "D",
+     "text": "He should take it only when he drinks alcohol"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO notes that most people who start hepatitis B treatment must continue it for life.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "treatment is usually lifelong"
+    },
+    {
+     "key": "C",
+     "rationale": "not a substitute"
+    },
+    {
+     "key": "D",
+     "rationale": "not how it is used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Hepatitis B (fact sheet), WHO",
+     "page": "p.5",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hepatitis 3: type B",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0527",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tan, 40, starts a medicine for chronic hepatitis B. What should the nurse teach about follow-up?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop it once his liver tests are normal"
+    },
+    {
+     "key": "B",
+     "text": "Take it only when he feels tired"
+    },
+    {
+     "key": "C",
+     "text": "Keep taking it and keep all clinic checks"
+    },
+    {
+     "key": "D",
+     "text": "Replace it with herbal tea"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Teaching in hepatitis B includes maintaining the medicine regimen and follow-up, and most people on hepatitis B treatment continue it for life.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is usually lifelong"
+    },
+    {
+     "key": "B",
+     "rationale": "not how it is used"
+    },
+    {
+     "key": "D",
+     "rationale": "not a substitute"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.970",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Antiviral and antibiotic medicines in these infections: nursing points",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0529",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 68, had a hip operation three days ago. His wound is red, warm and draining pus, and he now has a fever. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cover it with a thick dressing and wait"
+    },
+    {
+     "key": "B",
+     "text": "Assess the wound and report the signs"
+    },
+    {
+     "key": "C",
+     "text": "Apply a home herbal paste to the wound"
+    },
+    {
+     "key": "D",
+     "text": "Ask him to wash the wound under the tap"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Redness, warmth, pain and pus with fever are signs of infection that the nurse assesses and reports early so it does not spread.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the signs should be reported"
+    },
+    {
+     "key": "C",
+     "rationale": "not part of wound care"
+    },
+    {
+     "key": "D",
+     "rationale": "not the first action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.284",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.950",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infection in the hospital patient: who is at risk and how it is recognised",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0530",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila, 60, has hepatitis with yellow eyes and skin and severe itching. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use hot water and strong soap to stop the itch"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to scratch with her fingernails"
+    },
+    {
+     "key": "C",
+     "text": "Apply alcohol rubs to dry the skin"
+    },
+    {
+     "key": "D",
+     "text": "Suggest cool showers and avoid alkaline soaps"
+    }
+   ],
+   "answer": "D",
+   "rationale": "To manage itching in liver disease, clients use cool showers or baking soda baths, avoid alkaline soaps and use knuckles instead of nails.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hot water and alkaline soap worsen itching"
+    },
+    {
+     "key": "B",
+     "rationale": "knuckles are used to avoid skin injury"
+    },
+    {
+     "key": "C",
+     "rationale": "alcohol dries and irritates skin"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1645",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hepatitis 1: what the liver does and what hepatitis means",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0531",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is hepatitis E especially serious in pregnant women?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It always causes lifelong liver infection"
+    },
+    {
+     "key": "B",
+     "text": "It is spread only through the placenta"
+    },
+    {
+     "key": "C",
+     "text": "It can lead to liver failure and fetal loss"
+    },
+    {
+     "key": "D",
+     "text": "It makes the vaccine unsafe in pregnancy"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pregnant women with hepatitis E, especially in the second or third trimester, are at higher risk of acute liver failure, fetal loss and death.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is usually acute and self-limited"
+    },
+    {
+     "key": "B",
+     "rationale": "it spreads mainly through water"
+    },
+    {
+     "key": "D",
+     "rationale": "not the stated risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Hepatitis E (fact sheet), WHO",
+     "page": "p.3",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hepatitis 2: types A and E",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0532",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does a positive hepatitis B surface antibody (anti-HBs) usually mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Immunity from vaccine or past recovery"
+    },
+    {
+     "key": "B",
+     "text": "A current active hepatitis infection"
+    },
+    {
+     "key": "C",
+     "text": "High levels of virus copying"
+    },
+    {
+     "key": "D",
+     "text": "A new liver cancer"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Anti-HBs develops after vaccination and during recovery from acute hepatitis B, denoting past infection and immunity; HBsAg shows infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is HBsAg"
+    },
+    {
+     "key": "C",
+     "rationale": "that is HBeAg"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not a cancer marker"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Guidelines for the Prevention, Diagnosis, Care…, WHO, 2024",
+     "page": "p.23",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hepatitis 3: type B",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0533",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy and an aide care for a patient with hepatitis C who is bleeding from an IV site. Which task can the aide do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Remove the IV and apply pressure alone"
+    },
+    {
+     "key": "B",
+     "text": "Teach the patient about blood-borne spread"
+    },
+    {
+     "key": "C",
+     "text": "Decide if a blood test is needed"
+    },
+    {
+     "key": "D",
+     "text": "Report any new oozing to the nurse"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Assistive personnel cannot do tasks requiring clinical judgment or teaching, but they are encouraged to report concerns to a licensed nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this needs nursing skill"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching is the nurse's task"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hepatitis 4: types C and D, and long-term damage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0534",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which hepatitis type usually needs little nursing intervention because it is self-limiting?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hepatitis B"
+    },
+    {
+     "key": "B",
+     "text": "Hepatitis A"
+    },
+    {
+     "key": "C",
+     "text": "Hepatitis C"
+    },
+    {
+     "key": "D",
+     "text": "Hepatitis D"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Significant nursing interventions are not likely needed for hepatitis A, which is usually self-limiting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it can become chronic"
+    },
+    {
+     "key": "C",
+     "rationale": "most become chronic"
+    },
+    {
+     "key": "D",
+     "rationale": "it needs hepatitis B"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.970",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care in hepatitis: rest, diet, skin, precautions and teaching",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

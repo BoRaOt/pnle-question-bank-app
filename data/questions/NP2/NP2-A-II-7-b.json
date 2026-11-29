@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-7-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0010",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-7-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse do Leopold's manoeuvres before listening to the fetal heart?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To start the labour contractions by rubbing firmly on the uterus"
+    },
+    {
+     "key": "B",
+     "text": "To measure how far the cervix has opened"
+    },
+    {
+     "key": "C",
+     "text": "To learn the baby's sex from its size"
+    },
+    {
+     "key": "D",
+     "text": "To find the fetal back, where the heart is heard best"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Leopold's manoeuvres help find the best place to listen; the fetal heart is heard loudest through the fetal back.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "palpation does not start labour"
+    },
+    {
+     "key": "B",
+     "rationale": "the cervix is checked internally"
+    },
+    {
+     "key": "C",
+     "rationale": "sex is not found by palpation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.537",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Leopold's maneuvers, one by one",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0592",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-7-b",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A student nurse does Leopold's manoeuvres on a woman at 36 weeks. Which finding shows she did the manoeuvre over the lower abdomen correctly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She feels the top of the uterus with both hands for a soft, large part"
+    },
+    {
+     "key": "B",
+     "text": "She slides her hands down both sides and feels a smooth back"
+    },
+    {
+     "key": "C",
+     "text": "She grasps a hard, round part above the pubic bone and checks if it moves"
+    },
+    {
+     "key": "D",
+     "text": "She counts the fetal heart for one full minute over the back"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Grasping the part above the pubic bone with the hand in a C identifies the presenting part; a hard round part is the head, and movement shows whether it is engaged.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the fundus manoeuvre"
+    },
+    {
+     "key": "B",
+     "rationale": "that finds the back"
+    },
+    {
+     "key": "D",
+     "rationale": "that is auscultation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.727",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Leopold's maneuvers, one by one",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0807",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-7-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana palpates the top of a woman's abdomen at 37 weeks and feels a large, soft part. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record that the head is in the fundus and stop"
+    },
+    {
+     "key": "B",
+     "text": "Palpate both sides to find the back and the limbs"
+    },
+    {
+     "key": "C",
+     "text": "Tell the woman the baby is in a breech position"
+    },
+    {
+     "key": "D",
+     "text": "Stop the exam and tell her to start pushing"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A larger, softer part in the fundus is the buttocks; the next manoeuvre slides the hands to the sides of the uterus to find the back and the small parts.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the head feels hard and round"
+    },
+    {
+     "key": "C",
+     "rationale": "a soft fundal part suggests a head-down baby"
+    },
+    {
+     "key": "D",
+     "rationale": "pushing is not part of the exam"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.727",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Leopold's maneuvers, one by one",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

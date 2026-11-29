@@ -1,0 +1,173 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-3-3",
+ "questions": [
+  {
+   "id": "Q-NP4-0180",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-3",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Several pupils at a school in Marikina have red, watery eyes with discharge from viral conjunctivitis. Which plan should the school nurse choose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give every pupil antibiotic eye drops to stop the spread"
+    },
+    {
+     "key": "B",
+     "text": "Close the school for a month until all eyes are clear"
+    },
+    {
+     "key": "C",
+     "text": "Teach handwashing and face washing, cold compresses, and no sharing of towels"
+    },
+    {
+     "key": "D",
+     "text": "Teach pupils to rub their eyes often to clear away the discharge"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Viral conjunctivitis is self-limiting; symptoms are eased with cold compresses and artificial tears, and good hygiene such as washing the face and eyes limits spread.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "antibiotic drops are for bacterial conjunctivitis"
+    },
+    {
+     "key": "B",
+     "rationale": "closing for a month is out of proportion"
+    },
+    {
+     "key": "D",
+     "rationale": "rubbing the eyes spreads and worsens irritation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.757, p.758",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eye infections and inflammation",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0413",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at an eye clinic in Iloilo has four clients with red eyes. Which client should be seen first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A contact lens wearer with severe pain and a white spot on the cornea"
+    },
+    {
+     "key": "B",
+     "text": "A child with itchy eyes after playing with a pet dog"
+    },
+    {
+     "key": "C",
+     "text": "An adult with watery pink eyes and a cold"
+    },
+    {
+     "key": "D",
+     "text": "An office worker with dry, scratchy eyes after long computer work"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A corneal ulcer, usually an infection, causes severe pain, redness and a white or yellowish spot on the cornea and threatens sight, so it is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "itchy eyes after pet contact suggest allergy"
+    },
+    {
+     "key": "C",
+     "rationale": "viral conjunctivitis settles by itself"
+    },
+    {
+     "key": "D",
+     "rationale": "dry eye is uncomfortable but not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.753, p.757",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eye infections and inflammation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0439",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Navarro, 25, has bacterial conjunctivitis and has been given antibiotic eye drops. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the drops once her eye stops itching"
+    },
+    {
+     "key": "B",
+     "text": "Share the drops with her roommate, whose eye is also red"
+    },
+    {
+     "key": "C",
+     "text": "Use the drops as ordered and wash her hands and face often"
+    },
+    {
+     "key": "D",
+     "text": "Touch the dropper tip to the eye to be sure the drop goes in"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Bacterial conjunctivitis is treated with antibiotic drops; teaching covers hygiene and following the medicine plan, and the dropper must not touch the eye.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "drops are used for the full course"
+    },
+    {
+     "key": "B",
+     "rationale": "drops are not shared"
+    },
+    {
+     "key": "D",
+     "rationale": "the dropper tip must not touch the eye"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.757",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.453",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eye infections and inflammation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

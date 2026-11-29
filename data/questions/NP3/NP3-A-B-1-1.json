@@ -1,0 +1,1906 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-B-1-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0013",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is a pleural effusion?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pus collecting inside the small air sacs"
+    },
+    {
+     "key": "B",
+     "text": "Collapse of the small air sacs of the lung"
+    },
+    {
+     "key": "C",
+     "text": "Too much fluid between the two membranes around the lung"
+    },
+    {
+     "key": "D",
+     "text": "Air trapped in the alveoli after each breath"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A pleural effusion is an excess of fluid in the space between the pleural membranes, usually from disease or trauma.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that describes pneumonia"
+    },
+    {
+     "key": "B",
+     "rationale": "that is atelectasis"
+    },
+    {
+     "key": "D",
+     "rationale": "that is air trapping in COPD"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.673",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pleural effusion and empyema",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0021",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan, 62, has bronchiectasis and is admitted with a chest infection. She suddenly coughs up a large amount of bright blood. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Collect the blood in a cup for a sputum culture"
+    },
+    {
+     "key": "B",
+     "text": "Give her water to rinse and ask her to rest"
+    },
+    {
+     "key": "C",
+     "text": "Document it and check again in an hour"
+    },
+    {
+     "key": "D",
+     "text": "Keep the airway clear and call for urgent help"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A large volume of blood in the sputum of a patient with bronchiectasis can be an emergency; care focuses on suctioning, airway clearance, oxygen and preparing for a procedure to stop the bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "specimen collection is not the first concern"
+    },
+    {
+     "key": "B",
+     "rationale": "the airway risk needs action"
+    },
+    {
+     "key": "C",
+     "rationale": "a large bleed cannot wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.374",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bronchiectasis and cystic fibrosis in brief",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0029",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lando, 68, with COPD, starts oxygen at a low flow on the ward for a flare-up. His breathing rate was 26 per minute. Which check should the nurse plan within the first hour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of rising carbon dioxide 30 to 60 minutes after starting"
+    },
+    {
+     "key": "B",
+     "text": "Raise the flow until his saturation reads 100 percent"
+    },
+    {
+     "key": "C",
+     "text": "Recheck his saturation only when the next shift starts"
+    },
+    {
+     "key": "D",
+     "text": "Remove the oxygen if he falls asleep"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Because of the risk of carbon dioxide retention in COPD, the nurse checks for signs of rising CO2 30 to 60 minutes after oxygen is started.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "high targets risk CO2 retention"
+    },
+    {
+     "key": "C",
+     "rationale": "oxygen effects are checked within the hour"
+    },
+    {
+     "key": "D",
+     "rationale": "sleep is not a reason to stop prescribed oxygen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.388",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chronic obstructive lung disease 1: chronic bronchitis and emphysema",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0030",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Pedring, 64, has three broken ribs after a fall and was breathing in shallow breaths. His pain relief was changed this morning. Which finding shows the new pain plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He sleeps most of the day without moving"
+    },
+    {
+     "key": "B",
+     "text": "He now takes deep breaths and coughs when asked"
+    },
+    {
+     "key": "C",
+     "text": "He says the pain is gone when he lies still"
+    },
+    {
+     "key": "D",
+     "text": "His breathing rate has dropped to 10 per minute"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Rib fractures make breathing shallow; good pain control should let the patient breathe deeply and cough, which keeps the lungs expanded.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sleep without deep breaths does not show good care"
+    },
+    {
+     "key": "C",
+     "rationale": "pain at rest is not the goal measure"
+    },
+    {
+     "key": "D",
+     "rationale": "a slow rate may mean oversedation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1360",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chest injuries: broken ribs and flail chest",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0111",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which kind of bronchodilator is used for quick relief of sudden breathlessness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Long-acting beta-2 agonist"
+    },
+    {
+     "key": "B",
+     "text": "Leukotriene blocker"
+    },
+    {
+     "key": "C",
+     "text": "Xanthine derivative"
+    },
+    {
+     "key": "D",
+     "text": "Short-acting beta-2 agonist"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Short-acting beta-2 agonists are used for acute treatment; long-acting beta-2 agonists and xanthines are used for long-term therapy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "long-acting forms are for long-term control"
+    },
+    {
+     "key": "B",
+     "rationale": "it decreases inflammation over time"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a long-acting therapy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the airways: a nursing guide",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0117",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Paolo, 22, a factory worker, has asthma attacks that start at work. He asks what may be bringing them on. What should the nurse include in the teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Attacks come only from the foods he is allergic to"
+    },
+    {
+     "key": "B",
+     "text": "Attacks are caused by drinking cold water"
+    },
+    {
+     "key": "C",
+     "text": "Attacks are set off mainly by feeling hungry"
+    },
+    {
+     "key": "D",
+     "text": "Dust, fumes, smoke and colds can set off attacks"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Asthma attacks can be triggered by allergies, viral infections, cigarette smoke, air pollution and exposure to dust, fumes, mould and vapour.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "many triggers are not foods"
+    },
+    {
+     "key": "B",
+     "rationale": "cold water is not a listed trigger"
+    },
+    {
+     "key": "C",
+     "rationale": "hunger is not a trigger"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.376",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Asthma in adults 1: what happens in the airways and how an attack looks",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0118",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Arnel, 25, has a chest tube for a pneumothorax. He says the tube site hurts when he coughs, so he avoids coughing. He has pain medicine ordered. Besides giving it, what should the nurse teach him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid coughing until the tube is removed"
+    },
+    {
+     "key": "B",
+     "text": "Lie flat to keep the tube still"
+    },
+    {
+     "key": "C",
+     "text": "Splint the site with a pillow while coughing"
+    },
+    {
+     "key": "D",
+     "text": "Hold his breath when the pain comes"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A patient with a chest tube splints the site with a pillow when coughing, sits upright and does deep breathing to help the lung expand.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "coughing and deep breathing help the lung expand"
+    },
+    {
+     "key": "B",
+     "rationale": "sitting upright helps drainage and expansion"
+    },
+    {
+     "key": "D",
+     "rationale": "breath holding does not help expansion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.159",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pneumothorax and hemothorax",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0126",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 60, is one day after abdominal surgery. He refuses to cough and deep breathe because of pain, and his breathing is shallow. His opioid is ordered as needed. What should the nurse keep in mind when giving pain relief?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the largest dose so he sleeps through the day"
+    },
+    {
+     "key": "B",
+     "text": "Relieve his pain without depressing his breathing"
+    },
+    {
+     "key": "C",
+     "text": "Withhold all pain medicine to protect his breathing"
+    },
+    {
+     "key": "D",
+     "text": "Give pain relief only after the exercises"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After surgery, pain relief is used so the patient is comfortable without suppressing breathing, while early walking, incentive spirometry and deep breathing keep the lungs expanded.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sedation suppresses breathing and stops exercises"
+    },
+    {
+     "key": "C",
+     "rationale": "unrelieved pain keeps breathing shallow"
+    },
+    {
+     "key": "D",
+     "rationale": "pain should be controlled so he can do them"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1159",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Atelectasis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0222",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 40, says he uses only his blue quick-relief inhaler for asthma and has no other medicine. He wants to keep it that way. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Agree, since a quick-relief inhaler is enough for most adults"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to double his puffs when symptoms come"
+    },
+    {
+     "key": "C",
+     "text": "Explain that a reliever alone is not advised and refer him"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to switch to a steroid tablet every day"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH Omnibus guideline names an inhaled steroid with formoterol as first-line reliever and states that a short-acting reliever alone is not recommended, so he needs review.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the DOH guideline advises against it"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not safe advice"
+    },
+    {
+     "key": "D",
+     "rationale": "changing medicine is the prescriber's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.216",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Asthma in adults 2: stepwise treatment, inhalers and the action plan",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0223",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Lopez, 37, has a new chest tube after surgery. She asks what she should do while it is in place. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lie flat on the tube side all day"
+    },
+    {
+     "key": "B",
+     "text": "Clamp the tube when she walks to the toilet"
+    },
+    {
+     "key": "C",
+     "text": "Lift the drainage unit above her chest when walking"
+    },
+    {
+     "key": "D",
+     "text": "Sit upright and report any breathing difficulty at once"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The client sits upright for drainage and lung expansion and reports breathing difficulty immediately; the unit stays below the chest and the tube is not routinely clamped.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "upright helps drainage and expansion"
+    },
+    {
+     "key": "B",
+     "rationale": "routine clamping risks tension pneumothorax"
+    },
+    {
+     "key": "C",
+     "rationale": "it is kept below the chest"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.159",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chest tubes and water-seal drainage",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0303",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Student nurse Ana explains V-Q mismatch to her clinical instructor. The instructor is caring for a patient with pulmonary edema. Which statement shows Ana understands the problem in this patient?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Fluid in the air sacs blocks oxygen from entering blood.\""
+    },
+    {
+     "key": "B",
+     "text": "\"A clot is blocking the blood flow to one part of the lung.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Too few red cells are carrying the oxygen.\""
+    },
+    {
+     "key": "D",
+     "text": "\"The breathing muscles are too weak to move air.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "In pulmonary edema, fluid collects in the alveoli, so ventilation fails: oxygen cannot cross the alveolar membrane and carbon dioxide cannot be removed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is the perfusion problem of an embolism"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the problem in anemia"
+    },
+    {
+     "key": "D",
+     "rationale": "that is a muscle problem, not alveolar fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.679",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ventilation, gas exchange and perfusion: three ways oxygenation fails",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0311",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Leo receives four patients at the start of the shift. Which patient should he see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An asthma patient with mild wheeze who is speaking in sentences"
+    },
+    {
+     "key": "B",
+     "text": "A patient with COPD asking for a breathing exercise leaflet"
+    },
+    {
+     "key": "C",
+     "text": "A patient with a cold asking for a throat lozenge"
+    },
+    {
+     "key": "D",
+     "text": "An asthma patient who is drowsy, with few breath sounds heard"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Drowsiness and a silent chest, with little or no breath sound, are signs of status asthmaticus, a life-threatening emergency, so this patient is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "wheeze with full speech is less urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "this is a teaching need"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a comfort need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.741",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Asthma in adults 1: what happens in the airways and how an attack looks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0313",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lito, 28, with asthma, has a steroid inhaler for control and a quick-relief inhaler. He comes in wheezing and short of breath after cleaning a dusty room. Which inhaler should the nurse expect him to use first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The steroid controller, since it reduces swelling"
+    },
+    {
+     "key": "B",
+     "text": "The short-acting reliever, as ordered"
+    },
+    {
+     "key": "C",
+     "text": "Both at once, steroid puff first"
+    },
+    {
+     "key": "D",
+     "text": "Neither, until the wheeze settles on its own"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Inhaled steroids such as fluticasone improve control but are not used as rescue medicine; short-acting bronchodilators are used for acute symptoms.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not a rescue medicine"
+    },
+    {
+     "key": "C",
+     "rationale": "the controller is not used for rescue"
+    },
+    {
+     "key": "D",
+     "rationale": "an attack needs treatment now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.184",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.389",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Asthma in adults 2: stepwise treatment, inhalers and the action plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0314",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a home visit in Batangas, the nurse finds that Lolo Celso, 71, with COPD, still smokes a pack a day. He asks what would help his lungs most. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise him to cut to half a pack a day"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to use a vape instead of cigarettes"
+    },
+    {
+     "key": "C",
+     "text": "Offer help to stop smoking, the most important step"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to avoid going outdoors"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Smoking is the most common and most important risk factor for COPD, so the DOH guideline calls smoking cessation critical in COPD care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping, not cutting down, is the goal"
+    },
+    {
+     "key": "B",
+     "rationale": "vaping is also to be stopped"
+    },
+    {
+     "key": "D",
+     "rationale": "smoking cessation is the key step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.222",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Chronic obstructive lung disease 1: chronic bronchitis and emphysema",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0315",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Fidel, 66, has COPD and is seen at the rural health unit. He had two flare-ups this year, uses oxygen at home and has poorly controlled diabetes. What should the nurse report to the physician?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He needs only a new inhaler refill today"
+    },
+    {
+     "key": "B",
+     "text": "His diabetes is a separate matter for later"
+    },
+    {
+     "key": "C",
+     "text": "He should be seen again in six months"
+    },
+    {
+     "key": "D",
+     "text": "He meets DOH criteria for referral to higher care"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH guideline refers COPD patients with prior flare-ups, comorbidities such as uncontrolled diabetes, or long-term oxygen use to a higher level of care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "his history calls for referral"
+    },
+    {
+     "key": "B",
+     "rationale": "comorbidity is itself a referral reason"
+    },
+    {
+     "key": "C",
+     "rationale": "his risk calls for action now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.225",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Chronic obstructive lung disease 2: oxygen, breathing techniques, medicines and flare-ups",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0316",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pia, 50, has a new order for two puffs of a bronchodilator inhaler. The nurse is teaching her how to take it. Which instruction is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait at least 2 minutes between the two puffs"
+    },
+    {
+     "key": "B",
+     "text": "Take both puffs as fast as possible"
+    },
+    {
+     "key": "C",
+     "text": "Do not shake or prime the inhaler first"
+    },
+    {
+     "key": "D",
+     "text": "Hold the spacer away from the mouth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "If more than one inhalation is ordered, the patient waits at least 2 minutes between puffs; a spacer can improve delivery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a pause is advised between inhalations"
+    },
+    {
+     "key": "C",
+     "rationale": "priming is advised before the dose"
+    },
+    {
+     "key": "D",
+     "rationale": "a spacer improves delivery when used properly"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Asthma in adults 2: stepwise treatment, inhalers and the action plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0317",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What causes the thick mucus in cystic fibrosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An infection caught from other patients on the ward"
+    },
+    {
+     "key": "B",
+     "text": "An inherited gene change that alters salt movement across cells"
+    },
+    {
+     "key": "C",
+     "text": "Long-term smoking that starts in early adulthood"
+    },
+    {
+     "key": "D",
+     "text": "An allergy to house dust and plant pollen"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Cystic fibrosis is inherited: a CFTR gene mutation changes how sodium and chloride move across cell membranes, so thick mucus builds up in the lungs and elsewhere.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "infection follows the mucus; it is not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "CF is inherited, not caused by smoking"
+    },
+    {
+     "key": "D",
+     "rationale": "allergy is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.409",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bronchiectasis and cystic fibrosis in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0318",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Ines, 80, is two days after hip surgery and has crackles at the lung bases. She takes a sleeping pill each night and stays in bed most of the day. Which plan best protects her lungs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A stronger sleeping pill so she rests well"
+    },
+    {
+     "key": "B",
+     "text": "Bed rest until the crackles go away"
+    },
+    {
+     "key": "C",
+     "text": "Early walking, incentive spirometry and deep breathing"
+    },
+    {
+     "key": "D",
+     "text": "Fluids by mouth only, with no breathing exercises"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Early mobilization, incentive spirometry and deep breathing are key nursing measures to keep the lungs expanded and prevent atelectasis after surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sedation reduces deep breathing"
+    },
+    {
+     "key": "B",
+     "rationale": "lying still promotes collapse"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids do not replace lung expansion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1159",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Atelectasis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0319",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a chest X-ray often done after a thoracentesis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To measure how much fluid was taken out"
+    },
+    {
+     "key": "B",
+     "text": "To check that the dressing is still in place"
+    },
+    {
+     "key": "C",
+     "text": "To find out what caused the fluid"
+    },
+    {
+     "key": "D",
+     "text": "To check the lung re-expanded with no air leak"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After thoracentesis, a chest X-ray checks that the lung has re-expanded and that no complication such as pneumothorax has occurred.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the amount is measured from the collection"
+    },
+    {
+     "key": "B",
+     "rationale": "the dressing is checked by looking"
+    },
+    {
+     "key": "C",
+     "rationale": "fluid analysis looks for the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.710",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pleural effusion and empyema",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0320",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which test is used to confirm cystic fibrosis after a positive newborn screen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sweat test"
+    },
+    {
+     "key": "B",
+     "text": "Chest X-ray"
+    },
+    {
+     "key": "C",
+     "text": "Sputum smear"
+    },
+    {
+     "key": "D",
+     "text": "Skin allergy test"
+    }
+   ],
+   "answer": "A",
+   "rationale": "If the newborn heel-stick screen is positive, a sweat test is used for the conclusive diagnosis of cystic fibrosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "imaging does not confirm CF"
+    },
+    {
+     "key": "C",
+     "rationale": "a smear looks for bacteria"
+    },
+    {
+     "key": "D",
+     "rationale": "allergy testing is unrelated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.410",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bronchiectasis and cystic fibrosis in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0321",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Diaz, 40, was stabbed in the chest. His blood pressure is falling, his neck veins are distended and breath sounds are absent on the injured side. What should the nurse anticipate first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A chest X-ray before any treatment"
+    },
+    {
+     "key": "B",
+     "text": "Immediate needle decompression"
+    },
+    {
+     "key": "C",
+     "text": "Oral pain medicine and rest"
+    },
+    {
+     "key": "D",
+     "text": "A sputum sample for culture"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Low blood pressure with distended neck veins and absent breath sounds points to tension pneumothorax, which is treated with immediate needle decompression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is an emergency that cannot wait"
+    },
+    {
+     "key": "C",
+     "rationale": "this does not relieve the trapped air"
+    },
+    {
+     "key": "D",
+     "rationale": "this has no role now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.52",
+     "origin": "who"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.394",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pneumothorax and hemothorax",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0322",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "While turning Mang Isko, 55, the chest tube comes apart from the drainage unit tubing. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave it open and wait for the physician"
+    },
+    {
+     "key": "B",
+     "text": "Clamp the tube for the rest of the shift"
+    },
+    {
+     "key": "C",
+     "text": "Push the tube further into his chest"
+    },
+    {
+     "key": "D",
+     "text": "Put the tube end in sterile water and call for help"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If the tubing disconnects, the nurse briefly clamps near the chest or places the tube end in sterile water to make a temporary water seal, then gets help to replace the system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "air can enter the chest"
+    },
+    {
+     "key": "B",
+     "rationale": "prolonged clamping risks tension pneumothorax"
+    },
+    {
+     "key": "C",
+     "rationale": "this is never the response"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.162",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chest tubes and water-seal drainage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0323",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After a road crash, Jomar, 30, has a part of his chest wall that moves in as he breathes in. He was given oxygen and pain control in the emergency room. Which finding shows that the plan is not enough and he needs urgent transfer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His breathing gets harder and his saturation falls"
+    },
+    {
+     "key": "B",
+     "text": "He says his chest still aches a little"
+    },
+    {
+     "key": "C",
+     "text": "He asks for water and a blanket"
+    },
+    {
+     "key": "D",
+     "text": "His bruise over the ribs looks darker"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Flail chest carries a very high risk of breathing difficulty and hypoxia; worsening breathing despite oxygen and pain control calls for rapid transfer for advanced airway care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "some pain is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "these are comfort requests"
+    },
+    {
+     "key": "D",
+     "rationale": "bruising changes are expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.53",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Chest injuries: broken ribs and flail chest",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0324",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is every pneumothorax watched closely, even a small one?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A small one always needs surgery"
+    },
+    {
+     "key": "B",
+     "text": "A small one spreads infection to the other lung"
+    },
+    {
+     "key": "C",
+     "text": "It can progress to the tension type, an emergency"
+    },
+    {
+     "key": "D",
+     "text": "A small one causes high blood sugar"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Any pneumothorax can become a tension pneumothorax, which causes low blood pressure and needs emergency treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "many are managed without surgery"
+    },
+    {
+     "key": "B",
+     "rationale": "pneumothorax is not an infection"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not affect blood sugar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.52",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Pneumothorax and hemothorax",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0333",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ocampo, 45, is starting a steroid inhaler for asthma control. He asks if there is anything special to do after each use. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink milk to coat the throat"
+    },
+    {
+     "key": "B",
+     "text": "Use it as a rescue puff during attacks"
+    },
+    {
+     "key": "C",
+     "text": "Rinse the mouth with water after each use"
+    },
+    {
+     "key": "D",
+     "text": "Lie down for an hour after each dose"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Rinsing the mouth after an inhaled steroid helps prevent oral candidiasis (thrush), a known side effect.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "milk does not prevent the side effect"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not a rescue medicine"
+    },
+    {
+     "key": "D",
+     "rationale": "rest is not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.182",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the airways: a nursing guide",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0334",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Fe, 61, just used her albuterol inhaler for an asthma attack. Ten minutes later she says her heart is racing. What should the nurse know about this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A faster heart rate is a known effect, so check and report it"
+    },
+    {
+     "key": "B",
+     "text": "It shows an allergy, so give her an antihistamine"
+    },
+    {
+     "key": "C",
+     "text": "It means the dose was too low, so give two more puffs"
+    },
+    {
+     "key": "D",
+     "text": "It is unrelated, so reassure and leave her"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Albuterol can increase heart rate and blood pressure, so the nurse monitors heart rate and breathing before and after giving it and reports a marked rise.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a known drug effect, not allergy"
+    },
+    {
+     "key": "C",
+     "rationale": "more drug can worsen the effect"
+    },
+    {
+     "key": "D",
+     "rationale": "the effect should be checked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the airways: a nursing guide",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0335",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy works with a nursing aide on a ward. Four patients use inhalers. Which task may she ask the aide to do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the 10 a.m. inhaler doses to all four patients"
+    },
+    {
+     "key": "B",
+     "text": "Teach a new patient how to use his inhaler"
+    },
+    {
+     "key": "C",
+     "text": "Check if the patient with wheeze is getting worse"
+    },
+    {
+     "key": "D",
+     "text": "Remind a patient to keep her nasal cannula on while eating"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Assistive personnel cannot give medicines or provide new education, but they can reinforce teaching already given, such as reminding a patient to keep the cannula on.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "medicine administration needs a licensed nurse"
+    },
+    {
+     "key": "B",
+     "rationale": "first teaching is the nurse's role"
+    },
+    {
+     "key": "C",
+     "rationale": "assessment needs nursing judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the airways: a nursing guide",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0336",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Raul, 26, with asthma, has a fluticasone inhaler, a montelukast tablet and a quick-relief inhaler. He suddenly becomes short of breath and wheezy. What should the nurse give first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The fluticasone inhaler"
+    },
+    {
+     "key": "B",
+     "text": "The quick-relief inhaler"
+    },
+    {
+     "key": "C",
+     "text": "The montelukast tablet"
+    },
+    {
+     "key": "D",
+     "text": "A dose of each at the same time"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In a sudden attack the quick-relief bronchodilator is given first; inhaled steroids are not rescue medicines and leukotriene blockers act on inflammation over time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a controller, not a rescue medicine"
+    },
+    {
+     "key": "C",
+     "rationale": "it works on inflammation over time"
+    },
+    {
+     "key": "D",
+     "rationale": "the reliever comes first in an attack"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.184, p.186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the airways: a nursing guide",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0338",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ben, 72, has heavy secretions and diminished breath sounds after a stroke. His airway is clear after suctioning, but his saturation stays low. What should the nurse check next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Whether his breathing is deep and fast enough"
+    },
+    {
+     "key": "B",
+     "text": "Whether his diet has enough iron for making red cells"
+    },
+    {
+     "key": "C",
+     "text": "Whether his room is too warm for easy breathing"
+    },
+    {
+     "key": "D",
+     "text": "Whether his family can visit and calm him more often"
+    }
+   ],
+   "answer": "A",
+   "rationale": "With a clear airway and low saturation, the next step is to look at ventilation, because a slow rate or poor chest expansion leads to hypoventilation and low oxygen.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "nutrition is not the next bedside check"
+    },
+    {
+     "key": "C",
+     "rationale": "room temperature does not explain low saturation"
+    },
+    {
+     "key": "D",
+     "rationale": "this does not address oxygenation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.358",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ventilation, gas exchange and perfusion: three ways oxygenation fails",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0341",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Dela Cruz, 34, has asthma and is going home from the health centre. The physician wants her to manage changes in her symptoms herself. What should the nurse give and explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A list of foods that cure asthma"
+    },
+    {
+     "key": "B",
+     "text": "A schedule to stop her medicines when well"
+    },
+    {
+     "key": "C",
+     "text": "A written asthma action plan for symptom changes"
+    },
+    {
+     "key": "D",
+     "text": "A referral to come back only for refills"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH guideline advises a written asthma action plan that tells the patient how to adjust treatment as symptoms or peak flow change and when to seek care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no food cures asthma"
+    },
+    {
+     "key": "B",
+     "rationale": "stopping on her own is not the plan"
+    },
+    {
+     "key": "D",
+     "rationale": "the plan is for self-management between visits"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.219",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Asthma in adults 1: what happens in the airways and how an attack looks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0342",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 63, has severe COPD and is on oxygen at home. His son wants to turn the flow up high whenever his father is breathless. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Turn the flow up as high as needed for relief"
+    },
+    {
+     "key": "B",
+     "text": "Stop the oxygen during meals and sleep"
+    },
+    {
+     "key": "C",
+     "text": "Change to a mask at full flow at night"
+    },
+    {
+     "key": "D",
+     "text": "Keep the low flow and target the physician set"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For COPD the nurse aims for the prescribed saturation target and gives oxygen at a low flow unless otherwise prescribed, because high oxygen can suppress the drive to breathe.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "high flow can suppress his drive to breathe"
+    },
+    {
+     "key": "B",
+     "rationale": "oxygen is continued as prescribed"
+    },
+    {
+     "key": "C",
+     "rationale": "the flow follows the prescription"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.754",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chronic obstructive lung disease 1: chronic bronchitis and emphysema",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0343",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ben, 19, has cystic fibrosis. The nurse taught him and his mother about his digestive care at home. Which statement shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I take my pancreatic enzymes as prescribed with my food.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I skip meals when my lungs feel tight.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I avoid salt in all my food.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I take my enzymes only when I have diarrhoea.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "Gastrointestinal care in cystic fibrosis includes checking food intake, giving pancreatic enzymes and salt tablets as ordered and supporting bowel function.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "skipping meals harms nutrition"
+    },
+    {
+     "key": "C",
+     "rationale": "salt tablets may be part of his care"
+    },
+    {
+     "key": "D",
+     "rationale": "enzymes are taken as prescribed, not only for symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.410",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bronchiectasis and cystic fibrosis in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0344",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which term means an infection with pus in the pleural space?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hydrothorax"
+    },
+    {
+     "key": "B",
+     "text": "Empyema"
+    },
+    {
+     "key": "C",
+     "text": "Chylothorax"
+    },
+    {
+     "key": "D",
+     "text": "Hemothorax"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Empyema is a pus-forming infection of the pleural space; chylothorax is lymph and hydrothorax is serous fluid in the same space.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is serous fluid"
+    },
+    {
+     "key": "C",
+     "rationale": "that is lymph"
+    },
+    {
+     "key": "D",
+     "rationale": "that is blood"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.151",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pleural effusion and empyema",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0345",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "The water in the water-seal chamber rises when the patient breathes in and falls when he breathes out. What does this tell the nurse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "There is an air leak in the system"
+    },
+    {
+     "key": "B",
+     "text": "The suction is set too high"
+    },
+    {
+     "key": "C",
+     "text": "The tube is blocked by a clot"
+    },
+    {
+     "key": "D",
+     "text": "The chest tube is open and working"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Rising and falling of water with breathing, called tidaling, means the chest tube is patent; continuous bubbling in the water seal may mean an air leak.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an air leak shows as constant bubbling"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not a sign of suction level"
+    },
+    {
+     "key": "C",
+     "rationale": "a blocked tube stops tidaling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chest tubes and water-seal drainage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0759",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Navarro, 59, had a thoracentesis an hour ago. He now says it is hard to breathe and his breath sounds are reduced on that side. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Expected soreness that needs a warm compress"
+    },
+    {
+     "key": "B",
+     "text": "Anxiety about the test result"
+    },
+    {
+     "key": "C",
+     "text": "Possible pneumothorax, a complication of the procedure"
+    },
+    {
+     "key": "D",
+     "text": "Fluid returning, to be checked next week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After thoracentesis the nurse watches for bleeding, infection and pneumothorax; new breathlessness with reduced breath sounds must be reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "new breathlessness is not expected"
+    },
+    {
+     "key": "B",
+     "rationale": "the findings point to a complication"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs reporting now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.710",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pleural effusion and empyema",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

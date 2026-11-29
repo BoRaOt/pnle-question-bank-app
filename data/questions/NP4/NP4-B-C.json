@@ -1,0 +1,1941 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-B-C",
+ "questions": [
+  {
+   "id": "Q-NP4-0091",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the Code of Ethics for Filipino nurses call the hallmark of nursing accountability?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Years of clinical experience"
+    },
+    {
+     "key": "B",
+     "text": "Membership in a specialty group"
+    },
+    {
+     "key": "C",
+     "text": "Accurate documentation of care and outcomes"
+    },
+    {
+     "key": "D",
+     "text": "A high board exam rating"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Code of Ethics states that accurate documentation of actions and outcomes of delivered care is the hallmark of nursing accountability.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "experience is not named"
+    },
+    {
+     "key": "B",
+     "rationale": "membership is a separate duty"
+    },
+    {
+     "key": "D",
+     "rationale": "exam ratings are not named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BON Resolution No. 220, s. 2004, Code of Ethics for Nurses",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Why nurses record: care, communication, law and quality",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0092",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a nurse log off the electronic record after each use?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To save computer power"
+    },
+    {
+     "key": "B",
+     "text": "To make charting faster"
+    },
+    {
+     "key": "C",
+     "text": "To delete old entries"
+    },
+    {
+     "key": "D",
+     "text": "To protect client privacy"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nurses protect health information by using passwords, logging off after each use and guarding the screen.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "power is not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "speed is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "entries are never deleted"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.399",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Electronic records and data privacy",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0093",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A client falls in the bathroom on a ward in Pangasinan. After assessing and helping the client, which record does the nurse complete per policy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An incident report"
+    },
+    {
+     "key": "B",
+     "text": "A discharge summary"
+    },
+    {
+     "key": "C",
+     "text": "A flow sheet"
+    },
+    {
+     "key": "D",
+     "text": "A transfer report"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses complete an incident report per policy when a fall or medication error happens; reporting helps manage risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a discharge summary ends a stay"
+    },
+    {
+     "key": "C",
+     "rationale": "a flow sheet tracks routine data"
+    },
+    {
+     "key": "D",
+     "rationale": "a transfer report moves a client"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Incident reports",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0094",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Paz is helping in an emergency at a ward in Cebu. The doctor calls out an order for IV diphenhydramine now. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it at once without repeating it back"
+    },
+    {
+     "key": "B",
+     "text": "Repeat it back, give it, report it done"
+    },
+    {
+     "key": "C",
+     "text": "Wait for a written order before acting on it"
+    },
+    {
+     "key": "D",
+     "text": "Ask the aide to give it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In closed-loop communication the nurse repeats the order, the doctor confirms it, and the nurse reports when it is done.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "repeating prevents errors"
+    },
+    {
+     "key": "C",
+     "rationale": "verbal orders are used in emergencies"
+    },
+    {
+     "key": "D",
+     "rationale": "aides do not give IV medicines"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.160",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Telephone and verbal orders",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0095",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "At shift change on a ward in Manila, Nurse Lito gives report at the bedside in a shared room. Which action best protects the client's privacy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reading the full history aloud to the room"
+    },
+    {
+     "key": "B",
+     "text": "Giving the report loudly so the family hears"
+    },
+    {
+     "key": "C",
+     "text": "Lowering his voice and sharing only what the oncoming nurse needs"
+    },
+    {
+     "key": "D",
+     "text": "Skipping the bedside report entirely"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Bedside handoff is preferred, but confidentiality rules still apply: only those involved in care get the information, and only what is needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "others in the room should not hear"
+    },
+    {
+     "key": "B",
+     "rationale": "families are not told without consent"
+    },
+    {
+     "key": "D",
+     "rationale": "bedside report is still preferred"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.70",
+     "origin": "us_open"
+    },
+    {
+     "name": "BON Resolution No. 220, s. 2004, Code of Ethics for Nurses",
+     "page": "p.2",
+     "origin": "philippine"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.399",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Change-of-shift report",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0191",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which record tracks key data over time so trends are easy to see?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Narrative note"
+    },
+    {
+     "key": "B",
+     "text": "Admission sheet"
+    },
+    {
+     "key": "C",
+     "text": "Flow sheet"
+    },
+    {
+     "key": "D",
+     "text": "Incident report"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A flow sheet is a brief form that tracks key data over time so trends are easy to spot.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "narrative notes tell a story"
+    },
+    {
+     "key": "B",
+     "rationale": "the admission sheet is a baseline"
+    },
+    {
+     "key": "D",
+     "rationale": "incident reports record events"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Flow sheets, care plans and the bedside summary card",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0192",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should a nurse use only abbreviations on the facility's approved list?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Abbreviations are never allowed"
+    },
+    {
+     "key": "B",
+     "text": "Approved lists make notes longer"
+    },
+    {
+     "key": "C",
+     "text": "Only doctors may use abbreviations"
+    },
+    {
+     "key": "D",
+     "text": "Unknown abbreviations can cause errors"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Only widely accepted abbreviations from the facility's approved list are used, because unknown or outdated ones cause misunderstandings and errors.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "approved abbreviations are allowed"
+    },
+    {
+     "key": "B",
+     "rationale": "length is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "nurses use approved abbreviations too"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.592",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rules of good charting and correcting an error",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0193",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben uses focus charting on a ward in Pampanga. His client reports new pain at the incision. Which order should his note follow?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Focus, data, action, response"
+    },
+    {
+     "key": "B",
+     "text": "Subjective, objective, assessment, plan"
+    },
+    {
+     "key": "C",
+     "text": "Problem, intervention, evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Data, plan, outcome"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Focus charting (F-DAR) records the focus, data, action and response for a specific client concern.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is the SOAP format"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the PIE format"
+    },
+    {
+     "key": "D",
+     "rationale": "that order is not a charting format"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.595",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ways of charting: narrative, problem-based, focus and by exception",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0194",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A lawyer reviews a chart from a ward in Iloilo. The nurse's notes show no entry for a dressing change the nurse says she did. How is this read in court?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The care is accepted on her word"
+    },
+    {
+     "key": "B",
+     "text": "The care is treated as not done"
+    },
+    {
+     "key": "C",
+     "text": "The missing entry does not matter"
+    },
+    {
+     "key": "D",
+     "text": "The aide's memory replaces the note"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In a court of law the rule is that if it was not documented, it was not done, because the chart is a legal document.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "spoken claims do not replace the record"
+    },
+    {
+     "key": "C",
+     "rationale": "missing entries matter legally"
+    },
+    {
+     "key": "D",
+     "rationale": "memory does not replace the record"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why nurses record: care, communication, law and quality",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0195",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A ward in Makati audits privacy after staff training. Which finding best shows the training worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Staff share passwords with each other to save time"
+    },
+    {
+     "key": "B",
+     "text": "Charts are left open at the nurses' station"
+    },
+    {
+     "key": "C",
+     "text": "Screens are locked and no client posts appear"
+    },
+    {
+     "key": "D",
+     "text": "Staff discuss clients while riding in the elevator"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nurses use their own passwords, log off, guard screens, avoid public talk about clients and post nothing about clients online.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "shared passwords breach security"
+    },
+    {
+     "key": "B",
+     "rationale": "open charts expose data"
+    },
+    {
+     "key": "D",
+     "rationale": "public talk breaches privacy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.399",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.39",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Electronic records and data privacy",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0291",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the main aim of an incident report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To punish the nurse involved"
+    },
+    {
+     "key": "B",
+     "text": "To replace the nursing note"
+    },
+    {
+     "key": "C",
+     "text": "To find and fix system problems"
+    },
+    {
+     "key": "D",
+     "text": "To inform the client's employer"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The aim of reporting is not to assign blame but to find and address system problems and build a culture of safety.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "blame is not the aim"
+    },
+    {
+     "key": "B",
+     "rationale": "notes are still written"
+    },
+    {
+     "key": "D",
+     "rationale": "employers are not told"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.481",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Incident reports",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0292",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must the provider later sign a verbal order that the nurse wrote in the chart?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To let the nurse skip the read-back"
+    },
+    {
+     "key": "B",
+     "text": "To charge the client for the call"
+    },
+    {
+     "key": "C",
+     "text": "To prove the nurse made an error"
+    },
+    {
+     "key": "D",
+     "text": "To authenticate the order in the record"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A verbal order is read back, documented at once, and then signed by the provider as policy states; every entry must be authenticated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the read-back is still done"
+    },
+    {
+     "key": "B",
+     "rationale": "billing is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "signing is not about blame"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.459, p.587",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Telephone and verbal orders",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0293",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mia gives change-of-shift report on a ward in Iloilo. Which item must she include for a client going to surgery tomorrow?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pending tasks and allergies"
+    },
+    {
+     "key": "B",
+     "text": "The client's favourite television show"
+    },
+    {
+     "key": "C",
+     "text": "Her opinion of the family"
+    },
+    {
+     "key": "D",
+     "text": "The client's past jobs"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Handoff content includes the illness and severity, a to-do list, contingency plans, allergies, code status, medicines, labs and vital signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "entertainment is not handoff content"
+    },
+    {
+     "key": "C",
+     "rationale": "opinions are not reported"
+    },
+    {
+     "key": "D",
+     "rationale": "work history is not core content"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.158",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Change-of-shift report",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0294",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana reviews the flow sheet of Mr. Lim, 70, at a ward in Cavite. His temperature has risen each hour for four hours. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for the next shift to report"
+    },
+    {
+     "key": "B",
+     "text": "Assess him and report the trend to the provider"
+    },
+    {
+     "key": "C",
+     "text": "Record the next reading only"
+    },
+    {
+     "key": "D",
+     "text": "Tell the aide to stop the readings"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A flow sheet shows trends; documenting and reporting changes helps the team recognize patterns for early action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting delays action"
+    },
+    {
+     "key": "C",
+     "rationale": "recording alone misses the trend"
+    },
+    {
+     "key": "D",
+     "rationale": "readings are needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.593, p.588",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Flow sheets, care plans and the bedside summary card",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0295",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy, on a ward in Quezon City, forgot to chart a 2 p.m. check. At 5 p.m. her head nurse tells her to write it as if at 2 p.m. What should Joy do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Write the entry at 2 p.m. as told"
+    },
+    {
+     "key": "B",
+     "text": "Leave it out to avoid trouble"
+    },
+    {
+     "key": "C",
+     "text": "Write a late entry with the real charting time"
+    },
+    {
+     "key": "D",
+     "text": "Ask a co-worker to chart it"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Records are never altered or falsified; missed charting is a late entry noting both the time charted and the time care happened. Backdating is falsifying.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "backdating is falsifying"
+    },
+    {
+     "key": "B",
+     "rationale": "leaving it out is incomplete"
+    },
+    {
+     "key": "D",
+     "rationale": "she documents her own care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.106",
+     "origin": "us_open"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.689",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rules of good charting and correcting an error",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0641",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Carlo works on a ward in Batangas. He gave pain medicine and checked the client an hour later. Which entry is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Client seems fine now and the pain is better"
+    },
+    {
+     "key": "B",
+     "text": "Pain medicine was given and client is happy"
+    },
+    {
+     "key": "C",
+     "text": "Pain 3 of 10 an hour after the dose"
+    },
+    {
+     "key": "D",
+     "text": "Client was a bit difficult earlier but is okay"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Entries are objective and factual and record the client's response; documenting pain before and after medicine shows whether it worked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vague words are not factual"
+    },
+    {
+     "key": "B",
+     "rationale": "opinions are not objective"
+    },
+    {
+     "key": "D",
+     "rationale": "personal judgments are not charted"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.590",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why nurses record: care, communication, law and quality",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0642",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A ward in Tarlac uses charting by exception. A client's lung sounds are clear and match the normal list. How should the nurse read and chart this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Write a full narrative about the lungs"
+    },
+    {
+     "key": "B",
+     "text": "Leave the lung section blank"
+    },
+    {
+     "key": "C",
+     "text": "Write a DAR note for a normal finding"
+    },
+    {
+     "key": "D",
+     "text": "Confirm the normal finding; no long note is needed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In charting by exception the nurse confirms listed normal findings and writes brief notes only for abnormal findings or team communication.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "narratives are not needed for normals"
+    },
+    {
+     "key": "B",
+     "rationale": "normal findings are still confirmed"
+    },
+    {
+     "key": "C",
+     "rationale": "DAR notes are for abnormal findings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ways of charting: narrative, problem-based, focus and by exception",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0643",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse chart care and the client's response instead of a disagreement with the client?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The chart is a factual record of care"
+    },
+    {
+     "key": "B",
+     "text": "Disagreements are private to the nurse"
+    },
+    {
+     "key": "C",
+     "text": "Charts are written only for billing"
+    },
+    {
+     "key": "D",
+     "text": "Disagreements are illegal to record"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Charts record care and the client's response, not conflicts or opinions; disagreements are charted as facts.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the reason is factual care, not privacy"
+    },
+    {
+     "key": "C",
+     "rationale": "charts serve many purposes"
+    },
+    {
+     "key": "D",
+     "rationale": "facts of a disagreement may be charted"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.592",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rules of good charting and correcting an error",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0644",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The quality team at a hospital in Cebu audits charts to judge fall prevention. Which finding best shows that documentation served quality review?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Charts have neat handwriting but few entries"
+    },
+    {
+     "key": "B",
+     "text": "Charts show fall risk checks, actions taken and client responses"
+    },
+    {
+     "key": "C",
+     "text": "Charts show only the admission diagnosis"
+    },
+    {
+     "key": "D",
+     "text": "Charts list staff names without times"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Documentation monitors standards of care for quality assurance; it needs complete entries with date, time and signature.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "neatness without content is not enough"
+    },
+    {
+     "key": "C",
+     "rationale": "a diagnosis alone does not show care"
+    },
+    {
+     "key": "D",
+     "rationale": "entries need times"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why nurses record: care, communication, law and quality",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0645",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which record gives the baseline history, medicines and allergies when a client first arrives?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Flow sheet"
+    },
+    {
+     "key": "B",
+     "text": "Discharge summary"
+    },
+    {
+     "key": "C",
+     "text": "Admission sheet"
+    },
+    {
+     "key": "D",
+     "text": "Progress note"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The admission sheet records history, medicines, allergies and the reason for admission, giving a baseline.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a flow sheet tracks trends"
+    },
+    {
+     "key": "B",
+     "rationale": "a discharge summary ends the stay"
+    },
+    {
+     "key": "D",
+     "rationale": "progress notes record ongoing care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Flow sheets, care plans and the bedside summary card",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0646",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A unit in Davao uses I-PASS for shift report. What does the receiving nurse do in the final step?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sign the chart without speaking"
+    },
+    {
+     "key": "B",
+     "text": "Leave to start rounds at once"
+    },
+    {
+     "key": "C",
+     "text": "Ask the client to give the report"
+    },
+    {
+     "key": "D",
+     "text": "Sum up what she heard to confirm it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "I-PASS covers illness severity, patient summary, action list, situation awareness and synthesis by the receiver, which closes the loop.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "silent signing does not confirm"
+    },
+    {
+     "key": "B",
+     "rationale": "the loop is closed first"
+    },
+    {
+     "key": "C",
+     "rationale": "the nurse gives the report"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.160",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Change-of-shift report",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0647",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Tess takes a telephone order at a ward in Bulacan. The dose sounds higher than usual. What should she report or do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Read it back and ask the provider to confirm the dose"
+    },
+    {
+     "key": "B",
+     "text": "Give it as heard to avoid delay"
+    },
+    {
+     "key": "C",
+     "text": "Change the dose to the usual one"
+    },
+    {
+     "key": "D",
+     "text": "Ask a co-worker to take the call"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Orders are read back to confirm accuracy; a dose that may harm is clarified with the provider before it is given.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "giving it risks harm"
+    },
+    {
+     "key": "C",
+     "rationale": "the nurse does not change orders"
+    },
+    {
+     "key": "D",
+     "rationale": "she should clarify, not pass it on"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.459",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.157",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Telephone and verbal orders",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0648",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse review the progress notes of all team members?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To check each member's spelling"
+    },
+    {
+     "key": "B",
+     "text": "To keep care consistent across the team"
+    },
+    {
+     "key": "C",
+     "text": "To copy their notes into the nursing record"
+    },
+    {
+     "key": "D",
+     "text": "To decide who works the hardest"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Reviewing daily progress notes by all team members helps ensure continuity and coordination of care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "spelling is not the purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "copying is not the purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "judging effort is not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.73",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Flow sheets, care plans and the bedside summary card",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0649",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana gave a wrong dose on a ward in Iloilo. A co-worker tells her to keep quiet since no harm came. Which action best meets her ethical and legal duty?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep quiet since the client is fine and unharmed"
+    },
+    {
+     "key": "B",
+     "text": "Chart that the right dose was given on time"
+    },
+    {
+     "key": "C",
+     "text": "Assess the client, tell the team, file a report"
+    },
+    {
+     "key": "D",
+     "text": "Wait to see if any harm appears later"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After a medication error the client is assessed, the team notified and an incident report filed; falsifying the record is criminal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "errors are reported even without harm"
+    },
+    {
+     "key": "B",
+     "rationale": "falsifying the record is criminal"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.481, p.689",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Incident reports",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0650",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the Code of Ethics, to whom may a client's records be issued?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Any relative of the client who asks"
+    },
+    {
+     "key": "B",
+     "text": "Any employee of the hospital"
+    },
+    {
+     "key": "C",
+     "text": "The client's employer on request"
+    },
+    {
+     "key": "D",
+     "text": "Those in care, or as law requires"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Code of Ethics allows clients' records to be issued only to those directly involved in care or when the law requires.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "relatives need consent"
+    },
+    {
+     "key": "B",
+     "rationale": "not every employee is involved in care"
+    },
+    {
+     "key": "C",
+     "rationale": "employers are not entitled"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BON Resolution No. 220, s. 2004, Code of Ethics for Nurses",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Electronic records and data privacy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0652",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Leo nearly gave a medicine to the wrong client on a ward in Laguna but caught it at the bedside. What should he do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Say nothing since no error happened"
+    },
+    {
+     "key": "B",
+     "text": "Report the near miss per policy"
+    },
+    {
+     "key": "C",
+     "text": "Tell only his friends on the unit"
+    },
+    {
+     "key": "D",
+     "text": "Write it in the client's chart as an error"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In a reporting culture, staff report errors and near misses because speaking up protects clients.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "near misses are reported"
+    },
+    {
+     "key": "C",
+     "rationale": "informal talk is not reporting"
+    },
+    {
+     "key": "D",
+     "rationale": "a near miss is not charted as an error"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Incident reports",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0665",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 60, moves from the emergency room to a ward in Davao. The ward nurse reads the ER notes before seeing her. Which purpose of documentation does this show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Payment of hospital bills"
+    },
+    {
+     "key": "B",
+     "text": "Research on falls"
+    },
+    {
+     "key": "C",
+     "text": "Continuity of care"
+    },
+    {
+     "key": "D",
+     "text": "Legal defence"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Documentation supports continuity of care across team members and shifts, as well as quality review, payment, research and legal needs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "billing is a different purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "research is a different purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "legal use is a different purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why nurses record: care, communication, law and quality",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0666",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is charting by exception used?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It records every detail of each hour"
+    },
+    {
+     "key": "B",
+     "text": "It replaces the nurse's assessment"
+    },
+    {
+     "key": "C",
+     "text": "It removes the need for signatures"
+    },
+    {
+     "key": "D",
+     "text": "It saves time by noting exceptions"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Charting by exception was designed to cut charting time; it may miss details that are not exceptions yet still matter.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it notes exceptions, not every detail"
+    },
+    {
+     "key": "B",
+     "rationale": "assessment is still done"
+    },
+    {
+     "key": "C",
+     "rationale": "entries are still signed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.596",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ways of charting: narrative, problem-based, focus and by exception",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0667",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Mark, on a ward in Bacolod, wrote an entry. A reviewer checks it against good charting rules. Which entry best meets them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "0900: Ambulated 20 m with walker, no dizziness. M. Cruz, RN"
+    },
+    {
+     "key": "B",
+     "text": "Client walked okay this morning and seemed fine"
+    },
+    {
+     "key": "C",
+     "text": "Walked. Fine. Will check again later."
+    },
+    {
+     "key": "D",
+     "text": "Client walked, I think about 20 m, seemed happy"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Each entry carries date or time and signature, is objective and factual, and gives complete descriptions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "no time or signature"
+    },
+    {
+     "key": "C",
+     "rationale": "too brief and vague"
+    },
+    {
+     "key": "D",
+     "rationale": "guesses and opinions are not factual"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.587",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rules of good charting and correcting an error",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0668",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In source-oriented charting, how are notes organised?",
+   "options": [
+    {
+     "key": "A",
+     "text": "By the client's list of problems"
+    },
+    {
+     "key": "B",
+     "text": "Each discipline has its own section"
+    },
+    {
+     "key": "C",
+     "text": "By recording exceptions to the norm"
+    },
+    {
+     "key": "D",
+     "text": "By one shared narrative for all"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In source-oriented charting each discipline writes in its own section, which is easy to search but can scatter the picture.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "problem-based charting groups by problem"
+    },
+    {
+     "key": "C",
+     "rationale": "exception charting notes departures"
+    },
+    {
+     "key": "D",
+     "rationale": "a single narrative is not this method"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Flow sheets, care plans and the bedside summary card",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0669",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ramon gives shift report on a ward in Tacloban. One client has a fever and a pending blood culture. Which tool helps him report clearly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An unplanned chat at the nurses' station"
+    },
+    {
+     "key": "B",
+     "text": "A note left on the medicine cart"
+    },
+    {
+     "key": "C",
+     "text": "A structured format with a to-do list and contingency plan"
+    },
+    {
+     "key": "D",
+     "text": "A text message to the oncoming nurse"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Structured handoff content includes a to-do list and contingency plans, preferably given face to face and in writing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "unplanned chats miss content"
+    },
+    {
+     "key": "B",
+     "rationale": "loose notes get lost"
+    },
+    {
+     "key": "D",
+     "rationale": "texts may breach privacy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.158",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.39",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Change-of-shift report",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0670",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After taking a verbal order on a ward in Albay, Nurse Paolo gives the medicine. Which follow-up should he report or chart?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chart it at the end of the week"
+    },
+    {
+     "key": "B",
+     "text": "Keep the order in his memory"
+    },
+    {
+     "key": "C",
+     "text": "Chart it under another nurse's name"
+    },
+    {
+     "key": "D",
+     "text": "Document the order at once for the provider to sign"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A verbal order is documented immediately and then signed by the provider according to agency policy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the order is documented at once"
+    },
+    {
+     "key": "B",
+     "rationale": "memory is not a record"
+    },
+    {
+     "key": "C",
+     "rationale": "he signs his own entries"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.459",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Telephone and verbal orders",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0671",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does just culture separate simple human error from reckless behaviour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So the response fits the act"
+    },
+    {
+     "key": "B",
+     "text": "So no one is ever held to account"
+    },
+    {
+     "key": "C",
+     "text": "So errors are kept secret"
+    },
+    {
+     "key": "D",
+     "text": "So only managers report errors"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Just culture sorts behaviour into simple human error, at-risk behaviour and reckless behaviour, and does not tolerate gross misconduct.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "reckless acts are still held to account"
+    },
+    {
+     "key": "C",
+     "rationale": "errors are reported openly"
+    },
+    {
+     "key": "D",
+     "rationale": "all staff report errors"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.108",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Incident reports",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0711",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In a SOAPIE note, which part holds what the client says?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Subjective"
+    },
+    {
+     "key": "B",
+     "text": "Objective"
+    },
+    {
+     "key": "C",
+     "text": "Assessment"
+    },
+    {
+     "key": "D",
+     "text": "Evaluation"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The subjective part holds what the client said; the objective part holds data that can be observed and measured.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "objective is measured data"
+    },
+    {
+     "key": "C",
+     "rationale": "assessment interprets the data"
+    },
+    {
+     "key": "D",
+     "rationale": "evaluation is the response to care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ways of charting: narrative, problem-based, focus and by exception",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0712",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza called the provider at a ward in Laguna about a client's falling pressure. After the call, which entry should she write?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A note that she called someone"
+    },
+    {
+     "key": "B",
+     "text": "The provider's name, the call time and the response"
+    },
+    {
+     "key": "C",
+     "text": "Her opinion of the provider's tone"
+    },
+    {
+     "key": "D",
+     "text": "Nothing until the provider writes first"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When notifying a provider, the nurse documents the provider's name, the time of notification and the response.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a vague note is not enough"
+    },
+    {
+     "key": "C",
+     "rationale": "opinions are not charted"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse documents her own call"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.106, p.157",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why nurses record: care, communication, law and quality",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

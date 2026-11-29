@@ -1,0 +1,276 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-I-1-a",
+ "questions": [
+  {
+   "id": "Q-NP2-0001",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-a",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which of the following is a positive sign of pregnancy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A positive pregnancy test"
+    },
+    {
+     "key": "B",
+     "text": "Missed menstrual periods"
+    },
+    {
+     "key": "C",
+     "text": "Hearing the fetal heartbeat"
+    },
+    {
+     "key": "D",
+     "text": "Softening of the cervix"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Positive signs come from the fetus: hearing the fetal heart, feeling fetal movement, or seeing the fetus on ultrasound.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a pregnancy test is a probable sign"
+    },
+    {
+     "key": "B",
+     "rationale": "amenorrhoea is a presumptive sign"
+    },
+    {
+     "key": "D",
+     "rationale": "Goodell sign is a probable sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.452, p.453",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Am I pregnant? Presumptive, probable and positive signs",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0203",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Maya, 26, tells the midwife at a barangay health station that her period is late and her breasts are tender. Her urine test is positive. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her the pregnancy is now certain"
+    },
+    {
+     "key": "B",
+     "text": "Arrange an exam to confirm the pregnancy and start prenatal care"
+    },
+    {
+     "key": "C",
+     "text": "Ask her to wait at home until she feels the baby move"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to repeat the test in three months"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A late period and breast tenderness are presumptive signs and a positive test is a probable sign; confirmation comes from fetal signs, so she is examined and prenatal care starts.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these signs are not positive signs"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting delays prenatal care"
+    },
+    {
+     "key": "D",
+     "rationale": "a long delay is not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.453",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Am I pregnant? Presumptive, probable and positive signs",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0549",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-a",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a positive pregnancy test called a probable rather than a positive sign?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is objective but does not come from the fetus itself"
+    },
+    {
+     "key": "B",
+     "text": "It is felt only by the woman herself"
+    },
+    {
+     "key": "C",
+     "text": "It is seldom accurate in early pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "It shows only that a monthly period was missed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Probable signs are objective cues found by the provider; positive signs are cues provided by the fetus.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "subjective signs are presumptive"
+    },
+    {
+     "key": "C",
+     "rationale": "it is often accurate"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not just a missed period"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.452",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Am I pregnant? Presumptive, probable and positive signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0552",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-a",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza explains the signs of pregnancy to a student. Which statement by the student shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quickening is a positive sign because it comes from the baby"
+    },
+    {
+     "key": "B",
+     "text": "Chadwick sign is a positive sign of pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "A positive test is a positive sign of pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "Quickening is a presumptive sign because the woman feels it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Quickening is felt by the woman and is presumptive; Chadwick sign and a positive test are probable; positive signs come from the fetus as found by the examiner.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "what the mother feels is presumptive"
+    },
+    {
+     "key": "B",
+     "rationale": "Chadwick sign is probable"
+    },
+    {
+     "key": "C",
+     "rationale": "a test is probable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.453",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Am I pregnant? Presumptive, probable and positive signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0573",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-a",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do the vagina and cervix look bluish (Chadwick sign) in pregnancy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blood congestion that supports the growing uterus"
+    },
+    {
+     "key": "B",
+     "text": "Lack of oxygen in the mother's blood"
+    },
+    {
+     "key": "C",
+     "text": "Bruising from the baby's movements"
+    },
+    {
+     "key": "D",
+     "text": "An infection of the vagina and cervix"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Chadwick sign is the bluish discoloration of the vagina and cervix due to the vasocongestion needed to support the growing uterus.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "oxygen lack is not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "the fetus is too small to bruise tissue"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a normal change, not infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.453",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Am I pregnant? Presumptive, probable and positive signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

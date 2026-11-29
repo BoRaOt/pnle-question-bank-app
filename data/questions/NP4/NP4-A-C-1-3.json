@@ -1,0 +1,772 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-1-3",
+ "questions": [
+  {
+   "id": "Q-NP4-0065",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Corazon says her mother, 81, remembers her wedding day clearly but cannot recall what she ate this morning. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "This is normal ageing, so there is no need for a check-up"
+    },
+    {
+     "key": "B",
+     "text": "Long-term memory is usually lost first, so this is not dementia"
+    },
+    {
+     "key": "C",
+     "text": "Alzheimer disease often affects recent memory first, while old memories stay"
+    },
+    {
+     "key": "D",
+     "text": "This is delirium and will clear by itself in a few days"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The first sign of Alzheimer disease is poor short-term memory while long-term memory stays intact; memory loss is not part of normal ageing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dementia is not a normal part of ageing"
+    },
+    {
+     "key": "B",
+     "rationale": "recent memory, not long-term memory, is lost first"
+    },
+    {
+     "key": "D",
+     "rationale": "delirium is sudden and comes with a physical cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1156",
+     "origin": "us_open"
+    },
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.101",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dementia and Alzheimer disease 1: stages and signs",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0066",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a geriatric ward in Dagupan has four clients with dementia. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client who asks the same question about lunch every few minutes"
+    },
+    {
+     "key": "B",
+     "text": "A client who refused his bath and is now calm with a sitter"
+    },
+    {
+     "key": "C",
+     "text": "A client who is restless at dusk, as she is every evening"
+    },
+    {
+     "key": "D",
+     "text": "A client who since this morning is suddenly drowsy and cannot follow talk"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A sudden change in alertness in a person with dementia suggests delirium, which can occur together with dementia; changes in mental status are reported promptly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "repeated questions are an expected dementia behaviour"
+    },
+    {
+     "key": "B",
+     "rationale": "a calm client with a sitter is stable"
+    },
+    {
+     "key": "C",
+     "rationale": "evening restlessness is a known, usual pattern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.204",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dementia and Alzheimer disease 2: daily care, safety and behaviour",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0067",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Arceo, 76, was clear-minded before her hip surgery. On the second night after surgery she is suddenly confused, picking at the sheets and talking nonsense, then is calm by morning. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report the sudden change in mental status to the provider"
+    },
+    {
+     "key": "B",
+     "text": "Record it as normal confusion for her age"
+    },
+    {
+     "key": "C",
+     "text": "Wait for her family to say whether this is usual"
+    },
+    {
+     "key": "D",
+     "text": "Give a sleeping pill so she rests through the night"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Delirium starts suddenly from a physical cause and often comes and goes; it is common after hip surgery, and any change in mental status is reported promptly.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "confusion is not a normal change of ageing"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting delays finding the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "sedation does not find or treat the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.204, p.203",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Delirium, dementia or depression?",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0068",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Lorna has cared alone for her mother with dementia in Malabon for two years. At a home visit she cries, says she sleeps badly and feels she is failing. What is the nurse's priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach her more care tasks for her mother"
+    },
+    {
+     "key": "B",
+     "text": "Assess her own stress and needs and offer support"
+    },
+    {
+     "key": "C",
+     "text": "Remind her that caring is a family duty"
+    },
+    {
+     "key": "D",
+     "text": "Advise a strong sedative for her mother at night"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Family caregivers under stress should be offered a needs assessment and support; the focus is the carer's own well-being.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more tasks add to her load"
+    },
+    {
+     "key": "C",
+     "rationale": "this ignores her distress and may add guilt"
+    },
+    {
+     "key": "D",
+     "rationale": "sedating the mother does not address the carer's strain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Integrated Care for Older People, WHO, 2017",
+     "page": "p.34",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Supporting the family carer of a person with dementia",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0275",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Salonga, 74, was just told he has early Alzheimer disease. His family will care for him at home in Marikina. Which referral should the nurse make soon after the diagnosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A case manager to assess needs and link the family to resources"
+    },
+    {
+     "key": "B",
+     "text": "A nursing home for admission within the month"
+    },
+    {
+     "key": "C",
+     "text": "A speech therapist for his clear and normal speech"
+    },
+    {
+     "key": "D",
+     "text": "A psychiatric ward for admission for safety"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In early Alzheimer disease the family may give care at home, and a referral to a case manager is made soon after diagnosis to assess needs and provide resources over time.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "early disease can be cared for at home"
+    },
+    {
+     "key": "C",
+     "rationale": "speech therapy is not needed when speech is normal"
+    },
+    {
+     "key": "D",
+     "rationale": "hospital admission is not the step for early disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1169",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dementia and Alzheimer disease 1: stages and signs",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0276",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Fe, 85, has Alzheimer disease and was admitted to a ward in Batangas City for pneumonia. She is agitated and keeps pulling at her IV line. What is the priority action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tie her wrists to the bed rails until she is calm in the morning"
+    },
+    {
+     "key": "B",
+     "text": "Ask a family member to sit with her and help calm her"
+    },
+    {
+     "key": "C",
+     "text": "Move her to another room farther from the station"
+    },
+    {
+     "key": "D",
+     "text": "Ask for a sedative so she will sleep through the night"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For agitation in hospitalised clients with Alzheimer disease, family or sitters help calm the client, room changes are avoided, and physical and chemical restraints are avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "physical restraints are to be avoided"
+    },
+    {
+     "key": "C",
+     "rationale": "room changes add to confusion"
+    },
+    {
+     "key": "D",
+     "rationale": "sedation used this way is a chemical restraint"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1169",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dementia and Alzheimer disease 2: daily care, safety and behaviour",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0277",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Lolo Ben, 82, developed delirium from a urinary infection and has been on treatment for three days. Which finding best shows the care has worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He sleeps most of the day and is quiet at night"
+    },
+    {
+     "key": "B",
+     "text": "He is calmer since his wrists were tied to the bed"
+    },
+    {
+     "key": "C",
+     "text": "He is alert through the day, knows where he is and speaks clearly"
+    },
+    {
+     "key": "D",
+     "text": "His hallucinations now happen only at night"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Delirium is reversed by treating its cause; a return to steady alertness, orientation and clear talk shows the care worked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sleepiness is one of the delirium symptoms"
+    },
+    {
+     "key": "B",
+     "rationale": "restraint hides agitation and does not show recovery"
+    },
+    {
+     "key": "D",
+     "rationale": "hallucinations at any time mean delirium persists"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.204",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1169",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Delirium, dementia or depression?",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0278",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Mila cares for her mother with dementia and joined a talk on carer support at a health centre in Taguig. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I should never leave Nanay with anyone but me"
+    },
+    {
+     "key": "B",
+     "text": "Feeling frustrated means I am a bad daughter"
+    },
+    {
+     "key": "C",
+     "text": "If Nanay wanders at night, I will lock her inside her room"
+    },
+    {
+     "key": "D",
+     "text": "My brother will watch Nanay on Saturdays so I can rest"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Home-based respite, where another family member supervises the person, gives the main carer time to rest; frustration is a normal part of caring.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "respite with another trusted carer is encouraged"
+    },
+    {
+     "key": "B",
+     "rationale": "frustration is acknowledged as normal in caring"
+    },
+    {
+     "key": "C",
+     "rationale": "locking her in is neglect and unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.110",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Supporting the family carer of a person with dementia",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0319",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Danilo says his wife, who has moderate Alzheimer disease, becomes more confused and restless every evening as the house gets dark. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the rooms well lit as it gets dark"
+    },
+    {
+     "key": "B",
+     "text": "Give her strong coffee at night to keep her alert"
+    },
+    {
+     "key": "C",
+     "text": "Let her take long naps in the day so she is rested"
+    },
+    {
+     "key": "D",
+     "text": "Move her to a new bedroom each week for variety"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Moderate Alzheimer disease can bring more confusion at night or in poor light, called sundowning; adequate lighting and a steady routine help.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "coffee at night disturbs sleep further"
+    },
+    {
+     "key": "C",
+     "rationale": "long daytime naps upset night-time sleep"
+    },
+    {
+     "key": "D",
+     "rationale": "changing rooms adds to confusion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1157, p.1168",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dementia and Alzheimer disease 1: stages and signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0321",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Amparo, 79, started donepezil for Alzheimer disease two weeks ago. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mild nausea in the first few days"
+    },
+    {
+     "key": "B",
+     "text": "Forgetting where she put her glasses"
+    },
+    {
+     "key": "C",
+     "text": "A pulse of 48 per minute with dizziness"
+    },
+    {
+     "key": "D",
+     "text": "More frequent bowel movements than usual since starting it"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Donepezil may cause a slow heart rate, so heart rate and dizziness are monitored; nausea and more frequent stools are common, milder side effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild nausea is a common side effect"
+    },
+    {
+     "key": "B",
+     "rationale": "misplacing things is part of the illness"
+    },
+    {
+     "key": "D",
+     "rationale": "more frequent stools are a common side effect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1164",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dementia and Alzheimer disease 2: daily care, safety and behaviour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0322",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught the family of Lola Rosario, 84, about delirium and dementia. Which statement shows they understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Delirium and dementia can never be present at the same time"
+    },
+    {
+     "key": "B",
+     "text": "Some confusion is normal at her age, so it needs no check"
+    },
+    {
+     "key": "C",
+     "text": "Once delirium starts it cannot be reversed, even with treatment"
+    },
+    {
+     "key": "D",
+     "text": "Delirium comes on suddenly and can come and go; dementia develops slowly"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Delirium starts suddenly, often fluctuates and can be reversed by treating its cause, while dementia is a chronic condition; the two can occur together.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the two can occur together"
+    },
+    {
+     "key": "B",
+     "rationale": "confusion is not a normal change of ageing"
+    },
+    {
+     "key": "C",
+     "rationale": "treating the cause can reverse delirium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.203, p.204",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Delirium, dementia or depression?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0323",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 52, cares for his father with dementia. For two months he has felt low, lost interest in his usual activities and sleeps poorly. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess him for depression and link him to support"
+    },
+    {
+     "key": "B",
+     "text": "Give him a leaflet on the stages of dementia"
+    },
+    {
+     "key": "C",
+     "text": "Arrange admission of his father to a nursing home"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to rest more on the weekends"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Family caregivers with caregiving strain should be assessed for depression, and the support given should focus on the carer's own well-being.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "information alone does not address his low mood"
+    },
+    {
+     "key": "C",
+     "rationale": "placement is not the first step for the carer's mood"
+    },
+    {
+     "key": "D",
+     "rationale": "rest advice misses a possible depression"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Integrated Care for Older People, WHO, 2017",
+     "page": "p.34",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Supporting the family carer of a person with dementia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0324",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Felipe, 80, has dementia and becomes agitated in the evenings but is not a danger to himself or others. His son asks the nurse for a strong tranquilliser. What should the nurse tell him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Diazepam at bedtime is the usual choice for dementia agitation"
+    },
+    {
+     "key": "B",
+     "text": "Calming, non-drug measures come first; medicine only if risk is high"
+    },
+    {
+     "key": "C",
+     "text": "A high dose works fastest and can then be lowered later on"
+    },
+    {
+     "key": "D",
+     "text": "Haloperidol by vein gives the quickest calm for agitation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For behaviour problems in dementia, psychosocial measures come first; medicine is considered only with imminent risk, started low and reviewed, and diazepam and intravenous haloperidol are avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diazepam is to be avoided in dementia"
+    },
+    {
+     "key": "C",
+     "rationale": "the rule is to start low and go slow"
+    },
+    {
+     "key": "D",
+     "rationale": "intravenous haloperidol is to be avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.110",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dementia and Alzheimer disease 2: daily care, safety and behaviour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0327",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Gloria, 83, started memantine for Alzheimer disease two weeks ago. She now has headaches, dizziness and constipation. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Known side effects of her new medicine"
+    },
+    {
+     "key": "B",
+     "text": "A slow heart rate from donepezil"
+    },
+    {
+     "key": "C",
+     "text": "Usual worsening of her dementia over time"
+    },
+    {
+     "key": "D",
+     "text": "Early warning signs of a stroke"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Memantine can cause headache, confusion, dizziness and constipation, so fall precautions and a bowel programme are used as needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "she is not taking donepezil, whose risk is bradycardia"
+    },
+    {
+     "key": "C",
+     "rationale": "these new body symptoms are not the usual course of dementia"
+    },
+    {
+     "key": "D",
+     "rationale": "stroke signs are sudden and one-sided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1164",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the nervous system: nursing points",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

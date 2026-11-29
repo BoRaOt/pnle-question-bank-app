@@ -1,0 +1,114 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-F-3-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0080",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Boy Ramon, 12, was pulled from a river and now seems well. His mother wants to take him home. What should the nurse report to the doctor?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He needs watching, as breathing trouble can come later"
+    },
+    {
+     "key": "B",
+     "text": "He is well and can go home right away"
+    },
+    {
+     "key": "C",
+     "text": "He should be given food at once"
+    },
+    {
+     "key": "D",
+     "text": "He only needs a warm bath at home"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The WHO guide says that after immersion in water breathing trouble may appear hours later, so the person is watched closely, since even a little inhaled water can damage the lungs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "late problems can occur"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the priority"
+    },
+    {
+     "key": "D",
+     "rationale": "he needs observation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.99",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Drowning, near drowning and other submersion injuries",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0754",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a person found in water need careful breathing checks even if they look well?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breathing problems appear only during the rescue"
+    },
+    {
+     "key": "B",
+     "text": "Only salt water harms the lungs"
+    },
+    {
+     "key": "C",
+     "text": "Even a little inhaled water can harm the lungs"
+    },
+    {
+     "key": "D",
+     "text": "Water in the lungs usually clears in minutes"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Drowning is always considered when someone is found in or beside water, because even a little water breathed in can cause serious lung damage that worsens over time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they can appear later"
+    },
+    {
+     "key": "B",
+     "rationale": "any inhaled water can harm"
+    },
+    {
+     "key": "D",
+     "rationale": "damage can worsen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.89",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Drowning, near drowning and other submersion injuries",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-D-9-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0143",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae is teaching Rico, 25, newly started on a second-generation antipsychotic at a clinic in Pampanga. Which teaching point is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "This drug never causes movement side effects"
+    },
+    {
+     "key": "B",
+     "text": "Eat well and exercise regularly"
+    },
+    {
+     "key": "C",
+     "text": "Smoking has no effect on this kind of medicine"
+    },
+    {
+     "key": "D",
+     "text": "Stop the drug if you gain any weight"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Second-generation antipsychotics cause fewer movement effects but can cause weight gain, insulin resistance and high lipids; teaching on diet and exercise lowers the metabolic risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "risk is lower, not zero"
+    },
+    {
+     "key": "C",
+     "rationale": "smoking can change drug levels"
+    },
+    {
+     "key": "D",
+     "rationale": "changes need the prescriber"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.134, p.136",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Antipsychotics 1: older and newer medicines",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0241",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which side effect of antipsychotics shows as lip smacking, chewing and tongue movements that develop after months or years?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pseudoparkinsonism"
+    },
+    {
+     "key": "B",
+     "text": "Acute dystonia"
+    },
+    {
+     "key": "C",
+     "text": "Akathisia"
+    },
+    {
+     "key": "D",
+     "text": "Tardive dyskinesia"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Tardive dyskinesia causes involuntary facial movements such as sucking, chewing, lip smacking and tongue protrusion and develops within months or years.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it shows shuffling gait and tremor"
+    },
+    {
+     "key": "B",
+     "rationale": "dystonia is sudden muscle spasm"
+    },
+    {
+     "key": "C",
+     "rationale": "akathisia is inner restlessness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.135",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Antipsychotics 2: movement side effects and the fever-and-rigidity emergency",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0566",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two weeks after his antipsychotic dose was raised, Lito, 29, has a shuffling gait, stiff face and hand tremor. Which medicine may the prescriber order for this side effect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Benztropine"
+    },
+    {
+     "key": "B",
+     "text": "Lithium"
+    },
+    {
+     "key": "C",
+     "text": "Clozapine"
+    },
+    {
+     "key": "D",
+     "text": "Fluoxetine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Shuffling gait, stiff facial muscles and tremor are pseudoparkinsonism; the textbook table lists benztropine as its treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a mood stabiliser"
+    },
+    {
+     "key": "C",
+     "rationale": "this is another antipsychotic"
+    },
+    {
+     "key": "D",
+     "rationale": "this is an antidepressant"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.135, p.136",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Antipsychotics 2: movement side effects and the fever-and-rigidity emergency",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0567",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Kaye taught Lorna, 40, about her antipsychotic and smoking. Which statement by Lorna shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Smoking makes my medicine stronger, so I'll smoke more.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I'll tell my doctor if I quit cigarettes.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Smoking has nothing to do with my pills.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I'll double my pills on days I smoke.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "Some antipsychotics interact with cigarette smoking, which increases their metabolism, so doses may need adjusting if the client smokes or stops smoking.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "smoking speeds metabolism"
+    },
+    {
+     "key": "C",
+     "rationale": "it can change drug levels"
+    },
+    {
+     "key": "D",
+     "rationale": "doses are changed by the prescriber"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.135",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Antipsychotics 1: older and newer medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0568",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Edgar, 38, on haloperidol, suddenly has a fever, rigid muscles, a fast irregular pulse and sweating. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the next dose to calm him"
+    },
+    {
+     "key": "B",
+     "text": "Encourage him to walk to loosen his muscles"
+    },
+    {
+     "key": "C",
+     "text": "Give a fever pill and recheck tomorrow"
+    },
+    {
+     "key": "D",
+     "text": "Hold the drug and report urgently"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fever, rigidity, irregular fast pulse, rapid breathing, confusion and sweating on an antipsychotic suggest neuroleptic malignant syndrome, a medical emergency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the drug may be the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "rigidity needs medical care"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a medical emergency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.135",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Antipsychotics 2: movement side effects and the fever-and-rigidity emergency",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

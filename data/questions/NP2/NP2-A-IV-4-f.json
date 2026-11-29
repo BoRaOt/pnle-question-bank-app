@@ -1,0 +1,222 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-4-f",
+ "questions": [
+  {
+   "id": "Q-NP2-0129",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-f",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During labour, the fetal heart rate is 90 beats per minute after several contractions. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask her to lie flat on her back and rest quietly"
+    },
+    {
+     "key": "B",
+     "text": "Increase the oxytocin so the labour finishes sooner"
+    },
+    {
+     "key": "C",
+     "text": "Turn her to her left side, stop oxytocin and give oxygen"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the next hourly check before doing anything"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO: for fetal distress, prop up the woman or place her on her left side, stop oxytocin and give oxygen.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat worsens it"
+    },
+    {
+     "key": "B",
+     "rationale": "more oxytocin worsens it"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.253",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Fetal distress",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0717",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-f",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana asked a student on the labour ward to explain meconium-stained fluid. Which statement by the student shows correct understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Any meconium at all always means the baby is in distress"
+    },
+    {
+     "key": "B",
+     "text": "Meconium in a breech baby is always a sign of distress"
+    },
+    {
+     "key": "C",
+     "text": "Meconium means the baby is post-term and nothing else"
+    },
+    {
+     "key": "D",
+     "text": "Thick meconium may mean quicker birth and airway care are needed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Meconium alone is not an indicator of fetal distress; thick meconium may indicate need for expedited birth and airway management; in breech it is often from compression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "slight meconium alone is not distress"
+    },
+    {
+     "key": "B",
+     "rationale": "breech meconium is often compression"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not only post-term"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.254",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Fetal distress",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0720",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-f",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a labour ward at a district hospital tonight, Nurse Ella checks four women. Whose baby needs her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A baby whose heart rate stays very slow after contractions"
+    },
+    {
+     "key": "B",
+     "text": "A baby whose heart rate slows a little in a contraction then recovers"
+    },
+    {
+     "key": "C",
+     "text": "A baby with slight meconium and a normal heart rate"
+    },
+    {
+     "key": "D",
+     "text": "A baby in breech with meconium late in labour"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A very slow FHR persisting after contractions suggests fetal distress; slowing that recovers, slight meconium with normal FHR, and late breech meconium are not by themselves distress.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "recovering slowing can be normal"
+    },
+    {
+     "key": "C",
+     "rationale": "slight meconium needs vigilance only"
+    },
+    {
+     "key": "D",
+     "rationale": "breech meconium is often compression"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.253",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Fetal distress",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0742",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-f",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Rhea at a rural birthing home is writing the home's steps for fetal distress in labour. Which plan fits WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her flat on her back and increase the oxytocin to speed birth"
+    },
+    {
+     "key": "B",
+     "text": "Wait until the baby is born, then check the baby's condition"
+    },
+    {
+     "key": "C",
+     "text": "Left side, stop oxytocin, oxygen, find a cause, plan birth if it persists"
+    },
+    {
+     "key": "D",
+     "text": "Give the mother a sedative so that the baby's heart rate settles"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Fetal distress: left side, stop oxytocin, oxygen; identify maternal causes; if abnormalities persist, plan birth by the fastest suitable route.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "flat and oxytocin worsen it"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "sedatives depress the FHR"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.254, p.253",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Fetal distress",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

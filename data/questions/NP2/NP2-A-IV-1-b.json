@@ -1,0 +1,222 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-1-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0232",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-1-b",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea is planning care for Aling Nora after her amniocentesis today. Which plan fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send her home at once without any checks or any instructions at all"
+    },
+    {
+     "key": "B",
+     "text": "Advise heavy exercise today to help the fluid return to normal levels"
+    },
+    {
+     "key": "C",
+     "text": "Tell her that any fever or pain after the test is expected and quite harmless"
+    },
+    {
+     "key": "D",
+     "text": "Check the fetal heart, limit hard activity for 24 hours, report pain, bleeding or fever"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After amniocentesis the nurse auscultates the fetal heart, advises avoiding hard exercise for 24 hours, and teaches her to report increased abdominal pain, vaginal bleeding and fever.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching and checks are needed"
+    },
+    {
+     "key": "B",
+     "rationale": "hard activity is avoided"
+    },
+    {
+     "key": "C",
+     "rationale": "fever is reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.620",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tests of the mother and the pregnancy: blood, urine and sampling of fluid",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0664",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-1-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rina, 34 weeks, counts fewer than 10 movements in 2 hours today. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her babies sleep more near term and that she can ignore it"
+    },
+    {
+     "key": "B",
+     "text": "Ask her to count again next week"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to come in so her provider can check the baby"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to drink coffee and recount tomorrow"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The pregnant person should feel at least 10 movements within 2 hours; fewer, or a sudden decrease, should be reported to the provider right away.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fewer movements need checking"
+    },
+    {
+     "key": "B",
+     "rationale": "a week is too long"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting a day delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.628, p.629",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tests of the baby's well-being: ultrasound, movement counts and heart-rate tests",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0665",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-1-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After an amniocentesis, Joy has leaked a little clear fluid and also has fever and increasing abdominal pain. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her small leaks and fever are normal"
+    },
+    {
+     "key": "B",
+     "text": "Report the fever and pain to the provider"
+    },
+    {
+     "key": "C",
+     "text": "Advise a long walk to ease the pain"
+    },
+    {
+     "key": "D",
+     "text": "Wait for her test results before acting"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Spotting or a small leak may occur, but increased abdominal pain, vaginal bleeding and fever should be reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fever is not expected"
+    },
+    {
+     "key": "C",
+     "rationale": "activity is limited"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.620",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tests of the mother and the pregnancy: blood, urine and sampling of fluid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0696",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-1-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A prenatal clinic is testing all pregnant women today. Which task can the nurse give to a trained nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reminding women of the tests the nurse explained"
+    },
+    {
+     "key": "B",
+     "text": "Deciding which women need a repeat test"
+    },
+    {
+     "key": "C",
+     "text": "Explaining a positive HIV result to a woman"
+    },
+    {
+     "key": "D",
+     "text": "Judging whether a woman's results are normal"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Reinforcing teaching given by the nurse can be assigned; deciding on tests, giving results and judging findings need clinical reasoning.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "deciding needs reasoning"
+    },
+    {
+     "key": "C",
+     "rationale": "results need trained counselling"
+    },
+    {
+     "key": "D",
+     "rationale": "judging needs reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tests of the mother and the pregnancy: blood, urine and sampling of fluid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

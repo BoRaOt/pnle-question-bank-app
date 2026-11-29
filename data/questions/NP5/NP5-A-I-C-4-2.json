@@ -1,0 +1,65 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-C-4-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0444",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-4-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients in a CBT group need attention. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gina, who calls herself a total failure after one low quiz grade"
+    },
+    {
+     "key": "B",
+     "text": "Rey, who skipped his homework journal"
+    },
+    {
+     "key": "C",
+     "text": "Dan, who has a plan to end his life"
+    },
+    {
+     "key": "D",
+     "text": "Lara, who wants to learn more relaxation skills"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Depressive schemas carry themes of worthlessness, and depression is a major suicide risk factor; a client with a plan to end their life is the priority over other thinking errors.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "distorted but not dangerous"
+    },
+    {
+     "key": "B",
+     "rationale": "this can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a learning need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.577",
+     "origin": "us_open"
+    },
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.512",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Beck's cognitive model",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

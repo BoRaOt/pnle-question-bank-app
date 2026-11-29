@@ -1,0 +1,497 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-B-II-5",
+ "questions": [
+  {
+   "id": "Q-NP3-0095",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rina's ward adopts a care bundle to lower infections. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pick the easiest bundle step and skip the rest"
+    },
+    {
+     "key": "B",
+     "text": "Do the steps only on busy days"
+    },
+    {
+     "key": "C",
+     "text": "Wait for an infection before using it"
+    },
+    {
+     "key": "D",
+     "text": "Do all bundle steps together every time"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A bundle is a small set of evidence-based practices, generally three to five, that improve outcomes when performed collectively and reliably.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bundles work together"
+    },
+    {
+     "key": "B",
+     "rationale": "done reliably in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "prevention in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Guidelines on Core Components of Infection Prevention…, WHO, 2016",
+     "page": "p.7",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Care bundles that prevent hospital infections",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0194",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 60, has a blood sugar below the hypoglycemia protocol cut-off. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for the doctor before using the protocol"
+    },
+    {
+     "key": "B",
+     "text": "Give insulin to correct the sugar"
+    },
+    {
+     "key": "C",
+     "text": "Recheck the sugar tomorrow"
+    },
+    {
+     "key": "D",
+     "text": "Start the protocol steps, then report it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A hypoglycemia protocol lets nurses act at once without first calling a provider, giving juice, rechecking the sugar and reporting the event.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the protocol allows action"
+    },
+    {
+     "key": "B",
+     "rationale": "the wrong drug"
+    },
+    {
+     "key": "C",
+     "rationale": "delays care in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.18",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Policies, procedures, standards and protocols",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0197",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza joins her ward's quality team. The team wants one measure that shows how safely medicines are given. Which measure should the nurse suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The number of tablets the pharmacy buys each month"
+    },
+    {
+     "key": "B",
+     "text": "The cost of the ward's medicine stock each quarter"
+    },
+    {
+     "key": "C",
+     "text": "The rate of reported medication errors and near misses"
+    },
+    {
+     "key": "D",
+     "text": "The number of nurses who passed the board exam"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Medication errors are a common incident type, and reporting errors and near misses lets the agency find system causes and improve safety.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a supply count"
+    },
+    {
+     "key": "B",
+     "rationale": "a cost measure"
+    },
+    {
+     "key": "D",
+     "rationale": "not a medicine measure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.435",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is quality in health care, and how is it measured?",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0291",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How many practices does a care bundle usually contain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One"
+    },
+    {
+     "key": "B",
+     "text": "Ten to fifteen"
+    },
+    {
+     "key": "C",
+     "text": "Three to five"
+    },
+    {
+     "key": "D",
+     "text": "Twenty or more"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A bundle comprises a small, straightforward set of evidence-based practices, generally three to five.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too few in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "too many in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "too many in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Guidelines on Core Components of Infection Prevention…, WHO, 2016",
+     "page": "p.7",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Care bundles that prevent hospital infections",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0300",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Grace thinks an agency procedure is unsafe. She reported her concern through the chain of command. Which outcome shows she acted correctly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She ignores the procedure from now on"
+    },
+    {
+     "key": "B",
+     "text": "She follows the procedure while the concern is reviewed"
+    },
+    {
+     "key": "C",
+     "text": "She posts her concern on social media"
+    },
+    {
+     "key": "D",
+     "text": "She changes the procedure herself"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Agency policies, procedures and protocols must be followed, and nurses with a concern report it through the chain of command.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not correct"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not correct"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not correct"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.18",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Policies, procedures, standards and protocols",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0735",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivan learned a different wound care method in school than his new hospital's procedure. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use the school method instead of the hospital's"
+    },
+    {
+     "key": "B",
+     "text": "Mix both methods as he likes"
+    },
+    {
+     "key": "C",
+     "text": "Follow the hospital's procedure"
+    },
+    {
+     "key": "D",
+     "text": "Ask the patient which method to use"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Agency-specific policies, procedures and protocols supersede what was taught in school, and nurses can be held liable for not following them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the agency procedure applies"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not correct"
+    },
+    {
+     "key": "D",
+     "rationale": "not their role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.18",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Policies, procedures, standards and protocols",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0737",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ely's ward uses an infection bundle and a checklist. She is about to prepare an IV antibiotic. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Skip hand hygiene since she wears gloves"
+    },
+    {
+     "key": "B",
+     "text": "Use any vial that looks the same"
+    },
+    {
+     "key": "C",
+     "text": "Let the checklist replace her checks"
+    },
+    {
+     "key": "D",
+     "text": "Clean her hands and check the five rights"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Bundles and checklists are tools within a multimodal strategy; medicine safety still needs the nurse's own checks of the five rights.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not correct"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not safe"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not correct"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Guidelines on Core Components of Infection Prevention…, WHO, 2016",
+     "page": "p.53",
+     "origin": "who"
+    },
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.249",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Care bundles that prevent hospital infections",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0741",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Marco's audit found poor hand hygiene before patient contact. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the results private"
+    },
+    {
+     "key": "B",
+     "text": "Share the results with staff and leaders"
+    },
+    {
+     "key": "C",
+     "text": "Delete the data"
+    },
+    {
+     "key": "D",
+     "text": "Wait a year to audit again"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Monitoring and evaluation results are shared with staff and with leaders who can act and support change.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not shared"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not correct"
+    },
+    {
+     "key": "D",
+     "rationale": "too slow in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Guidelines on Core Components of Infection Prevention…, WHO, 2016",
+     "page": "p.62",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Nursing audit and feedback",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0743",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Sol is the ward's quality lead. She reviews four audit results from last month. Which one needs action first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bed linen changed on most beds"
+    },
+    {
+     "key": "B",
+     "text": "Visitor logs filled on most days"
+    },
+    {
+     "key": "C",
+     "text": "Fall risk checks done on few charts"
+    },
+    {
+     "key": "D",
+     "text": "Notice boards updated monthly"
+    }
+   ],
+   "answer": "C",
+   "rationale": "All patients are assessed for fall risk and precautions applied per policy, so missed fall checks are the safety gap to act on first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lower risk in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "lower risk in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "lower risk in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing audit and feedback",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

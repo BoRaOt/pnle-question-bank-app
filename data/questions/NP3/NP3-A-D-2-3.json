@@ -1,0 +1,168 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-2-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0166",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 40, will have his colon removed for ulcerative colitis. The nurse explains the surgery. Which statement shows he understands?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"The surgery will move my colon to the other side.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I will not need any follow-up care.\""
+    },
+    {
+     "key": "C",
+     "text": "\"The surgery is the first step before any medicine.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I will have a stoma and wear a pouch afterward.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Total colectomy may be needed in ulcerative colitis when medicines cannot control it; afterward the client has a stoma and collection bag.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is removed"
+    },
+    {
+     "key": "B",
+     "rationale": "stoma care follows"
+    },
+    {
+     "key": "C",
+     "rationale": "it is used when medicines fail"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1594",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ulcerative colitis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0544",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pacita, 45, with ulcerative colitis, did not improve on mesalamine. What should the nurse expect next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Immediate surgery without other medicines"
+    },
+    {
+     "key": "B",
+     "text": "A steroid added until the inflammation settles"
+    },
+    {
+     "key": "C",
+     "text": "Stopping all medicines to rest the gut"
+    },
+    {
+     "key": "D",
+     "text": "An antibiotic for every flare"
+    }
+   ],
+   "answer": "B",
+   "rationale": "IBD medicines follow a stepwise plan: aminosalicylates such as mesalamine first, then a steroid is added if symptoms are not controlled.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "surgery is for uncontrolled disease"
+    },
+    {
+     "key": "C",
+     "rationale": "treatment continues in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "not the stated next step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1592",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ulcerative colitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0569",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does ulcerative colitis often cause bloody diarrhoea?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It affects all layers of the small intestine"
+    },
+    {
+     "key": "B",
+     "text": "Its ulcers line the inside of the colon"
+    },
+    {
+     "key": "C",
+     "text": "It blocks the stomach outlet"
+    },
+    {
+     "key": "D",
+     "text": "It causes stones in the gallbladder"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In ulcerative colitis, inflammation is limited to the mucosa and submucosa of the colon, commonly the rectum, and diarrhoea may contain blood and mucus.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that describes Crohn's"
+    },
+    {
+     "key": "C",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1588",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ulcerative colitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

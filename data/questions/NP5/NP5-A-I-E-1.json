@@ -1,0 +1,1170 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-E-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0011",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which statement best describes how a mental illness is defined?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The simple absence of happiness and well-being in a person"
+    },
+    {
+     "key": "B",
+     "text": "A condition of changed emotion, thinking or behaviour with distress or poor functioning"
+    },
+    {
+     "key": "C",
+     "text": "Any strong feeling of stress that lasts more than a few days after a hard life event"
+    },
+    {
+     "key": "D",
+     "text": "A condition that is proven only when a brain scan shows damage"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Mental illness is a health condition marked by changes in emotion, thinking or behaviour, alone or together, that bring distress or trouble with social, work or family activities.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "well-being is more than the absence of disease, and the reverse holds too"
+    },
+    {
+     "key": "C",
+     "rationale": "stress alone is not the same as mental illness"
+    },
+    {
+     "key": "D",
+     "rationale": "no scan is needed; the definition rests on changes and distress"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.24, p.25",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is a mental disorder? Thinking about cause: body, mind and surroundings",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0019",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before discharge, Mang Rudy, 33, says he will stop his antipsychotic once he feels normal. Which is the nurse's priority teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He should double the dose if voices return"
+    },
+    {
+     "key": "B",
+     "text": "Stopping the medicine is a main cause of relapse and readmission"
+    },
+    {
+     "key": "C",
+     "text": "Medicines matter less than a good diet"
+    },
+    {
+     "key": "D",
+     "text": "He may stop once the voices are gone for a week"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Not taking antipsychotic medicine leads to relapse, repeated hospital stays and legal problems, and nonadherence is a leading risk factor for relapse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dose changes need the prescriber"
+    },
+    {
+     "key": "C",
+     "rationale": "diet does not replace treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "this invites relapse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.464, p.466",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Living with schizophrenia: medicines, family and relapse prevention",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0116",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, 36, has schizophrenia and has stopped bathing and changing clothes. She sits alone most of the day. What should Nurse Ramil teach the care team?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bathe her fully each morning so she does not have to try"
+    },
+    {
+     "key": "B",
+     "text": "Give her a simple daily routine with step-by-step help for hygiene"
+    },
+    {
+     "key": "C",
+     "text": "Leave her alone until she chooses to bathe on her own"
+    },
+    {
+     "key": "D",
+     "text": "Place her in a busy group game to lift her mood"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Negative symptoms include lack of interest in self-care; a structured setting with routines supports recovery and improves self-care deficits, and structured activities give security.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "doing everything for her blocks self-care skills"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting lets self-neglect continue"
+    },
+    {
+     "key": "D",
+     "rationale": "competitive or busy activities can overstimulate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.464, p.479",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.284",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care for withdrawal, self-neglect and disorganised behaviour",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0213",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is a delusion?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A sensory experience without a real outside stimulus"
+    },
+    {
+     "key": "B",
+     "text": "A misreading of a real stimulus, such as a shadow seen as a person"
+    },
+    {
+     "key": "C",
+     "text": "A fixed false belief that does not change despite evidence against it"
+    },
+    {
+     "key": "D",
+     "text": "An unwanted thought the person knows is senseless and tries to stop"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A delusion is a fixed false belief held despite clear evidence to the contrary; a hallucination is a sensory experience without a real outside stimulus.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a hallucination"
+    },
+    {
+     "key": "B",
+     "rationale": "that is an illusion"
+    },
+    {
+     "key": "D",
+     "rationale": "that is an obsession"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.461, p.462",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care for a person who hears voices or holds false beliefs",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0220",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 45, believes her husband is unfaithful despite proof that he is not. She works, cooks and manages money well and has no hallucinations. Which condition do these findings suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Brief psychotic disorder"
+    },
+    {
+     "key": "B",
+     "text": "Delusional disorder"
+    },
+    {
+     "key": "C",
+     "text": "Obsessive-compulsive disorder"
+    },
+    {
+     "key": "D",
+     "text": "Schizophrenia"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clients with delusional disorder may not look impaired in daily functioning, and jealous delusions are one recognised type, which separates it from schizophrenia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it has several psychotic symptoms lasting under a month"
+    },
+    {
+     "key": "C",
+     "rationale": "obsessions are unwanted thoughts the person tries to resist"
+    },
+    {
+     "key": "D",
+     "rationale": "schizophrenia brings wider impairment and other symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.487, p.480",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Other psychoses: brief, delusional, schizoaffective, and psychosis from substances or illness",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0301",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group of risk factors for mental health conditions does a person's coping ability, self-concept and self-esteem belong to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Protective factors"
+    },
+    {
+     "key": "B",
+     "text": "Biological factors"
+    },
+    {
+     "key": "C",
+     "text": "Psychological factors"
+    },
+    {
+     "key": "D",
+     "text": "Social factors"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Risk factors are grouped as biological, social and psychological; the psychological group covers a person's emotions, coping, spirituality, self-concept and self-esteem.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "protective factors lower risk; these are the person's inner traits"
+    },
+    {
+     "key": "B",
+     "rationale": "biological factors are body and brain causes such as genes"
+    },
+    {
+     "key": "D",
+     "rationale": "social factors are relationships, money and surroundings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.29, p.31",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is a mental disorder? Thinking about cause: body, mind and surroundings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0302",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Andres, 28, takes haloperidol for schizophrenia. He has a fever, stiff muscles, a fast pulse, sweating and new confusion. Which is the nurse's priority concern?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Anticholinergic effects such as dry mouth"
+    },
+    {
+     "key": "B",
+     "text": "Expected sedation from the medicine"
+    },
+    {
+     "key": "C",
+     "text": "Worsening of his psychosis"
+    },
+    {
+     "key": "D",
+     "text": "Neuroleptic malignant syndrome"
+    }
+   ],
+   "answer": "D",
+   "rationale": "High fever, irregular or fast pulse, fast breathing, muscle rigidity, confusion, high blood pressure and sweating are signs of neuroleptic malignant syndrome, a dangerous effect of antipsychotics.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "anticholinergic effects do not include rigidity and high fever"
+    },
+    {
+     "key": "B",
+     "rationale": "sedation does not cause fever, rigidity and fast pulse"
+    },
+    {
+     "key": "C",
+     "rationale": "confusion with fever and rigidity points to a drug reaction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.135, p.134",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Schizophrenia 1: positive and negative symptoms",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0303",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Over several months, Nilo, 19, has stopped seeing friends, sleeps poorly and seems vague and anxious, but he has no hallucinations or delusions yet. Which phase of schizophrenia do these findings suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prodromal phase"
+    },
+    {
+     "key": "B",
+     "text": "Acute phase"
+    },
+    {
+     "key": "C",
+     "text": "Residual phase after relapse"
+    },
+    {
+     "key": "D",
+     "text": "Recovery phase"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Schizophrenia moves through prodromal, acute and recovery phases. The prodromal phase is when vague, nonspecific changes first appear, before active psychotic symptoms mark the acute phase.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the acute phase is marked by active psychotic symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "there has been no psychotic episode to recover from"
+    },
+    {
+     "key": "D",
+     "rationale": "recovery follows an acute episode that has not happened"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.465, p.460",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Schizophrenia 2: course, causes and outlook",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0305",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ben, 50, is brought to the ER with new paranoia and seeing insects on the wall. He is sweaty and his family says he stopped drinking two days ago. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the family to bring him to a faith healer"
+    },
+    {
+     "key": "B",
+     "text": "Tell him firmly that the insects are not real"
+    },
+    {
+     "key": "C",
+     "text": "Arrange his admission to a long-stay psychiatric ward for schizophrenia"
+    },
+    {
+     "key": "D",
+     "text": "Check for a medical or substance cause such as withdrawal"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Psychosis can come from dehydration, infection, electrolyte problems, abnormal blood sugar, or from using or stopping a substance, so these causes are checked and treated first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this delays medical assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "arguing does not address a possible physical cause"
+    },
+    {
+     "key": "C",
+     "rationale": "a physical cause must be ruled out first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.277",
+     "origin": "us_open"
+    },
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.480",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Other psychoses: brief, delusional, schizoaffective, and psychosis from substances or illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0306",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse ask a client who hears voices what the voices are saying?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To find out if the voices command harm to self or others"
+    },
+    {
+     "key": "B",
+     "text": "To show interest so the client keeps talking about the voices"
+    },
+    {
+     "key": "C",
+     "text": "To record the exact words for the diagnosis criteria"
+    },
+    {
+     "key": "D",
+     "text": "To prove to the client that the voices are not real"
+    }
+   ],
+   "answer": "A",
+   "rationale": "If hallucinations give commands, the nurse asks about the content and keeps the client from acting on it, and assesses for suicidal or homicidal content.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dwelling on content without a safety aim is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "the aim is safety, not a criteria list"
+    },
+    {
+     "key": "D",
+     "rationale": "challenging the experience is not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.474",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.277",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care for a person who hears voices or holds false beliefs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0307",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Tonyo, 42, with schizophrenia, has eaten little for two days and sits apart from others. The nurse has checked his weight and vital signs. What is the next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report him as refusing treatment"
+    },
+    {
+     "key": "B",
+     "text": "Check his food, fluid and sleep and plan help with each"
+    },
+    {
+     "key": "C",
+     "text": "Start a group discussion so he can talk about his feelings"
+    },
+    {
+     "key": "D",
+     "text": "Wait for him to ask for food when he is hungry"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Assessment of a client with schizophrenia includes whether they get adequate food, fluid, sleep and rest and complete hygiene; meeting these basic needs comes early in care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "eating little is not refusal of treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "basic needs are met before talk therapy"
+    },
+    {
+     "key": "D",
+     "rationale": "his illness lowers his drive to ask"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.277",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care for withdrawal, self-neglect and disorganised behaviour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0308",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How long do symptoms last in schizophreniform disorder?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One day to less than one month"
+    },
+    {
+     "key": "B",
+     "text": "Less than one week"
+    },
+    {
+     "key": "C",
+     "text": "One month or more, but under six months"
+    },
+    {
+     "key": "D",
+     "text": "At least six months"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Schizophreniform disorder sits between brief psychotic disorder and schizophrenia: symptoms last one month or more but under six months.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is brief psychotic disorder"
+    },
+    {
+     "key": "B",
+     "rationale": "no psychotic disorder in the lesson uses this time"
+    },
+    {
+     "key": "D",
+     "rationale": "six months or more is the time for schizophrenia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.481",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.267",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Other psychoses: brief, delusional, schizoaffective, and psychosis from substances or illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0309",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana is preparing Lorna's family for her discharge after a schizophrenia relapse in a Cebu hospital. Which teaching point best supports relapse prevention?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Expect relapse only if she misses many doses"
+    },
+    {
+     "key": "B",
+     "text": "Agree on early warning signs and who to call when they appear"
+    },
+    {
+     "key": "C",
+     "text": "Keep her at home and away from all visitors"
+    },
+    {
+     "key": "D",
+     "text": "Avoid talking about her illness so she does not feel labelled"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A relapse prevention plan is built with family and supporters and names warning signs of psychosis, stressors and what to do and whom to call when they appear.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "relapse has several risk factors"
+    },
+    {
+     "key": "C",
+     "rationale": "isolation does not prevent relapse"
+    },
+    {
+     "key": "D",
+     "rationale": "family education is part of care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.478",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Living with schizophrenia: medicines, family and relapse prevention",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0312",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Leo, 26, recovering from schizophrenia, tells the nurse he plans to drink with friends on weekends after discharge. What should the nurse address first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He should hide his drinking from his family"
+    },
+    {
+     "key": "B",
+     "text": "He should drink only beer and not spirits"
+    },
+    {
+     "key": "C",
+     "text": "Substance use raises his risk of relapse"
+    },
+    {
+     "key": "D",
+     "text": "Drinking is fine if he takes his medicine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Risk factors for relapse in schizophrenia include not taking medicine, substance misuse and another mental illness, so his plan to drink is addressed first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "secrecy blocks support"
+    },
+    {
+     "key": "B",
+     "rationale": "the type of drink does not remove the risk"
+    },
+    {
+     "key": "D",
+     "rationale": "substance misuse is itself a relapse risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.466",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Living with schizophrenia: medicines, family and relapse prevention",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0325",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza is teaching Mang Jun's family at a Quezon City clinic about why he became ill. Which teaching point is most accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mental illness is caused mainly by weak character and poor discipline"
+    },
+    {
+     "key": "B",
+     "text": "Mental illness usually comes from a mix of biological, psychological and social factors"
+    },
+    {
+     "key": "C",
+     "text": "Mental illness comes from a single brain chemical that a test can measure"
+    },
+    {
+     "key": "D",
+     "text": "Mental illness is passed down only through the genes of the parents"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Risk factors for mental health conditions come from social, biological and psychological sources together, so teaching a single cause, or blaming character, is not accurate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is stigma, not a cause the text supports"
+    },
+    {
+     "key": "C",
+     "rationale": "no single cause or test is described"
+    },
+    {
+     "key": "D",
+     "rationale": "genes are one factor among several"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.29, p.457",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is a mental disorder? Thinking about cause: body, mind and surroundings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0326",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains why hallucinations and delusions are called positive symptoms of schizophrenia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are signs that the person is still in touch with reality"
+    },
+    {
+     "key": "B",
+     "text": "They are symptoms that take away normal functions such as motivation"
+    },
+    {
+     "key": "C",
+     "text": "They are symptoms that improve quickly with treatment"
+    },
+    {
+     "key": "D",
+     "text": "They are experiences the illness adds to the person's usual thinking and perception"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Positive symptoms are those the illness adds to a person who is not psychotic, such as hallucinations and delusions; negative symptoms are normal functions that are lessened or lost.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they show a loss of contact with reality"
+    },
+    {
+     "key": "B",
+     "rationale": "that describes negative symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "the word means added, not easily treated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.461",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Schizophrenia 1: positive and negative symptoms",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0327",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Dr. Santos plans to start Mang Lito, 40, on clozapine because other antipsychotics failed. Which safety concern should the nurse keep in mind with this medicine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It can lower the white cell count, so it is not a first choice"
+    },
+    {
+     "key": "B",
+     "text": "It causes more movement side effects than haloperidol"
+    },
+    {
+     "key": "C",
+     "text": "It is safe to stop suddenly if he feels better"
+    },
+    {
+     "key": "D",
+     "text": "It must be given only by depot injection each month"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Second-generation antipsychotics are first choice for positive symptoms except clozapine, because clozapine carries a risk of neutropenia; it is a second-line choice.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "second-generation drugs carry less movement risk"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping antipsychotics risks relapse"
+    },
+    {
+     "key": "D",
+     "rationale": "depot form is noted for haloperidol, not clozapine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.469",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Schizophrenia 2: course, causes and outlook",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0328",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which disorder is marked by psychotic symptoms that last from one day to less than one month?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Delusional disorder"
+    },
+    {
+     "key": "B",
+     "text": "Schizophreniform disorder"
+    },
+    {
+     "key": "C",
+     "text": "Brief psychotic disorder"
+    },
+    {
+     "key": "D",
+     "text": "Schizoaffective disorder"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Brief psychotic disorder means psychotic symptoms such as delusions, hallucinations or disorganised speech that last from one day to less than one month.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it centres on a lasting delusion"
+    },
+    {
+     "key": "B",
+     "rationale": "it lasts one to six months"
+    },
+    {
+     "key": "D",
+     "rationale": "it mixes psychosis with mood episodes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.480",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Other psychoses: brief, delusional, schizoaffective, and psychosis from substances or illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0329",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Kiko, 24, with schizophrenia, whispers to Nurse Joy that the voices are telling him to jump from the window of the ward. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stay with him and move him to a safe area"
+    },
+    {
+     "key": "B",
+     "text": "Offer him a game of cards to distract him"
+    },
+    {
+     "key": "C",
+     "text": "Ask him to describe how long he has heard voices"
+    },
+    {
+     "key": "D",
+     "text": "Tell him the voices are only in his mind"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Command hallucinations can lead to self-harm, so the nurse first keeps the client from acting on the command and makes the setting safe before other care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "distraction comes after safety is ensured"
+    },
+    {
+     "key": "C",
+     "rationale": "history can wait; the danger is now"
+    },
+    {
+     "key": "D",
+     "rationale": "arguing does not remove the danger"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.474",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.279",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care for a person who hears voices or holds false beliefs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0330",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jessa, 30, with schizophrenia, has started to join a ward walking group after weeks of staying in her room. The nurse praises her. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Move her straight into a team basketball match"
+    },
+    {
+     "key": "B",
+     "text": "Keep her in small, structured, non-competitive activities"
+    },
+    {
+     "key": "C",
+     "text": "Stop activities so she does not tire"
+    },
+    {
+     "key": "D",
+     "text": "Ask her why she stayed in her room for weeks"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Structured activities give a person with schizophrenia security and focus, while competitive activities can be too stimulating and may cause escalation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "competitive games may overstimulate"
+    },
+    {
+     "key": "C",
+     "rationale": "withdrawing activity undoes her progress"
+    },
+    {
+     "key": "D",
+     "rationale": "a why question puts her on the defensive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.284",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care for withdrawal, self-neglect and disorganised behaviour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0331",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is anosognosia in a person with schizophrenia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Being unable to speak much"
+    },
+    {
+     "key": "B",
+     "text": "Being unable to move from a fixed position"
+    },
+    {
+     "key": "C",
+     "text": "Being unable to feel pleasure"
+    },
+    {
+     "key": "D",
+     "text": "Being unable to recognise that one is ill"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Anosognosia is the inability to recognise that one is ill; it often leads clients with schizophrenia not to engage in treatment and not to take medicine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is poverty of speech"
+    },
+    {
+     "key": "B",
+     "rationale": "that is catatonia"
+    },
+    {
+     "key": "C",
+     "rationale": "that is anhedonia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.277",
+     "origin": "us_open"
+    },
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.464",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Living with schizophrenia: medicines, family and relapse prevention",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

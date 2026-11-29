@@ -1,0 +1,119 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-6-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0451",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-6-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a school health talk, a 13-year-old girl asks why the HPV vaccine is offered. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It cures infections she may already have"
+    },
+    {
+     "key": "B",
+     "text": "It prevents all sexually transmitted infections"
+    },
+    {
+     "key": "C",
+     "text": "It prevents the virus that causes most cervical cancers"
+    },
+    {
+     "key": "D",
+     "text": "It is only to stop warts on the hands"
+    }
+   ],
+   "answer": "C",
+   "rationale": "HPV vaccine is primarily used to prevent cervical cancer; high-risk HPV types cause most cervical cancers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it prevents, not cures"
+    },
+    {
+     "key": "B",
+     "rationale": "it does not prevent all STIs"
+    },
+    {
+     "key": "D",
+     "rationale": "it is mainly for cervical cancer prevention"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.104",
+     "origin": "philippine"
+    },
+    {
+     "name": "WHO Guideline for Screening and Treatment of Cervical…, 2021",
+     "page": "p.18",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "HPV and other sexually transmitted infections in adolescents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0832",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-6-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy gives a talk on HPV at a high school in Baguio. Which statement by a student shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Some types of HPV can lead to cervical cancer later"
+    },
+    {
+     "key": "B",
+     "text": "HPV causes nothing more than a short cold-like illness"
+    },
+    {
+     "key": "C",
+     "text": "Adults are the only people who can get HPV infection"
+    },
+    {
+     "key": "D",
+     "text": "HPV is spread by sharing cups, spoons and plates"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Infection with high-risk HPV types causes cervical pre-cancer and most cervical cancers.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "HPV can cause cancer"
+    },
+    {
+     "key": "C",
+     "rationale": "adolescents can be infected"
+    },
+    {
+     "key": "D",
+     "rationale": "it is sexually transmitted"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guideline for Screening and Treatment of Cervical…, 2021",
+     "page": "p.18",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "HPV and other sexually transmitted infections in adolescents",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-3",
+ "questions": [
+  {
+   "id": "Q-NP4-0403",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse is starting an eye assessment for Mr. Ramos, 58, at a clinic in Bacolod. After taking his history, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dilate his eyes to view the retina"
+    },
+    {
+     "key": "B",
+     "text": "Measure his eye pressure with a tonometer"
+    },
+    {
+     "key": "C",
+     "text": "Test his visual acuity with a Snellen chart"
+    },
+    {
+     "key": "D",
+     "text": "Ask him to come back for the rest next year"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A complete eye exam begins with the history and includes visual acuity with a Snellen chart, the external eye, pupils, eye movement, eye pressure and the fundus.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dilation for the fundus comes later in the exam"
+    },
+    {
+     "key": "B",
+     "rationale": "pressure testing comes after the basic checks"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping now leaves the exam undone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.746, p.745",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the eyes and testing vision",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0416",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse is giving eye drops to Mr. Dela Cruz, 66. He is lying with his head on a pillow and looking up, and the nurse has pulled down his lower lid. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Touch the dropper to the lid so the drop goes in"
+    },
+    {
+     "key": "B",
+     "text": "Ask him to blink hard several times at once to spread it"
+    },
+    {
+     "key": "C",
+     "text": "Drop the medicine onto the centre of the cornea"
+    },
+    {
+     "key": "D",
+     "text": "Let the drop fall into the lower sac without touching the eye"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With the lower lid pulled down, the drop is released into the lower conjunctival sac without the dropper touching the eye; then the client closes the eye.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the dropper must not touch the eye"
+    },
+    {
+     "key": "B",
+     "rationale": "the client closes the eye gently after"
+    },
+    {
+     "key": "C",
+     "rationale": "the drop goes into the sac, not onto the cornea"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.453",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Giving eye medicines and caring for a person with low vision",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0431",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Mario, 84, has poor vision and is admitted to a medical ward in Dumaguete. The nurse works with a nursing aide. Which task may go to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Testing his vision with the eye chart"
+    },
+    {
+     "key": "B",
+     "text": "Checking his pupils for reaction to light"
+    },
+    {
+     "key": "C",
+     "text": "Helping him with grooming and eating"
+    },
+    {
+     "key": "D",
+     "text": "Deciding whether his new eye pain needs a report"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Help with grooming and eating may be given to an aide; vision tests, pupil checks and judging new symptoms are nursing assessments.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an eye chart test is an assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "pupil checks are an assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "judging a new symptom needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.756",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the eyes and testing vision",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

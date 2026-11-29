@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-C-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0061",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which finding is a typical sign of acute bleeding from the gut?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Black, tarry stools"
+    },
+    {
+     "key": "B",
+     "text": "Rising urine output over several hours"
+    },
+    {
+     "key": "C",
+     "text": "Slow pulse with warm, flushed skin"
+    },
+    {
+     "key": "D",
+     "text": "Loud, hyperactive bowel sounds in every quadrant"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Common findings in acute gut bleeding include melena or dark tarry stools, vomiting blood, a fast pulse, low blood pressure, cool clammy skin and reduced urine output.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "urine output falls with blood loss"
+    },
+    {
+     "key": "C",
+     "rationale": "bleeding brings a fast pulse and cool skin"
+    },
+    {
+     "key": "D",
+     "rationale": "bowel sounds are often hypoactive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1426",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sudden bleeding from the gut",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0165",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Arturo, 58, with known liver cirrhosis, vomits bright red blood and his pulse is rising. After calling for help, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him cold water to drink to slow the bleeding"
+    },
+    {
+     "key": "B",
+     "text": "Lay him flat and wait for the next scheduled vital signs check"
+    },
+    {
+     "key": "C",
+     "text": "Give his oral ulcer medicine with a sip of water right away"
+    },
+    {
+     "key": "D",
+     "text": "Monitor his vital signs closely and prepare for IV fluid or blood"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The first priority in acute gut bleeding is keeping the circulation stable, so the nurse watches the vital signs closely and prepares for IV fluid replacement or transfusion while the person stays nothing by mouth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he is kept nothing by mouth"
+    },
+    {
+     "key": "B",
+     "rationale": "he needs close watching now"
+    },
+    {
+     "key": "C",
+     "rationale": "drugs are given by vein"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1426",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sudden bleeding from the gut",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0681",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, 64, is admitted for a suspected bleeding stomach ulcer. The doctor orders a nasogastric tube. After placement is confirmed, what does the nurse usually do next with the tube?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start a tube feeding at once to protect the stomach lining"
+    },
+    {
+     "key": "B",
+     "text": "Connect it to low, intermittent suction"
+    },
+    {
+     "key": "C",
+     "text": "Clamp it closed and leave it for the doctor to use later"
+    },
+    {
+     "key": "D",
+     "text": "Connect it to high, continuous suction to empty the stomach fast"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After insertion for acute gut bleeding, the nasogastric tube is usually connected to low intermittent suction so blood and stomach contents are removed slowly and in a controlled way.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she stays nothing by mouth"
+    },
+    {
+     "key": "C",
+     "rationale": "the tube drains blood and contents"
+    },
+    {
+     "key": "D",
+     "rationale": "low intermittent suction is used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1427",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sudden bleeding from the gut",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0684",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Celso, 55, has bleeding from oesophageal varices. The doctor orders octreotide by vein. Which statement about this medicine is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It lowers portal pressure, which slows blood loss"
+    },
+    {
+     "key": "B",
+     "text": "It should be given by mouth so the gut absorbs it directly"
+    },
+    {
+     "key": "C",
+     "text": "It kills the bacteria that caused the stomach ulcer"
+    },
+    {
+     "key": "D",
+     "text": "It raises gastric acid so clots form faster"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When bleeding comes from oesophageal varices, octreotide can be used because it reduces pressure in the portal vessels, and medicines are given IV because the person takes nothing by mouth.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "drugs are given by vein"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the role of antibiotics"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not act on acid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1426",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sudden bleeding from the gut",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0701",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Sion, 72, admitted with black stools, becomes pale and clammy, and her blood pressure is dropping. What is the nurse's first priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her circulation stable and report the change at once"
+    },
+    {
+     "key": "B",
+     "text": "Collect a stool sample for testing before anything else"
+    },
+    {
+     "key": "C",
+     "text": "Give her a laxative to clear the old blood from the gut"
+    },
+    {
+     "key": "D",
+     "text": "Encourage her to eat to rebuild her strength"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In acute gut bleeding the immediate priority is keeping the circulation stable, since the bleed can quickly become life-threatening; the nurse monitors closely and gets help for fluid or blood replacement.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "testing can wait"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not a first action"
+    },
+    {
+     "key": "D",
+     "rationale": "she is kept nothing by mouth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1426",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sudden bleeding from the gut",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

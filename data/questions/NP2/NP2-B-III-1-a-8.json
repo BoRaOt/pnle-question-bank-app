@@ -1,0 +1,124 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-a-8",
+ "questions": [
+  {
+   "id": "Q-NP2-0087",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 6-day-old has a temperature of 35.2 °C, is not feeding well and moves only when stimulated. How should the nurse classify these signs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal newborn sleepiness"
+    },
+    {
+     "key": "B",
+     "text": "Signs of serious bacterial infection"
+    },
+    {
+     "key": "C",
+     "text": "Signs of physiologic jaundice"
+    },
+    {
+     "key": "D",
+     "text": "Signs of hunger from a poor latch"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Not feeding well, low temperature and movement only when stimulated are danger signs of serious bacterial infection; newborns with sepsis often get cold rather than febrile.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sleepiness does not explain low temperature"
+    },
+    {
+     "key": "C",
+     "rationale": "jaundice is a colour change"
+    },
+    {
+     "key": "D",
+     "rationale": "a poor latch does not cause hypothermia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.76",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1151",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newborn sepsis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0383",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four newborns are seen at a health centre in Samar. Which one needs urgent attention first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 5-day-old with redness spreading from the navel to the belly skin"
+    },
+    {
+     "key": "B",
+     "text": "A 7-day-old whose dry cord stump has a small scab and a spot of blood"
+    },
+    {
+     "key": "C",
+     "text": "A 3-day-old with a few white spots on the nose"
+    },
+    {
+     "key": "D",
+     "text": "A 4-day-old who sneezes now and then"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Umbilical redness that extends to the skin around the navel is a localizing sign of serious bacterial infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a small scab is normal healing"
+    },
+    {
+     "key": "C",
+     "rationale": "tiny white spots are common"
+    },
+    {
+     "key": "D",
+     "rationale": "sneezing clears the nose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.78",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1056",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newborn sepsis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

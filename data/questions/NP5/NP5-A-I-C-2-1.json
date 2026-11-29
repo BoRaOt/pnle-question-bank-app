@@ -1,0 +1,60 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-C-2-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0841",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Baby Liam, 10 months, was left often without feeding or comfort before being placed with a new family in Quezon City. Using Erikson, what should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Help his carers meet his needs consistently"
+    },
+    {
+     "key": "B",
+     "text": "Focus on rewarding him for good behaviour"
+    },
+    {
+     "key": "C",
+     "text": "Delay care until he is older"
+    },
+    {
+     "key": "D",
+     "text": "Teach him to dress and feed himself"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Erikson's first stage, from birth to 1 year, is trust versus mistrust: learning that food and affection will reliably come.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "trust comes from needs being met"
+    },
+    {
+     "key": "C",
+     "rationale": "infancy is the key time for trust"
+    },
+    {
+     "key": "D",
+     "rationale": "this fits the autonomy stage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.69",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Erikson's developmental model in psychiatric nursing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

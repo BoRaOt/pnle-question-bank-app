@@ -1,0 +1,335 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-4-a",
+ "questions": [
+  {
+   "id": "Q-NP2-0705",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At 33 weeks, Ana has regular contractions, a blood-stained mucus discharge and a cervix that is starting to open. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her these are practice contractions and send her home"
+    },
+    {
+     "key": "B",
+     "text": "Advise her to walk to speed up the labour"
+    },
+    {
+     "key": "C",
+     "text": "Report possible preterm labour so treatment and referral can start"
+    },
+    {
+     "key": "D",
+     "text": "Wait until her waters break before acting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Palpable contractions with show or watery discharge before 37 weeks and cervical change suggest preterm labour; preterm birth is the main determinant of poor infant outcomes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cervical change means it is not false labour"
+    },
+    {
+     "key": "B",
+     "rationale": "walking is not the aim"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.286, p.288",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Preterm labor: signs and first care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0706",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-a",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are antenatal corticosteroids given to a woman in preterm labour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To stop the contractions for good"
+    },
+    {
+     "key": "B",
+     "text": "To prevent infection in the mother"
+    },
+    {
+     "key": "C",
+     "text": "To mature the baby's lungs and improve survival"
+    },
+    {
+     "key": "D",
+     "text": "To make the baby gain weight before birth"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Antenatal corticosteroids improve fetal lung maturity, reduce respiratory distress syndrome and improve neonatal survival.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tocolytics slow contractions"
+    },
+    {
+     "key": "B",
+     "rationale": "antibiotics treat infection"
+    },
+    {
+     "key": "D",
+     "rationale": "weight gain is not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.288",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Medicines in preterm labor: slowing contractions and maturing the baby's lungs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0708",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lani is in preterm labour at 30 weeks at a district facility with no care for small babies. The nurse has informed the doctor. What should be done next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her at this facility and wait there for the birth"
+    },
+    {
+     "key": "B",
+     "text": "Send her home with advice to rest in bed until she reaches term"
+    },
+    {
+     "key": "C",
+     "text": "Start pushing now so that the preterm labour finishes quickly"
+    },
+    {
+     "key": "D",
+     "text": "Arrange transfer to a hospital that can care for a small baby"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If adequate childbirth and preterm newborn care are not available, refer the woman to a hospital where they are, before she gives birth if possible.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the baby needs preterm care"
+    },
+    {
+     "key": "B",
+     "rationale": "she needs care now"
+    },
+    {
+     "key": "C",
+     "rationale": "pushing is not indicated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.289",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Preterm labor: signs and first care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0733",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-a",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught Rose, 31 weeks, the signs of preterm labour. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will wait until 37 weeks to report any contractions"
+    },
+    {
+     "key": "B",
+     "text": "I will go in if I have regular tightenings, a show or watery discharge"
+    },
+    {
+     "key": "C",
+     "text": "Back pain and pelvic pressure are always normal late in pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "I will only go in if the bleeding is heavy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Contractions with show or watery discharge before 37 weeks suggest preterm labour; back pain and pelvic pressure can also be signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "they can mean preterm labour"
+    },
+    {
+     "key": "D",
+     "rationale": "light bleeding with contractions matters"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.286",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.526",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Preterm labor: signs and first care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0734",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-a",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy is planning care for a woman given nifedipine to slow preterm contractions. Which plan fits WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Monitor pulse, BP, breathing, contractions, fluid loss and the fetal heart"
+    },
+    {
+     "key": "B",
+     "text": "Give a second tocolytic drug together with it for added effect"
+    },
+    {
+     "key": "C",
+     "text": "Continue the nifedipine for two weeks to keep her pregnant"
+    },
+    {
+     "key": "D",
+     "text": "Stop monitoring her and the baby once the contractions ease"
+    }
+   ],
+   "answer": "A",
+   "rationale": "With tocolysis, monitor maternal and fetal condition; do not give for more than 48 hours or combine tocolytics.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "combinations add no benefit"
+    },
+    {
+     "key": "C",
+     "rationale": "tocolysis is limited to 48 hours"
+    },
+    {
+     "key": "D",
+     "rationale": "monitoring continues throughout"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.290",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Medicines in preterm labor: slowing contractions and maturing the baby's lungs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0814",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-a",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Up to how long does WHO say tocolytic drugs may be given in preterm labour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No more than 48 hours"
+    },
+    {
+     "key": "B",
+     "text": "No more than 7 days"
+    },
+    {
+     "key": "C",
+     "text": "Until 37 weeks"
+    },
+    {
+     "key": "D",
+     "text": "Until the waters break"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Do not give tocolytic drugs for more than 48 hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "7 days is too long"
+    },
+    {
+     "key": "C",
+     "rationale": "37 weeks is far too long"
+    },
+    {
+     "key": "D",
+     "rationale": "membrane status is not the limit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.290",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Medicines in preterm labor: slowing contractions and maturing the baby's lungs",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-4-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0280",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rico, 6, has had fever for 8 days, is pale, bruises easily and complains of bone pain. The rural health unit nurse has taken his vital signs. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give vitamins and review him in a month"
+    },
+    {
+     "key": "B",
+     "text": "Treat the fever at home and watch the bruises"
+    },
+    {
+     "key": "C",
+     "text": "Tell the mother bruises are normal in active children"
+    },
+    {
+     "key": "D",
+     "text": "Refer him to a higher-level facility for further tests"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fever over 7 days, pallor, bruising and bone pain are warning signs of childhood cancer such as ALL; diagnosis and treatment are at a higher level.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a month's wait delays diagnosis"
+    },
+    {
+     "key": "B",
+     "rationale": "home care ignores warning signs"
+    },
+    {
+     "key": "C",
+     "rationale": "these bruises come with other warning signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.181, p.182",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Acute lymphocytic leukemia in children 1: the disease and its signs",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0281",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After the nurse explains her son's ALL treatment, Aling Nora says the family may stop when he looks better because of the cost. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Agree that stopping is fine once he looks well"
+    },
+    {
+     "key": "B",
+     "text": "Tell her the whole treatment can simply be repeated later on if needed"
+    },
+    {
+     "key": "C",
+     "text": "Advise switching to herbal medicine to save money"
+    },
+    {
+     "key": "D",
+     "text": "Stress finishing every phase and link the family to social and financial help"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Health teaching reinforces adherence through the induction and maintenance phases to prevent treatment abandonment, and families are referred for social assistance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping early risks relapse and abandonment"
+    },
+    {
+     "key": "B",
+     "rationale": "a later restart is not a safe plan"
+    },
+    {
+     "key": "C",
+     "rationale": "herbal medicine is not a substitute"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.184, p.185",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Acute lymphocytic leukemia in children 2: treatment and nursing care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0437",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A child with ALL is having chemotherapy, and his mother does his oral care every day as taught. Which finding shows the oral care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His mouth is clean and free of sores"
+    },
+    {
+     "key": "B",
+     "text": "He has new white patches and mouth pain"
+    },
+    {
+     "key": "C",
+     "text": "He refuses food because his mouth hurts"
+    },
+    {
+     "key": "D",
+     "text": "His gums bleed each time he brushes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Proper oral care during chemotherapy aims to prevent oral complications, so a clean mouth without sores shows success.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "patches and pain are complications"
+    },
+    {
+     "key": "C",
+     "rationale": "mouth pain stopping food is a complication"
+    },
+    {
+     "key": "D",
+     "rationale": "bleeding gums are a complication"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.185",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Acute lymphocytic leukemia in children 1: the disease and its signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0438",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The parents of a child starting chemotherapy for ALL have been taught home care. Which statement shows they understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "We can skip the mouth care when he feels well"
+    },
+    {
+     "key": "B",
+     "text": "We will keep his mouth clean every day and give the protein food prescribed"
+    },
+    {
+     "key": "C",
+     "text": "We will stop his food supplements as soon as he starts gaining weight"
+    },
+    {
+     "key": "D",
+     "text": "We should avoid telling the team about side effects"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Parents maintain oral care, support daily activities and give prescribed nutritional supplementation during chemotherapy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "oral care continues every day"
+    },
+    {
+     "key": "C",
+     "rationale": "supplements improve nutrition during treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "side effects should be reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.185",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Acute lymphocytic leukemia in children 2: treatment and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0440",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two children with ALL are on the ward: one stable, and one with a new fever during chemotherapy. Which assignment is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The attendant assesses the febrile child and reports to the nurse later"
+    },
+    {
+     "key": "B",
+     "text": "The attendant cares for both children so the nurse can finish charting"
+    },
+    {
+     "key": "C",
+     "text": "The nurse assesses the febrile child; the attendant checks the other one"
+    },
+    {
+     "key": "D",
+     "text": "Both children wait for the next routine round of vital signs"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Fever during chemotherapy may be febrile neutropenia needing prompt antibiotics, so the nurse assesses that child; routine vital signs on a stable child may be delegated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an unstable child is not delegated"
+    },
+    {
+     "key": "B",
+     "rationale": "charting does not outrank an urgent child"
+    },
+    {
+     "key": "D",
+     "rationale": "febrile neutropenia cannot wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.184",
+     "origin": "philippine"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.52",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute lymphocytic leukemia in children 1: the disease and its signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0460",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mia, 7, is in the maintenance phase of chemotherapy for ALL. Her mother calls because Mia has a fever tonight. What should the nurse tell her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bring her to the hospital now for prompt treatment"
+    },
+    {
+     "key": "B",
+     "text": "Give paracetamol and check again tomorrow"
+    },
+    {
+     "key": "C",
+     "text": "Wait until the next scheduled chemotherapy visit"
+    },
+    {
+     "key": "D",
+     "text": "Keep her home since fevers are common in children"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Fever during chemotherapy may signal febrile neutropenia, which needs prompt antibiotics.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "delay is unsafe in a child on chemotherapy"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting delays needed antibiotics"
+    },
+    {
+     "key": "D",
+     "rationale": "this fever is not ordinary"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.184",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Acute lymphocytic leukemia in children 1: the disease and its signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-II-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0088",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Glo is documenting the mental status of Arman, 33. Which entry best describes his behaviour objectively?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"He seemed weird during rounds.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Talked to an empty chair, smiling.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Hallucinating as usual.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Arman is crazy today.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "Documentation should be objective and factual, describing what was observed rather than opinions or labels.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vague and subjective"
+    },
+    {
+     "key": "C",
+     "rationale": "an assumption without data"
+    },
+    {
+     "key": "D",
+     "rationale": "stigmatising and subjective"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Recording the mental state, risk and observations",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0089",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Dan, 36, was placed in restraint after attacking a nurse. Which detail should the restraint record include first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A note that he \"deserved it\""
+    },
+    {
+     "key": "B",
+     "text": "The nurse's anger at the client"
+    },
+    {
+     "key": "C",
+     "text": "The less restrictive steps tried before restraint"
+    },
+    {
+     "key": "D",
+     "text": "Only the time restraint ended"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The nurse records the events leading up to restraint and every less restrictive step tried, then monitoring and release.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is judgemental"
+    },
+    {
+     "key": "B",
+     "rationale": "feelings are not charted"
+    },
+    {
+     "key": "D",
+     "rationale": "the full event is recorded"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.479",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Recording restraint, seclusion, refusals and incidents",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0189",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ruth must document the suicide risk of Lino, 25, after screening. What should the note include?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The risk level and who was told"
+    },
+    {
+     "key": "B",
+     "text": "Only \"patient is fine\""
+    },
+    {
+     "key": "C",
+     "text": "Her guess about why he is sad"
+    },
+    {
+     "key": "D",
+     "text": "Nothing until the doctor sees him"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After suicide screening and risk assessment, the level of risk should be documented and communicated to the team.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the risk level is documented"
+    },
+    {
+     "key": "C",
+     "rationale": "opinions are avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "nurses document risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.25",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Recording the mental state, risk and observations",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0190",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A restraint record for Lito, 29, shows release but no checks of his limbs while restrained. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Limb checks are not needed in restraint"
+    },
+    {
+     "key": "B",
+     "text": "The record is complete since release is noted"
+    },
+    {
+     "key": "C",
+     "text": "The record is incomplete; limb checks should be documented"
+    },
+    {
+     "key": "D",
+     "text": "Only the doctor records limb checks"
+    }
+   ],
+   "answer": "C",
+   "rationale": "While in restraint, vital signs and neurovascular status of all limbs are assessed and documented at set intervals until release.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are needed"
+    },
+    {
+     "key": "B",
+     "rationale": "monitoring is also needed"
+    },
+    {
+     "key": "D",
+     "rationale": "nurses check and record"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.479",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Recording restraint, seclusion, refusals and incidents",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0286",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the Data Privacy Act of 2012 (RA 10173), which right does a patient as a data subject have?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To know if their data are being processed"
+    },
+    {
+     "key": "B",
+     "text": "To sell their hospital records to other people"
+    },
+    {
+     "key": "C",
+     "text": "To have staff skip all record-keeping"
+    },
+    {
+     "key": "D",
+     "text": "To see other patients' records"
+    }
+   ],
+   "answer": "A",
+   "rationale": "RA 10173 gives the data subject rights, starting with the right to be informed whether personal information about them shall be, is being or has been processed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not a listed right"
+    },
+    {
+     "key": "C",
+     "rationale": "records are still kept"
+    },
+    {
+     "key": "D",
+     "rationale": "others' data are protected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.7",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Confidentiality of mental health records",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0290",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben reviews the chart of Dante, 30, on one-to-one observation. The last two hourly entries are blank. Which finding should he report first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The use of the client's full name"
+    },
+    {
+     "key": "B",
+     "text": "The neat handwriting"
+    },
+    {
+     "key": "C",
+     "text": "The correct use of the date"
+    },
+    {
+     "key": "D",
+     "text": "The gaps in the observation record"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients at high risk often need continuous one-to-one observation, and missing documentation is a failure to communicate; gaps are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not a concern"
+    },
+    {
+     "key": "C",
+     "rationale": "this is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.515",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.150",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Recording the mental state, risk and observations",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0600",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Gemma, 40, on close observation, has become calmer and the team lowers her observation level. What should the nurse document next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The change only at the end of the week"
+    },
+    {
+     "key": "B",
+     "text": "Only her mood"
+    },
+    {
+     "key": "C",
+     "text": "The new level, reason and time"
+    },
+    {
+     "key": "D",
+     "text": "Nothing, since she is better"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The frequency of checks is based on structured risk assessment and changed as the client's condition changes; such changes are documented in a timely way.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "documentation is timely"
+    },
+    {
+     "key": "B",
+     "rationale": "the change itself must be recorded"
+    },
+    {
+     "key": "D",
+     "rationale": "changes are documented"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.515",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Recording the mental state, risk and observations",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0601",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 50, refuses her evening antipsychotic dose. The nurse has explained its purpose. What should the nurse document next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only that she is noncompliant"
+    },
+    {
+     "key": "B",
+     "text": "That she took it, to avoid trouble"
+    },
+    {
+     "key": "C",
+     "text": "Nothing, since she will take it tomorrow"
+    },
+    {
+     "key": "D",
+     "text": "The refusal, reason and who was told"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients may refuse treatment and must be told the consequences; refusal and the provider notification, with time and actions, are documented.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "reasons and actions are recorded"
+    },
+    {
+     "key": "B",
+     "rationale": "this is false"
+    },
+    {
+     "key": "C",
+     "rationale": "refusals are documented"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.92, p.38",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Recording restraint, seclusion, refusals and incidents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0622",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should mental state notes use the client's own words where possible?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quotes make the note longer"
+    },
+    {
+     "key": "B",
+     "text": "Quotes are needed only for court cases"
+    },
+    {
+     "key": "C",
+     "text": "Quotes give accurate, objective evidence of thought content"
+    },
+    {
+     "key": "D",
+     "text": "Quotes replace the need for observation"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Subjective data are what the client says, recorded as stated, and documentation should be objective and factual rather than the nurse's interpretation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "length is not the aim"
+    },
+    {
+     "key": "B",
+     "rationale": "they help care too"
+    },
+    {
+     "key": "D",
+     "rationale": "both are recorded"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.75, p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Recording the mental state, risk and observations",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0623",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse gave a client the wrong medicine but the client was unharmed. The nurse writes an incident report. How should this be interpreted?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No report is needed since there was no harm"
+    },
+    {
+     "key": "B",
+     "text": "The report punishes the nurse"
+    },
+    {
+     "key": "C",
+     "text": "The report belongs in the client's chart"
+    },
+    {
+     "key": "D",
+     "text": "The report helps the agency find system causes of errors"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Filing an incident report after an error is part of a safety culture; the agency uses it to look into the system causes behind errors.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "errors are reported"
+    },
+    {
+     "key": "B",
+     "rationale": "it supports a safety culture"
+    },
+    {
+     "key": "C",
+     "rationale": "it is used by the agency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.27",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Recording restraint, seclusion, refusals and incidents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0835",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae helped restrain Mang Toto, 45, during an emergency. Which recording practice fits ANA guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Recording only the doctor's order"
+    },
+    {
+     "key": "B",
+     "text": "A brief note by one staff member the next day"
+    },
+    {
+     "key": "C",
+     "text": "Records by at least two witnesses"
+    },
+    {
+     "key": "D",
+     "text": "No note if the restraint was short"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The ANA asks that a needed restraint be recorded by at least two witnesses and that the client receive humane care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the event is documented"
+    },
+    {
+     "key": "B",
+     "rationale": "timely, witnessed documentation is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "all restraints are documented"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.181",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Recording restraint, seclusion, refusals and incidents",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0836",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 10173, what is consent of the data subject?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A free, specific, informed agreement"
+    },
+    {
+     "key": "B",
+     "text": "Any silence by the person"
+    },
+    {
+     "key": "C",
+     "text": "A verbal yes that need not be recorded"
+    },
+    {
+     "key": "D",
+     "text": "A signature by any family member"
+    }
+   ],
+   "answer": "A",
+   "rationale": "RA 10173 defines consent as a freely given, specific, informed indication of will, evidenced by written, electronic or recorded means.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "consent must be an indication of will"
+    },
+    {
+     "key": "C",
+     "rationale": "it is evidenced by recorded means"
+    },
+    {
+     "key": "D",
+     "rationale": "an authorised agent may give it, not any relative"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Confidentiality of mental health records",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

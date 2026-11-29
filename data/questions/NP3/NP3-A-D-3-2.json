@@ -1,0 +1,384 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-3-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0061",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 40, with lupus, is on long-term corticosteroids. She asks why the nurse keeps talking about infections. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "These steroids raise the risk of infection"
+    },
+    {
+     "key": "B",
+     "text": "Steroids prevent all infections"
+    },
+    {
+     "key": "C",
+     "text": "Infections are not linked to lupus care"
+    },
+    {
+     "key": "D",
+     "text": "Steroids are given only for one day"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Long-term corticosteroids have side effects such as weight gain and infections, and a tapering plan is used.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they raise infection risk"
+    },
+    {
+     "key": "C",
+     "rationale": "they are in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "long-term use is common"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.517",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lupus 2: flares, medicines and daily life",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0156",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Dela Cruz, 26, has lupus. Her urine test now shows protein and blood. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her it is from a recent meal"
+    },
+    {
+     "key": "B",
+     "text": "Encourage more salt in her diet"
+    },
+    {
+     "key": "C",
+     "text": "Report possible kidney involvement"
+    },
+    {
+     "key": "D",
+     "text": "Wait until her next visit"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Lupus can affect the kidneys; proteinuria or hematuria suggests kidney inflammation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs reporting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.467",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lupus 1: a disease of many organs",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0555",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Liza, 32, with lupus, has been on her treatment plan for three months. Which finding shows her disease is in remission?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She has a new butterfly rash"
+    },
+    {
+     "key": "B",
+     "text": "She has new chest pain on breathing"
+    },
+    {
+     "key": "C",
+     "text": "Her joints are more swollen"
+    },
+    {
+     "key": "D",
+     "text": "Her symptoms are reduced or gone"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Lupus follows a pattern of flares and remissions, when disease activity and symptoms are reduced or absent.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this suggests a flare"
+    },
+    {
+     "key": "B",
+     "rationale": "this suggests pleuritis"
+    },
+    {
+     "key": "C",
+     "rationale": "this suggests a flare"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.465",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lupus 1: a disease of many organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0556",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the classic facial rash of lupus called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Target rash on the arms"
+    },
+    {
+     "key": "B",
+     "text": "Butterfly rash across nose and cheeks"
+    },
+    {
+     "key": "C",
+     "text": "Rash on the palms and soles"
+    },
+    {
+     "key": "D",
+     "text": "Silvery plaques on the elbows"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A classic lupus rash appears across the nose and cheeks and is called a butterfly rash.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not lupus"
+    },
+    {
+     "key": "C",
+     "rationale": "that is syphilis"
+    },
+    {
+     "key": "D",
+     "rationale": "that is psoriasis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.465",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lupus 2: flares, medicines and daily life",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0558",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ilagan, 30, with lupus, works outdoors selling vegetables. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sun exposure can trigger flares"
+    },
+    {
+     "key": "B",
+     "text": "Sunlight cures the lupus rash"
+    },
+    {
+     "key": "C",
+     "text": "Lupus is unaffected by the sun"
+    },
+    {
+     "key": "D",
+     "text": "Work only at noon when it is busy"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Lupus flares can be triggered by stress, infections, sunlight exposure or certain medicines.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it can trigger flares"
+    },
+    {
+     "key": "C",
+     "rationale": "sunlight is a trigger"
+    },
+    {
+     "key": "D",
+     "rationale": "midday sun is strong"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.465",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lupus 1: a disease of many organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0573",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 34, with lupus, has new sharp chest pain when he breathes in. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give an antacid for heartburn"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to rest and recheck tomorrow"
+    },
+    {
+     "key": "C",
+     "text": "Massage his chest muscles gently"
+    },
+    {
+     "key": "D",
+     "text": "Assess him and report possible pleuritis"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Lupus can cause pleuritis, pleural effusion and pericarditis, so new chest pain is assessed and reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the pain fits pleuritis"
+    },
+    {
+     "key": "B",
+     "rationale": "needs review now"
+    },
+    {
+     "key": "C",
+     "rationale": "not the action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.467",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lupus 1: a disease of many organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0776",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Lopez, 28, with lupus, is told to taper her steroid dose. She wants to stop it at once because of weight gain. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Agree that she can stop it today"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to double the dose instead"
+    },
+    {
+     "key": "C",
+     "text": "Explain that the dose is lowered gradually"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to switch to herbal pills"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The nurse works with the provider and patient on an effective dose and tapering plan and counsels about long-term steroid side effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tapering is needed"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.517",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lupus 2: flares, medicines and daily life",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}
