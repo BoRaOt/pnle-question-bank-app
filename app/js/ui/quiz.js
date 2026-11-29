@@ -91,9 +91,9 @@ function render(main) {
   main.append(h('div', { class: 'progressbar', 'aria-hidden': 'true' }, pb));
   main.append(h('p', { class: 'small muted', text: `${q.subject} · ${app.tos.name(q.tos_line)}` }));
 
+  main.append(h('h1', { class: 'stem', id: 'stem', tabindex: '-1', text: q.stem }));
   const pic = pictureBlock(q);
   if (pic) main.append(pic);
-  main.append(h('h1', { class: 'stem', id: 'stem', tabindex: '-1', text: q.stem }));
 
   const list = h('ul', { class: 'options', role: 'list', 'aria-label': 'Options' });
   it.shown.options.forEach((o) => {

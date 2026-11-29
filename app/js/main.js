@@ -8,6 +8,7 @@ import { drillScreen, mistakesScreen, flaggedScreen, profilesScreen } from './ui
 import { quizScreen, resultScreen, leaveQuiz } from './ui/quiz.js';
 import { examScreen, examResultScreen, leaveExam } from './ui/exam.js';
 import { rapidScreen, leaveRapid } from './ui/rapid.js';
+import { cardsScreen, leaveCards } from './ui/cards.js';
 import { todayScreen, practiceScreen, reviewScreen } from './ui/tabs.js';
 import { learnScreen } from './ui/learn.js';
 import { progressScreen } from './ui/progress.js';
@@ -60,6 +61,8 @@ async function boot() {
     const [tosJson, index] = await Promise.all([getJson(PATHS.tos), app.loader.getIndex()]);
     app.tos = buildTos(tosJson);
     app.index = index;
+    // "Covered in" pointers: loaded once in the background and kept.
+    app.loader.getVideos().then((v) => { app.videos = v; }).catch(() => { app.videos = null; });
   } catch (err) {
     fatal(navigator.onLine === false
       ? 'You are offline, and the app has not been saved on this device yet. Open it once with a connection.'
@@ -88,9 +91,9 @@ function registerWorker() {
   });
 }
 
-const TITLES = { today: 'Today', learn: 'Learn', practice: 'Practice', review: 'Review', progress: 'Progress', settings: 'Settings', about: 'About', profiles: 'Profiles', mistakes: 'Review mistakes', flagged: 'Flagged questions and my notes', drill: 'Topic drill', quiz: 'Practice', result: 'Results', exam: 'Timed exam', 'exam-result': 'Exam results', rapid: 'Rapid fire' };
+const TITLES = { today: 'Today', learn: 'Learn', practice: 'Practice', review: 'Review', progress: 'Progress', settings: 'Settings', about: 'About', profiles: 'Profiles', mistakes: 'Review mistakes', flagged: 'Flagged questions and my notes', drill: 'Topic drill', quiz: 'Practice', result: 'Results', exam: 'Timed exam', 'exam-result': 'Exam results', rapid: 'Rapid fire', cards: 'Flashcards' };
 // Which tab is lit for each screen.
-const TAB_OF = { today: 'today', learn: 'learn', drill: 'learn', practice: 'practice', quiz: 'practice', result: 'practice', exam: 'practice', 'exam-result': 'practice', rapid: 'practice', review: 'review', mistakes: 'review', flagged: 'review', progress: 'progress' };
+const TAB_OF = { today: 'today', learn: 'learn', drill: 'learn', practice: 'practice', quiz: 'practice', result: 'practice', exam: 'practice', 'exam-result': 'practice', rapid: 'practice', cards: 'learn', review: 'review', mistakes: 'review', flagged: 'review', progress: 'progress' };
 // Links of the first version.
 const OLD = { '': 'today', home: 'today', subject: 'learn' };
 let currentTab = 'today';
@@ -106,6 +109,7 @@ async function route() {
   if (name !== 'quiz') leaveQuiz();
   if (name !== 'exam') leaveExam();
   if (name !== 'rapid') leaveRapid();
+  if (name !== 'cards') leaveCards();
   closeModal();
   loadProfile();
   main.replaceChildren(view);
@@ -143,13 +147,14 @@ async function route() {
       case 'exam': await examScreen(view); break;
       case 'exam-result': examResultScreen(view); break;
       case 'rapid': rapidScreen(view); break;
+      case 'cards': cardsScreen(view); break;
       default:
         view.append(h('h1', { text: 'Page not found' }), h('p', {}, h('a', { href: '#/today' }, 'Go to Today')));
     }
   } catch (err) {
     fatal('This screen could not be shown. Your progress is safe on this device.', err.message);
   }
-  if (view.isConnected) focusTitle(TITLES[name], !['quiz', 'exam', 'rapid'].includes(name));
+  if (view.isConnected) focusTitle(TITLES[name], !['quiz', 'exam', 'rapid', 'cards'].includes(name));
 }
 
 function focusTitle(title, focus = true) {

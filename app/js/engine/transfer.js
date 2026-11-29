@@ -6,6 +6,7 @@ import { cleanName, newProgress, migrateProgress, HISTORY_CAP, NOTE_CAP, PROGRES
 import { LADDER, HIST_CAP, CONFIDENCE } from './review.js';
 import { isDayKey } from './util.js';
 import { SUBJECTS } from './tos.js';
+import { sanitizeCardRecord } from './cards.js';
 
 export const FORMAT = 'pnle-question-bank-progress';
 export const MAX_BYTES = 5 * 1024 * 1024;
@@ -106,6 +107,14 @@ export function sanitizeProgress(raw) {
   const mins = num(src.dailyMinutes, 15, 120);
   if (mins !== null) p.dailyMinutes = Math.round(mins);
   if (Array.isArray(src.restDays)) p.restDays = [...new Set(src.restDays.filter((d) => Number.isInteger(d) && d >= 0 && d <= 6))].slice(0, 4);
+  p.restDaysChosen = src.restDaysChosen === true;
+  if (src.cards && typeof src.cards === 'object' && !Array.isArray(src.cards)) {
+    for (const [id, a] of Object.entries(src.cards).slice(0, 20000)) {
+      if (!/^FC-[A-Za-z0-9-]{3,40}$/.test(id)) continue;
+      const r = sanitizeCardRecord(a, LINE, SUBJECTS);
+      if (r) p.cards[id] = r;
+    }
+  }
   if (src.catchUp === 'replan' || src.catchUp === 'order') p.catchUp = src.catchUp;
   if (Array.isArray(src.bookmarks)) p.bookmarks = [...new Set(src.bookmarks.filter((id) => typeof id === 'string' && ID.test(id)))].slice(-500);
   p.days = dayMap(src.days, (v) => {
@@ -204,6 +213,12 @@ export function mergeProgress(mine, theirs) {
   out.startDate = a.startDate || b.startDate;
   out.dailyMinutes = a.dailyMinutes;
   out.restDays = a.restDays;
+  out.restDaysChosen = a.restDaysChosen;
+  for (const id of new Set([...Object.keys(a.cards), ...Object.keys(b.cards)])) {
+    const x = a.cards[id];
+    const y = b.cards[id];
+    out.cards[id] = !x || !y ? { ...(x || y) } : { ...((y.t || 0) > (x.t || 0) ? y : x), n: Math.max(x.n, y.n) };
+  }
   out.catchUp = a.catchUp;
   out.bookmarks = [...new Set([...a.bookmarks, ...b.bookmarks])].slice(-500);
   out.days = { ...b.days };

@@ -9,6 +9,7 @@ import { readiness, lineStats, weakLines, subjectTotals, PASS_AVERAGE, PASS_FLOO
 import { streak } from '../engine/plan.js';
 import { dayKey, addDays } from '../engine/util.js';
 import { tabHeader } from './tabs.js';
+import { cardCounts } from '../engine/cards.js';
 
 export function readinessBlock(subjects = SUBJECTS, { showAverage = true } = {}) {
   const r = readiness(app.progress, app.tos);
@@ -55,6 +56,12 @@ export function progressScreen(main) {
     h('div', { class: 'card' }, h('h2', { text: 'Streak' }), h('p', { class: 'big-num', text: String(streak(p, now)) }), h('p', { class: 'small muted', text: 'study days in a row (rest days do not break it)' })),
     h('div', { class: 'card' }, h('h2', { text: 'Study time' }), h('p', { class: 'big-num', text: `${Math.floor(minutes(totalMs) / 60)} h ${minutes(totalMs) % 60} min` }),
       h('p', { class: 'small muted', text: `${plural(answered, 'answer')} logged${answered ? `, ${pct(right / answered)} right` : ''} · ${seen} of ${app.index.total} questions seen` }))));
+  const totalCards = (app.index.flashcards && app.index.flashcards.total) || 0;
+  if (totalCards) {
+    const cc = cardCounts(p, totalCards, now);
+    main.append(h('div', { class: 'card' }, h('h2', { text: 'Flashcards' }),
+      h('p', { text: `${cc.seen} of ${totalCards} cards seen · ${cc.due} due · ${cc.retired} retired` })));
+  }
 
   const bars = h('div', { class: 'daybars', role: 'img' });
   const labels = h('div', { class: 'daylabels', 'aria-hidden': 'true' });

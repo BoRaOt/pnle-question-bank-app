@@ -11,8 +11,11 @@ import { dayKey } from '../engine/util.js';
 import { TAB_HELP } from './tabs.js';
 import { openModal, closeModal } from './dom.js';
 import { PASS_AVERAGE, PASS_FLOOR, SUBJECT_WARN, AVERAGE_WARN, MIN_ANSWERS, RECENT } from '../engine/stats.js';
-import { offlineReady, estimateBytes, downloadAll, storageUsed } from '../offline.js';
+import { offlineReady, estimateBytes, downloadAll, storageUsed, offlineCounts } from '../offline.js';
 import { APP_VERSION } from '../app.js';
+
+// The video channel: a link the learner can open. Nothing is requested from it.
+export const CHANNEL_URL = 'https://www.youtube.com/@PNLE-Reviewer';
 
 function radios(name, legend, options, current, onChange) {
   return h('fieldset', {}, h('legend', { text: legend }), options.map(([value, label]) => {
@@ -63,7 +66,7 @@ export function settingsScreen(main) {
         restMsg.textContent = 'At most 4 rest days a week.';
         return;
       }
-      update((x) => ({ ...x, restDays: chosen, planCache: null }));
+      update((x) => ({ ...x, restDays: chosen, restDaysChosen: true, planCache: null }));
       restMsg.textContent = 'Rest days saved.';
     });
     return h('label', {}, box, d);
@@ -71,7 +74,7 @@ export function settingsScreen(main) {
   main.append(h('fieldset', {}, h('legend', { text: 'Study plan' }),
     h('label', { for: 'exam-date' }, 'Exam date', h('span', { class: 'desc', text: 'Empty at first: the PNLE date for your batch comes from the PRC. With a date, Today shows a plan in phases up to it.' })), date, clearDate,
     h('label', { for: 'set-min' }, 'Time per day', h('span', { class: 'desc', text: `Between ${MIN_MINUTES} and ${MAX_MINUTES} minutes. The plan never goes past it.` })), mins,
-    h('p', { id: 'rest-l', class: 'small', text: 'Rest days (no tasks planned):' }), h('div', { role: 'group', 'aria-labelledby': 'rest-l' }, rest), restMsg));
+    h('p', { id: 'rest-l', class: 'small', text: 'Rest days (no tasks planned). None at first; choose up to 4:' }), h('div', { role: 'group', 'aria-labelledby': 'rest-l' }, rest), restMsg));
 
   main.append(radios('size', 'Text size', [['small', 'Small'], ['medium', 'Medium'], ['large', 'Large']], s.textSize, (v) => saveSettings({ textSize: v })));
   main.append(radios('theme', 'Dark mode', [['system', 'Follow my phone or computer'], ['light', 'Light'], ['dark', 'Dark']], s.theme, (v) => saveSettings({ theme: v })));
@@ -84,7 +87,8 @@ export function settingsScreen(main) {
   const offline = h('section', { class: 'card', 'aria-labelledby': 'off-h' }, h('h2', { id: 'off-h', text: 'Download for offline use' }));
   const meta = app.store.getMeta('offline');
   const have = meta && meta.version === app.version;
-  offline.append(h('p', { text: `Saves all ${app.index.total} questions on this device, about ${formatBytes(estimateBytes())}. Then the app works with no connection.` }));
+  const oc = offlineCounts();
+  offline.append(h('p', { text: `Saves all ${oc.questions} questions, ${oc.cards} flashcards and ${oc.diagrams} diagrams on this device, about ${formatBytes(estimateBytes())}. Then the app works with no connection.` }));
   if (have) offline.append(h('p', { class: 'notice', text: `✓ Downloaded (${formatBytes(meta.bytes)}).` }));
   const prog = h('progress', { max: '1', value: '0', hidden: true, 'aria-label': 'Download progress' });
   const msg = h('p', { 'aria-live': 'polite', class: 'small' });
@@ -192,7 +196,14 @@ export async function aboutScreen(main) {
       h('li', { text: `It shows after ${MIN_ANSWERS} answers in a subject. It is a practice score, not a prediction of your exam result.` }),
       h('li', { text: `The PNLE passing rule: a general average of ${PASS_AVERAGE} percent, and no subject below ${PASS_FLOOR} percent. The app warns you when a subject's practice score is below ${SUBJECT_WARN} percent, or the general average is below ${AVERAGE_WARN} percent. These are warning lines only; they do not predict anything.` }),
       h('li', { text: 'Timed practices give 72 seconds per question. The licensure examination has 100 items and 2 hours per subject, 500 items in all, according to the PRC examination programs. The 100 items per subject are also in the Table of Specifications (TOS) listed in the sources.' }),
+      h('li', { text: 'The full mock follows the two-day pattern of the PRC programs we found: Day 1 is NP1, NP2 and NP3, and Day 2 is NP4 and NP5, with breaks between subjects. Each day can be taken on its own, or one subject at a time; all of it counts toward the same mock. The PRC sets each year\u2019s schedule; check your notice of admission.' }),
       h('li', { text: 'The full mock uses the same pass rule, as reported (RA 9173, Section 15). The number of options and how items are grouped in the licensure examination are not published; this app uses four options.' })));
+  main.append(h('h2', { text: 'Flashcards and videos' }),
+    h('ul', {},
+      h('li', { text: `Flashcards are written from our own video lessons. Flip a card, then rate it Knew it, Not sure or Missed. Cards climb the same ${LADDER.join(', ')}-day ladder as questions; Knew it doubles the gap (at least ${SURE_MIN_DAYS} days), and after ${RETIRE_AFTER} Knew it in a row a card retires.` }),
+      h('li', { text: 'Under each answer and on each card, "Covered in" names the playlist and the video where the topic is taught.' }),
+      h('li', { text: 'Videos are released over time. If you cannot find a video yet, it is not out yet.' })),
+    h('p', {}, h('a', { href: CHANNEL_URL, target: '_blank', rel: 'noopener noreferrer' }, 'PNLE Reviewer on YouTube')));
   main.append(h('h2', { text: 'How review works' }),
     h('ul', {},
       h('li', { text: `A question you miss comes back after ${LADDER[0]} day. A question you get right but mark Unsure or Guess also climbs this ladder: ${LADDER.join(', ')} days.` }),
@@ -226,7 +237,7 @@ export function openHelp(tab) {
   const lines = [first, ...order.filter((t) => t !== first)];
   openModal('Help',
     h('ul', {}, lines.map((t, i) => h('li', {}, i === 0 ? h('strong', { text: TAB_HELP[t] }) : TAB_HELP[t]))),
-    h('p', { class: 'small', text: 'On a question: choose an answer, then rate how sure you are; the reasons come after. The gear opens Settings.' }),
+    h('p', { class: 'small', text: 'On a question: choose an answer, then rate how sure you are; the reasons come after. On a flashcard: flip it (Space), then rate it (1, 2 or 3). The full mock runs on two days like the PRC programs: Day 1 NP1 to NP3, Day 2 NP4 and NP5. The gear opens Settings.' }),
     h('div', { class: 'actions' },
       h('a', { class: 'btn', href: '#/about', onclick: () => closeModal() }, 'About this app'),
       h('button', { type: 'button', class: 'primary', onclick: closeModal, autofocus: true }, 'Close')));

@@ -402,7 +402,7 @@ test('migration: old progress (box 1 to 4) keeps answers, notes, flags, sessions
   const prof = st.createProfile('Ana');
   st.saveProgress(prof.id, OLD_PROGRESS);
   const p = st.progress(prof.id);
-  assert.equal(p.v, 2);
+  assert.equal(p.v, 3); // Stage 7: progress version 3 (flashcards, rest days)
   const a = p.answers['Q-NP1-0001'];
   assert.equal(a.st, 1);
   assert.equal(a.iv, 3);

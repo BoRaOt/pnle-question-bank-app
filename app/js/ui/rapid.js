@@ -1,15 +1,16 @@
-// Rapid fire: 60-second rounds of quick questions, one after another.
-// A miss is due again tomorrow. The score is shown at the end of the round.
-//
-// FLASHCARDS PLUG-IN POINT: the PNLE has no flashcards yet. When a card
-// set exists, cards can be mixed in here between questions (for example one
-// card after every second question), recorded on their own schedule.
+// Rapid fire: 60-second rounds of quick questions, one after another, with
+// a flashcard after every two questions (due cards first, then new ones),
+// as in the model app. A missed question is due again tomorrow; a card is
+// rated Knew it, Not sure or Missed on its own schedule. The score is shown
+// at the end of the round.
 
 import { h, clear, announce } from './dom.js';
 import { app, update, go } from '../app.js';
 import { drawLines, pickFrom, arrangeOptions, shuffle, dueFirst } from '../engine/select.js';
 import { isQuick, rapidTimeLeft, rapidOver, RAPID_SECONDS } from '../engine/session.js';
 import { recordAnswer, addTime, addSession } from '../engine/store.js';
+import { rapidMix, studyQueue, rateCard, RATINGS } from '../engine/cards.js';
+import { cardFace, ratingButtons } from './cards.js';
 
 const ROUND_POOL = 40;
 let timerId = null;
@@ -33,7 +34,14 @@ export async function startRapid(btn) {
   }
   try {
     const qs = await pickRound();
-    app.rapid = { list: qs.map((q) => ({ q, shown: arrangeOptions(q) })), i: 0, startedAt: null, res: [], chosen: null };
+    let cards = [];
+    try {
+      cards = studyQueue(await app.loader.allCards(), app.progress, Date.now(), Math.ceil(ROUND_POOL / 2));
+    } catch {
+      cards = []; // questions only when the cards cannot be opened
+    }
+    const list = rapidMix(qs, cards).map((x) => (x.kind === 'q' ? { q: x.item, shown: arrangeOptions(x.item) } : { card: x.item }));
+    app.rapid = { list, i: 0, startedAt: null, res: [], cards: [], chosen: null, flipped: false };
     go('#/rapid');
   } finally {
     if (btn) btn.disabled = false;
@@ -57,7 +65,7 @@ export function rapidScreen(main) {
   if (!r.startedAt) {
     main.append(h('h1', { text: 'Rapid fire' }),
       h('div', { class: 'card' },
-        h('p', { text: `${RAPID_SECONDS} seconds. Answer as many short questions as you can, one after another. You see right or wrong at once; the reasons come at the end.` }),
+        h('p', { text: `${RAPID_SECONDS} seconds. Answer as many short questions as you can, one after another, with a flashcard after every two. You see right or wrong at once; the reasons come at the end.` }),
         h('p', { class: 'small muted', text: 'A question you miss comes back tomorrow.' }),
         h('button', { type: 'button', class: 'primary wide', id: 'rf-start', onclick: () => { r.startedAt = Date.now(); begin(main); } }, 'Start the round')));
     main.querySelector('#rf-start').focus();
@@ -79,6 +87,17 @@ function begin(main) {
   if (!keyHandler) {
     keyHandler = (e) => {
       const k = e.key.toLowerCase();
+      const cur = app.rapid && !app.rapid.done ? app.rapid.list[app.rapid.i] : null;
+      if (cur && cur.card) {
+        if ((e.key === ' ' || e.code === 'Space') && !app.rapid.flipped) {
+          e.preventDefault();
+          flipCard(main);
+        } else if (app.rapid.flipped && ['1', '2', '3'].includes(e.key)) {
+          e.preventDefault();
+          rateRapidCard(main, RATINGS[Number(e.key) - 1][0]);
+        }
+        return;
+      }
       if (['a', 'b', 'c', 'd'].includes(k) && app.rapid && !app.rapid.done) {
         const it = app.rapid.list[app.rapid.i];
         const o = it && it.shown.options.find((x) => x.key.toLowerCase() === k);
@@ -98,8 +117,19 @@ function render(main) {
   clear(main);
   const it = r.list[r.i];
   if (!it) return end(main);
-  const q = it.q;
   const right = r.res.filter((x) => x.ok).length;
+  if (it.card) {
+    main.append(h('div', { class: 'qhead' },
+      h('span', { text: `Rapid fire · ${right} right so far · flashcard` }),
+      h('span', { class: 'timer', id: 'rf-timer', role: 'timer', text: `${Math.ceil(rapidTimeLeft(r.startedAt, Date.now()))} s left` })));
+    main.append(h('h1', { class: 'sr-only', text: 'Flashcard' }), cardFace(it.card, { flipped: r.flipped, onFlip: () => flipCard(main) }));
+    if (r.flipped) main.append(ratingButtons((x) => rateRapidCard(main, x)));
+    main.append(h('p', { class: 'small muted', text: 'Space to flip, then 1 Knew it, 2 Not sure, 3 Missed.' }));
+    const f = main.querySelector(r.flipped ? '[data-rate]' : '#flip');
+    if (f) f.focus();
+    return;
+  }
+  const q = it.q;
   main.append(h('div', { class: 'qhead' },
     h('span', { text: `Rapid fire · ${right} right so far` }),
     h('span', { class: 'timer', id: 'rf-timer', role: 'timer', text: `${Math.ceil(rapidTimeLeft(r.startedAt, Date.now()))} s left` })));
@@ -141,6 +171,24 @@ function pick(main, orig) {
   render(main);
 }
 
+function flipCard(main) {
+  const r = app.rapid;
+  if (r.flipped || r.done) return;
+  r.flipped = true;
+  render(main);
+}
+
+function rateRapidCard(main, rating) {
+  const r = app.rapid;
+  const it = r.list[r.i];
+  if (!r.flipped || r.done || !it || !it.card) return;
+  update((p) => rateCard(p, it.card, rating, Date.now()));
+  r.cards.push({ card: it.card, rating });
+  announce(RATINGS.find((x) => x[0] === rating)[1]);
+  r.flipped = false;
+  next(main);
+}
+
 function next(main) {
   const r = app.rapid;
   r.chosen = null;
@@ -166,6 +214,7 @@ function summary(main) {
   main.append(h('h1', { text: 'Rapid fire: time!' }),
     h('div', { class: 'card' }, h('p', { class: 'big-num', text: `${right} / ${r.res.length}` }),
       h('p', { text: `Questions answered right in ${RAPID_SECONDS} seconds.` }),
+      r.cards && r.cards.length ? h('p', { text: `Flashcards: ${r.cards.length} (${r.cards.filter((x) => x.rating === 'knew').length} Knew it).` }) : null,
       h('p', { class: 'small muted', text: 'Missed questions are due again tomorrow.' })));
   const missed = r.res.filter((x) => !x.ok);
   if (missed.length) {

@@ -8,7 +8,7 @@
 //    export is published, the page asks for new names and old data caches
 //    are deleted. Progress lives elsewhere (localStorage) and is kept.
 
-const APP_VERSION = '2.0.0';
+const APP_VERSION = '2.1.0';
 const SHELL_CACHE = `pnleqb-shell-${APP_VERSION}`;
 const DATA_PREFIX = 'pnleqb-data-';
 
@@ -24,6 +24,7 @@ const SHELL = [
   'app/js/app.js',
   'app/js/lessons.js',
   'app/js/offline.js',
+  'app/js/engine/cards.js',
   'app/js/engine/data.js',
   'app/js/engine/exam.js',
   'app/js/engine/plan.js',
@@ -36,6 +37,7 @@ const SHELL = [
   'app/js/engine/transfer.js',
   'app/js/engine/util.js',
   'app/js/ui/actions.js',
+  'app/js/ui/cards.js',
   'app/js/ui/dom.js',
   'app/js/ui/exam.js',
   'app/js/ui/feedback.js',
@@ -55,10 +57,38 @@ const SHELL = [
 
 const VERSION_RE = /^[0-9A-Za-z.-]{1,40}$/;
 
+// Also kept for offline use at install: the "Covered in" pointers, the
+// flashcards and the diagrams that data/questions/index.json lists.
+const INDEX = 'data/questions/index.json';
+const SAFE = /^(?:data\/videos\.json|data\/flashcards\/NP[1-5]\.json|images\/NP[1-5]\/[A-Za-z0-9-]{1,40}\/[A-Za-z0-9-]{1,40}\.(?:svg|webp|png|jpe?g))$/;
+
+function dataFiles(index) {
+  const out = [];
+  if (index && index.video_pointers && index.video_pointers.total > 0) out.push('data/videos.json');
+  for (const [s, v] of Object.entries((index && index.flashcards && index.flashcards.subjects) || {})) if (v && v.cards > 0) out.push(`data/flashcards/${s}.json`);
+  for (const f of (index && index.diagrams && Array.isArray(index.diagrams.files) ? index.diagrams.files : [])) out.push(f);
+  return out.filter((f) => SAFE.test(f));
+}
+
+async function precacheData(cache) {
+  try {
+    const res = await fetch(INDEX, { cache: 'reload' });
+    if (!res.ok) return;
+    const files = dataFiles(await res.clone().json());
+    await cache.put(INDEX, res);
+    await Promise.all(files.map((f) => cache.add(new Request(f, { cache: 'reload' })).catch(() => null)));
+  } catch {
+    // the data is cached when it is first used instead
+  }
+}
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(SHELL_CACHE)
-      .then((cache) => cache.addAll(SHELL.map((p) => new Request(p, { cache: 'reload' }))))
+      .then(async (cache) => {
+        await cache.addAll(SHELL.map((p) => new Request(p, { cache: 'reload' })));
+        await precacheData(cache);
+      })
       .then(() => self.skipWaiting()),
   );
 });
@@ -114,9 +144,16 @@ async function cacheFirst(req, cacheName) {
   const cache = await caches.open(cacheName);
   const hit = await cache.match(req);
   if (hit) return hit;
-  const res = await fetch(req);
-  if (res.ok && res.type === 'basic') await cache.put(req, res.clone());
-  return res;
+  try {
+    const res = await fetch(req);
+    if (res.ok && res.type === 'basic') await cache.put(req, res.clone());
+    return res;
+  } catch (err) {
+    // Offline: a copy kept at install (without "?v=") is better than nothing.
+    const any = await caches.match(req, { ignoreSearch: true });
+    if (any) return any;
+    throw err;
+  }
 }
 
 async function networkFirst(req, cacheName, ignoreSearch) {

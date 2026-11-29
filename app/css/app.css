@@ -294,3 +294,15 @@ dialog::backdrop { background: rgba(0, 0, 0, 0.45); }
   :root:not([data-motion="reduce"]) #toast { transition: opacity 0.2s; }
 }
 @media print { .top, .tabs, .foot, .actions, #toast { display: none !important; } body { padding: 0; } }
+
+/* Stage 7: diagrams, flashcards, "Covered in" */
+.qpic-wrap { margin: 0.5rem 0 0.75rem; max-width: 100%; }
+figure.qpic { margin: 0 0 0.25rem; max-width: 100%; overflow: hidden; }
+figure.qpic img { display: block; width: 100%; max-width: 100%; height: auto; }
+figure.qpic figcaption { margin-top: 0.35rem; color: var(--text); overflow-wrap: anywhere; }
+.flashcard { background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 1rem; margin: 0.75rem 0; box-shadow: var(--shadow); overflow-wrap: anywhere; }
+.flashcard.flipped { border-style: dashed; }
+.flashcard .card-front { font-size: 1.2rem; margin: 0.25rem 0 0.75rem; }
+.flashcard .card-back { font-size: 1.05rem; font-weight: 600; }
+.card-side { text-transform: uppercase; letter-spacing: 0.04em; margin: 0; }
+.covered { border-left: 3px solid var(--line); padding-left: 0.6rem; overflow-wrap: anywhere; }

@@ -10,7 +10,7 @@ import { formatClock, SECONDS_PER_ITEM } from '../engine/session.js';
 import { recordAnswer, addTime, markDone, addExamResult } from '../engine/store.js';
 import { PASS_AVERAGE, PASS_FLOOR } from '../engine/stats.js';
 import { topicDrill, interleave } from '../engine/select.js';
-import { feedbackBlock } from './feedback.js';
+import { feedbackBlock, pictureBlock } from './feedback.js';
 import { startSession } from './quiz.js';
 
 let timerId = null;
@@ -54,10 +54,31 @@ export async function startPartExam({ subject, size, official = null, allowPause
   }
 }
 
-export function startMock({ set, oneAtATime, allowPause = false }) {
-  if (exam() && !window.confirm('You have an unfinished exam. Start the mock and drop the unfinished one?')) return;
-  save(X.newMock({ set, oneAtATime, allowPause }));
+// way: 'day1', 'day2' or 'one' (with subject). An unfinished mock of the
+// same set is continued: every way counts toward the same mock record.
+export function startMock({ set, way = 'day1', subject = null, allowPause = false }) {
+  const ex = exam();
+  if (ex && ex.kind === 'mock' && ex.set === set) {
+    const cur = ex.parts[ex.pi];
+    if (cur && cur.ids && !cur.done && !ex.waiting) {
+      toast('A subject of this mock is open. Resume it first.');
+      closeModal();
+      go('#/exam');
+      return;
+    }
+    save(X.startSitting(ex, way, subject));
+  } else {
+    if (ex && !window.confirm('You have an unfinished exam. Start the mock and drop the unfinished one?')) return;
+    save(X.newMock({ set, way, subject, allowPause }));
+  }
   closeModal();
+  go('#/exam');
+}
+
+export function continueMock(way, subject = null) {
+  const ex = exam();
+  if (!ex || ex.kind !== 'mock') return;
+  save(X.startSitting(ex, way, subject));
   go('#/exam');
 }
 
@@ -85,6 +106,7 @@ export async function examScreen(main) {
     main.append(h('h1', { text: 'No exam open' }), h('p', {}, h('a', { href: '#/practice' }, 'Go to Practice')));
     return;
   }
+  if (ex.kind === 'mock' && ex.waiting) return mockHub(main, ex);
   if (ex.onBreak) return breakScreen(main, ex);
   let p = X.currentPart(ex);
   if (!p.ids) {
@@ -191,6 +213,9 @@ function render(main) {
   main.append(h('p', { id: 'pace', class: 'notice', hidden: true }));
   main.append(h('p', { class: 'small muted', text: `Question ${p.i + 1} of ${p.ids.length} · ${answered} answered${p.flags[id] ? ' · ⚑ flagged' : ''}` }));
   main.append(h('h1', { class: 'stem', id: 'stem', tabindex: '-1', text: q.stem }));
+  // In an exam the diagram shows with its question, as on paper.
+  const pic = pictureBlock(q);
+  if (pic) main.append(pic);
   const list = h('ul', { class: 'options', role: 'list', 'aria-label': 'Options' });
   for (const o of shown.options) {
     const picked = p.answers[id] === o.origKey;
@@ -281,22 +306,61 @@ function submit(main) {
   shownAt = null;
   if (timerId) clearInterval(timerId);
   timerId = null;
-  breakScreen(main, next);
+  if (next.waiting) mockHub(main, next);
+  else breakScreen(main, next);
 }
 
+let breakTimer = null;
 function breakScreen(main, ex) {
   clear(main);
+  if (breakTimer) clearInterval(breakTimer);
   const p = X.currentPart(ex);
   const done = ex.parts.filter((x) => x.done).length;
+  const left = h('p', { class: 'timer', role: 'timer', 'aria-live': 'off' });
+  const draw = () => {
+    const cur = exam();
+    if (!cur || !cur.onBreak || !left.isConnected) {
+      clearInterval(breakTimer);
+      breakTimer = null;
+      return;
+    }
+    const sec = X.breakLeft(cur);
+    left.textContent = sec > 0 ? `Suggested break: ${formatClock(sec)} left` : 'The suggested break is over.';
+  };
+  const day = ex.way === 'day1' || ex.way === 'day2' ? ` Day ${ex.way.slice(-1)} of the mock.` : '';
   main.append(h('h1', { text: 'Break' }),
     h('div', { class: 'card' },
-      h('p', { text: `${plural(done, 'subject')} of ${ex.parts.length} done. Stand up, drink water and rest your eyes.` }),
+      h('p', { text: `${plural(done, 'subject')} of ${ex.parts.length} done.${day} Stand up, drink water, eat something and rest your eyes.` }),
+      h('p', { class: 'small muted', text: `The PRC programs we found leave about ${X.BREAK_MINUTES} minutes between the morning subjects. You can skip the break.` }),
+      left,
       h('p', {}, 'Next: ', h('strong', { text: `${p.subject}: ${app.tos.subjectName(p.subject)}` }), `, ${X.MOCK_SIZE} questions, ${formatClock(X.MOCK_SIZE * SECONDS_PER_ITEM)}.`),
-      ex.oneAtATime ? h('p', { class: 'small muted', text: 'You chose one subject at a time: you can do the next subject on another day. It counts toward the same mock.' }) : null,
       h('div', { class: 'actions' },
         h('button', { type: 'button', class: 'primary', onclick: () => { save({ ...exam(), onBreak: false }); examScreen(clear(main)); } }, `Start ${p.subject} now`),
         h('a', { class: 'btn', href: '#/practice' }, 'Leave and continue later'))));
+  draw();
+  breakTimer = setInterval(draw, 1000);
   main.querySelector('button').focus();
+}
+
+// Between sittings of a mock: what is done, and what to start next.
+function mockHub(main, ex) {
+  clear(main);
+  const st = X.mockStatus(ex);
+  main.append(h('h1', { text: `${SET_NAME[ex.set]}: saved` }),
+    h('p', { text: 'This sitting is done and saved. Do the rest on another day: it counts toward the same mock and the same pass rule.' }));
+  for (const d of st) {
+    const card = h('div', { class: 'card' }, h('h2', { text: `Day ${d.day}: ${d.subjects.map((x) => x.subject).join(', ')}${d.done ? ' · done ✓' : ''}` }),
+      h('ul', { class: 'list' }, d.subjects.map((x) => h('li', { text: `${x.subject}: ${app.tos.subjectName(x.subject)} · ${x.done ? 'done ✓' : 'not done yet'}` }))));
+    if (!d.done) {
+      const row = h('div', { class: 'row' }, h('button', { type: 'button', class: 'primary', onclick: () => continueMock(`day${d.day}`) }, `Start the rest of Day ${d.day}`));
+      for (const x of d.subjects.filter((y) => !y.done)) row.append(h('button', { type: 'button', class: 'small', onclick: () => continueMock('one', x.subject) }, `${x.subject} only`));
+      card.append(row);
+    }
+    main.append(card);
+  }
+  main.append(h('div', { class: 'actions' }, h('a', { class: 'btn', href: '#/practice' }, 'Back to Practice')));
+  const b = main.querySelector('button');
+  if (b) b.focus();
 }
 
 async function finishExam(ex) {
@@ -422,7 +486,7 @@ export function examResultScreen(main) {
         d.addEventListener('toggle', () => {
           if (d.open && !filled) {
             filled = true;
-            d.append(h('p', { class: 'stem', text: q.stem }), feedbackBlock(q, X.shownOptions(q, part.order[q.id]), x.chosen, { elaborate: false }));
+            d.append(h('p', { class: 'stem', text: q.stem }), pictureBlock(q) || '', feedbackBlock(q, X.shownOptions(q, part.order[q.id]), x.chosen, { elaborate: false }));
           }
         });
         ol.append(h('li', {}, d));

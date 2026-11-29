@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<title>A province's TB case rate over ten years</title>
+<rect x="0" y="0" width="1200" height="750" fill="#FFFFFF"/>
+<text x="48.0" y="84.0" font-size="36" text-anchor="start" font-weight="bold" fill="#1A1A1A">A province's TB case rate over ten years</text>
+<line x1="150.8" y1="652.0" x2="1092.0" y2="652.0" stroke="#1A1A1A" stroke-width="3"/>
+<text x="138.8" y="661.0" font-size="26" text-anchor="end" fill="#1A1A1A">0</text>
+<line x1="150.8" y1="576.3" x2="1092.0" y2="576.3" stroke="#E6E8EA" stroke-width="2"/>
+<text x="138.8" y="585.3" font-size="26" text-anchor="end" fill="#1A1A1A">50</text>
+<line x1="150.8" y1="500.6" x2="1092.0" y2="500.6" stroke="#E6E8EA" stroke-width="2"/>
+<text x="138.8" y="509.6" font-size="26" text-anchor="end" fill="#1A1A1A">100</text>
+<line x1="150.8" y1="424.9" x2="1092.0" y2="424.9" stroke="#E6E8EA" stroke-width="2"/>
+<text x="138.8" y="433.9" font-size="26" text-anchor="end" fill="#1A1A1A">150</text>
+<line x1="150.8" y1="349.1" x2="1092.0" y2="349.1" stroke="#E6E8EA" stroke-width="2"/>
+<text x="138.8" y="358.1" font-size="26" text-anchor="end" fill="#1A1A1A">200</text>
+<line x1="150.8" y1="273.4" x2="1092.0" y2="273.4" stroke="#E6E8EA" stroke-width="2"/>
+<text x="138.8" y="282.4" font-size="26" text-anchor="end" fill="#1A1A1A">250</text>
+<line x1="150.8" y1="197.7" x2="1092.0" y2="197.7" stroke="#E6E8EA" stroke-width="2"/>
+<text x="138.8" y="206.7" font-size="26" text-anchor="end" fill="#1A1A1A">300</text>
+<line x1="150.8" y1="122.0" x2="1092.0" y2="122.0" stroke="#E6E8EA" stroke-width="2"/>
+<text x="138.8" y="131.0" font-size="26" text-anchor="end" fill="#1A1A1A">350</text>
+<line x1="150.8" y1="122.0" x2="150.8" y2="652.0" stroke="#1A1A1A" stroke-width="3"/>
+<text x="74.0" y="387.0" font-size="26" text-anchor="middle" fill="#1A1A1A" transform="rotate(-90 74.0 387.0)">Cases per 100,000</text>
+<text x="197.9" y="688.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Year 1</text>
+<text x="292.0" y="688.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Year 2</text>
+<text x="386.1" y="688.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Year 3</text>
+<text x="480.2" y="688.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Year 4</text>
+<text x="574.4" y="688.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Year 5</text>
+<text x="668.5" y="688.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Year 6</text>
+<text x="762.6" y="688.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Year 7</text>
+<text x="856.7" y="688.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Year 8</text>
+<text x="950.8" y="688.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Year 9</text>
+<text x="1044.9" y="688.0" font-size="24" text-anchor="middle" fill="#1A1A1A">Year 10</text>
+<path d="M197.9,197.7 L292.0,217.9 L386.1,238.1 L480.2,258.3 L574.4,278.5 L668.5,298.7 L762.6,318.9 L856.7,339.0 L950.8,359.2 L1044.9,379.4" fill="none" stroke="#1B7F3B" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="197.9" cy="197.7" r="8" fill="#1B7F3B" stroke="none" stroke-width="0"/>
+<circle cx="1044.9" cy="379.4" r="8" fill="#1B7F3B" stroke="none" stroke-width="0"/>
+<text x="197.9" y="181.7" font-size="26" text-anchor="middle" font-weight="bold" fill="#1B7F3B">300</text>
+<text x="1044.9" y="363.4" font-size="26" text-anchor="middle" font-weight="bold" fill="#1B7F3B">180</text>
+</svg>

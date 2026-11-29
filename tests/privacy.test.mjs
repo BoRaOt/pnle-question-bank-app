@@ -8,6 +8,10 @@ import { findUrls } from '../app/js/ui/md.js';
 
 const FETCH_ALLOWED = ['app/js/engine/data.js', 'sw.js'];
 const SVG_NS = 'http://www.w3.org/2000/svg';
+// The one web address in the app files: the video channel, shown once in
+// About as a link the learner can open. The app never requests it.
+const CHANNEL = 'https://www.youtube.com/@PNLE-Reviewer';
+const CHANNEL_FILE = 'app/js/ui/settings.js';
 
 test('no web address, request or tracking in the app files', () => {
   const problems = [];
@@ -15,6 +19,7 @@ test('no web address, request or tracking in the app files', () => {
     if (/\.(png|jpe?g|gif|webp)$/.test(f)) continue;
     let src = read(f);
     if (f.endsWith('.svg')) src = src.split(`xmlns="${SVG_NS}"`).join(''); // a name, not a request
+    if (f === CHANNEL_FILE) src = src.split(`'${CHANNEL}'`).join("''"); // the channel link (tested below)
     if (/https?:\/\//i.test(src)) problems.push(`${f}: web address`);
     if (/\bfetch\s*\(/.test(src) && !FETCH_ALLOWED.includes(f)) problems.push(`${f}: fetch( outside the data loader`);
     for (const bad of ['XMLHttpRequest', 'WebSocket', 'EventSource', 'sendBeacon', 'document.cookie', 'importScripts', 'eval(', 'new Function', 'innerHTML', 'outerHTML', 'insertAdjacentHTML', 'document.write']) {
@@ -81,4 +86,22 @@ test('app version is the same in sw.js and app.js', () => {
   const a = read('sw.js').match(/APP_VERSION = '([^']+)'/)[1];
   const b = read('app/js/app.js').match(/APP_VERSION = '([^']+)'/)[1];
   assert.equal(a, b);
+});
+
+test('the channel link is the only outside address, shown once in About, opened only by the learner', () => {
+  let count = 0;
+  for (const f of appFiles()) {
+    if (/\.(png|jpe?g|gif|webp)$/.test(f)) continue;
+    const src = read(f);
+    count += src.split(CHANNEL).length - 1;
+    if (f !== CHANNEL_FILE) assert.ok(!src.includes('youtube'), `${f} names the channel`);
+  }
+  assert.equal(count, 1, 'the channel address is written exactly once');
+  const s = read(CHANNEL_FILE);
+  assert.match(s, /h\('a', \{ href: CHANNEL_URL, target: '_blank', rel: 'noopener noreferrer' \}, 'PNLE Reviewer on YouTube'\)/);
+  assert.equal(s.split('CHANNEL_URL').length - 1, 2, 'defined once, used once');
+  // No automatic request: never fetched, never an image, frame or script source.
+  for (const bad of [/fetch\(\s*CHANNEL_URL/, /src:\s*CHANNEL_URL/, /new Image/, /prefetch|preconnect|dns-prefetch/]) assert.doesNotMatch(s, bad);
+  assert.match(read('index.html'), /connect-src 'self'/);
+  assert.match(read('index.html'), /img-src 'self'/);
 });
