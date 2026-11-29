@@ -1,0 +1,335 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-a-3",
+ "questions": [
+  {
+   "id": "Q-NP2-0079",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is kangaroo mother care given to preterm and low-birth-weight babies?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It lets the baby sleep away from the mother"
+    },
+    {
+     "key": "B",
+     "text": "It replaces the need to feed the baby often"
+    },
+    {
+     "key": "C",
+     "text": "It prevents chilling and lowers infection while supporting breastfeeding"
+    },
+    {
+     "key": "D",
+     "text": "It is only a way to calm crying"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Philippine guidance gives KMC to preterm and LBW infants to prevent hypothermia, reduce infections, foster bonding, support development and breastfeeding, and aid weight gain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "KMC keeps the baby on the mother's chest"
+    },
+    {
+     "key": "B",
+     "rationale": "frequent breastfeeding continues in KMC"
+    },
+    {
+     "key": "D",
+     "rationale": "it has many benefits beyond calming"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.36",
+     "origin": "philippine"
+    },
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.25",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Kangaroo mother care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0081",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Baby Jun, born at term, is small for gestational age. He has just finished his first breastfeed skin-to-skin. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him a warm bath to stimulate him to feed better"
+    },
+    {
+     "key": "B",
+     "text": "Wait until he shows signs before testing his glucose"
+    },
+    {
+     "key": "C",
+     "text": "Check his blood glucose by heel stick as the protocol requires"
+    },
+    {
+     "key": "D",
+     "text": "Move him to a cot so he can sleep"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Small-for-gestational-age babies are at risk of low blood sugar and are tested per protocol, even without symptoms.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bathing causes heat loss"
+    },
+    {
+     "key": "B",
+     "rationale": "at-risk babies are tested without waiting for signs"
+    },
+    {
+     "key": "D",
+     "rationale": "skin-to-skin helps keep glucose up"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1083, p.1084",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The small-for-dates baby",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0375",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which description fits a newborn classed as SGA?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weight between the 10th and 90th percentiles"
+    },
+    {
+     "key": "B",
+     "text": "Weight below the 10th percentile for gestational age"
+    },
+    {
+     "key": "C",
+     "text": "Weight above the 90th percentile"
+    },
+    {
+     "key": "D",
+     "text": "Any baby born before 37 weeks"
+    }
+   ],
+   "answer": "B",
+   "rationale": "SGA means weight or length below the 10th percentile for gestational age.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is appropriate for gestational age"
+    },
+    {
+     "key": "C",
+     "rationale": "that is large for gestational age"
+    },
+    {
+     "key": "D",
+     "rationale": "that is preterm, a separate class"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1036",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The small-for-dates baby",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0376",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother giving kangaroo care must have surgery for a day. Her family asks who can keep the baby warm in the meantime. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The father or another family member can give kangaroo care"
+    },
+    {
+     "key": "B",
+     "text": "The baby stays in a cot until the mother returns"
+    },
+    {
+     "key": "C",
+     "text": "A nurse is the one to hold the baby skin-to-skin"
+    },
+    {
+     "key": "D",
+     "text": "Kangaroo care ends once it has been interrupted"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When the mother is not available, fathers, partners and other family members can also give kangaroo care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "kangaroo care can continue with family"
+    },
+    {
+     "key": "C",
+     "rationale": "family members can give it, not only staff"
+    },
+    {
+     "key": "D",
+     "rationale": "it continues once someone can give it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.25",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Kangaroo mother care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0387",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are parents told not to let a newborn cry for long before feeding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Crying damages the baby's vocal cords"
+    },
+    {
+     "key": "B",
+     "text": "Crying makes the baby swallow air and vomit milk"
+    },
+    {
+     "key": "C",
+     "text": "Crying weakens the baby's sucking reflex"
+    },
+    {
+     "key": "D",
+     "text": "Crying uses up the baby's sugar stores quickly"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Crying is a late hunger cue and rapidly depletes glycogen stores, which can drop blood sugar; feeding on early cues helps prevent this.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vocal cords are not the concern"
+    },
+    {
+     "key": "B",
+     "rationale": "air swallowing is not the concern named"
+    },
+    {
+     "key": "C",
+     "rationale": "sucking is not weakened by crying"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1084",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breathing trouble and low blood sugar in newborns",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0394",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ella checks four newborns in the nursery. Which finding in a small-for-gestational-age baby should she report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He has little breast tissue under the nipples"
+    },
+    {
+     "key": "B",
+     "text": "He has dry skin that is starting to peel"
+    },
+    {
+     "key": "C",
+     "text": "He sleeps between feeds and wakes to feed"
+    },
+    {
+     "key": "D",
+     "text": "He is jittery, floppy and cool to the touch"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Jitteriness, low temperature and poor tone are signs of low blood sugar, a known risk in SGA babies.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "SGA babies lack breast tissue"
+    },
+    {
+     "key": "B",
+     "rationale": "peeling skin is common and softens on its own"
+    },
+    {
+     "key": "C",
+     "rationale": "sleeping between feeds is normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1084, p.1034",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The small-for-dates baby",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-C-6",
+ "questions": [
+  {
+   "id": "Q-NP5-0063",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jun, 19, with type 1 diabetes, arrives with deep, laboured breathing, fruity breath and confusion. His glucose is very high. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him a sugary drink to correct the confusion"
+    },
+    {
+     "key": "B",
+     "text": "Wait for him to sleep it off and recheck later"
+    },
+    {
+     "key": "C",
+     "text": "Report it urgently and prepare for IV fluids and insulin"
+    },
+    {
+     "key": "D",
+     "text": "Ask him to breathe slowly into a paper bag"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Kussmaul breathing, fruity breath, confusion and high glucose point to diabetic ketoacidosis, an emergency treated with IV insulin, aggressive IV fluids and close electrolyte correction.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "his sugar is already high"
+    },
+    {
+     "key": "B",
+     "rationale": "this is an emergency"
+    },
+    {
+     "key": "D",
+     "rationale": "deep breathing is compensating for acid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.877",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetic ketoacidosis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0261",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-6",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which type of diabetes is diabetic ketoacidosis most typical of?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Type 1 diabetes"
+    },
+    {
+     "key": "B",
+     "text": "Gestational diabetes"
+    },
+    {
+     "key": "C",
+     "text": "Prediabetes"
+    },
+    {
+     "key": "D",
+     "text": "Type 2 diabetes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Diabetic ketoacidosis typically occurs in type 1 diabetes and develops within 24 hours, while the hyperosmolar hyperglycaemic state is more common in type 2 diabetes.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not typical"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not typical"
+    },
+    {
+     "key": "D",
+     "rationale": "that is typical of the other state"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ketoacidosis and the hyperosmolar emergency side by side",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0262",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do ketones build up in diabetic ketoacidosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The kidneys hold back sugar in the blood"
+    },
+    {
+     "key": "B",
+     "text": "Eating too much protein turns into acid"
+    },
+    {
+     "key": "C",
+     "text": "Without insulin, fat is burned for energy instead"
+    },
+    {
+     "key": "D",
+     "text": "The body makes too much insulin and breaks down muscle"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In diabetic ketoacidosis a lack of insulin makes the body break down fatty acids for energy, creating ketones that cause metabolic acidosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that does not make ketones"
+    },
+    {
+     "key": "B",
+     "rationale": "diet is not the mechanism"
+    },
+    {
+     "key": "D",
+     "rationale": "insulin is lacking"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.876",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetic ketoacidosis",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0687",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the potassium level watched closely in diabetic ketoacidosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Potassium has no effect on the heart"
+    },
+    {
+     "key": "B",
+     "text": "Potassium is checked only to plan the diet"
+    },
+    {
+     "key": "C",
+     "text": "High potassium can cause dangerous heart rhythms"
+    },
+    {
+     "key": "D",
+     "text": "Potassium always stays normal in this condition"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Diabetic ketoacidosis is associated with raised potassium levels that can cause life-threatening heart rhythm problems, so electrolytes, especially potassium, are monitored and corrected.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it can cause dysrhythmias"
+    },
+    {
+     "key": "B",
+     "rationale": "it is a safety concern"
+    },
+    {
+     "key": "D",
+     "rationale": "it is often abnormal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.876",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetic ketoacidosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0690",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-6",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How fast does the hyperosmolar hyperglycaemic state usually develop?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Slowly, over days to weeks"
+    },
+    {
+     "key": "B",
+     "text": "Only during sleep at night"
+    },
+    {
+     "key": "C",
+     "text": "Within a few hours of a big meal"
+    },
+    {
+     "key": "D",
+     "text": "Within minutes of a missed meal"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The hyperosmolar hyperglycaemic state is slow to develop, within days to weeks, and is caused by illness and infection, while ketoacidosis develops within 24 hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "timing is not linked to sleep"
+    },
+    {
+     "key": "C",
+     "rationale": "it develops slowly"
+    },
+    {
+     "key": "D",
+     "rationale": "it develops slowly"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ketoacidosis and the hyperosmolar emergency side by side",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0706",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ana, 22, in diabetic ketoacidosis, is on an insulin infusion. Which nursing point about the infusion is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop electrolyte checks once insulin starts"
+    },
+    {
+     "key": "B",
+     "text": "Run it at the same rate until she can eat"
+    },
+    {
+     "key": "C",
+     "text": "Adjust it as ordered by blood sugar and ketone levels"
+    },
+    {
+     "key": "D",
+     "text": "Give it as one large dose by mouth"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Diabetic ketoacidosis is treated with IV insulin adjusted to sugar and ketone results, large IV fluid volumes and close correction of electrolytes, especially potassium.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "potassium is watched closely"
+    },
+    {
+     "key": "B",
+     "rationale": "it is titrated"
+    },
+    {
+     "key": "D",
+     "rationale": "it is given by vein"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diabetic ketoacidosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0708",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-6",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which finding is typical of the hyperosmolar hyperglycaemic state rather than ketoacidosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ketones in the blood and urine"
+    },
+    {
+     "key": "B",
+     "text": "Fruity breath odour"
+    },
+    {
+     "key": "C",
+     "text": "High serum sodium with extreme dehydration"
+    },
+    {
+     "key": "D",
+     "text": "Deep Kussmaul breathing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The hyperosmolar hyperglycaemic state shows high blood sugar, extreme dehydration with high serum sodium, thirst, confusion, weakness and coma, while fruity breath and Kussmaul breathing mark ketoacidosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these mark ketoacidosis"
+    },
+    {
+     "key": "B",
+     "rationale": "this marks ketoacidosis"
+    },
+    {
+     "key": "D",
+     "rationale": "this marks ketoacidosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.877",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ketoacidosis and the hyperosmolar emergency side by side",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

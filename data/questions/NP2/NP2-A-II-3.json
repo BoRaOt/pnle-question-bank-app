@@ -1,0 +1,173 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-3",
+ "questions": [
+  {
+   "id": "Q-NP2-0214",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a labour ward, Nurse Carla reviews four women in the first stage. Whose finding needs her attention first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman whose pulse rises during each contraction"
+    },
+    {
+     "key": "B",
+     "text": "A woman who feels nauseated in active labour"
+    },
+    {
+     "key": "C",
+     "text": "A woman whose breathing is faster with her breathing exercises"
+    },
+    {
+     "key": "D",
+     "text": "A woman whose temperature is 38.5 C"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Heart rate rises during contractions, nausea is common in active labour and breathing techniques raise the rate; a temperature above 38 C warrants investigation for infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pulse rises with contractions"
+    },
+    {
+     "key": "B",
+     "rationale": "nausea is common in active labour"
+    },
+    {
+     "key": "C",
+     "rationale": "breathing exercises speed breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.691, p.692",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What happens in the mother's body during labor",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0587",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In active labour, a woman's blood pressure, taken between contractions, has climbed and is now above 140/90. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it so she can be checked for a hypertensive disorder"
+    },
+    {
+     "key": "B",
+     "text": "Record it as the normal effect of labour pain and recheck later"
+    },
+    {
+     "key": "C",
+     "text": "Recheck it only after the birth"
+    },
+    {
+     "key": "D",
+     "text": "Give her a meal to settle her pressure"
+    }
+   ],
+   "answer": "A",
+   "rationale": "BP rises during contractions and returns to baseline between them; significant increases above 140/90 should be investigated for hypertensive disorders of pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this rise is beyond expected"
+    },
+    {
+     "key": "C",
+     "rationale": "delay is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "food does not treat it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.691",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What happens in the mother's body during labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0590",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-3",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae is planning care for a low-risk woman in labour whose stomach empties slowly. Which plan fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her on nothing by mouth until the birth"
+    },
+    {
+     "key": "B",
+     "text": "Give her a large, heavy meal at the very start of labour"
+    },
+    {
+     "key": "C",
+     "text": "Offer fluids and light food as she wishes and watch for nausea"
+    },
+    {
+     "key": "D",
+     "text": "Give fluids only by drip for the whole labour"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Gastric emptying slows in labour and nausea is common; for low-risk labours oral hydration and light solid food are recommended and restriction is not supported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "restriction is not supported for low risk"
+    },
+    {
+     "key": "B",
+     "rationale": "a large meal adds to nausea"
+    },
+    {
+     "key": "D",
+     "rationale": "routine drips are not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.692",
+     "origin": "us_open"
+    },
+    {
+     "name": "WHO Recommendations: Intrapartum Care for a Positive…, 2018",
+     "page": "p.13",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What happens in the mother's body during labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

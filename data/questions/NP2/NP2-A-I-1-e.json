@@ -1,0 +1,330 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-I-1-e",
+ "questions": [
+  {
+   "id": "Q-NP2-0104",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-e",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A pregnant woman with heartburn asks for something she can do without medicine. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lie down right after each meal"
+    },
+    {
+     "key": "B",
+     "text": "Eat a large meal just before bed"
+    },
+    {
+     "key": "C",
+     "text": "Eat small meals slowly and stay upright after eating"
+    },
+    {
+     "key": "D",
+     "text": "Wear a tight belt after meals to support the stomach"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Heartburn relief: smaller portions eaten slowly, less fat and spice, staying upright after eating, no eating close to bedtime and no tight waistbands.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying down worsens reflux"
+    },
+    {
+     "key": "B",
+     "rationale": "late large meals worsen it"
+    },
+    {
+     "key": "D",
+     "rationale": "tight clothes worsen it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How the body adapts 2: uterus, breasts, skin, digestion, kidneys, hormones",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0201",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-e",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What happens to a woman's blood volume during pregnancy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It decreases"
+    },
+    {
+     "key": "B",
+     "text": "It increases"
+    },
+    {
+     "key": "C",
+     "text": "It stays the same"
+    },
+    {
+     "key": "D",
+     "text": "It falls in the third trimester"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Blood volume, cardiac output and pulse increase in pregnancy, while blood pressure decreases.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it rises, not falls"
+    },
+    {
+     "key": "C",
+     "rationale": "it changes greatly"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not fall late"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.436",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How the body adapts 1: heart, blood and breathing",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0554",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-e",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In pregnancy, how far can the diaphragm rise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 4 cm"
+    },
+    {
+     "key": "B",
+     "text": "About 1 cm"
+    },
+    {
+     "key": "C",
+     "text": "About 10 cm"
+    },
+    {
+     "key": "D",
+     "text": "About 20 cm"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The diaphragm rises about 4 cm and breathing changes from abdominal to thoracic.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the rise is larger"
+    },
+    {
+     "key": "C",
+     "rationale": "the rise is smaller"
+    },
+    {
+     "key": "D",
+     "rationale": "far too large"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.436",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How the body adapts 1: heart, blood and breathing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0555",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-e",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman at 26 weeks notices a dark line down her abdomen and dark patches on her face. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "These are signs of a liver problem"
+    },
+    {
+     "key": "B",
+     "text": "These mean she has a skin infection"
+    },
+    {
+     "key": "C",
+     "text": "These need urgent treatment"
+    },
+    {
+     "key": "D",
+     "text": "These are expected skin changes of pregnancy"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hyperpigmentation such as linea nigra and melasma are expected integumentary changes in pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are not liver signs"
+    },
+    {
+     "key": "B",
+     "rationale": "they are not infection"
+    },
+    {
+     "key": "C",
+     "rationale": "they are expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.437",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How the body adapts 2: uterus, breasts, skin, digestion, kidneys, hormones",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0577",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-e",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A woman at 34 weeks gets short of breath when lying flat at night. Which plan should the nurse help her make?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lie flat on her back to rest the lungs"
+    },
+    {
+     "key": "B",
+     "text": "Stop all daily walking"
+    },
+    {
+     "key": "C",
+     "text": "Breathe into a paper bag at night"
+    },
+    {
+     "key": "D",
+     "text": "Keep good posture and sleep propped on several pillows"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Shortness of breath in pregnancy comes from hormone-related congestion and the rising diaphragm; good posture and sleeping on several pillows help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat worsens it"
+    },
+    {
+     "key": "B",
+     "rationale": "activity is still encouraged"
+    },
+    {
+     "key": "C",
+     "rationale": "a paper bag is not the advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.464",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How the body adapts 1: heart, blood and breathing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0578",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-e",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What causes urinary frequency in pregnancy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A urinary tract infection that every pregnant woman gets"
+    },
+    {
+     "key": "B",
+     "text": "Pressure of the growing uterus on the bladder"
+    },
+    {
+     "key": "C",
+     "text": "Drinking less water than usual"
+    },
+    {
+     "key": "D",
+     "text": "Weakness of the kidneys"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The enlarging uterus presses on the bladder, causing urinary frequency throughout pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "infection causes pain or burning, not simple frequency"
+    },
+    {
+     "key": "C",
+     "rationale": "less water lowers urine"
+    },
+    {
+     "key": "D",
+     "rationale": "the kidneys work harder, not weaker"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.462",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How the body adapts 2: uterus, breasts, skin, digestion, kidneys, hormones",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

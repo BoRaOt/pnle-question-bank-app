@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-C-7",
+ "questions": [
+  {
+   "id": "Q-NP5-0163",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Leo Tan, 61, in the ICU with septic shock, has repeated high blood sugar readings. The doctor starts an insulin infusion. Which nursing point is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Aim for the lowest sugar possible to protect the brain and other organs"
+    },
+    {
+     "key": "B",
+     "text": "Stop checking the sugar once insulin is running"
+    },
+    {
+     "key": "C",
+     "text": "Give insulin only by mouth in the ICU"
+    },
+    {
+     "key": "D",
+     "text": "Check the blood sugar often, as both highs and lows are harmful"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A US sepsis guideline notes that high sugar, low sugar and wide swings are all linked with more deaths in critically ill people, and that tight low targets led to more hypoglycaemia, so frequent checks are needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "very low targets raise hypoglycaemia"
+    },
+    {
+     "key": "B",
+     "rationale": "this is checks continue"
+    },
+    {
+     "key": "C",
+     "rationale": "insulin is not given by mouth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Surviving Sepsis Campaign Guidelines, SCCM and ESICM, 2021",
+     "page": "p.36",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "High blood sugar in the critically ill",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0686",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pacita, 68, who has diabetes, is admitted to the ICU with a severe infection. What should the nurse plan for her blood sugar?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check her blood sugar more often than usual"
+    },
+    {
+     "key": "B",
+     "text": "Check it once a day as she does at home"
+    },
+    {
+     "key": "C",
+     "text": "Stop checking because she is not eating"
+    },
+    {
+     "key": "D",
+     "text": "Wait for symptoms before checking"
+    }
+   ],
+   "answer": "A",
+   "rationale": "During stress or infection in a person with diabetes, the nurse plans more frequent sugar checks and watches for both low and high readings.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stress needs more frequent checks"
+    },
+    {
+     "key": "C",
+     "rationale": "illness can still raise sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "checks should come before symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.939",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "High blood sugar in the critically ill",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0705",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-7",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does blood sugar often rise in a person under severe stress from illness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The kidneys stop removing sugar during illness"
+    },
+    {
+     "key": "B",
+     "text": "Stress hormones such as cortisol raise blood glucose"
+    },
+    {
+     "key": "C",
+     "text": "The pancreas makes extra insulin during times of stress"
+    },
+    {
+     "key": "D",
+     "text": "Fever destroys the body's glucose stores"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Cortisol, known as the stress hormone, is released through the stress response and is related to rises in blood glucose, which is why chronic stress can lead to hyperglycaemia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is not the stress response"
+    },
+    {
+     "key": "C",
+     "rationale": "insulin lowers sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not destroy glucose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.271",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "High blood sugar in the critically ill",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0826",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea explains to a new ICU nurse why blood sugar matters in septic patients. Which point fits a US sepsis guideline?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Very tight sugar targets led to more low sugar events"
+    },
+    {
+     "key": "B",
+     "text": "Insulin should be avoided in every septic patient"
+    },
+    {
+     "key": "C",
+     "text": "Only high sugar is dangerous, never low sugar"
+    },
+    {
+     "key": "D",
+     "text": "Sugar levels have no effect on survival in the ICU"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A US sepsis guideline reports that targeting very low blood glucose produced more hypoglycaemia in critically ill people, and that high and low sugar both carry risk; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "insulin is started when sugar stays high"
+    },
+    {
+     "key": "C",
+     "rationale": "low sugar is also harmful"
+    },
+    {
+     "key": "D",
+     "rationale": "they are linked to mortality"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Surviving Sepsis Campaign Guidelines, SCCM and ESICM, 2021",
+     "page": "p.36",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "High blood sugar in the critically ill",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

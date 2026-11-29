@@ -1,0 +1,335 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-D-9-4",
+ "questions": [
+  {
+   "id": "Q-NP5-0043",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Abner, 44, on lithium, has had vomiting and diarrhoea for two days and now has a coarse tremor and confusion. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage him to rest and recheck tomorrow"
+    },
+    {
+     "key": "B",
+     "text": "Give the next lithium dose with food"
+    },
+    {
+     "key": "C",
+     "text": "Hold the lithium and call the provider"
+    },
+    {
+     "key": "D",
+     "text": "Give an NSAID for his discomfort"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If lithium toxicity is suspected, the nurse tells the provider at once, stops the lithium and watches vital signs and blood levels closely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "toxicity needs prompt action"
+    },
+    {
+     "key": "B",
+     "rationale": "the dose may be toxic"
+    },
+    {
+     "key": "D",
+     "rationale": "NSAIDs raise lithium levels"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.521",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lithium",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0141",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which mood stabiliser requires monitoring for a rare but serious skin reaction called Stevens-Johnson syndrome?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Carbamazepine"
+    },
+    {
+     "key": "B",
+     "text": "Lamotrigine"
+    },
+    {
+     "key": "C",
+     "text": "Lithium"
+    },
+    {
+     "key": "D",
+     "text": "Valproic acid"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Lamotrigine, used for acute mania or maintenance, carries a risk of Stevens-Johnson syndrome, a rare, potentially life-threatening reaction with a spreading, blistering rash.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "its main risks are marrow and liver effects"
+    },
+    {
+     "key": "C",
+     "rationale": "its main risks are toxicity and thirst"
+    },
+    {
+     "key": "D",
+     "rationale": "its main risks are liver and pancreas problems"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.197",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Other mood stabilisers",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0573",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea is teaching Joy, 30, newly started on lithium at a clinic in Laguna. Which teaching point is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blood tests are not needed once you feel well"
+    },
+    {
+     "key": "B",
+     "text": "Cut down sharply on fluids to reduce urination"
+    },
+    {
+     "key": "C",
+     "text": "Take pain relievers like ibuprofen freely"
+    },
+    {
+     "key": "D",
+     "text": "Keep up fluids and avoid dehydration"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Lithium is contraindicated in dehydration and has a narrow therapeutic range; clients are taught adequate water intake, and NSAIDs are avoided because they raise lithium levels.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "levels must be monitored"
+    },
+    {
+     "key": "B",
+     "rationale": "dehydration raises toxicity risk"
+    },
+    {
+     "key": "C",
+     "rationale": "NSAIDs raise lithium levels"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.331",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.196",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lithium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0574",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are liver function tests and platelet counts checked in a client taking valproic acid?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It raises lithium levels"
+    },
+    {
+     "key": "B",
+     "text": "It can harm the liver and blood"
+    },
+    {
+     "key": "C",
+     "text": "It is a controlled substance"
+    },
+    {
+     "key": "D",
+     "text": "It causes weight loss"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Valproic acid requires laboratory monitoring, including liver function, amylase, lipase and platelets, because of risk of blood dyscrasias and pancreatitis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is a lithium interaction"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "weight gain is listed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.196",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Other mood stabilisers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0576",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Tonio, 47, on lithium, is prescribed a diuretic for high blood pressure. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Double his water intake only"
+    },
+    {
+     "key": "B",
+     "text": "Give both and say nothing"
+    },
+    {
+     "key": "C",
+     "text": "Alert the prescriber first"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to stop the lithium"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Lithium can interact with diuretics, NSAIDs and some antihypertensives, leading to increased lithium levels and possible toxicity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the interaction needs prescriber review"
+    },
+    {
+     "key": "B",
+     "rationale": "the interaction needs review"
+    },
+    {
+     "key": "D",
+     "rationale": "changes need the prescriber"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.520",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lithium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0589",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-9-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a white blood cell count checked in a client taking carbamazepine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It can suppress the bone marrow"
+    },
+    {
+     "key": "B",
+     "text": "It always causes infection"
+    },
+    {
+     "key": "C",
+     "text": "It is needed only for children"
+    },
+    {
+     "key": "D",
+     "text": "It raises blood sugar"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Carbamazepine needs regular blood counts and liver tests since it can suppress the bone marrow and harm the liver.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it can lower white cells"
+    },
+    {
+     "key": "C",
+     "rationale": "adults are checked too"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.197",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Other mood stabilisers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-B-I-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0084",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Totoy, 56, with hypertension, says he adds fish sauce and soy sauce to most meals. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use fish sauce in place of table salt"
+    },
+    {
+     "key": "B",
+     "text": "Cut down on sodium in his meals"
+    },
+    {
+     "key": "C",
+     "text": "Salt matters only for kidney patients"
+    },
+    {
+     "key": "D",
+     "text": "Drink more water to flush the salt out"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH Omnibus guideline advises sodium intake below 1,500 mg a day for people with hypertension.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "still high sodium"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "not the advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.255",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0188",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Ditas, 60, on long-term care for kidney failure, snacks on bananas and dried mangoes every afternoon. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Limit these high-potassium foods"
+    },
+    {
+     "key": "B",
+     "text": "Eat more bananas for energy"
+    },
+    {
+     "key": "C",
+     "text": "Replace them with salt substitutes"
+    },
+    {
+     "key": "D",
+     "text": "Eat them only at breakfast"
+    }
+   ],
+   "answer": "A",
+   "rationale": "With high potassium in CKD, potassium-rich foods such as bananas and dried fruit are limited.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they raise potassium"
+    },
+    {
+     "key": "C",
+     "rationale": "substitutes contain potassium"
+    },
+    {
+     "key": "D",
+     "rationale": "still raises potassium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1031",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0695",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is vitamin C food taught with an iron-rich meal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It lowers the blood pressure after meals"
+    },
+    {
+     "key": "B",
+     "text": "It stops the iron from being absorbed"
+    },
+    {
+     "key": "C",
+     "text": "It reduces stomach acid"
+    },
+    {
+     "key": "D",
+     "text": "It helps the body absorb iron"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Foods high in vitamin C help iron absorption, while calcium-rich foods can inhibit it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "the reverse in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.614",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0698",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 55, with gout, drinks beer daily and eats organ meats. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Limit alcohol and purine-rich foods"
+    },
+    {
+     "key": "B",
+     "text": "Drink more beer to flush uric acid"
+    },
+    {
+     "key": "C",
+     "text": "Eat more organ meats for protein"
+    },
+    {
+     "key": "D",
+     "text": "Take vitamin C tablets instead"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH guideline advises limiting alcohol and purine-rich foods and high-fructose corn syrup; vitamin C supplements are not recommended.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "alcohol raises flares"
+    },
+    {
+     "key": "C",
+     "rationale": "purine-rich in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not recommended"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.248",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0714",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A client with kidney disease asks why her dietitian set a moderate protein limit. What is the reason?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It makes the patient gain muscle fast"
+    },
+    {
+     "key": "B",
+     "text": "It prevents high blood sugar"
+    },
+    {
+     "key": "C",
+     "text": "It stops all swelling"
+    },
+    {
+     "key": "D",
+     "text": "It eases the work of the kidneys"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Reducing protein can lessen kidney workload, while moderate high-quality protein maintains muscle.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1031",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0788",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Joy, 58, on chemotherapy with mouth sores, asks what foods to eat. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat crunchy chips and crackers for energy"
+    },
+    {
+     "key": "B",
+     "text": "Eat spicy food to clean out the mouth sores"
+    },
+    {
+     "key": "C",
+     "text": "Skip meals until all of the mouth sores heal"
+    },
+    {
+     "key": "D",
+     "text": "Choose soft foods; avoid coarse, salty and sharp ones"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With mucositis, coarse, salty or sharp foods cause intense pain, so tolerable soft foods are chosen.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they hurt the mouth"
+    },
+    {
+     "key": "B",
+     "rationale": "irritates in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "nutrition is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1289",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-III-3",
+ "questions": [
+  {
+   "id": "Q-NP2-0218",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are combined pills delayed for breastfeeding mothers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They make breast milk unsafe"
+    },
+    {
+     "key": "B",
+     "text": "Their estrogen may lower milk supply"
+    },
+    {
+     "key": "C",
+     "text": "They cause birth defects in the baby"
+    },
+    {
+     "key": "D",
+     "text": "They stop the uterus from involuting"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Breastfeeding women may begin COCs at six months postpartum or when no longer breastfeeding, because estrogen may decrease milk production.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "milk is not made unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "COCs do not cause birth defects"
+    },
+    {
+     "key": "D",
+     "rationale": "involution is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.60",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Family planning after childbirth and while breastfeeding",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0652",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-3",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana is planning postpartum FP counselling for a breastfeeding mother who gave birth today. Which plan fits the handbook?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start combined pills today so she is protected from the first day"
+    },
+    {
+     "key": "B",
+     "text": "Tell her no method can start until the baby is six months old"
+    },
+    {
+     "key": "C",
+     "text": "Tell her that breastfeeding alone will protect her for a whole year"
+    },
+    {
+     "key": "D",
+     "text": "Offer a copper IUD before discharge, LAM or a progestin method; delay combined pills"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Copper IUD can be inserted within 48 hours; LAM works up to 6 months if criteria are met; combined pills wait until 6 months or weaning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "COCs are delayed in breastfeeding"
+    },
+    {
+     "key": "B",
+     "rationale": "several methods can start early"
+    },
+    {
+     "key": "C",
+     "rationale": "LAM works only to 6 months"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.155, p.224, p.60",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Family planning after childbirth and while breastfeeding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

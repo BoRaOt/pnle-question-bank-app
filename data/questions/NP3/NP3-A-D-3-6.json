@@ -1,0 +1,276 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-3-6",
+ "questions": [
+  {
+   "id": "Q-NP3-0062",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila, 44, scheduled for surgery, says bananas, avocados and kiwi make her mouth itch. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ignore it since fruit is not used in surgery"
+    },
+    {
+     "key": "B",
+     "text": "Give her fruit to test the reaction"
+    },
+    {
+     "key": "C",
+     "text": "Ask about latex reactions and flag a possible allergy"
+    },
+    {
+     "key": "D",
+     "text": "Use powdered latex gloves for her"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Some people with latex allergy also react to bananas, avocados, kiwis and other foods, so a latex history is taken and latex-free products are used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it may signal latex allergy"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not safe"
+    },
+    {
+     "key": "D",
+     "rationale": "latex is avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1056",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Latex, food and medicine allergies in hospital",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0157",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan, 55, has neutropenia after chemotherapy. Her husband brings fresh flowers and fruit. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put the flowers by her bed to cheer her"
+    },
+    {
+     "key": "B",
+     "text": "Explain that flowers and fresh fruit are avoided"
+    },
+    {
+     "key": "C",
+     "text": "Wash the fruit and let her eat it raw"
+    },
+    {
+     "key": "D",
+     "text": "Accept them since visitors help"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Neutropenic precautions avoid fresh flowers, which carry Aspergillus fungi, and fresh fruit and uncooked meat, which carry foodborne contaminants.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "flowers risk fungal infection"
+    },
+    {
+     "key": "C",
+     "rationale": "fresh fruit is avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "precautions apply in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.632",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Weak immune defences: care of the person with low immunity",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0564",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are primary immunodeficiencies usually noticed in infancy or childhood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are caught from other children"
+    },
+    {
+     "key": "B",
+     "text": "They are genetic and present from birth"
+    },
+    {
+     "key": "C",
+     "text": "They are caused by poor diet in school"
+    },
+    {
+     "key": "D",
+     "text": "They develop only after vaccines"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Primary immunodeficiencies are generally present at birth; they are genetic and usually hereditary and become evident in infancy or childhood.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are inherited"
+    },
+    {
+     "key": "C",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1225",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Weak immune defences: care of the person with low immunity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0565",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 38, a nurse, gets rashes and a runny nose at work. He wears latex gloves daily. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A possible latex allergy"
+    },
+    {
+     "key": "B",
+     "text": "A cold caught from a patient"
+    },
+    {
+     "key": "C",
+     "text": "A sign of hand-washing dryness only"
+    },
+    {
+     "key": "D",
+     "text": "Stress from work"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Latex allergy can cause conjunctivitis, rhinitis, urticaria, asthma, contact dermatitis and anaphylaxis; workers who wear latex gloves are at risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the pattern fits latex"
+    },
+    {
+     "key": "C",
+     "rationale": "not the full picture"
+    },
+    {
+     "key": "D",
+     "rationale": "the pattern is allergic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1054",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Latex, food and medicine allergies in hospital",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0777",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are latex-free products used for a patient with known latex allergy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Latex-free items are always cheaper"
+    },
+    {
+     "key": "B",
+     "text": "Latex makes surgery take longer"
+    },
+    {
+     "key": "C",
+     "text": "Latex causes infections"
+    },
+    {
+     "key": "D",
+     "text": "Exposure can cause anaphylaxis"
+    }
+   ],
+   "answer": "D",
+   "rationale": "People with latex allergies are at risk of an anaphylactic reaction, so interventions find latex-free products for those with known or suspected allergy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1057",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Latex, food and medicine allergies in hospital",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

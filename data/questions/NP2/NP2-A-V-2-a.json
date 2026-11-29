@@ -1,0 +1,708 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-V-2-a",
+ "questions": [
+  {
+   "id": "Q-NP2-0034",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a couple with a positive carrier screen referred to a genetic counsellor?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To be told which choice they must make next"
+    },
+    {
+     "key": "B",
+     "text": "To understand their risks and choices for a pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "To repeat the same blood test"
+    },
+    {
+     "key": "D",
+     "text": "To start treatment for the baby"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Referral to a genetic counselor or specialist may be indicated if either partner has a positive screening test, to explain risks and options.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the choice is theirs"
+    },
+    {
+     "key": "C",
+     "rationale": "a repeat is not the aim"
+    },
+    {
+     "key": "D",
+     "rationale": "no treatment is started"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.176",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Genetic counselling: what the nurse does",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0036",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man has an autosomal dominant disorder and is heterozygous; his partner is unaffected. They ask about their child's chance. The nurse has listened. What should she tell them next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Each child has a 50 percent chance"
+    },
+    {
+     "key": "B",
+     "text": "Each child has a 25 percent chance"
+    },
+    {
+     "key": "C",
+     "text": "Every one of their children will inherit it"
+    },
+    {
+     "key": "D",
+     "text": "None of their children can inherit it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In autosomal dominant inheritance, one copy is enough; there is a 50 percent chance of inheritance from an affected heterozygous parent.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "25 percent is the recessive carrier pattern"
+    },
+    {
+     "key": "C",
+     "rationale": "not every child inherits it"
+    },
+    {
+     "key": "D",
+     "rationale": "children can inherit it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.173",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How traits are inherited",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0135",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Parents of a newborn with Down syndrome ask the nurse what caused it. The nurse has offered support. What should she teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It comes from a missing X chromosome"
+    },
+    {
+     "key": "B",
+     "text": "It comes from an extra copy of chromosome 21"
+    },
+    {
+     "key": "C",
+     "text": "It comes from something the parents did during the pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "It comes from an infection at birth"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Trisomy 21, Down syndrome, is a third copy of the entire 21st chromosome; Turner syndrome is a missing X.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a missing X is Turner syndrome"
+    },
+    {
+     "key": "C",
+     "rationale": "blame is not supported"
+    },
+    {
+     "key": "D",
+     "rationale": "infection is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.470",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Common genetic and chromosomal disorders",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0234",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse explain autosomal recessive inheritance before carrier screening?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So that the couple will agree to every test offered"
+    },
+    {
+     "key": "B",
+     "text": "So the couple can skip counselling later"
+    },
+    {
+     "key": "C",
+     "text": "So the couple can make an informed choice about testing"
+    },
+    {
+     "key": "D",
+     "text": "So the couple can choose the baby's sex"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The nurse may provide information about autosomal recessive inheritance, the benefits of carrier testing, what positive results indicate and their impact.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "testing is a choice"
+    },
+    {
+     "key": "B",
+     "rationale": "counselling may still be needed"
+    },
+    {
+     "key": "D",
+     "rationale": "sex selection is not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.176",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Genetic counselling: what the nurse does",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0236",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Both parents carry one copy of an autosomal recessive disorder. The nurse has explained what this means. What should she tell them next about each child?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 25 percent chance of the disease; 50 percent of being a carrier"
+    },
+    {
+     "key": "B",
+     "text": "A 50 percent chance of the disease and 50 percent of being healthy"
+    },
+    {
+     "key": "C",
+     "text": "A 100 percent chance that each child will have the disease"
+    },
+    {
+     "key": "D",
+     "text": "No chance at all that any child will have the disease"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When two carriers have children, each child has a 25 percent chance of the disease and a 50 percent chance of being a carrier.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "50 percent is dominant"
+    },
+    {
+     "key": "C",
+     "rationale": "not every child is affected"
+    },
+    {
+     "key": "D",
+     "rationale": "there is a chance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.174",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How traits are inherited",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0775",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught a family about X-linked recessive disorders like haemophilia. Which statement shows they understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Daughters are affected more often than the sons are"
+    },
+    {
+     "key": "B",
+     "text": "Only fathers can pass the disorder on to their sons"
+    },
+    {
+     "key": "C",
+     "text": "Sons are affected more because they need one affected X"
+    },
+    {
+     "key": "D",
+     "text": "It affects boys and girls in equal numbers"
+    }
+   ],
+   "answer": "C",
+   "rationale": "X-linked recessive diseases affect more males because males need only one affected X; females need two copies.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "males are affected more"
+    },
+    {
+     "key": "B",
+     "rationale": "carrier mothers pass it to sons"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not equal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.175",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How traits are inherited",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0777",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman, 38, at her first prenatal visit asks about her baby's risk of chromosome problems. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain that screening and diagnostic tests can be offered"
+    },
+    {
+     "key": "B",
+     "text": "Tell her the risk is the same as at age 20"
+    },
+    {
+     "key": "C",
+     "text": "Tell her testing is only for women under 30"
+    },
+    {
+     "key": "D",
+     "text": "Tell her nothing can be done before birth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Prenatal genetic screening and diagnostic testing should be offered to all pregnant persons regardless of age; nondisjunction is more common in older persons.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "risk rises with age"
+    },
+    {
+     "key": "C",
+     "rationale": "testing is not limited to the young"
+    },
+    {
+     "key": "D",
+     "rationale": "tests exist before birth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.609, p.170",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Common genetic and chromosomal disorders",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0778",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A couple's screen shows the woman is a carrier of an autosomal recessive disorder. What does this result mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Their baby will certainly have the disorder"
+    },
+    {
+     "key": "B",
+     "text": "Her partner should be tested to judge the risk"
+    },
+    {
+     "key": "C",
+     "text": "She has the disease herself and needs treatment soon"
+    },
+    {
+     "key": "D",
+     "text": "No further steps are needed for the couple"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Most providers test the female partner first, then the male partner if the initial screen is positive; a recessive disease needs two copies.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one carrier does not mean disease"
+    },
+    {
+     "key": "C",
+     "rationale": "carriers are usually unaffected"
+    },
+    {
+     "key": "D",
+     "rationale": "the partner is tested next"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.176",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Genetic counselling: what the nurse does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0780",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which sex chromosome pattern causes Klinefelter syndrome?",
+   "options": [
+    {
+     "key": "A",
+     "text": "XXY"
+    },
+    {
+     "key": "B",
+     "text": "XO"
+    },
+    {
+     "key": "C",
+     "text": "XXX"
+    },
+    {
+     "key": "D",
+     "text": "XYY"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Klinefelter syndrome is XXY; Turner is XO (monosomy X); triple X is XXX.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "XO is Turner syndrome"
+    },
+    {
+     "key": "C",
+     "rationale": "XXX is triple X"
+    },
+    {
+     "key": "D",
+     "rationale": "XYY is a separate condition"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.172",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Common genetic and chromosomal disorders",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0798",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A disorder appears in a parent and a child in each of three generations of a family. How should the nurse classify the likely pattern?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Autosomal dominant"
+    },
+    {
+     "key": "B",
+     "text": "Autosomal recessive"
+    },
+    {
+     "key": "C",
+     "text": "X-linked recessive"
+    },
+    {
+     "key": "D",
+     "text": "Multifactorial only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Autosomal dominant disorders tend to run across multiple generations (vertical transmission); recessive disorders often skip generations.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "recessive tends to skip generations"
+    },
+    {
+     "key": "C",
+     "rationale": "X-linked mainly affects males"
+    },
+    {
+     "key": "D",
+     "rationale": "multifactorial does not show this pattern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.173",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How traits are inherited",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0799",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A family with a history of cystic fibrosis had carrier screening and was referred to a genetic counsellor. Which outcome shows the nurse's care was effective?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The couple was told the screening test was required by law"
+    },
+    {
+     "key": "B",
+     "text": "The couple was told carrier screening diagnoses the baby"
+    },
+    {
+     "key": "C",
+     "text": "The couple was told to avoid any future pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "The couple understands their results and their options for a pregnancy"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Carrier screening is an individual choice; the nurse explains autosomal recessive inheritance, what results mean and their impact, and refers to a genetic counsellor if positive.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "screening is a choice"
+    },
+    {
+     "key": "B",
+     "rationale": "carrier screening does not diagnose the fetus"
+    },
+    {
+     "key": "C",
+     "rationale": "decisions are theirs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.176",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Common genetic and chromosomal disorders",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0800",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy's health centre is planning genetic services for couples before pregnancy. Which plan best fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Offer carrier screening as a choice, explain results, refer positives"
+    },
+    {
+     "key": "B",
+     "text": "Require every couple to take the full panel of over 500 tests"
+    },
+    {
+     "key": "C",
+     "text": "Give the couple their results with no explanation"
+    },
+    {
+     "key": "D",
+     "text": "Refer only the couples who ask to choose the baby's sex"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Carrier screening can occur before pregnancy or at the first visit; it is an individual choice; the nurse explains inheritance and results and refers positive screens.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "screening is a choice"
+    },
+    {
+     "key": "C",
+     "rationale": "results need explanation"
+    },
+    {
+     "key": "D",
+     "rationale": "referral follows positive screens"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.176",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Genetic counselling: what the nurse does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0817",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman planning a pregnancy asks if she should start folic acid now or wait until she is pregnant. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until the second trimester to start folic acid"
+    },
+    {
+     "key": "B",
+     "text": "Take folic acid only after the baby is born"
+    },
+    {
+     "key": "C",
+     "text": "Start folic acid as early as possible, before conception"
+    },
+    {
+     "key": "D",
+     "text": "Skip folic acid as long as she eats rice daily"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO: folic acid should be commenced as early as possible, ideally before conception, to prevent neural tube defects.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the neural tube forms early"
+    },
+    {
+     "key": "B",
+     "rationale": "after birth is too late"
+    },
+    {
+     "key": "D",
+     "rationale": "diet alone is not the advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Antenatal Care for a Positive…, 2016",
+     "page": "p.13",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Common genetic and chromosomal disorders",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

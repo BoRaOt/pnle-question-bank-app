@@ -1,0 +1,1725 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-IV-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0091",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which Philippine law provides for special protection of children against abuse, exploitation and discrimination?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RA 10173"
+    },
+    {
+     "key": "B",
+     "text": "RA 10152"
+    },
+    {
+     "key": "C",
+     "text": "RA 7610"
+    },
+    {
+     "key": "D",
+     "text": "RA 10821"
+    }
+   ],
+   "answer": "C",
+   "rationale": "RA 7610 is the Special Protection of Children Against Abuse, Exploitation and Discrimination Act.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "RA 10173 is the Data Privacy Act"
+    },
+    {
+     "key": "B",
+     "rationale": "RA 10152 covers mandatory immunization"
+    },
+    {
+     "key": "D",
+     "rationale": "RA 10821 covers children in emergencies"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.1",
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 10152, Mandatory Infants and Children Health Immunization Act, 2011",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Children's health and the law: an overview",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0093",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do Philippine laws require newborn screening and newborn hearing screening for every baby?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To identify which babies need formula"
+    },
+    {
+     "key": "B",
+     "text": "To find hidden conditions early, while treatment can help"
+    },
+    {
+     "key": "C",
+     "text": "To decide which babies may go home"
+    },
+    {
+     "key": "D",
+     "text": "To replace the need for check-ups later in childhood"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Screening finds treatable conditions, such as PKU or hearing loss, early, before harm such as severe cognitive impairment or delayed language.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "feeding choice is not the aim"
+    },
+    {
+     "key": "C",
+     "rationale": "discharge decisions are separate"
+    },
+    {
+     "key": "D",
+     "rationale": "later check-ups still continue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.88",
+     "origin": "philippine"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1051",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The laws on screening and immunizing newborns and children",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0095",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mae, 14, needs a minor procedure at a rural health unit, and her mother is with her. Under Philippine primary care guidance, how should consent be handled?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ensure both Mae and her mother understand, then secure consent"
+    },
+    {
+     "key": "B",
+     "text": "Get Mae's own consent alone, since she is a teenager"
+    },
+    {
+     "key": "C",
+     "text": "Get her mother's consent without explaining anything to Mae"
+    },
+    {
+     "key": "D",
+     "text": "Skip consent, since the procedure is a minor one"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Providers ensure that the adolescent and the parent, caregiver or guardian thoroughly understand the risks and benefits and secure informed consent.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the parent must also understand and consent"
+    },
+    {
+     "key": "C",
+     "rationale": "the teen should understand too"
+    },
+    {
+     "key": "D",
+     "rationale": "consent is needed for any intervention"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adolescents, 3rd ed., DOH, 2025",
+     "page": "p.67",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Who consents for a child?",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0097",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A child with suspected abuse needs a full assessment and careful documentation. Which task should stay with the registered nurse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bringing the child a blanket"
+    },
+    {
+     "key": "B",
+     "text": "Documenting the injuries and the child's words"
+    },
+    {
+     "key": "C",
+     "text": "Taking a routine urine specimen to the lab"
+    },
+    {
+     "key": "D",
+     "text": "Restocking the dressing cart"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Assessment and thorough documentation of findings when abuse is suspected need nursing judgment; routine tasks may be delegated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "comfort items can be delegated"
+    },
+    {
+     "key": "C",
+     "rationale": "routine specimens can be delegated"
+    },
+    {
+     "key": "D",
+     "rationale": "restocking can be delegated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1352",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.47",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Documenting suspected abuse and injuries",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0098",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A hospital nurse treats a 6-year-old whose injuries suggest abuse. Under the DOJ rules, what must the nurse do, and by when?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report to the DSWD within 48 hours"
+    },
+    {
+     "key": "B",
+     "text": "Report to the barangay within one week"
+    },
+    {
+     "key": "C",
+     "text": "Report only if the parents agree"
+    },
+    {
+     "key": "D",
+     "text": "Report at the child's next check-up"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The attending physician and nurse shall report the examination or treatment of a child who appears abused to the DSWD within 48 hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the rule sets 48 hours to the DSWD"
+    },
+    {
+     "key": "C",
+     "rationale": "parental agreement is not needed"
+    },
+    {
+     "key": "D",
+     "rationale": "the next visit is too late"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOJ Rules and Regulations on the Reporting and Investigation of Child Abuse Cases, 1993",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The law on special protection of children against abuse",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0192",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 10173, which detail about a child counts as sensitive personal information?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The child's health condition"
+    },
+    {
+     "key": "B",
+     "text": "The child's favourite colour"
+    },
+    {
+     "key": "C",
+     "text": "The name of the child's school sports team"
+    },
+    {
+     "key": "D",
+     "text": "The child's preferred snack"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Sensitive personal information includes information about an individual's health, education, genetic or sexual life.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "preferences are not listed"
+    },
+    {
+     "key": "C",
+     "rationale": "team names are not listed"
+    },
+    {
+     "key": "D",
+     "rationale": "snack preferences are not listed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "A child's privacy and records",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0193",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does RA 10821 require local governments to set up child-friendly spaces after a disaster?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To keep children away from their families during the relief work"
+    },
+    {
+     "key": "B",
+     "text": "To store relief goods meant for children only"
+    },
+    {
+     "key": "C",
+     "text": "To replace schools permanently after the disaster"
+    },
+    {
+     "key": "D",
+     "text": "To give children a safe place for play, learning and support"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Child-friendly spaces are nurturing places for free and structured play, recreation and learning, and may offer health, nutrition and psychosocial support.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "families are kept together where possible"
+    },
+    {
+     "key": "B",
+     "rationale": "they are for children, not goods"
+    },
+    {
+     "key": "C",
+     "rationale": "they are not permanent schools"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10821, Children's Emergency Relief and Protection Act, 2016",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Children's health and the law: an overview",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0195",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health worker at a lying-in centre says a home-born baby brought in on day 6 is too late for the hepatitis B birth dose under the law. What should the nurse say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The law still allows the dose up to 7 days after birth"
+    },
+    {
+     "key": "B",
+     "text": "The dose is skipped and started again next year"
+    },
+    {
+     "key": "C",
+     "text": "The baby waits until the six-week visit for it"
+    },
+    {
+     "key": "D",
+     "text": "The law covers babies born in hospitals and lying-in clinics only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For births assisted by others, RA 10152 says the infant is brought for hepatitis B vaccine within 24 hours but not later than 7 days.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the law allows up to 7 days"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting delays protection"
+    },
+    {
+     "key": "D",
+     "rationale": "home births are covered"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10152, Mandatory Infants and Children Health Immunization Act, 2011",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The laws on screening and immunizing newborns and children",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0197",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 16-year-old mother wants pills at a health centre. Her own mother is away. Which staff decision follows the RPRH rules?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the pills now, since she is already a mother herself"
+    },
+    {
+     "key": "B",
+     "text": "Counsel her and arrange written consent from her parent or guardian"
+    },
+    {
+     "key": "C",
+     "text": "Refuse to talk to her at all"
+    },
+    {
+     "key": "D",
+     "text": "Let her older friend sign as guardian"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Any minor availing of FP services needs written consent of a parent or guardian, even if she has already had a pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "motherhood does not remove the rule"
+    },
+    {
+     "key": "C",
+     "rationale": "counselling is still given"
+    },
+    {
+     "key": "D",
+     "rationale": "a friend is not her guardian"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.27",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Who consents for a child?",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0199",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse documents an exam of a child with suspected abuse. Which entry best meets the standard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bruises on both upper arms; child said, My dad grabs me"
+    },
+    {
+     "key": "B",
+     "text": "Child obviously beaten badly by a cruel and angry father"
+    },
+    {
+     "key": "C",
+     "text": "Child seems fine today; parents are nice, caring people"
+    },
+    {
+     "key": "D",
+     "text": "Some bruises noted on arms; probably fell while playing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Documentation records objective findings and the child's own words thoroughly, without conclusions or opinions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "conclusions are not findings"
+    },
+    {
+     "key": "C",
+     "rationale": "opinions replace findings"
+    },
+    {
+     "key": "D",
+     "rationale": "guesses are not documentation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1351, p.1361",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Documenting suspected abuse and injuries",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0200",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit wants a plan for handling suspected child abuse cases. Which plan follows the rules?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for the family to admit the abuse before making any report"
+    },
+    {
+     "key": "B",
+     "text": "Handle the case quietly within the family to avoid shame"
+    },
+    {
+     "key": "C",
+     "text": "Assess the child, record findings, and report to the DSWD within 48 hours"
+    },
+    {
+     "key": "D",
+     "text": "Report only cases with broken bones or burns"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nurses perform a complete assessment and documentation, and the attending nurse reports suspected abuse to the DSWD within 48 hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "admission is not needed"
+    },
+    {
+     "key": "B",
+     "rationale": "quiet handling leaves the child at risk"
+    },
+    {
+     "key": "D",
+     "rationale": "any apparent abuse is reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOJ Rules and Regulations on the Reporting and Investigation of Child Abuse Cases, 1993",
+     "page": "p.1",
+     "origin": "philippine"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1361",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The law on special protection of children against abuse",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0294",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must a paediatric nurse get consent before sharing a child's record with a school?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Schools are not allowed to receive health records"
+    },
+    {
+     "key": "B",
+     "text": "Consent makes the record shorter and simpler"
+    },
+    {
+     "key": "C",
+     "text": "The law limits processing of health data to cases like consent"
+    },
+    {
+     "key": "D",
+     "text": "The records belong to the nurse who wrote them"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Processing of sensitive personal information is prohibited except in listed cases, such as specific consent of the data subject.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "schools may get information with consent"
+    },
+    {
+     "key": "B",
+     "rationale": "consent does not change the record"
+    },
+    {
+     "key": "D",
+     "rationale": "records are not the nurse's property"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "A child's privacy and records",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0295",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A school nurse in Leyte sees bruises of different ages on a pupil, who says his uncle beats him. What does the law expect of her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep it secret unless the boy himself agrees that she should report"
+    },
+    {
+     "key": "B",
+     "text": "Report the case to the DSWD, the police or the barangay council"
+    },
+    {
+     "key": "C",
+     "text": "Wait until the bruises become more serious"
+    },
+    {
+     "key": "D",
+     "text": "Talk to the uncle first before telling anyone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Government workers dealing with children must report possible child abuse; any person may report to the DSWD, police or the Barangay Council for the Protection of Children.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the duty to report does not depend on the child's consent"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting leaves the child at risk"
+    },
+    {
+     "key": "D",
+     "rationale": "confronting the uncle first can endanger the child"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOJ Rules and Regulations on the Reporting and Investigation of Child Abuse Cases, 1993",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Children's health and the law: an overview",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0297",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa is about to give birth at a lying-in clinic in Tarlac. Under RA 10152, who must tell her and her husband about the hepatitis B vaccine before the birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay captain of the place where she lives"
+    },
+    {
+     "key": "B",
+     "text": "The human resources officer at her husband's work"
+    },
+    {
+     "key": "C",
+     "text": "The security guard on duty at the clinic gate"
+    },
+    {
+     "key": "D",
+     "text": "The physician, nurse or midwife who attends her"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Any physician, nurse, midwife, nursing aide or skilled birth attendant who delivers or assists shall, before delivery, inform parents about the availability and benefits of hepatitis B vaccine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "barangay officials are not named"
+    },
+    {
+     "key": "B",
+     "rationale": "employers are not named"
+    },
+    {
+     "key": "C",
+     "rationale": "non-health staff are not named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10152, Mandatory Infants and Children Health Immunization Act, 2011",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The laws on screening and immunizing newborns and children",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0299",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben prepared Jun, 10, for minor surgery at a district hospital. Which shows he handled consent correctly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The parent signed after both she and the child had it explained"
+    },
+    {
+     "key": "B",
+     "text": "The child signed alone because he was willing"
+    },
+    {
+     "key": "C",
+     "text": "The neighbour signed the form because the parent was late arriving"
+    },
+    {
+     "key": "D",
+     "text": "No one signed because the surgery was small"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The child and the parent or guardian should understand the risks and benefits, and informed consent is secured from the parent or guardian for a minor.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a child cannot consent alone"
+    },
+    {
+     "key": "C",
+     "rationale": "a neighbour is not the guardian"
+    },
+    {
+     "key": "D",
+     "rationale": "consent is always needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adolescents, 3rd ed., DOH, 2025",
+     "page": "p.67",
+     "origin": "philippine"
+    },
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.27",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Who consents for a child?",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0523",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse who reported suspected abuse in good faith is now threatened with a case by the child's parents. Which statement about the law is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She must pay damages if the abuse is not proven"
+    },
+    {
+     "key": "B",
+     "text": "She should not have reported without proof"
+    },
+    {
+     "key": "C",
+     "text": "She is free from civil or administrative liability for reporting"
+    },
+    {
+     "key": "D",
+     "text": "She can be charged for breaking confidentiality"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOJ rules give immunity: a person who reports child abuse in good faith is free from civil or administrative liability, and good faith is presumed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "good-faith reporters are protected"
+    },
+    {
+     "key": "B",
+     "rationale": "suspicion, not proof, is enough to report"
+    },
+    {
+     "key": "D",
+     "rationale": "reporting is required, not a breach"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOJ Rules and Regulations on the Reporting and Investigation of Child Abuse Cases, 1993",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Children's health and the law: an overview",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0524",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During the exam of an injured child, the father insists on staying and answers every question. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let the father answer since he knows best"
+    },
+    {
+     "key": "B",
+     "text": "Interview the child away from the suspected abuser if possible"
+    },
+    {
+     "key": "C",
+     "text": "Skip the history and treat only the injury he came with"
+    },
+    {
+     "key": "D",
+     "text": "Send both home and ask them to return"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When abuse is suspected, the history and assessment should be done away from the abuser if possible.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the father may be the abuser"
+    },
+    {
+     "key": "C",
+     "rationale": "a full history is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "sending them home leaves the child at risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1351",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The law on special protection of children against abuse",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0525",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A licensed midwife delivers a baby at the family's home in a far sitio. Under RA 10152, who is responsible for giving the baby the hepatitis B vaccine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay health worker, not the midwife"
+    },
+    {
+     "key": "B",
+     "text": "The midwife who delivered the baby"
+    },
+    {
+     "key": "C",
+     "text": "The nearest hospital, once the family arrives"
+    },
+    {
+     "key": "D",
+     "text": "The parents, using a vaccine they buy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For babies born outside facilities, the licensed physician, nurse or midwife who delivers or assists in the delivery is responsible for giving the vaccine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "BHWs are not licensed to vaccinate"
+    },
+    {
+     "key": "C",
+     "rationale": "the attending midwife holds the duty"
+    },
+    {
+     "key": "D",
+     "rationale": "parents do not give the vaccine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10152, Mandatory Infants and Children Health Immunization Act, 2011",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The laws on screening and immunizing newborns and children",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0526",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOJ rules, what can happen to an attending nurse who fails to report a possible case of child abuse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She can be fined"
+    },
+    {
+     "key": "B",
+     "text": "She is excused if she was busy"
+    },
+    {
+     "key": "C",
+     "text": "She is excused if the doctor knew"
+    },
+    {
+     "key": "D",
+     "text": "Nothing, since reporting is voluntary for nurses"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Failure of the attending physician, nurse or head of the institution to report a possible case of child abuse is punishable with a fine.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "workload is no excuse"
+    },
+    {
+     "key": "C",
+     "rationale": "the nurse has her own duty"
+    },
+    {
+     "key": "D",
+     "rationale": "reporting is mandatory for nurses"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOJ Rules and Regulations on the Reporting and Investigation of Child Abuse Cases, 1993",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Children's health and the law: an overview",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0528",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A clinic is writing its consent steps for procedures on children. Which plan fits the guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Get consent from whichever adult brings the child"
+    },
+    {
+     "key": "B",
+     "text": "Explain only to the parent and keep the child out of the room"
+    },
+    {
+     "key": "C",
+     "text": "Use verbal consent from the child alone"
+    },
+    {
+     "key": "D",
+     "text": "Explain to the child at his level and get the parent's informed consent"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Both the child and the parent or guardian are helped to understand, and informed consent is secured from the parent or guardian.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "any adult is not the guardian"
+    },
+    {
+     "key": "B",
+     "rationale": "the child should understand too"
+    },
+    {
+     "key": "C",
+     "rationale": "a child alone cannot consent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adolescents, 3rd ed., DOH, 2025",
+     "page": "p.67",
+     "origin": "philippine"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1730",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Who consents for a child?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0529",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a child's diagnosis kept from visitors on the ward?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Visitors would not understand the words"
+    },
+    {
+     "key": "B",
+     "text": "Health information is protected as sensitive personal data"
+    },
+    {
+     "key": "C",
+     "text": "The diagnosis may change tomorrow"
+    },
+    {
+     "key": "D",
+     "text": "Visitors might catch the illness"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Health information is sensitive personal information protected by RA 10173, and privacy and confidentiality are maintained.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "understanding is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "change is not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "infection is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.2",
+     "origin": "philippine"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Adolescents, 3rd ed., DOH, 2025",
+     "page": "p.67",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "A child's privacy and records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0531",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the child's demeanour documented along with the injuries in suspected abuse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Demeanour proves who caused the injury"
+    },
+    {
+     "key": "B",
+     "text": "It replaces the need to describe each of the injuries"
+    },
+    {
+     "key": "C",
+     "text": "Behaviour such as withdrawal can be a cue of abuse"
+    },
+    {
+     "key": "D",
+     "text": "It helps choose the child's medicine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Abused children may be aggressive or disruptive, or withdrawn or emotionless; the nurse documents demeanour, affect and mental status.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "behaviour does not prove who did it"
+    },
+    {
+     "key": "B",
+     "rationale": "injuries are still described"
+    },
+    {
+     "key": "D",
+     "rationale": "medicine choice is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1350, p.1351",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Documenting suspected abuse and injuries",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0534",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "While dressing a burn, a 5-year-old says, Mama did this with the iron. How should the nurse record it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Write that the mother burned the child"
+    },
+    {
+     "key": "B",
+     "text": "Leave it out because children make things up"
+    },
+    {
+     "key": "C",
+     "text": "Write a summary in the nurse's own words"
+    },
+    {
+     "key": "D",
+     "text": "Write the child's exact words in quotation marks"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The child's own statement is documented as said, alongside the objective findings, to support reporting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that states a conclusion"
+    },
+    {
+     "key": "B",
+     "rationale": "omitting it loses key information"
+    },
+    {
+     "key": "C",
+     "rationale": "a paraphrase may change the meaning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1351, p.1361",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Documenting suspected abuse and injuries",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0539",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does RA 7610 keep the name of an abused child from the public?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To protect the accused from being known"
+    },
+    {
+     "key": "B",
+     "text": "To keep the case from going to court"
+    },
+    {
+     "key": "C",
+     "text": "To let the media report freely"
+    },
+    {
+     "key": "D",
+     "text": "To protect the child from sensational publicity"
+    }
+   ],
+   "answer": "D",
+   "rationale": "At the offended party's instance, the name may be withheld from the public, and it is unlawful to cause sensationalised publicity of a case.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the protection is for the child"
+    },
+    {
+     "key": "B",
+     "rationale": "withholding the name does not stop the case"
+    },
+    {
+     "key": "C",
+     "rationale": "the law limits sensational reporting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7610, Special Protection of Children Against Abuse, Exploitation and Discrimination Act, 1992",
+     "page": "p.8",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Children's health and the law: an overview",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0540",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A girl with suspected abuse is ready for discharge, and she says she is afraid to go home. What is the nurse's priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reassure her that home will be fine"
+    },
+    {
+     "key": "B",
+     "text": "Discharge her and plan a home visit next month"
+    },
+    {
+     "key": "C",
+     "text": "Tell her not to repeat such stories"
+    },
+    {
+     "key": "D",
+     "text": "Report her fear and the findings before she is discharged"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fear of returning home with the abuser is a cue of abuse; the nurse reports so the child is protected.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "false reassurance leaves her at risk"
+    },
+    {
+     "key": "B",
+     "rationale": "a month is too long"
+    },
+    {
+     "key": "C",
+     "rationale": "silencing her is harmful"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1350",
+     "origin": "us_open"
+    },
+    {
+     "name": "DOJ Rules and Regulations on the Reporting and Investigation of Child Abuse Cases, 1993",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The law on special protection of children against abuse",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0541",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 10152, who must educate pregnant mothers about their babies' basic immunization?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The hospital's billing staff"
+    },
+    {
+     "key": "B",
+     "text": "Private doctors and no one else"
+    },
+    {
+     "key": "C",
+     "text": "Health workers who give prenatal care"
+    },
+    {
+     "key": "D",
+     "text": "Teachers at the local school"
+    }
+   ],
+   "answer": "C",
+   "rationale": "All health care practitioners or workers who give prenatal care shall educate pregnant mothers on the importance of basic immunization and its possible effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "billing staff are not named"
+    },
+    {
+     "key": "B",
+     "rationale": "all prenatal care providers are named"
+    },
+    {
+     "key": "D",
+     "rationale": "teachers are not named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10152, Mandatory Infants and Children Health Immunization Act, 2011",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The laws on screening and immunizing newborns and children",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0543",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A father brings his 7-year-old for a procedure, and the nurse learns that the child lives with an appointed legal guardian. Who should give consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The father, since he brought the child"
+    },
+    {
+     "key": "B",
+     "text": "The child, since he is in school"
+    },
+    {
+     "key": "C",
+     "text": "The legal guardian"
+    },
+    {
+     "key": "D",
+     "text": "The nurse, acting for the child"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For a minor, informed consent is secured from the parent, caregiver or guardian responsible for the child.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the guardian holds the role here"
+    },
+    {
+     "key": "B",
+     "rationale": "a 7-year-old cannot consent"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse cannot consent for him"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adolescents, 3rd ed., DOH, 2025",
+     "page": "p.67",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Who consents for a child?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0544",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A reporter calls the children's ward asking about a boy injured in a road crash. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give his name and condition since it is news"
+    },
+    {
+     "key": "B",
+     "text": "Give only his diagnosis without the name"
+    },
+    {
+     "key": "C",
+     "text": "Ask the reporter to visit the ward"
+    },
+    {
+     "key": "D",
+     "text": "Decline to give any information about the boy"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Health information is sensitive personal information and is not shared without a lawful basis such as consent.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "news value is not a lawful basis"
+    },
+    {
+     "key": "B",
+     "rationale": "a diagnosis can identify him"
+    },
+    {
+     "key": "C",
+     "rationale": "a visit breaches privacy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "A child's privacy and records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0545",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a busy ward, a child admitted with suspected abuse needs care. Which assignment is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A registered nurse who assesses, documents and reports"
+    },
+    {
+     "key": "B",
+     "text": "A nursing aide who records only vital signs"
+    },
+    {
+     "key": "C",
+     "text": "A student nurse working alone"
+    },
+    {
+     "key": "D",
+     "text": "Whoever finishes their round first"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Suspected abuse needs a complete assessment, documentation and reporting by the licensed nurse; these cannot be delegated.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "aides do routine tasks only"
+    },
+    {
+     "key": "C",
+     "rationale": "students need supervision"
+    },
+    {
+     "key": "D",
+     "rationale": "availability ignores the needs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1361",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Documenting suspected abuse and injuries",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0838",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse look for signs of earlier injuries when examining a child with a new injury and suspected abuse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Old injuries show the child is clumsy"
+    },
+    {
+     "key": "B",
+     "text": "Old injuries need no attention"
+    },
+    {
+     "key": "C",
+     "text": "Old and new injuries together can point to abuse"
+    },
+    {
+     "key": "D",
+     "text": "Old injuries prove an accident"
+    }
+   ],
+   "answer": "C",
+   "rationale": "During the exam the nurse looks for poor hygiene, previous trauma, current injuries and pressure injuries.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clumsiness is not the explanation"
+    },
+    {
+     "key": "B",
+     "rationale": "they are part of the assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "they do not prove an accident"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1351",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Documenting suspected abuse and injuries",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0839",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A toddler with a spiral wrist fracture is brought in; the mother says he fell off a chair. What is the nurse's priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Accept the story because toddlers fall often"
+    },
+    {
+     "key": "B",
+     "text": "Scold the mother for not watching him"
+    },
+    {
+     "key": "C",
+     "text": "Treat the injury and report the mismatch as possible abuse"
+    },
+    {
+     "key": "D",
+     "text": "Ask the toddler to explain the fall in detail"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A spiral fracture may mean forceful grabbing; injuries that do not match the story are cues of abuse to be reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the injury does not fit the story"
+    },
+    {
+     "key": "B",
+     "rationale": "scolding is not assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "a toddler cannot give a reliable history"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1350",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The law on special protection of children against abuse",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

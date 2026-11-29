@@ -1,0 +1,3104 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-E-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0067",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the normal, controlled process of cell death called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Apoptosis"
+    },
+    {
+     "key": "B",
+     "text": "Metastasis to other organs"
+    },
+    {
+     "key": "C",
+     "text": "Angiogenesis of new vessels"
+    },
+    {
+     "key": "D",
+     "text": "Proliferation of new cells"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Normal programmed cell death is apoptosis; in cancer, a DNA mutation lets the cell avoid apoptosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is spread of cancer"
+    },
+    {
+     "key": "C",
+     "rationale": "that is new vessel growth"
+    },
+    {
+     "key": "D",
+     "rationale": "that is cell growth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1266",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How does a normal cell become a cancer cell?",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0072",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 48, had a mastectomy and avoids looking at her chest. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her she should be grateful to be alive"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it until she brings it up"
+    },
+    {
+     "key": "C",
+     "text": "Show her the wound before she is ready"
+    },
+    {
+     "key": "D",
+     "text": "Offer support and let her talk about her body image"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Changes in body image after cancer surgery, such as loss of a breast, can have a significant mental impact, so emotional support is offered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dismisses her feelings"
+    },
+    {
+     "key": "B",
+     "rationale": "support is offered"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not supportive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1299",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer surgery: purposes and nursing care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0077",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Gomez, 54, will start immunotherapy for cancer. He asks how it works. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It helps his immune system find and destroy cancer"
+    },
+    {
+     "key": "B",
+     "text": "It cuts out the tumour like surgery"
+    },
+    {
+     "key": "C",
+     "text": "It burns cancer with rays"
+    },
+    {
+     "key": "D",
+     "text": "It weakens his immune system on purpose"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Immunotherapy enhances the immune system's ability to recognise and destroy cancer cells.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is a drug therapy"
+    },
+    {
+     "key": "C",
+     "rationale": "that is radiation"
+    },
+    {
+     "key": "D",
+     "rationale": "it enhances immunity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1294",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newer treatments: hormone, targeted and immune therapies, and marrow transplant",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0168",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can planning meals for a patient on chemotherapy be hard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Food likes can change from day to day"
+    },
+    {
+     "key": "B",
+     "text": "Patients on chemotherapy need no protein"
+    },
+    {
+     "key": "C",
+     "text": "All patients can eat steak easily"
+    },
+    {
+     "key": "D",
+     "text": "Smells never affect nausea"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A favourite food may taste good one day and revolting the next, and fatigue or smells can limit what the patient can eat.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "protein is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "fatigue limits chewing"
+    },
+    {
+     "key": "D",
+     "rationale": "strong smells can worsen nausea"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1289",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eating problems and nutrition during cancer treatment",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0169",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does an early breast cancer lump usually feel?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Soft, movable and painful to touch"
+    },
+    {
+     "key": "B",
+     "text": "Warm and red like an infection"
+    },
+    {
+     "key": "C",
+     "text": "Hard, fixed, not tender"
+    },
+    {
+     "key": "D",
+     "text": "Fluid-filled and changing each month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Breast cancer lumps are usually immobile, hard and nontender, often in the upper outer breast; dimpling and nipple retraction are later signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the typical cancer lump"
+    },
+    {
+     "key": "B",
+     "rationale": "that suggests infection"
+    },
+    {
+     "key": "D",
+     "rationale": "that suggests a cyst"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.880",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breast cancer 1: risk, warning signs and diagnosis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0170",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the arm on the side of breast surgery watched closely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The arm loses all feeling for life"
+    },
+    {
+     "key": "B",
+     "text": "The arm bones become weak"
+    },
+    {
+     "key": "C",
+     "text": "The arm grows a new tumour"
+    },
+    {
+     "key": "D",
+     "text": "Lymphedema, swelling of that arm, can develop"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After breast surgery, the nurse monitors for complications such as lymphedema, hematoma and infection; lymphedema is swelling of the limb on the side of the cancer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the stated risk"
+    },
+    {
+     "key": "B",
+     "rationale": "not the stated risk"
+    },
+    {
+     "key": "C",
+     "rationale": "not the stated risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.881",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breast cancer 2: surgery, arm care and further treatment",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0171",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Joy, 35, asks whether the HPV vaccine is useful for her daughter. Which advice fits the safety evidence?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The vaccine causes cervical cancer"
+    },
+    {
+     "key": "B",
+     "text": "The vaccine is safe and highly effective"
+    },
+    {
+     "key": "C",
+     "text": "The vaccine treats existing cancer"
+    },
+    {
+     "key": "D",
+     "text": "The vaccine is only for boys"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Safe and highly effective vaccines are available for hepatitis B and HPV; WHO targets HPV vaccination of eligible girls for cervical cancer elimination.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it prevents it"
+    },
+    {
+     "key": "C",
+     "rationale": "it prevents infection"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not true"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sexually Transmitted Infections (fact sheet), WHO",
+     "page": "p.3",
+     "origin": "who"
+    },
+    {
+     "name": "WHO Guideline for Screening and Treatment of Cervical…, 2021",
+     "page": "p.9",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Cancer of the cervix",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0172",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Pacita, 62, has vaginal bleeding years after menopause. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer her promptly for assessment"
+    },
+    {
+     "key": "B",
+     "text": "Reassure her it is normal at her age"
+    },
+    {
+     "key": "C",
+     "text": "Give her a pad and send her home"
+    },
+    {
+     "key": "D",
+     "text": "Advise herbal tea to stop it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A common symptom of endometrial cancer, the most common uterine cancer, is postmenopausal vaginal bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is a warning sign"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs review"
+    },
+    {
+     "key": "D",
+     "rationale": "not a treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.867",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the body of the uterus",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0173",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Tan, 55, has had pelvic swelling and mild pain for months and thought it was nothing. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reassure her it is gas"
+    },
+    {
+     "key": "B",
+     "text": "Advise a laxative for possible constipation"
+    },
+    {
+     "key": "C",
+     "text": "Refer her for assessment soon"
+    },
+    {
+     "key": "D",
+     "text": "Wait until the pain is severe"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Ovarian cancer has few symptoms other than possible pelvic pain or swelling, so it often spreads before it is diagnosed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this needs review"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the action"
+    },
+    {
+     "key": "D",
+     "rationale": "late diagnosis is common"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.868",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the ovary",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0174",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 65, will have radiation for prostate cancer. He asks about side effects. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No side effects ever occur"
+    },
+    {
+     "key": "B",
+     "text": "Only hair loss on the head"
+    },
+    {
+     "key": "C",
+     "text": "Only weight gain"
+    },
+    {
+     "key": "D",
+     "text": "Erection problems, leaking urine, fatigue"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Side effects of prostate cancer treatment may include erectile dysfunction, urinary incontinence, fatigue and radiation proctitis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "side effects can occur"
+    },
+    {
+     "key": "B",
+     "rationale": "not the listed effect"
+    },
+    {
+     "key": "C",
+     "rationale": "not the listed effect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.871",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the prostate",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0175",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jun, 24, feels a painless hard lump in his testicle and plans to take herbal pills for it. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "See a provider promptly rather than self-treat"
+    },
+    {
+     "key": "B",
+     "text": "Use the pills and wait two months"
+    },
+    {
+     "key": "C",
+     "text": "Apply heat to shrink it"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it as painless lumps are safe"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A painless, hard lump in the testicle is a sign of testicular cancer, the most common cancer in males aged 15 to 34, and needs prompt review.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "delay is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "not a treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "painless is the typical sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.864",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the testis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0274",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ramon, 38, has smoked for 20 years and wants to know if stopping now still helps. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The damage is done, so stopping has no use"
+    },
+    {
+     "key": "B",
+     "text": "Smoking affects only the lungs, not cancer risk"
+    },
+    {
+     "key": "C",
+     "text": "Switching to fewer sticks removes all risk"
+    },
+    {
+     "key": "D",
+     "text": "Stopping cuts further DNA damage from carcinogens"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Repeated insults to DNA, such as smoking with its many carcinogens, start most cancers; the cell repairs early damage, but errors grow with continued exposure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping still helps"
+    },
+    {
+     "key": "B",
+     "rationale": "it is a cancer risk"
+    },
+    {
+     "key": "C",
+     "rationale": "cutting down does not remove risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1266",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How does a normal cell become a cancer cell?",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0279",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After a busy morning in the surgical oncology unit, Nurse Leah reviews four patients who had operations. Who needs her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man with a rising pulse and soaked dressing"
+    },
+    {
+     "key": "B",
+     "text": "A woman asking about a support group"
+    },
+    {
+     "key": "C",
+     "text": "A man asking about his diet"
+    },
+    {
+     "key": "D",
+     "text": "A woman who wants a wig catalogue"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Signs of bleeding and falling perfusion after surgery need action first; vital signs and drain output are monitored for bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching can follow"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer surgery: purposes and nursing care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0577",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "During a clinical conference on the oncology ward, a student explains how cancer begins. Which statement shows she understands?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Repeated damage to a cell's DNA can start a mutation.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Cancer begins when a cell dies on time.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Cancer starts only from inherited genes.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Cancer is caught from another person like flu.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "Cancer usually begins when repeated or prolonged insults to DNA, such as tanning or chemical exposure, initiate a mutation and the cell avoids apoptosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "normal death is apoptosis"
+    },
+    {
+     "key": "C",
+     "rationale": "environment and systems also matter"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not contagious this way"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1266",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How does a normal cell become a cancer cell?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0578",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How do cancer cells usually spread to distant parts of the body?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Through the skin to nearby people"
+    },
+    {
+     "key": "B",
+     "text": "Only by direct growth into the next organ"
+    },
+    {
+     "key": "C",
+     "text": "Through the bloodstream or lymph system"
+    },
+    {
+     "key": "D",
+     "text": "Through the air when the patient coughs"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Metastasis, a hallmark of malignant growth, is the spread of cancer cells, usually through the bloodstream or lymphatic system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not how it spreads"
+    },
+    {
+     "key": "B",
+     "rationale": "metastasis is by blood or lymph"
+    },
+    {
+     "key": "D",
+     "rationale": "cancer is not airborne"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1267",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Benign or malignant, and how cancer spreads",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0579",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A pathology report reads \"carcinoma in situ\". What does this mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cancer that has reached the lymph nodes"
+    },
+    {
+     "key": "B",
+     "text": "Cancer that has spread to the bones"
+    },
+    {
+     "key": "C",
+     "text": "Cancer that has fully healed"
+    },
+    {
+     "key": "D",
+     "text": "Abnormal cells that have not spread"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Carcinoma in situ means abnormal cells have been found but have not spread beyond their place of origin.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is node spread"
+    },
+    {
+     "key": "B",
+     "rationale": "that is metastasis"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not healed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1278",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Grading and staging",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0581",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ben, 55, asks how he can be screened for colorectal cancer at the RHU. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A yearly stool blood test, then colonoscopy if positive"
+    },
+    {
+     "key": "B",
+     "text": "A chest X-ray taken once each year"
+    },
+    {
+     "key": "C",
+     "text": "A blood sugar test done every month"
+    },
+    {
+     "key": "D",
+     "text": "No screening until he has bleeding"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH guideline screens adults 50 and above with a yearly FOBT or FIT, followed by colonoscopy if positive.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the colorectal test"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not related"
+    },
+    {
+     "key": "D",
+     "rationale": "screening is for people without symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.85",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Preventing cancer and finding it early",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0582",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pia, 60, had a needle biopsy of her liver an hour ago. Her pulse is rising and her blood pressure is falling. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal anxiety about the result"
+    },
+    {
+     "key": "B",
+     "text": "An allergy to the dressing"
+    },
+    {
+     "key": "C",
+     "text": "Pain from lying still too long"
+    },
+    {
+     "key": "D",
+     "text": "Possible bleeding from the procedure site"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A biopsy removes tissue by needle or surgery; a rising pulse with falling blood pressure after it suggests bleeding and decreased perfusion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the vital signs suggest bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "not the picture"
+    },
+    {
+     "key": "C",
+     "rationale": "not the picture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1277, p.616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diagnosing cancer: biopsy, imaging and tumour markers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0583",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Pedro, 66, is on morphine after cancer surgery and has had no bowel movement for three days. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop all pain medicine on her own"
+    },
+    {
+     "key": "B",
+     "text": "Restrict his fluids"
+    },
+    {
+     "key": "C",
+     "text": "Give the ordered stool softener; help him walk"
+    },
+    {
+     "key": "D",
+     "text": "Wait a week before acting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Constipation from opioids or chemotherapy is managed with mobility, frequent fluids and stool softeners or laxatives.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain needs control"
+    },
+    {
+     "key": "B",
+     "rationale": "fluids help in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "constipation should be managed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1288",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer surgery: purposes and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0585",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 52, is receiving chemotherapy. He suddenly has pain, swelling and redness at the IV site. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Apply a warm pack and continue"
+    },
+    {
+     "key": "B",
+     "text": "Slow the rate and recheck later"
+    },
+    {
+     "key": "C",
+     "text": "Stop the infusion at once"
+    },
+    {
+     "key": "D",
+     "text": "Remove the cannula immediately"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pain, edema or redness at the site suggest extravasation; the infusion is halted as soon as it is noted.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stop first in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "it must be stopped"
+    },
+    {
+     "key": "D",
+     "rationale": "leave it until plan is set"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.434",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemotherapy 1: how it is given and how nurses stay safe",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0586",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan, 49, had chemotherapy last week. Her temperature is now 38 °C, and her neutrophil count is very low. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it at once as neutropenic fever"
+    },
+    {
+     "key": "B",
+     "text": "Give paracetamol and recheck tomorrow"
+    },
+    {
+     "key": "C",
+     "text": "Encourage a cool bath and rest"
+    },
+    {
+     "key": "D",
+     "text": "Wait for chills before acting"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Neutropenic fever in patients on chemotherapy requires prompt management; failing to treat it can lead to septic shock.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "needs prompt management"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not enough"
+    },
+    {
+     "key": "D",
+     "rationale": "prompt action is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemotherapy 2: low blood counts, mouth sores, nausea and hair loss",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0587",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Cora, 62, on daily external radiation, feels more tired each week and her skin is redder. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She is getting a new infection"
+    },
+    {
+     "key": "B",
+     "text": "Radiation side effects fade with each session"
+    },
+    {
+     "key": "C",
+     "text": "She should stop the radiation herself"
+    },
+    {
+     "key": "D",
+     "text": "Side effects build up as treatment days add up"
+    }
+   ],
+   "answer": "D",
+   "rationale": "As external radiation days accrue, side effects accumulate and increase in severity, such as worsening skin redness and fatigue.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "expected effects accumulate"
+    },
+    {
+     "key": "B",
+     "rationale": "they increase in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "not her decision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1292",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Radiation therapy from outside the body",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0589",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which three principles guide a nurse caring for a patient with internal radiation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Speed, strength and accuracy"
+    },
+    {
+     "key": "B",
+     "text": "Rest, fluids and diet"
+    },
+    {
+     "key": "C",
+     "text": "Hand hygiene, gloves and masks"
+    },
+    {
+     "key": "D",
+     "text": "Time, distance and shielding"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nurses use time, distance and shielding: care is grouped to reduce time, distance is kept and a lead shield is used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the principles"
+    },
+    {
+     "key": "B",
+     "rationale": "not the principles"
+    },
+    {
+     "key": "C",
+     "rationale": "not the radiation principles"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1292",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Radiation therapy from inside the body",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0590",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Joy, 46, had a stem cell transplant. She wants to buy a herbal immune booster. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take it freely since herbs are safe"
+    },
+    {
+     "key": "B",
+     "text": "Take it instead of her medicines"
+    },
+    {
+     "key": "C",
+     "text": "Ask her team first; her risks are high"
+    },
+    {
+     "key": "D",
+     "text": "Herbs prevent graft-versus-host disease"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Stem cell transplant patients need meticulous monitoring for infection and graft-versus-host disease, so any new product is checked with the team.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "B",
+     "rationale": "not a substitute"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not supported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1290",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newer treatments: hormone, targeted and immune therapies, and marrow transplant",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0591",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 64, has multiple myeloma and high calcium. She was given aggressive IV fluids. Which finding shows the treatment is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She is more confused today"
+    },
+    {
+     "key": "B",
+     "text": "She is more alert and less weak"
+    },
+    {
+     "key": "C",
+     "text": "She is more thirsty and constipated"
+    },
+    {
+     "key": "D",
+     "text": "Her heartbeat is irregular"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hypercalcemia causes changes in cognition, weakness, thirst, constipation and irregular heartbeat; aggressive hydration is a treatment, so improving alertness shows response.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "worsening sign in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "these are hypercalcemia signs"
+    },
+    {
+     "key": "D",
+     "rationale": "a danger sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.434",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer emergencies 1: pressure on the cord and on the great vein; high calcium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0593",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are labs checked often and IV fluids given aggressively when tumour lysis syndrome is likely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To speed up hair growth after chemotherapy"
+    },
+    {
+     "key": "B",
+     "text": "To reduce the nausea from the drugs"
+    },
+    {
+     "key": "C",
+     "text": "To prevent painful sores in the mouth"
+    },
+    {
+     "key": "D",
+     "text": "To catch electrolyte shifts and protect kidneys"
+    }
+   ],
+   "answer": "D",
+   "rationale": "During therapy when TLS is likely, labs are checked every four hours, IV hydration is aggressive and urine output is strictly monitored.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not the main reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer emergencies 2: fever with low white cells; tumour breakdown syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0594",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 72, has severe cancer pain and fears becoming addicted to morphine. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Agree to stop all opioids"
+    },
+    {
+     "key": "B",
+     "text": "Assess his pain and explain why opioids are used"
+    },
+    {
+     "key": "C",
+     "text": "Give only paracetamol for severe pain"
+    },
+    {
+     "key": "D",
+     "text": "Tell him pain is part of cancer"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH guideline considers low-dose strong opioids such as morphine for adults with moderate to severe cancer pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain needs relief"
+    },
+    {
+     "key": "C",
+     "rationale": "not enough for severe pain"
+    },
+    {
+     "key": "D",
+     "rationale": "pain is treatable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.204",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Cancer pain and how it is controlled",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0595",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 68, with advanced cancer, says she does not want CPR if her heart stops. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ignore it, as CPR is always done"
+    },
+    {
+     "key": "B",
+     "text": "Ask her family to decide instead"
+    },
+    {
+     "key": "C",
+     "text": "See that a DNR order is signed and filed"
+    },
+    {
+     "key": "D",
+     "text": "Tell her she cannot refuse CPR"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If a patient does not wish to have life-saving interventions, a DNR or DNI order is signed and placed in the file.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "her wishes are respected"
+    },
+    {
+     "key": "B",
+     "rationale": "she can decide"
+    },
+    {
+     "key": "D",
+     "rationale": "she can in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1317",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Palliative and end-of-life care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0597",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nora, 55, on chemotherapy, is too tired to chew meat and feels sick at strong smells. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Serve grilled steak to build strength"
+    },
+    {
+     "key": "B",
+     "text": "Serve peanut butter for protein"
+    },
+    {
+     "key": "C",
+     "text": "Withhold food until she feels better"
+    },
+    {
+     "key": "D",
+     "text": "Offer soft protein foods with mild smells"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Protein-rich foods are needed, but fatigue and strong smells limit choices, so the nurse finds tolerable options.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hard to chew when tired"
+    },
+    {
+     "key": "B",
+     "rationale": "strong smells may cause nausea"
+    },
+    {
+     "key": "C",
+     "rationale": "nutrition is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1289",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eating problems and nutrition during cancer treatment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0601",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 60, who smokes, has a new cough that has not gone away and a change in his breathing. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him it is a smoker's cough"
+    },
+    {
+     "key": "B",
+     "text": "Assess him and refer for a medical check"
+    },
+    {
+     "key": "C",
+     "text": "Give cough syrup and wait a month"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to drink warm water only"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Early symptoms of lung cell changes include coughing or a change in breathing, and these symptoms are usually what makes a person seek care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a change needs review"
+    },
+    {
+     "key": "C",
+     "rationale": "delay is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not enough"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1266",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How does a normal cell become a cancer cell?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0602",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Fidel, 66, has colon cancer, and a scan now shows a new tumour in his liver. His daughter asks what this means. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The cancer has spread there from the colon"
+    },
+    {
+     "key": "B",
+     "text": "A second unrelated cancer has started"
+    },
+    {
+     "key": "C",
+     "text": "The liver tumour is surely benign"
+    },
+    {
+     "key": "D",
+     "text": "It is an infection from the colon"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Secondary tumours form when cancer cells carried by the blood or lymph adapt to a new tissue and multiply; these are metastatic tumours.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is spread from the first"
+    },
+    {
+     "key": "C",
+     "rationale": "it is likely metastatic"
+    },
+    {
+     "key": "D",
+     "rationale": "it is cancer spread"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.420",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Benign or malignant, and how cancer spreads",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0603",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are cancers graded as well as staged?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Grading measures how big the tumour is"
+    },
+    {
+     "key": "B",
+     "text": "Grading tells if lymph nodes are involved"
+    },
+    {
+     "key": "C",
+     "text": "Grading describes cell aggressiveness and treatment response"
+    },
+    {
+     "key": "D",
+     "text": "Grading names the organ where it began"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Grading describes the cell characteristics and aggressiveness of cancer and how sensitive the cells will be to treatment; staging describes spread.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is staging"
+    },
+    {
+     "key": "B",
+     "rationale": "that is the N in staging"
+    },
+    {
+     "key": "D",
+     "rationale": "not its purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1278",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Grading and staging",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0604",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 45, asks what daily habits lower her cancer risk. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat more processed and fried foods"
+    },
+    {
+     "key": "B",
+     "text": "Skip vaccines to avoid side effects"
+    },
+    {
+     "key": "C",
+     "text": "Drink alcohol daily for the heart"
+    },
+    {
+     "key": "D",
+     "text": "Stay active, keep a healthy weight, eat vegetables"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Primary prevention includes regular activity, a healthy weight, up-to-date vaccines and foods rich in antioxidants and fibre such as fruits and vegetables.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these raise risk"
+    },
+    {
+     "key": "B",
+     "rationale": "vaccines are part of prevention"
+    },
+    {
+     "key": "C",
+     "rationale": "alcohol is limited"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1279",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Preventing cancer and finding it early",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0605",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Ocampo, 63, asks why his blood test for tumour markers is repeated after treatment. Which statement by the nurse is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"It replaces the need for a biopsy.\""
+    },
+    {
+     "key": "B",
+     "text": "\"It helps judge treatment and watch for recurrence.\""
+    },
+    {
+     "key": "C",
+     "text": "\"It shows the size of the tumour.\""
+    },
+    {
+     "key": "D",
+     "text": "\"It is done only to check blood sugar.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "Blood tests detect tumour markers and are used to gauge treatment effectiveness and to detect recurrence during remission.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "biopsy confirms diagnosis"
+    },
+    {
+     "key": "C",
+     "rationale": "imaging shows size"
+    },
+    {
+     "key": "D",
+     "rationale": "not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1277",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diagnosing cancer: biopsy, imaging and tumour markers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0606",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do some patients with cancer have surgery even when cure is not possible?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To make the cancer spread faster"
+    },
+    {
+     "key": "B",
+     "text": "To avoid all other treatments"
+    },
+    {
+     "key": "C",
+     "text": "To relieve symptoms and improve comfort"
+    },
+    {
+     "key": "D",
+     "text": "To speed up the end of life"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Palliative care supports both curative and noncurative goals, relieving symptoms and improving quality of life.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "not the aim"
+    },
+    {
+     "key": "D",
+     "rationale": "not a purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1296",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer surgery: purposes and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0607",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does chemotherapy affect hair, mouth and blood cells?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It targets cells that divide quickly"
+    },
+    {
+     "key": "B",
+     "text": "It targets only slow-growing cells"
+    },
+    {
+     "key": "C",
+     "text": "It is a hormone that changes the skin"
+    },
+    {
+     "key": "D",
+     "text": "It works only on the tumour site"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Chemotherapy targets rapidly dividing cells, a hallmark of cancer, so other fast-dividing cells are also affected.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it targets fast-dividing cells"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a cytotoxic drug"
+    },
+    {
+     "key": "D",
+     "rationale": "it is systemic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1294",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemotherapy 1: how it is given and how nurses stay safe",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0608",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Ramos, 40, on chemotherapy, has bruises and a low platelet count. Her mother suggests aspirin for her aching legs. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take aspirin with food"
+    },
+    {
+     "key": "B",
+     "text": "Double the aspirin for faster relief"
+    },
+    {
+     "key": "C",
+     "text": "Add ginger tea to the aspirin"
+    },
+    {
+     "key": "D",
+     "text": "Avoid aspirin and ask for another pain reliever"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With low platelets, medicines and supplements that increase bleeding, such as aspirin, NSAIDs and ginger, are avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it still raises bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "raises bleeding in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "ginger also raises bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.363",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemotherapy 2: low blood counts, mouth sores, nausea and hair loss",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0609",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Romy, 70, has radiation dermatitis on his chest. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Apply a heating pad to soothe it"
+    },
+    {
+     "key": "B",
+     "text": "Assess the skin and manage his pain"
+    },
+    {
+     "key": "C",
+     "text": "Put a tight binder over it"
+    },
+    {
+     "key": "D",
+     "text": "Scrub off the markings"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Radiation dermatitis care includes avoiding constricting garments, using only approved lotions and pain management for comfort.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "heat may injure skin"
+    },
+    {
+     "key": "C",
+     "rationale": "constricting garments are avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1292",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Radiation therapy from outside the body",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0610",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae's team includes a nurse who is trying to get pregnant. Four patients need care. Which patient should she not assign to this nurse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The patient after hernia repair"
+    },
+    {
+     "key": "B",
+     "text": "The patient with pneumonia"
+    },
+    {
+     "key": "C",
+     "text": "The patient with an internal radiation implant"
+    },
+    {
+     "key": "D",
+     "text": "The patient receiving IV fluids"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pregnant staff and those trying to become pregnant should not care for a patient with an internal radiation source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no radiation risk"
+    },
+    {
+     "key": "B",
+     "rationale": "no radiation risk"
+    },
+    {
+     "key": "D",
+     "rationale": "no radiation risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1294",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Radiation therapy from inside the body",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0611",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 52, found a hard lump in her breast while bathing. She is scared and asks what will confirm the cause. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to wait until the lump grows"
+    },
+    {
+     "key": "B",
+     "text": "Tell her a blood test alone will confirm it"
+    },
+    {
+     "key": "C",
+     "text": "Tell her it is surely benign"
+    },
+    {
+     "key": "D",
+     "text": "Explain that a biopsy confirms cancer"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A biopsy is the most reliable method to confirm a cancer diagnosis; a new breast lump is checked promptly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delay is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "biopsy confirms in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "it must be checked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1277",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breast cancer 1: risk, warning signs and diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0612",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "After breast cancer surgery, what does the term lymphedema mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Swelling of the arm on that side"
+    },
+    {
+     "key": "B",
+     "text": "Bleeding under the wound"
+    },
+    {
+     "key": "C",
+     "text": "Infection of the incision"
+    },
+    {
+     "key": "D",
+     "text": "Loss of hair from treatment"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Lymphedema is swelling of the limb on the same side as the cancer and is one complication monitored after breast surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is a hematoma"
+    },
+    {
+     "key": "C",
+     "rationale": "that is wound infection"
+    },
+    {
+     "key": "D",
+     "rationale": "that is alopecia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.881",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breast cancer 2: surgery, arm care and further treatment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0613",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 40, had a positive HPV test at the RHU. What should the nurse report and arrange?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No follow-up since HPV is common"
+    },
+    {
+     "key": "B",
+     "text": "Antibiotics for the HPV"
+    },
+    {
+     "key": "C",
+     "text": "Repeat test only if she bleeds"
+    },
+    {
+     "key": "D",
+     "text": "Follow-up of the result as directed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO's strategy aims for 90 percent of women with a positive screening test or cervical lesion to be managed appropriately.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "positive screens are managed"
+    },
+    {
+     "key": "B",
+     "rationale": "not a treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "follow-up is planned"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guideline for Screening and Treatment of Cervical…, 2021",
+     "page": "p.9",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Cancer of the cervix",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0614",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 45, has a sister who had breast cancer at 38. She asks how this affects her. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breast cancer is never passed in families"
+    },
+    {
+     "key": "B",
+     "text": "Only her mother's history matters"
+    },
+    {
+     "key": "C",
+     "text": "Family history raises her risk, so screening matters"
+    },
+    {
+     "key": "D",
+     "text": "She needs no checks until she has a lump"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A family history of breast or ovarian cancer is a risk factor, and DOH screening also covers high-risk women with a first-degree relative diagnosed young.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "family history is a risk"
+    },
+    {
+     "key": "B",
+     "rationale": "first-degree relatives count"
+    },
+    {
+     "key": "D",
+     "rationale": "screening finds early disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.878",
+     "origin": "us_open"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.83",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Breast cancer 1: risk, warning signs and diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0615",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ocampo, 58, will have an endometrial biopsy. She takes aspirin every day. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to take a double dose"
+    },
+    {
+     "key": "B",
+     "text": "Report this medicine use before the procedure"
+    },
+    {
+     "key": "C",
+     "text": "Ignore it since biopsies are small"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to stop all medicines for a month"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Endometrial sampling removes tissue; aspirin increases bleeding risk, so it is reported before invasive procedures.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "raises bleeding in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "bleeding risk matters"
+    },
+    {
+     "key": "D",
+     "rationale": "not her decision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.867",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.363",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the body of the uterus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0616",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 42, carries a BRCA mutation. She asks which cancers she should watch for. What should the nurse explain first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breast and ovarian cancer risk rises"
+    },
+    {
+     "key": "B",
+     "text": "Only skin cancer risk rises"
+    },
+    {
+     "key": "C",
+     "text": "Only lung cancer risk rises"
+    },
+    {
+     "key": "D",
+     "text": "BRCA causes no cancer risk"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When BRCA1 or BRCA2 genes are mutated, the risk of breast, ovarian, prostate and pancreatic cancer increases.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the link"
+    },
+    {
+     "key": "C",
+     "rationale": "not the link"
+    },
+    {
+     "key": "D",
+     "rationale": "it raises risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the ovary",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0617",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does early prostate cancer often cause no urinary symptoms?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It grows only in the bladder"
+    },
+    {
+     "key": "B",
+     "text": "It shrinks the gland early"
+    },
+    {
+     "key": "C",
+     "text": "It stops urine production"
+    },
+    {
+     "key": "D",
+     "text": "It starts at the gland's outer edges"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Prostate cancer tends to grow on the peripheral edges of the gland first, so it often does not cause urinary symptoms at first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not where it grows"
+    },
+    {
+     "key": "B",
+     "rationale": "not the pattern"
+    },
+    {
+     "key": "C",
+     "rationale": "not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1089",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the prostate",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0618",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, 60, had postmenopausal bleeding and is scheduled for tests. Which test should the nurse expect next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A chest X-ray only"
+    },
+    {
+     "key": "B",
+     "text": "Transvaginal ultrasound and endometrial sampling"
+    },
+    {
+     "key": "C",
+     "text": "A sputum culture"
+    },
+    {
+     "key": "D",
+     "text": "A stool test for blood"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Diagnostic testing for endometrial cancer includes a transvaginal ultrasound and endometrial sampling.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the test"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not related"
+    },
+    {
+     "key": "D",
+     "rationale": "not the test"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.867",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the body of the uterus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0619",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Marco, 28, a factory worker, was taught testicular self-examination at the clinic. Which statement shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I will report any painless lump or swelling.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I will check when I feel pain.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I will check once every five years.\""
+    },
+    {
+     "key": "D",
+     "text": "\"It is older men who need to check.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "Testicular cancer often shows as a painless hard lump or sudden swelling, and it is most common in males aged 15 to 34.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lumps are usually painless"
+    },
+    {
+     "key": "C",
+     "rationale": "regular checks are taught"
+    },
+    {
+     "key": "D",
+     "rationale": "it is most common in young men"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.791",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the testis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0622",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ely, 30, had an orchiectomy and reports more pain than expected. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report the pain to the surgeon"
+    },
+    {
+     "key": "B",
+     "text": "Tell him this pain is always normal"
+    },
+    {
+     "key": "C",
+     "text": "Give double his pain medicine"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it until tomorrow"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After orchiectomy, minimal pain is common, but more severe or frequent pain than expected is reported to the surgeon.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "more pain needs reporting"
+    },
+    {
+     "key": "C",
+     "rationale": "needs an order"
+    },
+    {
+     "key": "D",
+     "rationale": "delay is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.866",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the testis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0639",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Lim, 50, uses hormone replacement and asks if it affects her breast cancer risk. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hormones fully protect against breast cancer"
+    },
+    {
+     "key": "B",
+     "text": "It is a listed risk factor"
+    },
+    {
+     "key": "C",
+     "text": "Only herbal hormones carry risk"
+    },
+    {
+     "key": "D",
+     "text": "Hormones affect only the bones"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A history of hormone replacement therapy is among the listed risk factors for breast cancer, along with age and family history.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not stated"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not stated"
+    },
+    {
+     "key": "D",
+     "rationale": "not the only effect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.878",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breast cancer 1: risk, warning signs and diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0640",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which late sign of breast cancer is caused by the tumour pulling on the skin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fever and chills"
+    },
+    {
+     "key": "B",
+     "text": "Soft movable lump"
+    },
+    {
+     "key": "C",
+     "text": "Night sweats"
+    },
+    {
+     "key": "D",
+     "text": "Skin dimpling"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Later signs of breast cancer include skin dimpling, nipple retraction and changes in skin colour and texture from stretching of the skin.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a breast sign"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not typical"
+    },
+    {
+     "key": "C",
+     "rationale": "not the sign named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.880",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breast cancer 2: surgery, arm care and further treatment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0641",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the Tuesday women's clinic in the RHU, Nurse Ana checks the women waiting outside. Who needs to be seen ahead of the others?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman due for routine screening"
+    },
+    {
+     "key": "B",
+     "text": "A woman with bleeding after sex and pelvic pain"
+    },
+    {
+     "key": "C",
+     "text": "A woman asking about the HPV vaccine"
+    },
+    {
+     "key": "D",
+     "text": "A woman with a normal Pap last year"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH guideline screens women 30 to 65 regularly, but a woman with symptoms such as abnormal bleeding needs prompt assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "routine in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching can follow"
+    },
+    {
+     "key": "D",
+     "rationale": "routine in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.83",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Cancer of the cervix",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0642",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 64, is postmenopausal and calls about new vaginal bleeding. What should the nurse advise first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait to see if it happens again"
+    },
+    {
+     "key": "B",
+     "text": "Start hormone pills from a friend"
+    },
+    {
+     "key": "C",
+     "text": "Come in soon for assessment"
+    },
+    {
+     "key": "D",
+     "text": "Rest in bed for a week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Postmenopausal vaginal bleeding is a common symptom of endometrial cancer and needs prompt assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this needs assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not safe"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not enough"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.867",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the body of the uterus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0643",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Weng, 50, asks why ovarian cancer is often found late. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It gives few clear early signs"
+    },
+    {
+     "key": "B",
+     "text": "It grows only after age 80"
+    },
+    {
+     "key": "C",
+     "text": "It always causes heavy bleeding first"
+    },
+    {
+     "key": "D",
+     "text": "It is easy to feel early"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Ovarian cancer has few symptoms other than possible pelvic pain or swelling, so it often spreads before diagnosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "C",
+     "rationale": "not the pattern"
+    },
+    {
+     "key": "D",
+     "rationale": "not the pattern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.868",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the ovary",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0644",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 68, has a family history of prostate cancer and asks about the blood test for it. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The PSA test is a urine culture"
+    },
+    {
+     "key": "B",
+     "text": "The PSA test confirms cancer alone"
+    },
+    {
+     "key": "C",
+     "text": "The PSA test checks his sugar"
+    },
+    {
+     "key": "D",
+     "text": "The PSA test checks a gland protein in blood"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The prostate-specific antigen (PSA) blood test is used along with the digital rectal exam; a biopsy confirms cancer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a blood test"
+    },
+    {
+     "key": "B",
+     "rationale": "biopsy confirms in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.867",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the prostate",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0645",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are young men taught about testicular cancer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is commonest in ages 15 to 34"
+    },
+    {
+     "key": "B",
+     "text": "It occurs only in older men"
+    },
+    {
+     "key": "C",
+     "text": "It is caught from partners"
+    },
+    {
+     "key": "D",
+     "text": "It is caused by sports"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Testicular cancer is the most common cancer among males aged 15 to 34, and most cases are found by clients or partners.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "not a stated cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.791",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer of the testis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0784",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ernie, 58, had a stem cell transplant two weeks ago. Today he has a fever and a new rash. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal recovery after transplant"
+    },
+    {
+     "key": "B",
+     "text": "A reaction to his soap only"
+    },
+    {
+     "key": "C",
+     "text": "Possible infection or graft-versus-host disease"
+    },
+    {
+     "key": "D",
+     "text": "Expected tiredness"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After stem cell transplant, patients are monitored closely for signs of infection or graft-versus-host disease, which need prompt reporting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these need review"
+    },
+    {
+     "key": "B",
+     "rationale": "not the likely picture"
+    },
+    {
+     "key": "D",
+     "rationale": "not the picture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1290",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newer treatments: hormone, targeted and immune therapies, and marrow transplant",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

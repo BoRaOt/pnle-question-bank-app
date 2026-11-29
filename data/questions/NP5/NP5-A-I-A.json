@@ -1,0 +1,389 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-A",
+ "questions": [
+  {
+   "id": "Q-NP5-0005",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a health centre in Rizal, a mother says her son with schizophrenia is \"crazy and dangerous\" and should be hidden from neighbours. What should Nurse Marie teach first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Most are not violent and can recover"
+    },
+    {
+     "key": "B",
+     "text": "His illness is a punishment for the family"
+    },
+    {
+     "key": "C",
+     "text": "People with schizophrenia are always dangerous"
+    },
+    {
+     "key": "D",
+     "text": "She is right to keep him at home and hidden from the neighbours"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Stigma is a set of negative beliefs that makes people fear, reject and avoid those with mental disorders; people with schizophrenia are victims of violence more often than they cause it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a stigma belief"
+    },
+    {
+     "key": "C",
+     "rationale": "they are more often victims than aggressors"
+    },
+    {
+     "key": "D",
+     "rationale": "hiding feeds stigma"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.37, p.464",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stigma and how nurses reduce it",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0203",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ruby is giving a talk at a barangay hall in Bulacan about mental health. Which teaching point best reflects the continuum view?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mental health can shift over a lifetime between well-being, distress and illness"
+    },
+    {
+     "key": "B",
+     "text": "A person with a mental illness can never feel well"
+    },
+    {
+     "key": "C",
+     "text": "Only people with a diagnosis need to care for their mental health"
+    },
+    {
+     "key": "D",
+     "text": "People are either mentally healthy or mentally ill"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Mental health fluctuates over the life span and ranges from well-being to emotional problems or mental illness; it is not an either-or state.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "well-being is still possible"
+    },
+    {
+     "key": "C",
+     "rationale": "everyone lies somewhere on the continuum"
+    },
+    {
+     "key": "D",
+     "rationale": "mental health is not a binary state"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.24",
+     "origin": "us_open"
+    },
+    {
+     "name": "World Mental Health Report, WHO, 2022",
+     "page": "p.35",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Mental health and mental illness: a continuum",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0403",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Bing, 50, recovering from depression, tells the nurse she still has some sad days but enjoys her family and work. The nurse has praised her progress. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her sad days mean the illness has fully returned"
+    },
+    {
+     "key": "B",
+     "text": "She is now completely free of risk"
+    },
+    {
+     "key": "C",
+     "text": "She should stop her treatment now"
+    },
+    {
+     "key": "D",
+     "text": "Lower well-being at times can occur along with recovery"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO notes that having a mental health condition often, though not always, comes with lower well-being; mental health runs along a continuum from full well-being to severe suffering.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "occasional low mood is not relapse"
+    },
+    {
+     "key": "B",
+     "rationale": "mental health keeps fluctuating"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping is not the lesson here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "World Mental Health Report, WHO, 2022",
+     "page": "p.16",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Mental health and mental illness: a continuum",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0408",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy notices a co-worker calling a client \"the psycho in bed 4\" at the nurses' station. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Speak to the co-worker about respectful, person-first language"
+    },
+    {
+     "key": "B",
+     "text": "Laugh along to keep good relations"
+    },
+    {
+     "key": "C",
+     "text": "Say nothing, since the client did not hear"
+    },
+    {
+     "key": "D",
+     "text": "Report the co-worker to the police"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Stigma toward mental illness exists among nurses, and inclusive, respectful language is part of culturally sensitive care, so the nurse addresses the labelling directly.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this joins in stigma"
+    },
+    {
+     "key": "C",
+     "rationale": "stigma among nurses still harms care"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a workplace matter"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.40, p.250",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stigma and how nurses reduce it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0423",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bert, 19, tells the school nurse he feels stressed about exams but sleeps, eats and studies well. The nurse has listened. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ignore it, since stress is never a concern"
+    },
+    {
+     "key": "B",
+     "text": "Refer him at once to a psychiatrist for a diagnosis"
+    },
+    {
+     "key": "C",
+     "text": "Teach coping skills and invite him back if stress grows"
+    },
+    {
+     "key": "D",
+     "text": "Tell him stress means he has a mental illness"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Stress does not equal mental illness, and mental health moves along a continuum, so a person coping well with normal stress gets support and coping tips, with follow-up if it worsens.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stress can grow into problems"
+    },
+    {
+     "key": "B",
+     "rationale": "normal stress is on the healthy range"
+    },
+    {
+     "key": "D",
+     "rationale": "stress alone is not illness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.25, p.24",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Mental health and mental illness: a continuum",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0427",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does stigma matter so much in mental health care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is found only outside health facilities"
+    },
+    {
+     "key": "B",
+     "text": "It makes medicines work less well"
+    },
+    {
+     "key": "C",
+     "text": "It keeps many people from seeking treatment"
+    },
+    {
+     "key": "D",
+     "text": "It affects only people in hospital"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An estimated two-thirds of people with a diagnosable disorder stay away from treatment because of the stigma attached to mental illness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nurses can hold stigma too"
+    },
+    {
+     "key": "B",
+     "rationale": "stigma affects help-seeking, not drug action"
+    },
+    {
+     "key": "D",
+     "rationale": "stigma reaches everyone with a disorder"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.37",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stigma and how nurses reduce it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0802",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the term stigma mean in mental health?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The side effects of psychiatric medicines"
+    },
+    {
+     "key": "B",
+     "text": "Negative beliefs that lead to rejection"
+    },
+    {
+     "key": "C",
+     "text": "A medical sign used to diagnose a disorder"
+    },
+    {
+     "key": "D",
+     "text": "A legal order for involuntary admission"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Stigma is a set of negative attitudes and beliefs that moves the public to fear, reject, avoid and discriminate against people with mental disorders.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the meaning"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a social, not clinical, term"
+    },
+    {
+     "key": "D",
+     "rationale": "this is unrelated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.37",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stigma and how nurses reduce it",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

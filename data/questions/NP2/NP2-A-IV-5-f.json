@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-5-f",
+ "questions": [
+  {
+   "id": "Q-NP2-0231",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-f",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, a mother of five, was taught care for her mild uterine prolapse at the health centre. Which finding at follow-up shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She lifts heavy loads at the market every day"
+    },
+    {
+     "key": "B",
+     "text": "She does Kegel exercises daily and has less leakage"
+    },
+    {
+     "key": "C",
+     "text": "She avoids fibre in her diet and is constipated"
+    },
+    {
+     "key": "D",
+     "text": "She stopped going to her follow-up visits"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Uterine prolapse comes from pelvic floor weakness; Kegel exercises strengthen the pelvic floor; constipation increases risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "heavy straining adds risk"
+    },
+    {
+     "key": "C",
+     "rationale": "constipation increases risk"
+    },
+    {
+     "key": "D",
+     "rationale": "follow-up should continue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.290, p.901",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Prolapse of the uterus",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0752",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-f",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman, 50, with many vaginal births reports a feeling of fullness and bulging in the vagina, leaking urine and back pain. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal signs of ageing that need no care at all"
+    },
+    {
+     "key": "B",
+     "text": "Signs of a urinary infection only"
+    },
+    {
+     "key": "C",
+     "text": "Signs of uterine prolapse from pelvic floor weakness"
+    },
+    {
+     "key": "D",
+     "text": "Signs of an early pregnancy"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Uterine prolapse symptoms include urinary incontinence, fullness in the vagina, bulging of the vagina, constipation and back pain; parity and vaginal birth are risk factors.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it needs care"
+    },
+    {
+     "key": "B",
+     "rationale": "infection is ruled out first but not the whole picture"
+    },
+    {
+     "key": "D",
+     "rationale": "pregnancy is not suggested"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.290",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Prolapse of the uterus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0766",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-f",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health centre plans a class to lower the risk of prolapse and leaking urine in mothers. Which plan best fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach Kegel exercises, weight control and preventing constipation"
+    },
+    {
+     "key": "B",
+     "text": "Teach heavy lifting each day to build strength in the belly"
+    },
+    {
+     "key": "C",
+     "text": "Teach that nothing a woman does can lower the risk at all"
+    },
+    {
+     "key": "D",
+     "text": "Teach women not to mention these symptoms to the nurse"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Weight reduction and constipation mitigation may decrease risk; Kegel exercises strengthen the pelvic floor; many disorders go untreated because of embarrassment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lifting adds strain"
+    },
+    {
+     "key": "C",
+     "rationale": "risk can be lowered"
+    },
+    {
+     "key": "D",
+     "rationale": "symptoms should be discussed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.289, p.901",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Prolapse of the uterus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

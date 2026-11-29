@@ -1,0 +1,1086 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-1-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0052",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "At what CD4 count is a person with HIV diagnosed with AIDS?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Below 200 cells/mm3"
+    },
+    {
+     "key": "B",
+     "text": "Below 400 cells/mm3"
+    },
+    {
+     "key": "C",
+     "text": "Below 500 cells/mm3"
+    },
+    {
+     "key": "D",
+     "text": "Below 1,200 cells/mm3"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In this textbook, normal CD4 is 500 to 1,200 cells/mm3; once it falls below 200, the person is diagnosed with AIDS.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is low but not the AIDS mark"
+    },
+    {
+     "key": "C",
+     "rationale": "this is the lower normal limit"
+    },
+    {
+     "key": "D",
+     "rationale": "this is within normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.965",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "HIV 2: stages of infection and opportunistic infections",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0058",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben gets a needle-stick from a used needle while giving an injection. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it at once and follow the facility protocol"
+    },
+    {
+     "key": "B",
+     "text": "Finish his shift and report it tomorrow"
+    },
+    {
+     "key": "C",
+     "text": "Keep it private to avoid trouble"
+    },
+    {
+     "key": "D",
+     "text": "Recap the needle to stop further injury"
+    }
+   ],
+   "answer": "A",
+   "rationale": "If a needle-stick occurs, the nurse reports the incident immediately and follows the facility's guidelines so testing and prophylaxis can start.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it must be reported immediately"
+    },
+    {
+     "key": "C",
+     "rationale": "reporting starts care"
+    },
+    {
+     "key": "D",
+     "rationale": "never recap a used needle"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.442",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "HIV 5: prevention, including after a needle-stick",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0063",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 30, newly diagnosed with HIV, wants to buy an unlabelled \"immune booster\" from an online seller instead of starting his treatment. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use the booster first and start treatment later"
+    },
+    {
+     "key": "B",
+     "text": "Start the prescribed treatment; supplements do not replace it"
+    },
+    {
+     "key": "C",
+     "text": "Use the booster with half the treatment dose"
+    },
+    {
+     "key": "D",
+     "text": "Buy only boosters with good online reviews"
+    }
+   ],
+   "answer": "B",
+   "rationale": "HIV treatment combines medicines that act on the virus life cycle; skipping or stopping it lets the virus progress and spread.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delay is harmful"
+    },
+    {
+     "key": "C",
+     "rationale": "dose changes are unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "reviews do not prove safety"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.967",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "HIV 1: the virus, the immune system and how it spreads",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0153",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is HIV treatment given as a combination of medicines?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One medicine is for the virus, one for the bowel"
+    },
+    {
+     "key": "B",
+     "text": "The combination cures HIV in a few months"
+    },
+    {
+     "key": "C",
+     "text": "Each drug blocks a different step of the virus"
+    },
+    {
+     "key": "D",
+     "text": "It lets the person skip doses safely"
+    }
+   ],
+   "answer": "C",
+   "rationale": "ART medicines act on different parts of the HIV life cycle, so combining types increases the chance of slowing disease progression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "treatment is lifelong"
+    },
+    {
+     "key": "D",
+     "rationale": "skipping is dangerous"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.967",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "HIV 4: treatment, adherence and nursing care",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0164",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Under RA 11166, a 16-year-old asks for an HIV test at the clinic without her parents. What is the priority action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refuse until a parent signs"
+    },
+    {
+     "key": "B",
+     "text": "Get her own written consent"
+    },
+    {
+     "key": "C",
+     "text": "Call her parents before any counselling"
+    },
+    {
+     "key": "D",
+     "text": "Test her without any consent"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 11166 requires written consent before HIV testing, and a person aged 15 to below 18 can consent to voluntary testing without a parent or guardian.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the law lets her consent at 15 to 17"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not required"
+    },
+    {
+     "key": "D",
+     "rationale": "written consent is required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11166, Philippine HIV and AIDS Policy Act, 2018",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "HIV 3: testing, counselling and the law",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0259",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Diaz, 34, has advanced HIV. His physician starts co-trimoxazole to prevent infections. He asks why he needs another medicine. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It cures the HIV infection itself"
+    },
+    {
+     "key": "B",
+     "text": "It replaces his usual HIV treatment"
+    },
+    {
+     "key": "C",
+     "text": "It guards against infections of a weak immune system"
+    },
+    {
+     "key": "D",
+     "text": "It is a vitamin to boost energy"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO advises co-trimoxazole prophylaxis for people with severe or advanced HIV disease to prevent opportunistic infections.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a preventive antibiotic"
+    },
+    {
+     "key": "B",
+     "rationale": "ART continues in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "it is an antibiotic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Consolidated Guidelines on HIV Prevention, Testing…, WHO, 2021",
+     "page": "p.287",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "HIV 2: stages of infection and opportunistic infections",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0265",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the treatment hub, four people ask about post-exposure prophylaxis. Under the DOH guideline, whom should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man exposed to HIV 10 days ago"
+    },
+    {
+     "key": "B",
+     "text": "A woman exposed to HIV 30 hours ago"
+    },
+    {
+     "key": "C",
+     "text": "A woman asking about PrEP for next year"
+    },
+    {
+     "key": "D",
+     "text": "A man asking about condom types"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH guideline starts post-exposure prophylaxis within 72 hours after HIV exposure, so the recent exposure is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the 72-hour window has passed"
+    },
+    {
+     "key": "C",
+     "rationale": "prevention planning can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching can follow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.322",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "HIV 5: prevention, including after a needle-stick",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0508",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is an infection acquired while receiving health care called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A community-acquired infection"
+    },
+    {
+     "key": "B",
+     "text": "A health care-associated infection"
+    },
+    {
+     "key": "C",
+     "text": "A congenital infection from birth"
+    },
+    {
+     "key": "D",
+     "text": "An opportunistic infection in a weak host"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Infections acquired while receiving care for other conditions are called nosocomial, or health care-associated, infections.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is caught outside health care"
+    },
+    {
+     "key": "C",
+     "rationale": "that is present from birth"
+    },
+    {
+     "key": "D",
+     "rationale": "that strikes a weak immune system"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.951",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infection in the hospital patient: who is at risk and how it is recognised",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0513",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay health worker is afraid to visit a family member who has HIV. She asks if she can catch it by shaking hands or sharing a meal. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise her to wear gloves for every visit"
+    },
+    {
+     "key": "B",
+     "text": "Explain it spreads by sex, blood and birth"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to keep the visit short"
+    },
+    {
+     "key": "D",
+     "text": "Advise separate plates for the family member"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH notes HIV is usually acquired through sexual intercourse, exposure to infected blood, or perinatal transmission; it is not caught by casual contact.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "casual contact does not spread HIV"
+    },
+    {
+     "key": "C",
+     "rationale": "spread is not linked to visit length"
+    },
+    {
+     "key": "D",
+     "rationale": "sharing food does not spread HIV"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.318",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "HIV 1: the virus, the immune system and how it spreads",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0514",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 40, with advanced HIV, has white patches in her mouth and pain when swallowing. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to brush the patches off hard"
+    },
+    {
+     "key": "B",
+     "text": "Give her hot drinks to soothe the mouth"
+    },
+    {
+     "key": "C",
+     "text": "Ignore it as a side effect of food"
+    },
+    {
+     "key": "D",
+     "text": "Report possible oral thrush, an opportunistic infection"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Candidiasis (oral thrush) is a common opportunistic infection in AIDS and needs prompt care because a weak immune system cannot clear it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this injures the mouth"
+    },
+    {
+     "key": "B",
+     "rationale": "not the action"
+    },
+    {
+     "key": "C",
+     "rationale": "it needs review"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.964",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "HIV 2: stages of infection and opportunistic infections",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0515",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does RA 11166 make it unlawful to share a person's HIV test result without consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To speed up treatment"
+    },
+    {
+     "key": "B",
+     "text": "To protect confidentiality and privacy"
+    },
+    {
+     "key": "C",
+     "text": "To let employers plan staffing"
+    },
+    {
+     "key": "D",
+     "text": "To allow testing without counselling"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 11166 makes it unlawful to disclose, without written consent, that a person has HIV, has been tested or has been exposed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "employers have no right to it"
+    },
+    {
+     "key": "D",
+     "rationale": "not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11166, Philippine HIV and AIDS Policy Act, 2018",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "HIV 3: testing, counselling and the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0516",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which cells does HIV attack, causing the immune system to weaken?",
+   "options": [
+    {
+     "key": "A",
+     "text": "CD4 cells"
+    },
+    {
+     "key": "B",
+     "text": "Red blood cells"
+    },
+    {
+     "key": "C",
+     "text": "Platelets"
+    },
+    {
+     "key": "D",
+     "text": "Liver cells"
+    }
+   ],
+   "answer": "A",
+   "rationale": "HIV specifically infects CD4 cells, so the CD4 count is used to detect and monitor progression; below 200 cells/mm3 is AIDS.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they carry oxygen"
+    },
+    {
+     "key": "C",
+     "rationale": "they help clotting"
+    },
+    {
+     "key": "D",
+     "rationale": "hepatitis attacks them"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.965",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "HIV 1: the virus, the immune system and how it spreads",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0517",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ilagan, 29, on ART, keeps missing doses because of stomach upset and tiredness. What is the nurse's priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him that missed doses do not really matter"
+    },
+    {
+     "key": "B",
+     "text": "Advise him to stop until he feels much better"
+    },
+    {
+     "key": "C",
+     "text": "Help him manage side effects so he keeps taking it"
+    },
+    {
+     "key": "D",
+     "text": "Report him to his employer"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Many ART medicines cause gastrointestinal upset or fatigue, so patients skip doses, which is dangerous because the virus progresses and spreads more.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are dangerous"
+    },
+    {
+     "key": "B",
+     "rationale": "stopping is harmful"
+    },
+    {
+     "key": "D",
+     "rationale": "this breaks confidentiality"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.967",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "HIV 4: treatment, adherence and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0518",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOH guideline, within how many hours after HIV exposure should post-exposure prophylaxis start?",
+   "options": [
+    {
+     "key": "A",
+     "text": "6 hours"
+    },
+    {
+     "key": "B",
+     "text": "24 hours"
+    },
+    {
+     "key": "C",
+     "text": "72 hours"
+    },
+    {
+     "key": "D",
+     "text": "168 hours"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH Omnibus guideline starts post-exposure prophylaxis within 72 hours of HIV exposure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the window is longer"
+    },
+    {
+     "key": "B",
+     "rationale": "the window is longer"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a week"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.322",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "HIV 5: prevention, including after a needle-stick",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0520",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mercy, 35, on ART, asks whether she can still pass HIV to her husband now that her virus is undetectable. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An undetectable virus is not passed on sexually"
+    },
+    {
+     "key": "B",
+     "text": "She can stop her medicines now"
+    },
+    {
+     "key": "C",
+     "text": "She must avoid any touch with her husband"
+    },
+    {
+     "key": "D",
+     "text": "Undetectable means she was never really infected"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH advises informing people with HIV about Undetectable = Untransmittable: maintaining an undetectable viral load prevents sexual transmission.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "treatment continues in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "casual contact does not spread HIV"
+    },
+    {
+     "key": "D",
+     "rationale": "it shows treatment success"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.321",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "HIV 4: treatment, adherence and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0535",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jessa, 22, asks the nurse at the social hygiene clinic how to lower her chance of getting HIV during sex. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wash after sex with soap"
+    },
+    {
+     "key": "B",
+     "text": "Take antibiotics after sex"
+    },
+    {
+     "key": "C",
+     "text": "Use condoms correctly and consistently"
+    },
+    {
+     "key": "D",
+     "text": "Avoid kissing her partner"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH guideline advises the correct and consistent use of condoms with condom-compatible lubricants.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "washing does not prevent HIV"
+    },
+    {
+     "key": "B",
+     "rationale": "antibiotics do not prevent HIV"
+    },
+    {
+     "key": "D",
+     "rationale": "kissing is not a main route"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.321",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "HIV 1: the virus, the immune system and how it spreads",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0536",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Jose, 45, with HIV, started antiretroviral treatment four weeks ago. He is also being treated for TB, and his cough and fever are suddenly worse. What should the nurse know?",
+   "options": [
+    {
+     "key": "A",
+     "text": "This may be IRIS; ART usually continues"
+    },
+    {
+     "key": "B",
+     "text": "The ART has failed and must be stopped now"
+    },
+    {
+     "key": "C",
+     "text": "The TB drugs should be stopped at once"
+    },
+    {
+     "key": "D",
+     "text": "It means he has a new allergy to his food"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Immune reconstitution inflammatory syndrome can occur 4 to 8 weeks after starting ART, with worsening TB symptoms; the condition is treated and ART continued.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "IRIS is managed while continuing ART"
+    },
+    {
+     "key": "C",
+     "rationale": "treatment of the condition continues"
+    },
+    {
+     "key": "D",
+     "rationale": "not the picture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.321",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "HIV 2: stages of infection and opportunistic infections",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0537",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 11166, which is an example of a prohibited discriminatory act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keeping a patient's HIV record confidential"
+    },
+    {
+     "key": "B",
+     "text": "Offering HIV testing with consent"
+    },
+    {
+     "key": "C",
+     "text": "Referring a patient to a treatment hub"
+    },
+    {
+     "key": "D",
+     "text": "Firing a worker because of his HIV status"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Act prohibits discrimination in the workplace, including rejecting applicants or ending employment because of actual, perceived or suspected HIV status.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is required"
+    },
+    {
+     "key": "B",
+     "rationale": "this is encouraged"
+    },
+    {
+     "key": "C",
+     "rationale": "this is good care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11166, Philippine HIV and AIDS Policy Act, 2018",
+     "page": "p.14",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "HIV 3: testing, counselling and the law",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0538",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana sees four patients with HIV at the treatment hub. Who needs her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman asking how to tell her partner her status"
+    },
+    {
+     "key": "B",
+     "text": "A man on ART with new fever and breathlessness"
+    },
+    {
+     "key": "C",
+     "text": "A man asking for a refill with no complaints"
+    },
+    {
+     "key": "D",
+     "text": "A woman asking about breastfeeding her baby"
+    }
+   ],
+   "answer": "B",
+   "rationale": "People with HIV are counselled to seek care at once for any infection, because a small infection can quickly become life-threatening.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "counselling can follow"
+    },
+    {
+     "key": "C",
+     "rationale": "routine in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching can follow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.967",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "HIV 4: treatment, adherence and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0778",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is regular HIV testing encouraged even for people who feel well?",
+   "options": [
+    {
+     "key": "A",
+     "text": "HIV always causes a rash in the first week"
+    },
+    {
+     "key": "B",
+     "text": "Tests detect HIV on the same day as exposure"
+    },
+    {
+     "key": "C",
+     "text": "Early HIV may cause no symptoms or only flu-like ones"
+    },
+    {
+     "key": "D",
+     "text": "HIV can be seen in a urine test only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "HIV can be hard to detect early because people may have no symptoms or vague flu-like ones, and tests cannot find the virus immediately after infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a reliable sign"
+    },
+    {
+     "key": "B",
+     "rationale": "there is a window period"
+    },
+    {
+     "key": "D",
+     "rationale": "not a test named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.964",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "HIV 1: the virus, the immune system and how it spreads",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

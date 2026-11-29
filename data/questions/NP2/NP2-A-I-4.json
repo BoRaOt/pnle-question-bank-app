@@ -1,0 +1,394 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-I-4",
+ "questions": [
+  {
+   "id": "Q-NP2-0102",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do many women have lower back pain late in pregnancy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby kicks against the spine directly every day"
+    },
+    {
+     "key": "B",
+     "text": "The kidneys become infected as the uterus grows"
+    },
+    {
+     "key": "C",
+     "text": "The bones lose much of their calcium to the baby"
+    },
+    {
+     "key": "D",
+     "text": "Looser ligaments and the weight of the uterus curve the spine"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Progesterone and relaxin make ligaments more elastic and the growing uterus increases the spinal curve (lordosis), causing lower back discomfort.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "kicks do not cause it"
+    },
+    {
+     "key": "B",
+     "rationale": "infection causes other signs"
+    },
+    {
+     "key": "C",
+     "rationale": "bone calcium loss is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.464",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Discomforts of late pregnancy and how to ease them",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0107",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Joy, 9 weeks pregnant, vomits most mornings at home in Bulacan. The nurse taught her about morning sickness. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will drink a lot of water with each meal"
+    },
+    {
+     "key": "B",
+     "text": "I will skip meals until the nausea passes"
+    },
+    {
+     "key": "C",
+     "text": "I will eat small snacks every 1 to 2 hours"
+    },
+    {
+     "key": "D",
+     "text": "I will eat large fatty meals to settle my stomach"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Relief for nausea and vomiting: small, frequent snacks every 1 to 2 hours and not drinking fluids immediately before, during or after eating.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluids with meals worsen nausea"
+    },
+    {
+     "key": "B",
+     "rationale": "skipping meals worsens it"
+    },
+    {
+     "key": "D",
+     "rationale": "fatty meals worsen it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Discomforts of early pregnancy and how to ease them",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0559",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit prenatal clinic is very busy today with many pregnant women. Which task can the nurse assign to a trained barangay health worker?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reminding a woman with nausea to eat small, frequent snacks"
+    },
+    {
+     "key": "B",
+     "text": "Deciding whether a woman's vomiting is hyperemesis"
+    },
+    {
+     "key": "C",
+     "text": "Assessing a woman with vaginal bleeding"
+    },
+    {
+     "key": "D",
+     "text": "Planning the care of a woman who is dehydrated from vomiting"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Reinforcing teaching already given needs no clinical judgment; deciding on hyperemesis, assessing bleeding and planning care do.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "diagnosis needs judgment"
+    },
+    {
+     "key": "C",
+     "rationale": "assessment needs judgment"
+    },
+    {
+     "key": "D",
+     "rationale": "planning needs judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.526",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Discomforts of early pregnancy and how to ease them",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0561",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-4",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Fe, 33 weeks, has lower back pain. Which plan should the nurse help her make?",
+   "options": [
+    {
+     "key": "A",
+     "text": "High-heeled shoes to lift her posture and pull the belly in"
+    },
+    {
+     "key": "B",
+     "text": "Bed rest all day and night until the pain fully stops"
+    },
+    {
+     "key": "C",
+     "text": "Good posture, the pelvic rock exercise, low-heeled shoes and a maternity belt"
+    },
+    {
+     "key": "D",
+     "text": "Heavy lifting each day to strengthen the muscles of her back"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Relief of lower back discomfort: good posture, pelvic rock exercise, low-heeled shoes and a maternity belt.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "high heels worsen the curve"
+    },
+    {
+     "key": "B",
+     "rationale": "bed rest is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "heavy lifting adds strain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.464",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Discomforts of late pregnancy and how to ease them",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0564",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman at 30 weeks wakes with a painful calf cramp. The nurse has checked there is no swelling or redness. What should she teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Point the toes down hard"
+    },
+    {
+     "key": "B",
+     "text": "Flex the foot upward and massage the muscle"
+    },
+    {
+     "key": "C",
+     "text": "Stop all exercise for the rest of pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "Take a hot bath with salt every hour"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Leg cramps are relieved by dorsiflexing the foot and massaging the muscle; regular exercise and a good diet help prevent them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pointing the toes tightens the muscle"
+    },
+    {
+     "key": "C",
+     "rationale": "exercise helps prevent cramps"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Discomforts of late pregnancy and how to ease them",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0581",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is nausea common in the first part of pregnancy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too much iron in the mother's blood"
+    },
+    {
+     "key": "B",
+     "text": "Higher hormone levels and slower gut movement"
+    },
+    {
+     "key": "C",
+     "text": "An infection of the stomach"
+    },
+    {
+     "key": "D",
+     "text": "Low levels of hCG"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nausea and vomiting are linked to changes in gut motility and higher levels of estrogen, progesterone and hCG early in pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "iron is not the cause given"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not an infection"
+    },
+    {
+     "key": "D",
+     "rationale": "hCG is high, not low"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Discomforts of early pregnancy and how to ease them",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0582",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A prenatal clinic is crowded and the nurse is behind schedule this morning. Which task can the nurse give to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reminding women about low-heeled shoes for back pain"
+    },
+    {
+     "key": "B",
+     "text": "Judging whether a woman's back pain is labour"
+    },
+    {
+     "key": "C",
+     "text": "Assessing a woman's leg for a clot"
+    },
+    {
+     "key": "D",
+     "text": "Deciding which woman needs the doctor"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Reinforcing taught comfort measures can be delegated; judging labour, assessing for clots and referral decisions need nursing judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "judging labour needs assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "clot assessment needs the nurse"
+    },
+    {
+     "key": "D",
+     "rationale": "referral is a clinical decision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46",
+     "origin": "us_open"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.526",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Discomforts of late pregnancy and how to ease them",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,1199 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-E-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0068",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does a benign tumour differ from a malignant one?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It grows fast and invades other organs"
+    },
+    {
+     "key": "B",
+     "text": "It is always harmless wherever it grows"
+    },
+    {
+     "key": "C",
+     "text": "It forms its own blood supply to spread"
+    },
+    {
+     "key": "D",
+     "text": "It grows slowly and does not spread"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A benign tumour grows slowly and does not spread, but it can still cause harm by pressing on nerves or vessels or damaging organs; a malignant growth invades.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is malignant"
+    },
+    {
+     "key": "B",
+     "rationale": "location can make it harmful"
+    },
+    {
+     "key": "C",
+     "rationale": "that is malignant"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1267",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Benign or malignant, and how cancer spreads",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0073",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana is preparing chemotherapy for a patient. The drug bag has a bright yellow sticker. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Handle it like any other IV bag"
+    },
+    {
+     "key": "B",
+     "text": "Wear the PPE her institution requires"
+    },
+    {
+     "key": "C",
+     "text": "Remove the sticker before hanging it"
+    },
+    {
+     "key": "D",
+     "text": "Let the aide hang it to save time"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Chemotherapy agents need special handling; institution protocols set the PPE and spill cleanup, and the drugs carry a bright yellow hazard sticker.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "special handling is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "the sticker warns of hazard"
+    },
+    {
+     "key": "D",
+     "rationale": "needs a trained nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1294",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemotherapy 1: how it is given and how nurses stay safe",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0078",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On an oncology ward at dawn, Nurse Ben receives handover on several patients with cancer. Whose problem is the emergency?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman asking about wig services for her hair loss"
+    },
+    {
+     "key": "B",
+     "text": "A man with mild nausea after his breakfast meal"
+    },
+    {
+     "key": "C",
+     "text": "A lung cancer patient with a swelling face and neck"
+    },
+    {
+     "key": "D",
+     "text": "A woman asking about her diet at home later"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Facial, neck or arm swelling with distended neck veins and breathlessness suggest superior vena cava syndrome, an oncological emergency often from lung cancer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "less urgent in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching can follow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.434",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer emergencies 1: pressure on the cord and on the great vein; high calcium",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0176",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Diaz, 30, with acute leukemia, has bruises, gum bleeding and a fever. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage hard tooth brushing"
+    },
+    {
+     "key": "B",
+     "text": "Report the fever and gum oozing at once"
+    },
+    {
+     "key": "C",
+     "text": "Give aspirin for the fever"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the next lab result"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Leukemia crowds out healthy marrow, causing anaemia, bleeding from low platelets and infections from immature white cells; fever needs prompt action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "causes bleeding in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "raises bleeding in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "needs action now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1274",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute lymphocytic leukemia in adults",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0177",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Nestor, 45, has had fatigue, fever, night sweats, easy bruising and bone pain for some weeks. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him it is overwork"
+    },
+    {
+     "key": "B",
+     "text": "Give vitamins and wait"
+    },
+    {
+     "key": "C",
+     "text": "Advise a massage for bone pain"
+    },
+    {
+     "key": "D",
+     "text": "Refer him for blood tests for possible leukemia"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH guideline suspects a blood cancer such as AML with fatigue, weight loss, fever, night sweats, unusual bleeding, easy bruising and bone pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the signs need review"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not enough"
+    },
+    {
+     "key": "C",
+     "rationale": "not the action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.213",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Acute myeloid leukemia",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0178",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the start of the night shift on the leukemia ward, Nurse Lyn hears about four patients. Whose problem comes first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man with fever and very low neutrophils"
+    },
+    {
+     "key": "B",
+     "text": "A woman asking for a wig catalogue"
+    },
+    {
+     "key": "C",
+     "text": "A man with mild nausea"
+    },
+    {
+     "key": "D",
+     "text": "A woman asking about her diet"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Neutropenic fever requires prompt management because failure to treat it can lead to septic shock.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "less urgent in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching can follow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing a person with leukemia: infection, bleeding, fatigue",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0275",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 55, was told her breast lump is benign. She asks if she needs any more care. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It may still need care if it presses on tissues"
+    },
+    {
+     "key": "B",
+     "text": "It never needs follow-up of any kind"
+    },
+    {
+     "key": "C",
+     "text": "It will spread later like cancer"
+    },
+    {
+     "key": "D",
+     "text": "It must be removed at once in every case"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A benign tumour does not spread, but depending on size and location it can displace tissues, press on nerves or vessels or damage organs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "location can still cause problems"
+    },
+    {
+     "key": "C",
+     "rationale": "benign tumours do not spread"
+    },
+    {
+     "key": "D",
+     "rationale": "care depends on findings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1267",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Benign or malignant, and how cancer spreads",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0280",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "During a chemotherapy infusion, Mrs. Lopez's IV site became red and painful, and the nurse acted. Which action shows correct first care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The infusion was sped up to finish quickly"
+    },
+    {
+     "key": "B",
+     "text": "The cannula was pulled out at once"
+    },
+    {
+     "key": "C",
+     "text": "The infusion was stopped as soon as it was noticed"
+    },
+    {
+     "key": "D",
+     "text": "The arm was lowered to drain the fluid"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For extravasation, the infusion is halted at once, remaining drug aspirated, the cannula left until a plan is made and the limb elevated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "leak needs stopping"
+    },
+    {
+     "key": "B",
+     "rationale": "leave it until a plan is set"
+    },
+    {
+     "key": "D",
+     "rationale": "the limb is elevated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.434",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemotherapy 1: how it is given and how nurses stay safe",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0580",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Sion, 50, works in a factory using strong chemicals every day. She asks how to lower her cancer risk. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her work exposure is not a cancer risk"
+    },
+    {
+     "key": "B",
+     "text": "Teach her to cut exposure and use protection"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to quit eating vegetables"
+    },
+    {
+     "key": "D",
+     "text": "Advise her to take extra vitamins daily"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Repeated chemical exposure at work is an example of the DNA insults that start cancer; environmental exposures are one of three main factors.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "chemical exposure is a DNA insult"
+    },
+    {
+     "key": "C",
+     "rationale": "vegetables are protective"
+    },
+    {
+     "key": "D",
+     "rationale": "not the key step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1266",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How does a normal cell become a cancer cell?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0584",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which lifestyle step is an example of primary cancer prevention?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Having a mammogram"
+    },
+    {
+     "key": "B",
+     "text": "Avoiding tobacco"
+    },
+    {
+     "key": "C",
+     "text": "Rehabilitation after surgery"
+    },
+    {
+     "key": "D",
+     "text": "Pain relief in advanced cancer"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Primary prevention avoids known risk factors, such as limiting tobacco, alcohol and fatty or processed foods and staying active.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is secondary prevention"
+    },
+    {
+     "key": "C",
+     "rationale": "that is tertiary prevention"
+    },
+    {
+     "key": "D",
+     "rationale": "that is palliation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1279",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Preventing cancer and finding it early",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0588",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Dina, 56, will have chemotherapy at the infusion unit. She asks why her family should take care at home with her body fluids for a while. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The drugs are harmless after they enter her"
+    },
+    {
+     "key": "B",
+     "text": "The drugs are hazardous and need special handling"
+    },
+    {
+     "key": "C",
+     "text": "She is contagious like the flu"
+    },
+    {
+     "key": "D",
+     "text": "Her family must avoid touching her"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Chemotherapy agents are hazardous and require special handling and teaching when being prepared, given and discontinued.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "special handling applies"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "normal contact is fine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1294",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemotherapy 1: how it is given and how nurses stay safe",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0592",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why may a patient with an internal radiation implant have an order for a urinary catheter and constipating medicine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To keep waste and the source contained"
+    },
+    {
+     "key": "B",
+     "text": "To prevent dehydration during the stay"
+    },
+    {
+     "key": "C",
+     "text": "To make the hospital stay shorter"
+    },
+    {
+     "key": "D",
+     "text": "To stop pain during the whole treatment"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A urinary catheter and medicines to cause constipation help contain waste and prevent dislodgment of the radiation source.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1294",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Radiation therapy from inside the body",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0596",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Ong, 45, has small-cell lung cancer. Her sodium is very low and she has nausea and weakness, with concentrated urine. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A picture that fits SIADH"
+    },
+    {
+     "key": "B",
+     "text": "A picture of dehydration"
+    },
+    {
+     "key": "C",
+     "text": "A picture of high calcium"
+    },
+    {
+     "key": "D",
+     "text": "A picture of normal treatment effects"
+    }
+   ],
+   "answer": "A",
+   "rationale": "SIADH, usually linked with small-cell lung cancer, causes water retention, low sodium, concentrated urine, nausea and weakness.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the urine is concentrated with low sodium"
+    },
+    {
+     "key": "C",
+     "rationale": "not this picture"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs review"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer emergencies 2: fever with low white cells; tumour breakdown syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0598",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the medical term for loss of appetite during cancer treatment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alopecia"
+    },
+    {
+     "key": "B",
+     "text": "Anorexia"
+    },
+    {
+     "key": "C",
+     "text": "Stomatitis"
+    },
+    {
+     "key": "D",
+     "text": "Neutropenia"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Common side effects of cancer therapy include appetite loss (anorexia), nausea, alopecia and stomatitis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is hair loss"
+    },
+    {
+     "key": "C",
+     "rationale": "that is mouth inflammation"
+    },
+    {
+     "key": "D",
+     "rationale": "that is low neutrophils"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1283",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eating problems and nutrition during cancer treatment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0620",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a person with leukemia have both bleeding and infections?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The spleen makes too many platelets"
+    },
+    {
+     "key": "B",
+     "text": "The liver destroys red cells"
+    },
+    {
+     "key": "C",
+     "text": "Abnormal white cells crowd out healthy marrow cells"
+    },
+    {
+     "key": "D",
+     "text": "The kidneys lose blood"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Leukemia is the profuse growth of abnormal, immature white cells that crowd out healthy cells, so pancytopenia is typical.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1274",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute lymphocytic leukemia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0621",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the goal of induction therapy in acute myeloid leukemia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To relieve pain at the end of life"
+    },
+    {
+     "key": "B",
+     "text": "To achieve remission"
+    },
+    {
+     "key": "C",
+     "text": "To prevent infection"
+    },
+    {
+     "key": "D",
+     "text": "To raise the platelets"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Induction therapy for AML is aggressive and aimed at achieving remission, destroying most marrow cells along with leukemia cells.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is palliation"
+    },
+    {
+     "key": "C",
+     "rationale": "not its goal"
+    },
+    {
+     "key": "D",
+     "rationale": "not its goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1275",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute myeloid leukemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0623",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 50, with leukemia, has a very low neutrophil count. His family brings fresh fruit and a potted plant. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wash the fruit and leave the plant"
+    },
+    {
+     "key": "B",
+     "text": "Place the plant near his bed"
+    },
+    {
+     "key": "C",
+     "text": "Let him eat the fruit unwashed"
+    },
+    {
+     "key": "D",
+     "text": "Avoid fresh fruit and flowers or plants for now"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Neutropenic precautions avoid fresh flowers and fresh fruit and uncooked meat to reduce infection risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "precautions apply in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not safe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.632",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing a person with leukemia: infection, bleeding, fatigue",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0626",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What are the precautions for a patient with very low neutrophils called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Neutropenic or reverse precautions"
+    },
+    {
+     "key": "B",
+     "text": "Airborne precautions"
+    },
+    {
+     "key": "C",
+     "text": "Droplet precautions"
+    },
+    {
+     "key": "D",
+     "text": "Contact precautions"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Reverse precautions, also called neutropenic precautions, avoid bringing more pathogens to the patient.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "for airborne germs"
+    },
+    {
+     "key": "C",
+     "rationale": "for droplets in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "for contact germs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.632",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing a person with leukemia: infection, bleeding, fatigue",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0646",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila, 35, with leukemia, is on chemotherapy and wants to use an over-the-counter painkiller with aspirin. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take aspirin since leukemia does not affect bleeding"
+    },
+    {
+     "key": "B",
+     "text": "Take it with ginger tea"
+    },
+    {
+     "key": "C",
+     "text": "Avoid aspirin because of bleeding risk"
+    },
+    {
+     "key": "D",
+     "text": "Take double to reduce doses later"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Low platelets from leukemia and treatment raise bleeding risk, so medicines such as aspirin and NSAIDs are avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it does in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "ginger also raises bleeding"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not safe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.363",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute lymphocytic leukemia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0647",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ms. Ong, 40, a teacher, finished induction therapy for AML on the ward last week. Which finding shows she is recovering?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She has new bleeding gums"
+    },
+    {
+     "key": "B",
+     "text": "She has a fever and chills"
+    },
+    {
+     "key": "C",
+     "text": "She is more breathless"
+    },
+    {
+     "key": "D",
+     "text": "Her blood counts start to recover"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Supportive care continues until white cells, red cells and platelets begin to recover after chemotherapy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a warning sign"
+    },
+    {
+     "key": "B",
+     "rationale": "a warning sign"
+    },
+    {
+     "key": "C",
+     "rationale": "a warning sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1275",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute myeloid leukemia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0648",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a person with leukemia often feel tired and look pale?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They sleep too much in hospital"
+    },
+    {
+     "key": "B",
+     "text": "Red cells are crowded out"
+    },
+    {
+     "key": "C",
+     "text": "Their skin is losing pigment"
+    },
+    {
+     "key": "D",
+     "text": "Their platelets are too high"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Initial symptoms of blood cancers include fatigue and paleness from reduced red cells (anaemia).",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "they are low"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1274",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing a person with leukemia: infection, bleeding, fatigue",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0785",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Velez, 66, with prostate cancer, reports new back pain and weakness in his legs. What should the nurse teach the family to watch for and report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mild tiredness after walking around the house"
+    },
+    {
+     "key": "B",
+     "text": "A good appetite at night"
+    },
+    {
+     "key": "C",
+     "text": "Dry, flaky skin on his feet and legs"
+    },
+    {
+     "key": "D",
+     "text": "New back pain, leg change, or bladder changes"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Spinal cord compression can cause back pain early, then weakness and bowel or bladder changes; it is an oncological emergency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the key warning"
+    },
+    {
+     "key": "B",
+     "rationale": "not a warning"
+    },
+    {
+     "key": "C",
+     "rationale": "not the key warning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286, p.1290",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer emergencies 1: pressure on the cord and on the great vein; high calcium",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,1145 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-V-4",
+ "questions": [
+  {
+   "id": "Q-NP2-0035",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 15-year-old boy has sudden, severe pain in one testicle with nausea after football. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Arrange immediate referral, as this may be torsion"
+    },
+    {
+     "key": "B",
+     "text": "Give him pain medicine and send him home"
+    },
+    {
+     "key": "C",
+     "text": "Apply heat and recheck him tomorrow"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to rest at home for a week"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Testicular torsion is a medical emergency needing immediate referral for imaging and possible surgery to restore blood flow.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sending home delays care"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting risks the testicle"
+    },
+    {
+     "key": "D",
+     "rationale": "rest delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.865, p.864",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Men's reproductive problems: testicular pain, prostate trouble and erection problems",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0037",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a busy gynaecology clinic today, four women are waiting to be seen. Who needs the nurse first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with known fibroids and no new symptoms since her last visit"
+    },
+    {
+     "key": "B",
+     "text": "A woman asking how endometriosis affects fertility"
+    },
+    {
+     "key": "C",
+     "text": "A woman due for a routine ultrasound"
+    },
+    {
+     "key": "D",
+     "text": "A woman with a known ovarian cyst and sudden severe abdominal pain"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Ovarian cysts can burst and cause abdominal pain; bleeding or torsion may need surgery; the others are stable.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "asymptomatic fibroids are stable"
+    },
+    {
+     "key": "B",
+     "rationale": "questions can wait"
+    },
+    {
+     "key": "C",
+     "rationale": "routine tests can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.295",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Endometriosis, fibroids and ovarian cysts",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0038",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman, 52, has had no period for 14 months and now has vaginal bleeding. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A normal return of her periods"
+    },
+    {
+     "key": "B",
+     "text": "Bleeding after menopause, which needs investigation"
+    },
+    {
+     "key": "C",
+     "text": "A sign she can get pregnant easily again"
+    },
+    {
+     "key": "D",
+     "text": "A normal effect of hot flashes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Twelve months of amenorrhea is menopause; any postmenopausal bleeding requires further investigation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "periods do not return after menopause"
+    },
+    {
+     "key": "C",
+     "rationale": "fertility has ended"
+    },
+    {
+     "key": "D",
+     "rationale": "hot flashes do not cause bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.280, p.295",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Premenstrual symptoms and the change of life",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0134",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse screen for intimate partner violence when the woman is alone?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So that the partner can be blamed for it later"
+    },
+    {
+     "key": "B",
+     "text": "So the visit is shorter"
+    },
+    {
+     "key": "C",
+     "text": "So she can answer safely without the partner present"
+    },
+    {
+     "key": "D",
+     "text": "So no records are needed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nurses screen all patients for IPV privately; organizations recommend screening in private.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "blame is not the aim"
+    },
+    {
+     "key": "B",
+     "rationale": "speed is not the aim"
+    },
+    {
+     "key": "D",
+     "rationale": "records are still kept"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Violence against women as a reproductive health problem",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0136",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman, 32, asks how she should be screened for cervical cancer. Which test does WHO recommend as the primary screen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A chest X-ray"
+    },
+    {
+     "key": "B",
+     "text": "An HPV DNA test"
+    },
+    {
+     "key": "C",
+     "text": "A blood sugar test"
+    },
+    {
+     "key": "D",
+     "text": "A breast ultrasound"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO recommends HPV DNA detection as the primary screening test, starting regular screening at age 30 for the general population.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "X-ray does not screen the cervix"
+    },
+    {
+     "key": "C",
+     "rationale": "glucose is unrelated"
+    },
+    {
+     "key": "D",
+     "rationale": "breast imaging is unrelated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guideline for Screening and Treatment of Cervical…, 2021",
+     "page": "p.12, p.13",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Breast awareness and screening for cervical cancer",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0138",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman has a thin, white, homogeneous discharge with a fishy odour. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Likely bacterial vaginosis"
+    },
+    {
+     "key": "B",
+     "text": "Likely candidiasis"
+    },
+    {
+     "key": "C",
+     "text": "Likely normal discharge"
+    },
+    {
+     "key": "D",
+     "text": "Likely an IUD problem"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bacterial vaginosis: thin, white, homogeneous discharge with abnormal odour and vaginal pH above 4.5; candidiasis has a curd-like adherent discharge.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "candida is curd-like"
+    },
+    {
+     "key": "C",
+     "rationale": "odour is not normal"
+    },
+    {
+     "key": "D",
+     "rationale": "an IUD is not suggested"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Guidelines for the Management of Symptomatic Sexually…, WHO, 2021",
+     "page": "p.59",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Vaginal infections and pelvic inflammatory disease",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0235",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Pedro, 65, gets up many times at night to urinate and has a weak stream that starts and stops. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him this is normal at his age and needs nothing"
+    },
+    {
+     "key": "B",
+     "text": "Advise him to drink no water after noon"
+    },
+    {
+     "key": "C",
+     "text": "Assess his urinary symptoms and refer him for evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Give him a diuretic"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nocturia, hesitancy, intermittent stream and dribbling are findings in BPH or prostate cancer that the nurse assesses.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "symptoms need evaluation"
+    },
+    {
+     "key": "B",
+     "rationale": "fluid restriction is not the plan"
+    },
+    {
+     "key": "D",
+     "rationale": "diuretics are not indicated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.868",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Men's reproductive problems: testicular pain, prostate trouble and erection problems",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0237",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman with heavy bleeding from fibroids is admitted. Which task can the nurse give to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Judging whether she needs a blood transfusion"
+    },
+    {
+     "key": "B",
+     "text": "Deciding if she needs surgery"
+    },
+    {
+     "key": "C",
+     "text": "Counting and recording the pads she uses"
+    },
+    {
+     "key": "D",
+     "text": "Assessing her for shock"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Recording pad counts is routine; judging transfusion, surgery and shock need clinical reasoning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "transfusion needs reasoning"
+    },
+    {
+     "key": "B",
+     "rationale": "surgery is a provider decision"
+    },
+    {
+     "key": "D",
+     "rationale": "shock assessment needs reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.294",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Endometriosis, fibroids and ovarian cysts",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0238",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a women's clinic, four women in their late forties come in. Who needs the nurse first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with hot flashes at night that disturb her sleep"
+    },
+    {
+     "key": "B",
+     "text": "A woman whose periods are now irregular"
+    },
+    {
+     "key": "C",
+     "text": "A woman asking about yoga for symptoms"
+    },
+    {
+     "key": "D",
+     "text": "A woman with bleeding after a year without periods"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Irregular cycles and vasomotor symptoms are expected in perimenopause; postmenopausal bleeding requires investigation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hot flashes are expected"
+    },
+    {
+     "key": "B",
+     "rationale": "irregular cycles are expected"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a teaching question"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.281, p.295",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Premenstrual symptoms and the change of life",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0773",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman with PMS wants to take several supplements she read about online. The nurse has listened. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Discuss possible interactions and side effects before she starts them"
+    },
+    {
+     "key": "B",
+     "text": "Tell her supplements are always safe"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to take double doses of each for faster relief"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to stop all her prescribed medicines"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Some supplements such as magnesium, vitamin B6, calcium and omega-3 may help PMS; the nurse discusses potential interactions or side effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "supplements can interact"
+    },
+    {
+     "key": "C",
+     "rationale": "more is not better"
+    },
+    {
+     "key": "D",
+     "rationale": "prescribed medicines are not stopped"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.279",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Premenstrual symptoms and the change of life",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0776",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health centre plans a class on managing premenstrual syndrome without medicine. Which plan fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "More salt and sugar in the diet each day to ease the cravings"
+    },
+    {
+     "key": "B",
+     "text": "Less sleep each night so that she stays busy and distracted"
+    },
+    {
+     "key": "C",
+     "text": "Exercise, less salt and sugar, 7 to 8 hours of sleep, stress relief"
+    },
+    {
+     "key": "D",
+     "text": "No exercise at all during the two weeks before her period"
+    }
+   ],
+   "answer": "C",
+   "rationale": "PMS lifestyle measures: regular exercise, CBT, a diet rich in complex carbohydrates with less salt and refined sugar, 7 to 8 hours of sleep and stress reduction.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "salt and sugar are reduced"
+    },
+    {
+     "key": "B",
+     "rationale": "sleep is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "exercise helps PMS"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.279",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Premenstrual symptoms and the change of life",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0785",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ana was treated for chlamydia. The nurse has explained her medicine. What should she teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her partners need nothing if they feel well"
+    },
+    {
+     "key": "B",
+     "text": "She can resume sex the same day"
+    },
+    {
+     "key": "C",
+     "text": "She can skip the rest of the tablets once she feels better"
+    },
+    {
+     "key": "D",
+     "text": "Her recent sex partners need testing and treatment"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Recent sex partners should be referred for evaluation, testing and presumptive treatment; abstain from sex until 7 days after treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "partners may have no symptoms"
+    },
+    {
+     "key": "B",
+     "rationale": "abstinence follows treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "the course is finished"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.320",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Vaginal infections and pelvic inflammatory disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0786",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four women call the rural health unit clinic this morning with symptoms. Whose symptoms most suggest endometriosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pelvic pain worse with periods, painful sex, trouble conceiving"
+    },
+    {
+     "key": "B",
+     "text": "A thin white discharge with a fishy odour"
+    },
+    {
+     "key": "C",
+     "text": "Hot flashes and night sweats at age 50"
+    },
+    {
+     "key": "D",
+     "text": "A painless lump found in one breast"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hallmark symptoms of endometriosis are pelvic pain, dysmenorrhea, dyspareunia and infertility.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that suggests BV"
+    },
+    {
+     "key": "C",
+     "rationale": "that suggests menopause"
+    },
+    {
+     "key": "D",
+     "rationale": "that needs breast evaluation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.284",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Endometriosis, fibroids and ovarian cysts",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0787",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the source now stress breast awareness more than a strict self-exam each month?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breast cancer never happens to women before age 60"
+    },
+    {
+     "key": "B",
+     "text": "Self-exams of the breast can cause breast cancer"
+    },
+    {
+     "key": "C",
+     "text": "Changes in the breast do not need to be reported"
+    },
+    {
+     "key": "D",
+     "text": "Monthly self-exams are no longer advised because of false alarms"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Monthly breast self-exams are no longer recommended by most organizations due to false positives; people should contact their provider about any breast changes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cancer can occur earlier"
+    },
+    {
+     "key": "B",
+     "rationale": "self-exams do not cause cancer"
+    },
+    {
+     "key": "C",
+     "rationale": "changes should be reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.368",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breast awareness and screening for cervical cancer",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0788",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is a complication of untreated chlamydia or gonorrhoea in women?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stronger and more regular menstrual cycles each month"
+    },
+    {
+     "key": "B",
+     "text": "Pelvic inflammatory disease, which can cause infertility"
+    },
+    {
+     "key": "C",
+     "text": "Better fertility once the infection clears"
+    },
+    {
+     "key": "D",
+     "text": "Protection against HIV for some years"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Untreated chlamydia or gonorrhoea can lead to PID, which can cause chronic pelvic pain, infertility and ectopic pregnancy; they raise HIV risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cycles are not strengthened"
+    },
+    {
+     "key": "C",
+     "rationale": "fertility is harmed"
+    },
+    {
+     "key": "D",
+     "rationale": "HIV risk rises"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.321",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Vaginal infections and pelvic inflammatory disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0789",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man taking medicine for erectile dysfunction has chest pain and asks for his friend's nitroglycerin. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take the nitroglycerin since it is safe"
+    },
+    {
+     "key": "B",
+     "text": "Never take nitrates with ED medicine, as BP can drop severely"
+    },
+    {
+     "key": "C",
+     "text": "Take a double dose of his ED medicine instead of anything else"
+    },
+    {
+     "key": "D",
+     "text": "Stop his blood pressure pills first"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Patients taking ED medicines should never take nitrates for chest pain because severe hypotension can result.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the combination is dangerous"
+    },
+    {
+     "key": "C",
+     "rationale": "doubling is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping medicines needs advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.865",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Men's reproductive problems: testicular pain, prostate trouble and erection problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0790",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a prenatal visit, Lorna has bruises at different stages and her partner answers every question for her. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask about the bruises in front of the partner right away"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it since she did not mention it"
+    },
+    {
+     "key": "C",
+     "text": "Tell the partner what she suspects"
+    },
+    {
+     "key": "D",
+     "text": "Find a moment alone with her, screen privately and document"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Screen for IPV in private; the nurse shows empathy, helps with a safety plan and offers resources.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "asking in front of the partner is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "signs should not be ignored"
+    },
+    {
+     "key": "C",
+     "rationale": "telling the partner is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.404, p.405",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Violence against women as a reproductive health problem",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0791",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Ben started tamsulosin for BPH. The nurse taught him about it. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will get up slowly because it can make me dizzy"
+    },
+    {
+     "key": "B",
+     "text": "This medicine has no side effects"
+    },
+    {
+     "key": "C",
+     "text": "I should stand up quickly to test it"
+    },
+    {
+     "key": "D",
+     "text": "I can stop it on the day that my stream improves"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Alpha-blockers relax smooth muscle to ease urine flow; adverse effects include dizziness and orthostatic hypotension.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dizziness can occur"
+    },
+    {
+     "key": "C",
+     "rationale": "rising quickly risks a fall"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping needs advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.869",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Men's reproductive problems: testicular pain, prostate trouble and erection problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0792",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Abby is planning care for a woman who disclosed abuse and wants to leave. Which plan fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to stay with her partner for the sake of the children at home"
+    },
+    {
+     "key": "B",
+     "text": "Help her make a safety plan for where to go and her children; give shelter resources"
+    },
+    {
+     "key": "C",
+     "text": "Call her partner to talk through the problem with the two of them"
+    },
+    {
+     "key": "D",
+     "text": "Wait until she is injured again before making a plan"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A safety plan is a practical, specific plan to prepare to leave; the nurse helps consider where to live, children, pets and workplace safety, and offers shelters.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "staying is not the plan"
+    },
+    {
+     "key": "C",
+     "rationale": "contacting the partner is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.405",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Violence against women as a reproductive health problem",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0796",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When is a woman considered to have reached menopause?",
+   "options": [
+    {
+     "key": "A",
+     "text": "After her first hot flash"
+    },
+    {
+     "key": "B",
+     "text": "When her periods become irregular"
+    },
+    {
+     "key": "C",
+     "text": "At age 40 for all women"
+    },
+    {
+     "key": "D",
+     "text": "After 12 months without a period"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Twelve months of amenorrhea is considered menopause; perimenopause is the irregular phase before it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hot flashes start earlier"
+    },
+    {
+     "key": "B",
+     "rationale": "irregular cycles are perimenopause"
+    },
+    {
+     "key": "C",
+     "rationale": "age at menopause varies"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.280",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Premenstrual symptoms and the change of life",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0816",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to the source, about what share of women aged 15 to 49 who have had a partner have experienced intimate partner violence?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About 27 percent"
+    },
+    {
+     "key": "B",
+     "text": "About 2 percent"
+    },
+    {
+     "key": "C",
+     "text": "About 75 percent"
+    },
+    {
+     "key": "D",
+     "text": "About 99 percent"
+    }
+   ],
+   "answer": "A",
+   "rationale": "According to WHO, as cited in the source, 27 percent of women aged 15 to 49 who have been in a relationship have experienced IPV.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "far too low"
+    },
+    {
+     "key": "C",
+     "rationale": "far too high"
+    },
+    {
+     "key": "D",
+     "rationale": "far too high"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.398",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Violence against women as a reproductive health problem",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

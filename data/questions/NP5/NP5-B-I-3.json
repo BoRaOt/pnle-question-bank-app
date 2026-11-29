@@ -1,0 +1,281 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-I-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0182",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy finishes a hard talk with an angry family and later thinks over what she said and how she could improve. Which response describes what she is doing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Using public communication with the family"
+    },
+    {
+     "key": "B",
+     "text": "Using intrapersonal communication to reflect"
+    },
+    {
+     "key": "C",
+     "text": "Using small-group communication alone"
+    },
+    {
+     "key": "D",
+     "text": "Ignoring her feelings to move on"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Communication with oneself is intrapersonal; reviewing past communication, called reflective thinking, helps providers improve care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "public speech is to many listeners"
+    },
+    {
+     "key": "C",
+     "rationale": "small-group needs three or more"
+    },
+    {
+     "key": "D",
+     "rationale": "she is reflecting, not ignoring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.91",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Types of communication: within oneself, between two, in groups",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0505",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When three or more health workers discuss a client at bedside rounds, what level of communication is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Public communication"
+    },
+    {
+     "key": "B",
+     "text": "Intrapersonal communication"
+    },
+    {
+     "key": "C",
+     "text": "Interpersonal communication"
+    },
+    {
+     "key": "D",
+     "text": "Small-group communication"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Communication among three or more people is small-group communication, such as bedside rounds or a care conference, where each provider brings expertise.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is to a large audience"
+    },
+    {
+     "key": "B",
+     "rationale": "that is with oneself"
+    },
+    {
+     "key": "C",
+     "rationale": "that is between two people"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.92",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Types of communication: within oneself, between two, in groups",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0508",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a ward group, Toni, 27, says, \"Nobody here cares what I think.\" Nurse Ella leads the group. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"That's not true; we all care.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Why do you always say that?\""
+    },
+    {
+     "key": "C",
+     "text": "\"Toni, you feel unheard. Can you say more?\""
+    },
+    {
+     "key": "D",
+     "text": "\"Let's move on to the next topic.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Small-group communication is interaction where members take roles; restating the client's feeling and inviting the group to respond keeps communication open.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "arguing denies her view"
+    },
+    {
+     "key": "B",
+     "rationale": "why and generalising"
+    },
+    {
+     "key": "D",
+     "rationale": "changing the subject"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.92",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.43",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Types of communication: within oneself, between two, in groups",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0526",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy taught a student about levels of communication. Which statement by the student shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Speaking to a ward of clients about results is fine.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Thinking to myself is small-group communication.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Talking with one colleague about a client is interpersonal communication.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Group rounds are intrapersonal communication.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Interpersonal communication is between people, such as speaking with another provider; public communication of test results would violate privacy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "public talk can breach privacy"
+    },
+    {
+     "key": "B",
+     "rationale": "that is intrapersonal"
+    },
+    {
+     "key": "D",
+     "rationale": "that is small-group"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.91",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Types of communication: within oneself, between two, in groups",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0834",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ramon, 80, tells Nurse Ben during a one-to-one talk, \"My memory is going. I feel like a burden.\" Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Let me call your family about this.\""
+    },
+    {
+     "key": "B",
+     "text": "\"You're not a burden at all.\""
+    },
+    {
+     "key": "C",
+     "text": "\"What makes you feel that way?\""
+    },
+    {
+     "key": "D",
+     "text": "\"Old people always forget things.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Generalisations and stereotypes threaten the relationship; reflecting the feeling and exploring it in one-to-one interpersonal talk keeps the focus on the client.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "shifts away from him"
+    },
+    {
+     "key": "B",
+     "rationale": "arguing with his feeling"
+    },
+    {
+     "key": "D",
+     "rationale": "this is stereotype"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.46",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Types of communication: within oneself, between two, in groups",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

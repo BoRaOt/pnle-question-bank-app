@@ -1,0 +1,384 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-2-d",
+ "questions": [
+  {
+   "id": "Q-NP2-0126",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-d",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which finding separates a threatened abortion from an inevitable abortion?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The cervix is closed in threatened and dilated in inevitable"
+    },
+    {
+     "key": "B",
+     "text": "Bleeding occurs only in inevitable abortion"
+    },
+    {
+     "key": "C",
+     "text": "Cramping occurs only in threatened abortion"
+    },
+    {
+     "key": "D",
+     "text": "The uterus is already empty in a threatened abortion"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Threatened abortion: light bleeding with a closed cervix; inevitable: heavy bleeding with a dilated cervix and no expulsion yet.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "both may bleed"
+    },
+    {
+     "key": "C",
+     "rationale": "both may cramp"
+    },
+    {
+     "key": "D",
+     "rationale": "the uterus is not empty in threatened"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.152, p.153",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Abortion as a complication of pregnancy: the types",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0675",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-d",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is placenta praevia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A placenta that separates early from a normal site"
+    },
+    {
+     "key": "B",
+     "text": "A placenta that grows into a tumour"
+    },
+    {
+     "key": "C",
+     "text": "A placenta implanted at or near the cervix"
+    },
+    {
+     "key": "D",
+     "text": "A placenta left behind after birth"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Placenta praevia is implantation of the placenta at or near the cervix.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is abruptio placentae"
+    },
+    {
+     "key": "B",
+     "rationale": "that is molar pregnancy"
+    },
+    {
+     "key": "D",
+     "rationale": "that is retained placenta"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.169",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Placenta previa",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0676",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-d",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At 10 weeks, Ana has light bleeding, a closed cervix and a uterus that matches her dates. The nurse has checked her vital signs. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Strict bed rest at home until the bleeding has stopped for a week"
+    },
+    {
+     "key": "B",
+     "text": "Take hormone pills each day to prevent losing the baby"
+    },
+    {
+     "key": "C",
+     "text": "Expect the pregnancy to end within the next few hours"
+    },
+    {
+     "key": "D",
+     "text": "Avoid strenuous activity and sex; no bed rest needed; return if bleeding recurs"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Threatened abortion: medical treatment is usually not necessary; avoid strenuous activity and intercourse; bed rest is not necessary; reassess if bleeding recurs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bed rest is not necessary"
+    },
+    {
+     "key": "B",
+     "rationale": "hormones do not prevent abortion"
+    },
+    {
+     "key": "C",
+     "rationale": "the pregnancy may continue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.155",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Abortion as a complication of pregnancy: the types",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0677",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-d",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Before discharge after a spontaneous abortion, Liza was counselled by the nurse. Which outcome shows the care met WHO standards?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She was told by staff that the loss was her own fault"
+    },
+    {
+     "key": "B",
+     "text": "She was told to try to get pregnant again as soon as she can"
+    },
+    {
+     "key": "C",
+     "text": "She left the clinic with no information on family planning"
+    },
+    {
+     "key": "D",
+     "text": "She knows such losses are common, chose a method and has follow-up"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Before discharge, explain that spontaneous abortion is common, encourage delaying the next pregnancy until recovered, and provide comprehensive contraceptive counselling.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "blame is not part of care"
+    },
+    {
+     "key": "B",
+     "rationale": "delay until recovered is advised"
+    },
+    {
+     "key": "C",
+     "rationale": "FP counselling is required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.158",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Care of a woman after abortion, and the legal position",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0678",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-d",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza plans the first care for a woman at 32 weeks with bright red bleeding and a soft, relaxed uterus. Which plan fits WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do a vaginal exam to check how open the cervix is now"
+    },
+    {
+     "key": "B",
+     "text": "Call for help, start IV fluids, check the baby; no vaginal exam"
+    },
+    {
+     "key": "C",
+     "text": "Send her home to rest in bed until the bleeding stops"
+    },
+    {
+     "key": "D",
+     "text": "Give an enema and shave her before the internal exam"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In later-pregnancy bleeding, mobilize help, evaluate, start IV fluids and check the fetal heart; do not do a vaginal examination unless ready for immediate caesarean.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a vaginal exam may cause heavy bleeding"
+    },
+    {
+     "key": "C",
+     "rationale": "she needs care now"
+    },
+    {
+     "key": "D",
+     "rationale": "enemas are not indicated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.165, p.170",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Placenta previa",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0700",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-d",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman with a threatened abortion asks for progesterone or other hormones to keep the pregnancy. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hormones are given to every pregnant woman who bleeds"
+    },
+    {
+     "key": "B",
+     "text": "Hormones are not given, as they will not prevent abortion"
+    },
+    {
+     "key": "C",
+     "text": "A double dose will stop the bleeding"
+    },
+    {
+     "key": "D",
+     "text": "Any pill from the pharmacy will help"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO: do not give hormones such as estrogens or progestins or tocolytics in threatened abortion, as they will not prevent abortion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are not routine"
+    },
+    {
+     "key": "C",
+     "rationale": "more does not help"
+    },
+    {
+     "key": "D",
+     "rationale": "self-medication is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.155",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Abortion as a complication of pregnancy: the types",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0812",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-d",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman at 30 weeks has bright vaginal bleeding without pain. Her uterus is relaxed and the baby's heart is normal. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Likely abruptio placentae"
+    },
+    {
+     "key": "B",
+     "text": "Likely normal bloody show"
+    },
+    {
+     "key": "C",
+     "text": "Likely placenta praevia"
+    },
+    {
+     "key": "D",
+     "text": "Likely a ruptured uterus"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Placenta praevia: bleeding after 22 weeks with a relaxed uterus and normal fetal condition; abruptio has a tense tender uterus and pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "abruptio has a tense, painful uterus"
+    },
+    {
+     "key": "B",
+     "rationale": "show is blood-stained mucus at labour"
+    },
+    {
+     "key": "D",
+     "rationale": "rupture causes severe pain and shock"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.166",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Placenta previa",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

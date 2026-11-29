@@ -1,0 +1,600 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-B-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0160",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two days after a large heart attack, Mang Romy, 64, has new crackles in both lungs, low blood pressure, cool clammy skin and a fast pulse. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A mild chest infection"
+    },
+    {
+     "key": "B",
+     "text": "Expected tiredness after a heart attack"
+    },
+    {
+     "key": "C",
+     "text": "Anxiety about going home"
+    },
+    {
+     "key": "D",
+     "text": "Signs of cardiogenic shock"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Cardiogenic shock most often follows a large MI; signs resemble left-sided heart failure, including crackles, sweating, hypotension, S3 and tachycardia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the pattern points to pump failure"
+    },
+    {
+     "key": "B",
+     "rationale": "these are shock signs"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not anxiety"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1414",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Complications after a heart attack",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0257",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains why time matters so much in a heart attack?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pain must stop before any treatment"
+    },
+    {
+     "key": "B",
+     "text": "Time matters only for older people"
+    },
+    {
+     "key": "C",
+     "text": "More muscle dies the longer it waits"
+    },
+    {
+     "key": "D",
+     "text": "Heart muscle regrows within hours"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If flow to the heart muscle stops completely, the cells die (infarction), so fast access to angioplasty gives the best result.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "treatment is urgent regardless"
+    },
+    {
+     "key": "B",
+     "rationale": "it matters for all"
+    },
+    {
+     "key": "D",
+     "rationale": "dead tissue does not regrow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic heart disease 2: the first hour",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0259",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Andoy, 60, has chest pain spreading to his jaw, sweating and nausea. The ECG shows ST elevation. The nurse has called for help. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for blood results before any action"
+    },
+    {
+     "key": "B",
+     "text": "Send him home to rest"
+    },
+    {
+     "key": "C",
+     "text": "Ask him to walk to the X-ray room"
+    },
+    {
+     "key": "D",
+     "text": "Prepare for rapid transfer for reperfusion as ordered"
+    }
+   ],
+   "answer": "D",
+   "rationale": "ST elevation on a 12-lead ECG marks a STEMI, and evidence supports activating emergency systems for a short window from pain onset to angioplasty.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ST elevation needs action"
+    },
+    {
+     "key": "B",
+     "rationale": "this is an emergency"
+    },
+    {
+     "key": "C",
+     "rationale": "exertion is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.459, p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic heart disease 1: unstable angina and heart attack",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0652",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains the difference between a STEMI and an NSTEMI?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An NSTEMI has no rise in troponin"
+    },
+    {
+     "key": "B",
+     "text": "A STEMI causes no chest pain"
+    },
+    {
+     "key": "C",
+     "text": "Only a STEMI shows ST elevation"
+    },
+    {
+     "key": "D",
+     "text": "They are the same condition"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In NSTEMI there are no abnormal ECG changes but troponins rise; in STEMI there is ST elevation on the 12-lead ECG with rising troponins.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "troponin rises in both"
+    },
+    {
+     "key": "B",
+     "rationale": "both usually cause pain"
+    },
+    {
+     "key": "D",
+     "rationale": "the ECG differs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.459",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic heart disease 1: unstable angina and heart attack",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0653",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is unstable angina?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chest pain needing rest and medicine"
+    },
+    {
+     "key": "B",
+     "text": "Pain caused only by indigestion"
+    },
+    {
+     "key": "C",
+     "text": "Chest pain that always stops with rest alone"
+    },
+    {
+     "key": "D",
+     "text": "A heart attack with ST elevation"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Stable angina usually eases with rest or medicine, but the unstable form needs both rest and medicine and belongs to acute coronary syndrome.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is cardiac pain"
+    },
+    {
+     "key": "C",
+     "rationale": "that is stable angina"
+    },
+    {
+     "key": "D",
+     "rationale": "that is STEMI"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic heart disease 2: the first hour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0655",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A client after a heart attack has runs of three or more early beats from the ventricles in a row on the monitor. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A run of ventricular tachycardia"
+    },
+    {
+     "key": "B",
+     "text": "First-degree heart block"
+    },
+    {
+     "key": "C",
+     "text": "Atrial fibrillation"
+    },
+    {
+     "key": "D",
+     "text": "A normal rhythm after a heart attack"
+    }
+   ],
+   "answer": "A",
+   "rationale": "More than three PVCs in a row is a run of ventricular tachycardia, a potentially life-threatening dysrhythmia in which the ventricles beat too fast to pump well.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is a PR delay"
+    },
+    {
+     "key": "C",
+     "rationale": "that arises in the atria"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.440",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Complications after a heart attack",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0658",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which complication most often causes cardiogenic shock?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A broken leg"
+    },
+    {
+     "key": "B",
+     "text": "A large myocardial infarction"
+    },
+    {
+     "key": "C",
+     "text": "A mild chest cold"
+    },
+    {
+     "key": "D",
+     "text": "Low blood sugar"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Cardiogenic shock most often occurs secondary to a large myocardial infarction, which leaves the heart unable to pump effectively.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the usual cause"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not a cause"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the usual cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1414",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Complications after a heart attack",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0668",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which class of emergency heart medicine causes vasoconstriction to raise blood pressure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Beta-blockers"
+    },
+    {
+     "key": "B",
+     "text": "Vasopressors"
+    },
+    {
+     "key": "C",
+     "text": "Calcium channel blockers"
+    },
+    {
+     "key": "D",
+     "text": "Nitrates"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Vasopressors such as norepinephrine narrow blood vessels and so raise blood pressure, while nitrates widen vessels and lower the heart's workload.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these lower heart rate and pressure"
+    },
+    {
+     "key": "C",
+     "rationale": "these relax vessels"
+    },
+    {
+     "key": "D",
+     "rationale": "these dilate vessels"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1411",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Emergency heart medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0672",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is serum troponin measured in a person with chest pain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Damaged heart muscle releases it"
+    },
+    {
+     "key": "B",
+     "text": "It shows the cholesterol level"
+    },
+    {
+     "key": "C",
+     "text": "It rises only in lung disease"
+    },
+    {
+     "key": "D",
+     "text": "It measures blood oxygen"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Damaged heart tissue releases the protein troponin, so its blood level is measured to rule out myocardial infarction.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is a lipid test"
+    },
+    {
+     "key": "C",
+     "rationale": "it reflects heart damage"
+    },
+    {
+     "key": "D",
+     "rationale": "that is an ABG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.459",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic heart disease 1: unstable angina and heart attack",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0673",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group of conditions makes up acute coronary syndrome?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hypertension, diabetes and obesity"
+    },
+    {
+     "key": "B",
+     "text": "Atrial fibrillation, heart block and asystole"
+    },
+    {
+     "key": "C",
+     "text": "Heart failure, stroke and asthma"
+    },
+    {
+     "key": "D",
+     "text": "Unstable angina, NSTEMI and STEMI"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Acute coronary syndrome is an umbrella term that covers three conditions: NSTEMI, STEMI and unstable angina.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are risk factors"
+    },
+    {
+     "key": "B",
+     "rationale": "these are rhythms"
+    },
+    {
+     "key": "C",
+     "rationale": "these are other conditions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.459",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic heart disease 2: the first hour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0674",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ted, 66, recovering from an MI, asks if he can stop his aspirin and beta-blocker once he feels well. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep taking them as prescribed"
+    },
+    {
+     "key": "B",
+     "text": "Replace them with herbal tea"
+    },
+    {
+     "key": "C",
+     "text": "Take them only on days with chest pain"
+    },
+    {
+     "key": "D",
+     "text": "Stop them when the chest pain is gone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After MI, patients stay on aspirin or antiplatelet therapy as prescribed and keep taking beta-blockers to lower the chance of another infarct.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "daily therapy is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "they prevent reinfarction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.465",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Complications after a heart attack",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

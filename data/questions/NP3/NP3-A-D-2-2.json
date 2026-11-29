@@ -1,0 +1,330 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-2-2",
+ "questions": [
+  {
+   "id": "Q-NP3-0054",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Where in the digestive tract can Crohn's disease occur?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Anywhere from mouth to anus"
+    },
+    {
+     "key": "B",
+     "text": "In the rectum alone"
+    },
+    {
+     "key": "C",
+     "text": "In the stomach alone"
+    },
+    {
+     "key": "D",
+     "text": "In the large intestine alone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In Crohn's disease, inflammation can occur anywhere in the GI tract from the mouth to the anus and affects all layers of the bowel wall.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is typical of ulcerative colitis"
+    },
+    {
+     "key": "C",
+     "rationale": "not the pattern"
+    },
+    {
+     "key": "D",
+     "rationale": "ulcerative colitis is limited there"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1583",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Crohn's disease",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0155",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which feature points to Crohn's disease rather than ulcerative colitis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Skip lesions with normal bowel between"
+    },
+    {
+     "key": "B",
+     "text": "Lesions spread evenly from the rectum"
+    },
+    {
+     "key": "C",
+     "text": "Bloody diarrhoea with mucus in it"
+    },
+    {
+     "key": "D",
+     "text": "Inflammation of the inner layers only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A hallmark of Crohn's disease is skip lesions, with normal bowel between them; ulcerative colitis spreads uniformly.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is ulcerative colitis"
+    },
+    {
+     "key": "C",
+     "rationale": "more typical of ulcerative colitis"
+    },
+    {
+     "key": "D",
+     "rationale": "that is ulcerative colitis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1585",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Crohn's disease and ulcerative colitis side by side",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0261",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Basco, 28, with Crohn's disease, has frequent diarrhoea, weight loss and a fast pulse. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Restrict all fluids to stop the diarrhoea"
+    },
+    {
+     "key": "B",
+     "text": "Give a high-fibre diet starting at once"
+    },
+    {
+     "key": "C",
+     "text": "Teach him to fast for three days"
+    },
+    {
+     "key": "D",
+     "text": "Weigh daily; check potassium and magnesium"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In IBD, the client is weighed daily for malnutrition and fluid loss, and potassium and magnesium are checked because diarrhoea lowers them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this worsens dehydration"
+    },
+    {
+     "key": "B",
+     "rationale": "not advised in a flare"
+    },
+    {
+     "key": "C",
+     "rationale": "nutrition is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1596",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Crohn's disease",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0543",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ate Joy, 30, with Crohn's disease, has lost weight and feels down. Which teaching fits her needs best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid all food during the day"
+    },
+    {
+     "key": "B",
+     "text": "Stop all medicines when she feels well"
+    },
+    {
+     "key": "C",
+     "text": "Avoid vaccines to protect the bowel"
+    },
+    {
+     "key": "D",
+     "text": "Nutrition support and referral for her mood"
+    }
+   ],
+   "answer": "D",
+   "rationale": "IBD care includes nutrition support, TPN in severe flares, referral to mental health services because anxiety and depression are common, and vaccinations.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nutrition is needed"
+    },
+    {
+     "key": "B",
+     "rationale": "adherence is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "vaccines are encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1597",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Crohn's disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0545",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 25, with Crohn's disease, has non-bloody diarrhoea, right lower abdominal pain and weight loss. A new opening between his bowel and skin drains fluid. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report a possible fistula"
+    },
+    {
+     "key": "B",
+     "text": "Record it as a usual stool leak"
+    },
+    {
+     "key": "C",
+     "text": "Apply a tight bandage and wait"
+    },
+    {
+     "key": "D",
+     "text": "Assume it is ulcerative colitis"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Fistulas, abscesses, strictures and fissures may occur in Crohn's disease but are rare in ulcerative colitis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it needs reporting"
+    },
+    {
+     "key": "C",
+     "rationale": "delays review in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "the picture fits Crohn's"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1588",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Crohn's disease and ulcerative colitis side by side",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0546",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Dodong, 33, with Crohn's disease, now has fever, a rising heart rate and worse abdominal pain. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a laxative for the pain"
+    },
+    {
+     "key": "B",
+     "text": "Encourage a warm bath"
+    },
+    {
+     "key": "C",
+     "text": "Report possible perforation or peritonitis"
+    },
+    {
+     "key": "D",
+     "text": "Record it as a usual flare"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Fever, a rising heart rate, raised white cells and increased pain may indicate a complication such as perforation and peritonitis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this may worsen it"
+    },
+    {
+     "key": "B",
+     "rationale": "not the action"
+    },
+    {
+     "key": "D",
+     "rationale": "these may be complications"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1596",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Crohn's disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

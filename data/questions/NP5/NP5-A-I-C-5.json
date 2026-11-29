@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-C-5",
+ "questions": [
+  {
+   "id": "Q-NP5-0108",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Susan, 44, keeps a journal for her CBT sessions. She notices she feels hopeless whenever she tells herself that nothing ever works out. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explore her childhood toilet training and early losses"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to stop journalling"
+    },
+    {
+     "key": "C",
+     "text": "Agree that nothing works out for her"
+    },
+    {
+     "key": "D",
+     "text": "Help her test the thought against the facts"
+    }
+   ],
+   "answer": "D",
+   "rationale": "CBT teaches a person to spot thought distortions that cause emotional upset and test them against reality, since thoughts shape feelings and actions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not CBT"
+    },
+    {
+     "key": "B",
+     "rationale": "journalling is a CBT tool"
+    },
+    {
+     "key": "C",
+     "rationale": "this reinforces the distortion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.71",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cognitive therapy: changing the thought to change the feeling",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0442",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains the main principle of cognitive behavioural therapy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Past events alone decide present behaviour"
+    },
+    {
+     "key": "B",
+     "text": "Interpretation shapes feeling and action"
+    },
+    {
+     "key": "C",
+     "text": "Medicines must be stopped before therapy"
+    },
+    {
+     "key": "D",
+     "text": "Feelings cannot be changed by thinking"
+    }
+   ],
+   "answer": "B",
+   "rationale": "CBT rests on the idea that the way a person reads events decides how they feel and act, so changing thoughts improves feelings and behaviour.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "CBT focuses on the present"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not a principle"
+    },
+    {
+     "key": "D",
+     "rationale": "changing thoughts changes feelings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.70",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cognitive therapy: changing the thought to change the feeling",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0460",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ramon, 33, in CBT for social anxiety, has listed his fears. The nurse has reviewed the list with him. What is the next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Focus only on his childhood memories"
+    },
+    {
+     "key": "B",
+     "text": "Tell him his fears are silly"
+    },
+    {
+     "key": "C",
+     "text": "Role-play a feared conversation to prepare him"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to avoid people until he feels ready"
+    }
+   ],
+   "answer": "C",
+   "rationale": "CBT strategies include facing fears instead of avoiding them, role-play to prepare for difficult interactions and learning to calm the mind and relax the body.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "CBT focuses on the present"
+    },
+    {
+     "key": "B",
+     "rationale": "this is dismissive"
+    },
+    {
+     "key": "D",
+     "rationale": "CBT faces fears"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.70",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cognitive therapy: changing the thought to change the feeling",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

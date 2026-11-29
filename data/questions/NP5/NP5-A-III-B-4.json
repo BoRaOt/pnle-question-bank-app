@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-B-4",
+ "questions": [
+  {
+   "id": "Q-NP5-0056",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which arteries supply blood to the heart muscle itself?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The coronary arteries"
+    },
+    {
+     "key": "B",
+     "text": "The pulmonary arteries"
+    },
+    {
+     "key": "C",
+     "text": "The femoral arteries"
+    },
+    {
+     "key": "D",
+     "text": "The carotid arteries"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The heart muscle gets its own blood from the coronary arteries, and heart cells stop working properly when this flow falls.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "these carry blood to the lungs"
+    },
+    {
+     "key": "C",
+     "rationale": "these supply the legs"
+    },
+    {
+     "key": "D",
+     "rationale": "these supply the head"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Coronary artery disease in the critically ill",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0651",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana teaches Mang Lito, 58, with coronary artery disease, why he takes a beta-blocker, at a clinic in Batangas. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It makes his heart beat faster to pump more"
+    },
+    {
+     "key": "B",
+     "text": "It lowers the heart's oxygen need"
+    },
+    {
+     "key": "C",
+     "text": "It cures coronary disease"
+    },
+    {
+     "key": "D",
+     "text": "It dissolves the plaque in his arteries"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Beta-blockers cut the heart muscle's oxygen needs, widen vessels and slow the heart rate, which eases strain on narrowed coronary arteries.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it slows the rate"
+    },
+    {
+     "key": "C",
+     "rationale": "it controls, not cures"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not its action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.452",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Coronary artery disease in the critically ill",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0654",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Fe, 62, on a beta-blocker, has a pulse of 52 before her morning dose. Which nursing action fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a double dose to protect her heart"
+    },
+    {
+     "key": "B",
+     "text": "Consider holding it and report"
+    },
+    {
+     "key": "C",
+     "text": "Give the dose and recheck in a week"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to stop it forever"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For beta-blockers, the textbook advises considering holding a dose if the heart rate is below 60 beats per minute, and reporting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "the low rate needs action"
+    },
+    {
+     "key": "D",
+     "rationale": "changes need the prescriber"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1410",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Coronary artery disease in the critically ill",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0671",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy teaches Mang Ben, 55, with angina, about chest pain at a health centre in Pangasinan. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He should drive himself to hospital"
+    },
+    {
+     "key": "B",
+     "text": "Chest pain is normal and can be ignored"
+    },
+    {
+     "key": "C",
+     "text": "Unrelieved pain needs emergency help"
+    },
+    {
+     "key": "D",
+     "text": "Take more medicine than prescribed if pain persists"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Stable angina is relieved by rest or medicine, while chest pain not relieved by repeated nitrates has a high risk of acute coronary syndrome, so emergency services are activated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "emergency services are activated"
+    },
+    {
+     "key": "B",
+     "rationale": "it may signal ACS"
+    },
+    {
+     "key": "D",
+     "rationale": "this is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Coronary artery disease in the critically ill",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0823",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ditas teaches Aling Rosa, 60, how to lower her coronary risk at a clinic in Bulacan. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop her medicines when she feels well"
+    },
+    {
+     "key": "B",
+     "text": "Stop smoking and cut down on alcohol"
+    },
+    {
+     "key": "C",
+     "text": "Eat more fatty foods for energy"
+    },
+    {
+     "key": "D",
+     "text": "Rest in bed all day"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After coronary events, nurses monitor willingness to make lifestyle changes such as smoking cessation and reducing alcohol, and plaque builds from high LDL.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "adherence is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "plaque comes from high LDL"
+    },
+    {
+     "key": "D",
+     "rationale": "activity is part of recovery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.465",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Coronary artery disease in the critically ill",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

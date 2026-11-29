@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-A-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0155",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ernie, 45, with ARDS, is on a ventilator. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is sedated as ordered"
+    },
+    {
+     "key": "B",
+     "text": "His oral care was done this morning"
+    },
+    {
+     "key": "C",
+     "text": "The tube marking at his lips has moved"
+    },
+    {
+     "key": "D",
+     "text": "His chest rises equally on both sides"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nurses frequently check endotracheal tube placement using the markings at the lips; if the tube may have migrated, the provider is told and an X-ray is likely needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "this is expected care"
+    },
+    {
+     "key": "D",
+     "rationale": "this is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute respiratory distress syndrome",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0629",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before a spontaneous breathing trial, the nurse must change the sedation of Lea, 35, who is intubated. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave her alone so she rests"
+    },
+    {
+     "key": "B",
+     "text": "Remove the tube before the trial"
+    },
+    {
+     "key": "C",
+     "text": "Increase her sedation to keep her calm"
+    },
+    {
+     "key": "D",
+     "text": "Stop sedation as ordered and stay"
+    }
+   ],
+   "answer": "D",
+   "rationale": "During breathing trials the nurse turns off sedatives and paralytics so the patient is awake, and stays present to ease anxiety and prevent the patient from pulling out tubes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she may pull tubes"
+    },
+    {
+     "key": "B",
+     "rationale": "the trial is done first"
+    },
+    {
+     "key": "C",
+     "rationale": "she must be awake"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute respiratory distress syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0632",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Joel, 40, intubated for ARDS, still has very low oxygen despite high oxygen settings. The team plans prone positioning. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gather enough staff to turn him"
+    },
+    {
+     "key": "B",
+     "text": "Turn him alone quickly to save time"
+    },
+    {
+     "key": "C",
+     "text": "Lay him flat on his back instead"
+    },
+    {
+     "key": "D",
+     "text": "Remove his lines before turning"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Prone positioning lets gravity improve lung perfusion in ARDS; it is complex and needs several staff so the patient is turned safely without disturbing equipment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "proning needs several staff"
+    },
+    {
+     "key": "C",
+     "rationale": "prone means on the abdomen"
+    },
+    {
+     "key": "D",
+     "rationale": "lines stay in place"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute respiratory distress syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0638",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Pido, 52, on a ventilator, has noisy breathing and visible secretions in the tube. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for the respiratory therapist's rounds"
+    },
+    {
+     "key": "B",
+     "text": "Remove the tube to clear it"
+    },
+    {
+     "key": "C",
+     "text": "Increase his sedation"
+    },
+    {
+     "key": "D",
+     "text": "Suction via the in-line catheter"
+    }
+   ],
+   "answer": "D",
+   "rationale": "One of the nurse's main roles for a ventilated patient is suctioning the airway as needed, often with an in-line suction catheter for sterile suctioning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "suctioning is a nursing role"
+    },
+    {
+     "key": "B",
+     "rationale": "this is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "this does not clear secretions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1418",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Caring for a person on a breathing machine",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0644",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 50, with severe COVID-19 on high-flow oxygen but not intubated, is still breathless. The team considers WHO guidance. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Remove the oxygen to let him rest"
+    },
+    {
+     "key": "B",
+     "text": "Lay him flat on his back"
+    },
+    {
+     "key": "C",
+     "text": "Give him a sleeping pill"
+    },
+    {
+     "key": "D",
+     "text": "Help him lie prone as ordered"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO conditionally advises lying awake, non-intubated, severely ill COVID-19 patients on their front when they need oxygen or non-invasive ventilation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "oxygen is needed"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the recommended position"
+    },
+    {
+     "key": "C",
+     "rationale": "this may depress breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Management of COVID-19: Living Guideline, WHO, 2023",
+     "page": "p.6",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Acute respiratory distress syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

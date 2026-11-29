@@ -1,0 +1,664 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-E-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0012",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group of findings is classic for depression in adults?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Racing thoughts, little need for sleep and grand plans"
+    },
+    {
+     "key": "B",
+     "text": "Fear of a specific object and avoidance of it"
+    },
+    {
+     "key": "C",
+     "text": "Persistent sadness, loss of pleasure, sleep and appetite changes, and guilt"
+    },
+    {
+     "key": "D",
+     "text": "Repeated checking to calm unwanted thoughts"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In adults, the classic picture of depression is lasting sadness, loss of pleasure (anhedonia), changed sleep and appetite, and guilt or hopelessness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these describe mania"
+    },
+    {
+     "key": "B",
+     "rationale": "this describes a phobia"
+    },
+    {
+     "key": "D",
+     "rationale": "this describes OCD"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.498",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Depression 1: signs, kinds and causes",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0214",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is depression such an important risk factor in assessing suicide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Depressed clients should not be asked about suicide at all"
+    },
+    {
+     "key": "B",
+     "text": "Its hopelessness can make death seem the only way out"
+    },
+    {
+     "key": "C",
+     "text": "Suicide risk ends once depression is diagnosed"
+    },
+    {
+     "key": "D",
+     "text": "Depression always leads to a suicide attempt"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Depression strongly raises suicide risk because the hopelessness, worthlessness and overwhelming despair that come with it can lead a person to see suicide as an escape.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "asking is safe and expected"
+    },
+    {
+     "key": "C",
+     "rationale": "risk continues and can rise with treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "most depressed people do not attempt"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.512",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Suicide risk as part of mood disorders",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0310",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 52, takes an MAO inhibitor for depression. At her clinic visit she asks what she should watch in her diet. What is the nurse's best teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She may eat anything as long as she takes the pill with food"
+    },
+    {
+     "key": "B",
+     "text": "Eat more aged cheese to keep up her protein"
+    },
+    {
+     "key": "C",
+     "text": "Avoid only salty foods because of fluid retention"
+    },
+    {
+     "key": "D",
+     "text": "Avoid foods high in tyramine, since they can cause a dangerous rise in blood pressure"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A client on an MAO inhibitor who eats tyramine-rich food can have a hypertensive crisis, so diet teaching centres on avoiding tyramine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "food timing does not remove the risk"
+    },
+    {
+     "key": "B",
+     "rationale": "aged cheese is high in tyramine"
+    },
+    {
+     "key": "C",
+     "rationale": "salt is not the main risk with this drug"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.139",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Depression 1: signs, kinds and causes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0311",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What should a nurse know about raising the topic of suicide with a depressed client?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A direct question does not plant the idea"
+    },
+    {
+     "key": "B",
+     "text": "It is useful only when the client has attempted before"
+    },
+    {
+     "key": "C",
+     "text": "It should be avoided until the client raises it"
+    },
+    {
+     "key": "D",
+     "text": "It should be left to the psychiatrist alone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The nurse should ask plainly about suicide or self-harm; asking whether a client is suicidal does not plant the thought.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "risk is assessed whenever ideation may be present"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting can miss a client at risk"
+    },
+    {
+     "key": "D",
+     "rationale": "nurses assess suicide risk too"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.515",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.23",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Depression 2: nursing care and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0313",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Dante is in charge of a ward where Joel, 25, is in an acute manic episode, talking fast, not sleeping and starting arguments. Which task is best assigned to the nursing assistant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Offer frequent finger foods and record his intake"
+    },
+    {
+     "key": "B",
+     "text": "Teach Joel how to take his mood stabiliser safely at home"
+    },
+    {
+     "key": "C",
+     "text": "Assess Joel's suicide and violence risk"
+    },
+    {
+     "key": "D",
+     "text": "Decide if Joel needs a private room"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Offering frequent high-calorie, high-protein snacks and finger foods and monitoring intake are routine tasks; assessing risk, teaching and planning stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "teaching is a nurse's role"
+    },
+    {
+     "key": "C",
+     "rationale": "risk assessment needs the nurse"
+    },
+    {
+     "key": "D",
+     "rationale": "planning the milieu is the nurse's decision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.205, p.201",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bipolar disorder 1: mania and hypomania",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0314",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the acute phase of mania, how should the nurse manage the ward setting?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the television and radio on to distract the client"
+    },
+    {
+     "key": "B",
+     "text": "Reduce stimuli and noise and give one-to-one structured activities"
+    },
+    {
+     "key": "C",
+     "text": "Let the client move freely among all wards"
+    },
+    {
+     "key": "D",
+     "text": "Place the client in group games to use up energy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In mania the nurse manages the milieu by lowering environmental stimuli and noise, may use a private room, and offers structured one-to-one activities with staff.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "noise adds stimulation"
+    },
+    {
+     "key": "C",
+     "rationale": "structure and limits are needed"
+    },
+    {
+     "key": "D",
+     "rationale": "group stimulation can escalate mania"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.204",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bipolar disorder 2: nursing care in mania",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0315",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gina finds that Marco, 31, admitted for depression, has a plan to end his life. He is placed on close watch. What is the next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for the doctor's rounds tomorrow before acting"
+    },
+    {
+     "key": "B",
+     "text": "Move him to a room far from the nurses' station for privacy"
+    },
+    {
+     "key": "C",
+     "text": "Ask him to sign a promise not to harm himself and stop the watch"
+    },
+    {
+     "key": "D",
+     "text": "Remove means of self-harm from his room and belongings"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For a person at imminent risk of self-harm, the guide advises removing access to means of self-harm and providing a secure setting with constant supervision.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "safety steps cannot wait"
+    },
+    {
+     "key": "B",
+     "rationale": "he needs closer, not less, contact"
+    },
+    {
+     "key": "C",
+     "rationale": "a promise does not replace supervision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.145, p.144",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Suicide risk as part of mood disorders",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0316",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains the difference between bipolar I and bipolar II disorder?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bipolar II has hypomania but never full mania"
+    },
+    {
+     "key": "B",
+     "text": "Bipolar I has milder mood swings that seldom need any treatment at all"
+    },
+    {
+     "key": "C",
+     "text": "Bipolar II has manic episodes only, with no depression"
+    },
+    {
+     "key": "D",
+     "text": "Bipolar II is bipolar I caused by a substance"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bipolar I includes full manic episodes; bipolar II is a pattern of depressive and hypomanic episodes without the full manic episodes of bipolar I.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is closer to cyclothymia"
+    },
+    {
+     "key": "C",
+     "rationale": "bipolar II includes depressive episodes"
+    },
+    {
+     "key": "D",
+     "rationale": "the difference is the episode type, not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.519",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bipolar disorder 1: mania and hypomania",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0332",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea is teaching Mang Efren, 47, who started an SSRI for depression last week. Which teaching point is most accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He should feel fully better within two days"
+    },
+    {
+     "key": "B",
+     "text": "He can add any other medicine for sleep"
+    },
+    {
+     "key": "C",
+     "text": "The medicine may take several weeks to reach full effect"
+    },
+    {
+     "key": "D",
+     "text": "He may stop it as soon as his mood lifts"
+    }
+   ],
+   "answer": "C",
+   "rationale": "SSRIs usually take several weeks to reach full effect, so the client is taught to keep taking the medicine and report concerns rather than expect fast relief.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "full effect takes weeks"
+    },
+    {
+     "key": "B",
+     "rationale": "other serotonin drugs can cause serotonin syndrome"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping can cause discontinuation effects and relapse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Depression 1: signs, kinds and causes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0333",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Three weeks after starting an antidepressant, Mang Celso, 58, is suddenly calm, more energetic and gives away his favourite tools to neighbours. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giving away his tools"
+    },
+    {
+     "key": "B",
+     "text": "His higher energy, which may mean his dose needs lowering"
+    },
+    {
+     "key": "C",
+     "text": "His calmer mood, which shows the medicine is working"
+    },
+    {
+     "key": "D",
+     "text": "His wish to spend more time outdoors"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Early in antidepressant treatment, energy and motivation can return before suicidal thinking fades, raising the risk of an attempt; giving away possessions with this change is reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "energy alone is not the main danger here"
+    },
+    {
+     "key": "C",
+     "rationale": "sudden calm can come before an attempt"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not a warning sign by itself"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.512",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Depression 2: nursing care and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0334",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group of findings fits a manic episode?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low energy, guilt and loss of interest"
+    },
+    {
+     "key": "B",
+     "text": "Grand ideas, little need for sleep, rapid speech and reckless acts"
+    },
+    {
+     "key": "C",
+     "text": "Flat affect, few words and social withdrawal"
+    },
+    {
+     "key": "D",
+     "text": "Fear of leaving home and of crowds"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A manic episode brings high energy, often grand delusions, a reduced need for sleep, racing thoughts, fast speech and impulsive or reckless acts; hypomania is similar but milder.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these describe depression"
+    },
+    {
+     "key": "C",
+     "rationale": "these are negative symptoms"
+    },
+    {
+     "key": "D",
+     "rationale": "this is agoraphobia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.518",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bipolar disorder 1: mania and hypomania",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0805",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Vilma, 49, takes a mood stabiliser, lithium, for bipolar disorder. Today she has coarse tremors, new confusion, twitching and an unsteady walk. How should the nurse interpret these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A new manic episode"
+    },
+    {
+     "key": "B",
+     "text": "Expected early side effects of lithium"
+    },
+    {
+     "key": "C",
+     "text": "Moderate lithium toxicity"
+    },
+    {
+     "key": "D",
+     "text": "Early, mild toxicity only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Coarse tremors, confusion, muscle twitching and unsteady gait are signs of moderate lithium toxicity; early signs are nausea, fine tremor, weakness and thirst, and severe signs include seizures and coma.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "confusion with tremor and gait change points to the drug"
+    },
+    {
+     "key": "B",
+     "rationale": "coarse tremor and confusion go beyond early effects"
+    },
+    {
+     "key": "D",
+     "rationale": "mild signs are nausea, fine tremor and thirst"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.521",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bipolar disorder 2: nursing care in mania",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

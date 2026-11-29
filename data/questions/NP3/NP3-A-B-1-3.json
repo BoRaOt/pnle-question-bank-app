@@ -1,0 +1,281 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-B-1-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0119",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Velasco, 66, was admitted with a swollen, painful left calf from a deep vein clot. He wants to walk around the ward to stay active. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Walk with him to the end of the hall"
+    },
+    {
+     "key": "B",
+     "text": "Keep him on bed rest and explain why"
+    },
+    {
+     "key": "C",
+     "text": "Massage the calf to ease the pain"
+    },
+    {
+     "key": "D",
+     "text": "Raise the bed and let him sit in a chair"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A patient with deep vein thrombosis keeps on bed rest and avoids walking, because walking may make the clot move to the lungs; massage of the leg is avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "walking may move the clot"
+    },
+    {
+     "key": "C",
+     "rationale": "rubbing the leg is avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "moving about is not advised yet"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0221",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 61, is three days after hip surgery. She suddenly becomes breathless and anxious, says she feels something terrible is happening, and has fast heart rate and chest pain. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stay, give oxygen and call for urgent help"
+    },
+    {
+     "key": "B",
+     "text": "Reassure her that anxiety after surgery is common"
+    },
+    {
+     "key": "C",
+     "text": "Encourage her to walk to clear her lungs"
+    },
+    {
+     "key": "D",
+     "text": "Schedule a chest X-ray for the morning round"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Sudden breathlessness, a feeling of doom, chest pain and a fast heart rate after immobility suggest pulmonary embolism, a perfusion problem and a medical emergency needing rapid action.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the signs point to pulmonary embolism, an emergency"
+    },
+    {
+     "key": "C",
+     "rationale": "moving could worsen a clot problem and delays help"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs urgent action now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.680",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Ventilation, gas exchange and perfusion: three ways oxygenation fails",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0224",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Agbayani, 59, has pulmonary hypertension and is breathless on light activity. His physician orders oxygen and a medicine that widens the lung arteries. Which statement about his oxygen is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oxygen is part of treatment and is given as prescribed"
+    },
+    {
+     "key": "B",
+     "text": "Oxygen should be avoided because it raises lung pressure"
+    },
+    {
+     "key": "C",
+     "text": "Oxygen is used only during sleep"
+    },
+    {
+     "key": "D",
+     "text": "Oxygen can replace the other medicine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Treatment of pulmonary hypertension depends on severity and may include supplemental oxygen and medicines that dilate the pulmonary arteries.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "oxygen is a listed treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "it is given as prescribed"
+    },
+    {
+     "key": "D",
+     "rationale": "each treatment has its own role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2404",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary hypertension and right-sided heart strain",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0330",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Sion, 58, is the day after knee surgery. She has no sign of a clot, and her orders include clot prevention. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her in bed until her stitches come out"
+    },
+    {
+     "key": "B",
+     "text": "Massage her legs every few hours"
+    },
+    {
+     "key": "C",
+     "text": "Wait until she has calf pain to act"
+    },
+    {
+     "key": "D",
+     "text": "Apply the ordered compression devices and help her walk early"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Prevention of clots after surgery includes ordered anticoagulants, sequential compression devices, anti-embolism stockings and early ambulation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "early walking helps prevent clots"
+    },
+    {
+     "key": "B",
+     "rationale": "rubbing is not a clot prevention method"
+    },
+    {
+     "key": "C",
+     "rationale": "prevention starts before symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0331",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Carmen, 74, has pulmonary hypertension. She now has swollen legs and slow blood flow in her leg veins, and her lungs are clear. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of right-sided heart failure"
+    },
+    {
+     "key": "B",
+     "text": "Signs of left-sided heart failure"
+    },
+    {
+     "key": "C",
+     "text": "Signs of a new pneumonia"
+    },
+    {
+     "key": "D",
+     "text": "Signs of dehydration"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pulmonary hypertension is a cause of right-sided heart failure, which shows as venous stasis and leg swelling rather than lung crackles.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "left-sided failure causes lung crackles"
+    },
+    {
+     "key": "C",
+     "rationale": "clear lungs do not fit"
+    },
+    {
+     "key": "D",
+     "rationale": "swelling does not fit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.594",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2404",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary hypertension and right-sided heart strain",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

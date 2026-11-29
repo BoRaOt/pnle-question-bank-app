@@ -1,0 +1,114 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-D-11",
+ "questions": [
+  {
+   "id": "Q-NP5-0245",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-11",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Ernie, 45, gained weight on an antipsychotic and joined a diet and exercise plan. After three months, which finding shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He gained more weight but feels fine"
+    },
+    {
+     "key": "B",
+     "text": "His weight and blood sugar are steady and he walks daily"
+    },
+    {
+     "key": "C",
+     "text": "He eats only one meal a day"
+    },
+    {
+     "key": "D",
+     "text": "He stopped his antipsychotic to lose weight"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Antipsychotics can cause weight gain, insulin resistance and high lipids; diet and exercise teaching helps lower the risk of weight gain and metabolic syndrome.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the goal is not met"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not healthy eating"
+    },
+    {
+     "key": "D",
+     "rationale": "this risks relapse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.136",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nutrition and diet in mental health care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0578",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-11",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila, 40, with depression, eats mostly instant noodles and sweets. She asks how food affects her mood. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise a strict fast to reset her mood"
+    },
+    {
+     "key": "B",
+     "text": "Suggest she eat only sweets to feel happy"
+    },
+    {
+     "key": "C",
+     "text": "Tell her diet has no effect on mood"
+    },
+    {
+     "key": "D",
+     "text": "Encourage a balanced diet"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Research shows dietary influence on mental health; complex carbohydrates, antioxidants, vitamins and fibre may have therapeutic effects, so a balanced diet is encouraged.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fasting is not advised"
+    },
+    {
+     "key": "B",
+     "rationale": "sugar is not a mood treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "diet may influence mental health"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.76",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nutrition and diet in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

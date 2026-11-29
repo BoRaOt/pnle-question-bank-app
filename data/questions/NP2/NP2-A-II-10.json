@@ -1,0 +1,114 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-10",
+ "questions": [
+  {
+   "id": "Q-NP2-0216",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-10",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy is planning comfort care for Aling Lani, who wants no medicine in labour. Which plan best fits the sources?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bed rest flat on her back in a brightly lit room all day"
+    },
+    {
+     "key": "B",
+     "text": "A companion, movement, breathing, massage or warm packs as she prefers"
+    },
+    {
+     "key": "C",
+     "text": "Keep her alone to rest without noise"
+    },
+    {
+     "key": "D",
+     "text": "Only medicine, since nothing else works"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO recommends a companion of choice, relaxation techniques including breathing, and manual techniques such as massage or warm packs by preference; movement and upright positions help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "flat bed rest increases pain"
+    },
+    {
+     "key": "C",
+     "rationale": "a companion is recommended"
+    },
+    {
+     "key": "D",
+     "rationale": "non-drug methods are recommended"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations: Intrapartum Care for a Positive…, 2018",
+     "page": "p.13, p.12",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Comfort without medicine: breathing, position, touch, companion",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0610",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-10",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A couple trained in the Bradley method arrive at the birthing centre. The nurse has greeted them. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the partner to wait outside"
+    },
+    {
+     "key": "B",
+     "text": "Tell them the Bradley method is not allowed in the ward"
+    },
+    {
+     "key": "C",
+     "text": "Plan an early epidural for the woman"
+    },
+    {
+     "key": "D",
+     "text": "Include the partner as the main support person in labour"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Bradley method trains the support person extensively for continuous labour support; the nurse includes them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the partner is trained to stay"
+    },
+    {
+     "key": "B",
+     "rationale": "the plan should be respected"
+    },
+    {
+     "key": "C",
+     "rationale": "the method aims for low intervention"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.651",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Natural childbirth and psychoprophylaxis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

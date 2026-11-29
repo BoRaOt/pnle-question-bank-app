@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-III-1-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0118",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse teach a new mother's family how postpartum blues differ from postpartum depression?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both always need medicine from a doctor to get better"
+    },
+    {
+     "key": "B",
+     "text": "Blues pass on their own; depression lasts longer and needs help"
+    },
+    {
+     "key": "C",
+     "text": "Blues last for a year and depression only a week"
+    },
+    {
+     "key": "D",
+     "text": "Neither one affects how the mother cares for her baby"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Blues are low moods common in the first 2 weeks that resolve without treatment; depression lasts longer than 2 weeks, is more severe and can affect attachment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "blues resolve without medicine"
+    },
+    {
+     "key": "C",
+     "rationale": "the durations are reversed"
+    },
+    {
+     "key": "D",
+     "rationale": "depression can affect attachment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.909, p.910",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Emotional adjustment after birth and how to support it",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0629",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On day 4, Rina cries easily and feels low, but she eats, sleeps when the baby sleeps and cares for him. She asks for a sleeping pill. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She needs an antidepressant right away for her crying"
+    },
+    {
+     "key": "B",
+     "text": "She can borrow her sister's sleeping pills for tonight"
+    },
+    {
+     "key": "C",
+     "text": "A double dose of vitamins each day will cure her low mood"
+    },
+    {
+     "key": "D",
+     "text": "Blues usually pass without medicine; report low mood past 2 weeks"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Postpartum blues are common in the first 2 weeks and resolve without treatment or medication; feelings beyond 2 weeks may be depression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "blues do not need antidepressants"
+    },
+    {
+     "key": "B",
+     "rationale": "borrowed medicine is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "vitamins do not treat mood"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.909",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Emotional adjustment after birth and how to support it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0632",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-1-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Three weeks after birth, Ana avoids holding her baby, makes little eye contact and says she feels no joy. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her this is normal baby blues"
+    },
+    {
+     "key": "B",
+     "text": "Leave her alone until she feels better"
+    },
+    {
+     "key": "C",
+     "text": "Notify the provider and arrange support for possible depression"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to try harder to bond with her baby"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Feelings lasting over 2 weeks that affect attachment suggest postpartum depression; the nurse notifies the provider and initiates a social work consult.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "blues pass in 2 weeks"
+    },
+    {
+     "key": "B",
+     "rationale": "she needs help now"
+    },
+    {
+     "key": "D",
+     "rationale": "blame does not help"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.910",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Emotional adjustment after birth and how to support it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-a-5",
+ "questions": [
+  {
+   "id": "Q-NP2-0083",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A breastfed 4-day-old is yellow and feeds poorly. His grandmother wants to give him water between feeds to wash out the yellow. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breastfeed about every 2 hours and add formula only as needed"
+    },
+    {
+     "key": "B",
+     "text": "Give water between feeds to wash out the yellow"
+    },
+    {
+     "key": "C",
+     "text": "Stop breastfeeding until the yellow colour has faded"
+    },
+    {
+     "key": "D",
+     "text": "Give sugar water in place of some milk feeds"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Early breastfeeding jaundice comes from too little milk; frequent feeds about every 2 hours, with formula supplement only if needed, help clear bilirubin.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "water adds no calories and displaces milk"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping breastfeeding worsens intake"
+    },
+    {
+     "key": "D",
+     "rationale": "sugar water does not replace milk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1082, p.1081",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newborn jaundice 1: normal versus dangerous",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0084",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In the newborn unit of a provincial hospital, Nurse Ana has four babies under phototherapy. Which baby does she attend to first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A baby wearing only a diaper and eye cover"
+    },
+    {
+     "key": "B",
+     "text": "A baby out of the lights for a feed at the 2-hour check"
+    },
+    {
+     "key": "C",
+     "text": "A baby having a feed with eye cover off for eye contact"
+    },
+    {
+     "key": "D",
+     "text": "A baby whose eye cover has slipped off"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Eye protection must be on during phototherapy; covers may come off for feeds and contact but are replaced when the baby goes back under the lights.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a diaper and eye cover is the correct set-up"
+    },
+    {
+     "key": "B",
+     "rationale": "brief breaks for feeds are planned"
+    },
+    {
+     "key": "C",
+     "rationale": "covers may be removed during holding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1083",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newborn jaundice 2: phototherapy and nursing care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0378",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy teaches a mother about newborn jaundice before discharge. Which statement by the mother shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yellow skin that first shows on day 3 always means a serious liver disease"
+    },
+    {
+     "key": "B",
+     "text": "I should wait two weeks before reporting any yellow colour"
+    },
+    {
+     "key": "C",
+     "text": "Yellow eyes are normal at any age"
+    },
+    {
+     "key": "D",
+     "text": "Yellow skin on the first day of life needs a doctor at once"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Jaundice in the first 24 hours is a danger sign; normal jaundice appears after the first day.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "day-3 jaundice is often physiologic"
+    },
+    {
+     "key": "B",
+     "rationale": "early jaundice must not wait"
+    },
+    {
+     "key": "C",
+     "rationale": "yellow palms and soles at any age are danger signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Maternal and Newborn Care For…, 2022",
+     "page": "p.13",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1081",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newborn jaundice 1: normal versus dangerous",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0379",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A jaundiced baby is starting phototherapy in an incubator. Which action is the priority for the treatment to work?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dress the baby in a light shirt to prevent chilling"
+    },
+    {
+     "key": "B",
+     "text": "Keep the baby under the lights through every feed"
+    },
+    {
+     "key": "C",
+     "text": "Expose the skin, leaving only a diaper and eye cover"
+    },
+    {
+     "key": "D",
+     "text": "Cover the baby with a blanket while asleep"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Phototherapy works on exposed skin, so the baby wears no more than a diaper and eye protection; temperature and feeds every 2 hours are also monitored.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clothing blocks the light"
+    },
+    {
+     "key": "B",
+     "rationale": "brief feeding breaks are part of care"
+    },
+    {
+     "key": "D",
+     "rationale": "a blanket blocks the light"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1083",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newborn jaundice 2: phototherapy and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0396",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A term newborn becomes yellow at 12 hours of age. How should the nurse classify this jaundice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Physiologic jaundice"
+    },
+    {
+     "key": "B",
+     "text": "Pathologic jaundice"
+    },
+    {
+     "key": "C",
+     "text": "Breastfeeding jaundice"
+    },
+    {
+     "key": "D",
+     "text": "Breast milk jaundice"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Jaundice that appears in the first 24 hours of life is pathologic (nonphysiologic) and needs prompt evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "physiologic jaundice appears after 24 hours"
+    },
+    {
+     "key": "C",
+     "rationale": "breastfeeding jaundice develops in the first week from low intake"
+    },
+    {
+     "key": "D",
+     "rationale": "breast milk jaundice starts after 5 to 7 days"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1081",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newborn jaundice 1: normal versus dangerous",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0397",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A serum bilirubin sample is due for a baby under phototherapy. What must the nurse do while the blood is collected?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the lights on so treatment is not missed"
+    },
+    {
+     "key": "B",
+     "text": "Turn the phototherapy lights off"
+    },
+    {
+     "key": "C",
+     "text": "Shine the lights on the heel to find the vein"
+    },
+    {
+     "key": "D",
+     "text": "Remove the eye cover during the draw"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Phototherapy is turned off during blood collection for bilirubin because light breaks down bilirubin in the sample.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "light alters the bilirubin result"
+    },
+    {
+     "key": "C",
+     "rationale": "extra light on the heel alters the sample"
+    },
+    {
+     "key": "D",
+     "rationale": "the eye cover issue is separate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1083",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newborn jaundice 2: phototherapy and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

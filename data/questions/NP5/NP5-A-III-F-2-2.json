@@ -1,0 +1,114 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-F-2-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0177",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should a person with suspected stroke in the ER get nothing by mouth at first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Swallowing may be impaired, risking aspiration"
+    },
+    {
+     "key": "B",
+     "text": "Eating makes the stroke spread"
+    },
+    {
+     "key": "C",
+     "text": "Food raises the blood pressure too much"
+    },
+    {
+     "key": "D",
+     "text": "The person will be too tired to chew"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A person suspected of stroke is made nothing by mouth because dysphagia is a major stroke impairment, and swallowing is screened before any food, fluid or medicine is given.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "the risk is aspiration"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke in the emergency room",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0751",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Remy, 74, has sudden weakness on one side. Her glucose has not been checked yet. Which step should the nurse report as needed before stroke treatment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A urine test, since infection can cause weakness on one side"
+    },
+    {
+     "key": "B",
+     "text": "A sugar check, as low sugar can look the same"
+    },
+    {
+     "key": "C",
+     "text": "A cholesterol test, since it decides treatment today"
+    },
+    {
+     "key": "D",
+     "text": "A chest X-ray, since pneumonia often causes one-sided weakness"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The WHO guide notes that one-sided weakness suggests stroke but hypoglycaemia can present the same way, and a US text says to rule out low sugar before clot-dissolving treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the first check"
+    },
+    {
+     "key": "C",
+     "rationale": "it does not"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.130",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Stroke in the emergency room",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-4-o",
+ "questions": [
+  {
+   "id": "Q-NP2-0727",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-o",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman in labour received an IV opioid. The nurse has checked her vital signs. What should she teach the team about the birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Opioids given to the mother do not reach the baby at all"
+    },
+    {
+     "key": "B",
+     "text": "The baby will need no special checks after the birth"
+    },
+    {
+     "key": "C",
+     "text": "The baby may breathe slowly if born soon after; have naloxone ready"
+    },
+    {
+     "key": "D",
+     "text": "The mother may walk alone to the toilet right after the dose"
+    }
+   ],
+   "answer": "C",
+   "rationale": "All analgesics cross the placenta; if the fetus is born while the drug is circulating, it can have depressed respirations; naloxone is the antidote.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "opioids cross the placenta"
+    },
+    {
+     "key": "B",
+     "rationale": "the baby needs checks"
+    },
+    {
+     "key": "D",
+     "rationale": "walking alone risks a fall"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.767, p.769",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pain relief in labor 1: medicines by injection and by breathing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0729",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-o",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After an epidural, a woman's BP falls and the baby's heart shows late decelerations. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low BP from the epidural is reducing blood flow to the baby"
+    },
+    {
+     "key": "B",
+     "text": "A normal effect of the epidural that needs no action at all"
+    },
+    {
+     "key": "C",
+     "text": "A sign that the baby is now ready to be born"
+    },
+    {
+     "key": "D",
+     "text": "A sign that the epidural is not working for her pain"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hypotension is a side effect of epidural; it can reduce uteroplacental perfusion, causing late decelerations and bradycardia.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it needs action"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not a sign of birth"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not epidural failure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.772",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pain relief in labor 2: epidural and spinal anaesthesia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0730",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-o",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is an IV fluid bolus given before an epidural?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To speed up the labour contractions"
+    },
+    {
+     "key": "B",
+     "text": "To numb the back"
+    },
+    {
+     "key": "C",
+     "text": "To fill the bladder"
+    },
+    {
+     "key": "D",
+     "text": "To help prevent low blood pressure"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Because hypotension is a side effect of epidural anaesthesia, an IV fluid bolus is started before insertion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluids do not speed labour"
+    },
+    {
+     "key": "B",
+     "rationale": "the anaesthetic numbs"
+    },
+    {
+     "key": "C",
+     "rationale": "a full bladder is not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.771",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pain relief in labor 2: epidural and spinal anaesthesia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0731",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-o",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a common side effect of epidural anaesthesia that the nurse watches for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "High fever and chills"
+    },
+    {
+     "key": "B",
+     "text": "Fast labour"
+    },
+    {
+     "key": "C",
+     "text": "Low blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "Heavy vomiting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypotension is a common side effect of epidural anaesthesia; the nurse also monitors for urinary retention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fever is not the main effect"
+    },
+    {
+     "key": "B",
+     "rationale": "labour may slow"
+    },
+    {
+     "key": "D",
+     "rationale": "vomiting is not the main effect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.771",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pain relief in labor 2: epidural and spinal anaesthesia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0732",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-o",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After an epidural, a woman's BP has dropped. The IV bolus was given but her BP is still low. What should the nurse anticipate as ordered?",
+   "options": [
+    {
+     "key": "A",
+     "text": "More oxytocin to speed up the birth of the baby"
+    },
+    {
+     "key": "B",
+     "text": "A vasopressor such as ephedrine to raise the BP"
+    },
+    {
+     "key": "C",
+     "text": "A sedative so that she can sleep through labour"
+    },
+    {
+     "key": "D",
+     "text": "Stopping all monitoring until her BP rises"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Ephedrine, a vasopressor, can be given as ordered to increase BP if the IV bolus does not help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "oxytocin does not treat hypotension"
+    },
+    {
+     "key": "C",
+     "rationale": "sedatives worsen it"
+    },
+    {
+     "key": "D",
+     "rationale": "monitoring must continue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.772",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pain relief in labor 2: epidural and spinal anaesthesia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,767 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-1-4",
+ "questions": [
+  {
+   "id": "Q-NP3-0053",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How is the first sore of syphilis different from genital herpes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The syphilis sore is painless"
+    },
+    {
+     "key": "B",
+     "text": "The syphilis sore is full of fluid"
+    },
+    {
+     "key": "C",
+     "text": "The syphilis sore never heals"
+    },
+    {
+     "key": "D",
+     "text": "The syphilis sore appears only on the hands"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Syphilis begins with a chancre, a painless sore that heals on its own; genital herpes causes painful fluid-filled vesicles.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that describes herpes"
+    },
+    {
+     "key": "C",
+     "rationale": "it heals on its own"
+    },
+    {
+     "key": "D",
+     "rationale": "it appears where the germ entered"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.857",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sexually transmitted infections 2: ulcer syndromes (syphilis, herpes)",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0059",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Dina, 42, is taking antibiotics for an STI. She feels better after two days and wants to stop. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop now since the symptoms are gone"
+    },
+    {
+     "key": "B",
+     "text": "Save the rest for her partner"
+    },
+    {
+     "key": "C",
+     "text": "Take the rest with alcohol to finish faster"
+    },
+    {
+     "key": "D",
+     "text": "Finish the whole course as prescribed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Patients are taught to take medicines as directed and complete treatment, and treating partners is part of STI care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the course should be finished"
+    },
+    {
+     "key": "B",
+     "rationale": "partners need their own treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.409",
+     "origin": "us_open"
+    },
+    {
+     "name": "Sexually Transmitted Infections (fact sheet), WHO",
+     "page": "p.5",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Antiviral and antibiotic medicines in these infections: nursing points",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0064",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gina sees four clients at the social hygiene clinic. Which client needs her attention first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man asking about condom use"
+    },
+    {
+     "key": "B",
+     "text": "A woman asking for a routine test"
+    },
+    {
+     "key": "C",
+     "text": "A woman with discharge, lower belly pain and fever"
+    },
+    {
+     "key": "D",
+     "text": "A man with a healed cold sore"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Untreated chlamydia or gonorrhoea in women can lead to pelvic inflammatory disease; discharge with lower abdominal pain and fever needs prompt care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching can follow"
+    },
+    {
+     "key": "B",
+     "rationale": "routine in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.856",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sexually transmitted infections 1: discharge syndromes (gonorrhoea, chlamydia, trichomonas)",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0154",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do condoms not fully protect against syphilis and genital herpes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "These spread only through the air we breathe"
+    },
+    {
+     "key": "B",
+     "text": "Condoms are not made to stop these germs"
+    },
+    {
+     "key": "C",
+     "text": "These spread only through blood"
+    },
+    {
+     "key": "D",
+     "text": "They can cause sores the condom does not cover"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Condoms used correctly are highly effective but do not fully protect against STIs that cause extra-genital ulcers, such as syphilis or genital herpes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sexually Transmitted Infections (fact sheet), WHO",
+     "page": "p.3",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Teaching and counselling in sexually transmitted infections",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0165",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health teacher asks the nurse why HPV matters so much. Which link should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "HPV causes tuberculosis of the lungs"
+    },
+    {
+     "key": "B",
+     "text": "HPV causes diabetes in adults"
+    },
+    {
+     "key": "C",
+     "text": "HPV causes heart attacks in women"
+    },
+    {
+     "key": "D",
+     "text": "Some types can cause cervical cancer"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Most HPV types cause no symptoms, some cause genital warts, and the most severe types can cause cancers of the cervix, vagina or anus.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not linked"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not linked"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not linked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.857",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sexually transmitted infections 3: warts and HPV",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0258",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Fely, 84, lives in a care home and is admitted for a hip fracture. Her daughter asks why the nurse is so careful about infection. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Older adults' defences weaken, so infections take hold more easily"
+    },
+    {
+     "key": "B",
+     "text": "Older adults get infections only from their own skin"
+    },
+    {
+     "key": "C",
+     "text": "Hip fractures lead to an infection in the blood"
+    },
+    {
+     "key": "D",
+     "text": "Care homes keep older adults free of all germs"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Older adults are at higher risk of infection because their immune system is less effective and many live in facilities with close contact with others.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they also catch infections from others"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not a stated fact"
+    },
+    {
+     "key": "D",
+     "rationale": "close contact raises risk there"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.951",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infection in the hospital patient: who is at risk and how it is recognised",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0260",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 32, had a painless genital sore that healed. Now he has fever, sore throat and a rash on his palms and soles. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reassure him that the rash will heal alone"
+    },
+    {
+     "key": "B",
+     "text": "Apply a steroid cream to the rash"
+    },
+    {
+     "key": "C",
+     "text": "Tell him it is an allergy to soap"
+    },
+    {
+     "key": "D",
+     "text": "Avoid touching the rash bare-handed; report it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In secondary syphilis, flu-like symptoms and a rash on the palms and soles appear; the lesions are highly contagious and are not touched with bare hands.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a sign of secondary syphilis"
+    },
+    {
+     "key": "B",
+     "rationale": "not the first action"
+    },
+    {
+     "key": "C",
+     "rationale": "not the picture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.858",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sexually transmitted infections 2: ulcer syndromes (syphilis, herpes)",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0266",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Edgar, 36, on HIV treatment for six months, keeps a pill diary. Which finding shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His viral load is now undetectable"
+    },
+    {
+     "key": "B",
+     "text": "He skips doses on weekends"
+    },
+    {
+     "key": "C",
+     "text": "He stopped his pills when he felt well"
+    },
+    {
+     "key": "D",
+     "text": "He has frequent new infections"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Taking ART consistently suppresses the virus; an undetectable viral load also means HIV is not passed sexually (U=U).",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "missed doses are dangerous"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping is harmful"
+    },
+    {
+     "key": "D",
+     "rationale": "this shows poor control"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.321",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Antiviral and antibiotic medicines in these infections: nursing points",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0522",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 25, has a yellow discharge from the penis and pain when urinating. How should the nurse interpret these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of a simple bladder stone"
+    },
+    {
+     "key": "B",
+     "text": "Signs of gonorrhoea or chlamydia"
+    },
+    {
+     "key": "C",
+     "text": "Signs of genital herpes"
+    },
+    {
+     "key": "D",
+     "text": "Normal findings after exercise"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In men, chlamydia and gonorrhoea may cause a white, yellow or green discharge from the penis and painful urination.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the picture is an STI"
+    },
+    {
+     "key": "C",
+     "rationale": "herpes causes painful blisters"
+    },
+    {
+     "key": "D",
+     "rationale": "these are not normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.856",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sexually transmitted infections 1: discharge syndromes (gonorrhoea, chlamydia, trichomonas)",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0523",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ate Liza, 27, was treated for an STI, and her partner was also treated. Which finding shows the plan to prevent reinfection is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She was treated but her partner was not"
+    },
+    {
+     "key": "B",
+     "text": "She stopped using condoms after one dose"
+    },
+    {
+     "key": "C",
+     "text": "Both finished treatment before resuming sex"
+    },
+    {
+     "key": "D",
+     "text": "She has a new partner each month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "To interrupt transmission and prevent reinfection, treating sexual partners is an important part of STI case management.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "partners are treated"
+    },
+    {
+     "key": "B",
+     "rationale": "condoms protect in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "more partners raise risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sexually Transmitted Infections (fact sheet), WHO",
+     "page": "p.5",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Sexually transmitted infections 2: ulcer syndromes (syphilis, herpes)",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0525",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a women's health day in her town, Ana, 32, asks how she can protect herself from cancer of the cervix. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain regular screening tests for women her age"
+    },
+    {
+     "key": "B",
+     "text": "Advise her to wait for symptoms"
+    },
+    {
+     "key": "C",
+     "text": "Advise yearly antibiotics"
+    },
+    {
+     "key": "D",
+     "text": "Tell her only older women need checks"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH Omnibus guideline screens women aged 30 to 65 for cervical cancer with cytology or HPV testing at set intervals.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "early disease may have no symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "antibiotics do not prevent it"
+    },
+    {
+     "key": "D",
+     "rationale": "screening starts at a set age"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.83",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Sexually transmitted infections 3: warts and HPV",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0526",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 28, is diagnosed with an STI at the clinic. He is embarrassed and wants to keep it from his partner. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Agree to keep it secret and say nothing more"
+    },
+    {
+     "key": "B",
+     "text": "Tell his partner directly without his consent"
+    },
+    {
+     "key": "C",
+     "text": "Tell him the infection will clear by itself"
+    },
+    {
+     "key": "D",
+     "text": "Explain why his partner also needs treatment"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Treating sexual partners is an important part of STI case management, to interrupt transmission and prevent reinfection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "partner treatment prevents reinfection"
+    },
+    {
+     "key": "B",
+     "rationale": "consent is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "treatment is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sexually Transmitted Infections (fact sheet), WHO",
+     "page": "p.5",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Teaching and counselling in sexually transmitted infections",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0528",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother asks if the HPV vaccine is a safe way to protect her daughter. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Safe and highly effective HPV vaccines are available"
+    },
+    {
+     "key": "B",
+     "text": "HPV vaccines work only after infection starts"
+    },
+    {
+     "key": "C",
+     "text": "HPV vaccines cause cervical cancer"
+    },
+    {
+     "key": "D",
+     "text": "No vaccine exists for any STI"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO notes that safe and highly effective vaccines are available for two viral STIs, hepatitis B and HPV.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they protect before exposure"
+    },
+    {
+     "key": "C",
+     "rationale": "they prevent it"
+    },
+    {
+     "key": "D",
+     "rationale": "vaccines exist for HPV and hepatitis B"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sexually Transmitted Infections (fact sheet), WHO",
+     "page": "p.3",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Sexually transmitted infections 3: warts and HPV",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0779",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At an outreach clinic, Nurse Mae reviews four clients with STI concerns. Whom should she see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man asking how to use condoms"
+    },
+    {
+     "key": "B",
+     "text": "A woman who wants a repeat test after treatment"
+    },
+    {
+     "key": "C",
+     "text": "A man asking about the HPV vaccine"
+    },
+    {
+     "key": "D",
+     "text": "A woman with vaginal discharge and pelvic pain since yesterday"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Chlamydia and gonorrhoea in women can mimic urinary infection with discharge and lower abdominal pain, and untreated infection can lead to PID.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching can wait briefly"
+    },
+    {
+     "key": "B",
+     "rationale": "routine in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching can follow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.856",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sexually transmitted infections 1: discharge syndromes (gonorrhoea, chlamydia, trichomonas)",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

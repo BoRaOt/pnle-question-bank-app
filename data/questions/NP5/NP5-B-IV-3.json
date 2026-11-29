@@ -1,0 +1,492 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-IV-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0098",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tess Uy, 61, is due for hemodialysis this morning and has a scheduled blood pressure medicine. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check whether the medicine is to be held before dialysis"
+    },
+    {
+     "key": "B",
+     "text": "Give it through the fistula"
+    },
+    {
+     "key": "C",
+     "text": "Double the dose to protect her from high pressure during dialysis"
+    },
+    {
+     "key": "D",
+     "text": "Give the medicine as usual without checking"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses need to know which medicines should be held before dialysis because they will be removed by dialysis or may cause hypotension.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the fistula is only for dialysis"
+    },
+    {
+     "key": "C",
+     "rationale": "this risks harm"
+    },
+    {
+     "key": "D",
+     "rationale": "it may need holding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1019",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The dialysis machine 2: nursing care before, during and after",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0198",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Andy Go, 63, in the ICU, needs dialysis but his blood pressure is unstable. Which type of dialysis should the nurse expect to be used?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hemodialysis three times a week, run as fast as possible"
+    },
+    {
+     "key": "B",
+     "text": "Continuous renal replacement therapy, which removes fluid slowly"
+    },
+    {
+     "key": "C",
+     "text": "No dialysis until his pressure is normal for a week"
+    },
+    {
+     "key": "D",
+     "text": "Peritoneal dialysis done at home by his family each night"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When the blood pressure is unstable, continuous renal replacement therapy may be chosen because it removes fluid and wastes more gradually.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rapid shifts are poorly tolerated"
+    },
+    {
+     "key": "C",
+     "rationale": "therapy can start"
+    },
+    {
+     "key": "D",
+     "rationale": "he is in the ICU"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1019",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The dialysis machine 1: how blood is cleaned",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0297",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are daily weights ordered for a person receiving dialysis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weight is a key guide to fluid balance"
+    },
+    {
+     "key": "B",
+     "text": "Weight decides the dialysis machine model"
+    },
+    {
+     "key": "C",
+     "text": "Weight is checked only for the record"
+    },
+    {
+     "key": "D",
+     "text": "Weight shows how well the person is eating only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Weight is watched closely because it reflects fluid balance, and daily weights are commonly prescribed for people receiving dialysis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "it guides care"
+    },
+    {
+     "key": "D",
+     "rationale": "it shows fluid balance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1022",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The dialysis machine 2: nursing care before, during and after",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0781",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Gina, 58, has a new arteriovenous fistula in her left arm for dialysis. What should the nurse do first when planning her care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take her blood pressure on the left arm to check the fistula"
+    },
+    {
+     "key": "B",
+     "text": "Avoid blood pressure checks and blood draws on that arm"
+    },
+    {
+     "key": "C",
+     "text": "Flush the fistula with saline between treatments"
+    },
+    {
+     "key": "D",
+     "text": "Use the fistula for routine blood tests"
+    }
+   ],
+   "answer": "B",
+   "rationale": "To protect the fistula, blood pressure measurements, blood draws and other procedures that constrict blood flow in that arm are avoided, and the fistula is used only for dialysis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is avoided"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not flushed"
+    },
+    {
+     "key": "D",
+     "rationale": "it is only for dialysis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1030",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The dialysis machine 1: how blood is cleaned",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0783",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Romy, 70, has had dialysis for a month. Which finding shows that his fistula care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No redness, with a thrill and bruit present"
+    },
+    {
+     "key": "B",
+     "text": "The site is red and warm"
+    },
+    {
+     "key": "C",
+     "text": "His blood pressure is taken on that arm each day"
+    },
+    {
+     "key": "D",
+     "text": "No thrill can be felt"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The person is taught to wash the site gently, check it daily for redness and infection, and the fistula's patency is shown by a thrill and bruit.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this suggests infection"
+    },
+    {
+     "key": "C",
+     "rationale": "this harms the fistula"
+    },
+    {
+     "key": "D",
+     "rationale": "this suggests poor flow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1030",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The dialysis machine 2: nursing care before, during and after",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0786",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nora, 64, finishes dialysis and her potassium result is high. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her bananas to settle her stomach"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it since dialysis fixes all electrolytes"
+    },
+    {
+     "key": "C",
+     "text": "Record it and wait for tomorrow's result before acting"
+    },
+    {
+     "key": "D",
+     "text": "Report the abnormal level to the provider promptly"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Electrolytes such as potassium, sodium, calcium, phosphorus and magnesium are monitored closely in dialysis, and abnormal results are reported to the provider without delay.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are high in potassium"
+    },
+    {
+     "key": "B",
+     "rationale": "levels are monitored"
+    },
+    {
+     "key": "C",
+     "rationale": "it needs prompt reporting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1022",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The dialysis machine 2: nursing care before, during and after",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0795",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 67, on hemodialysis, has a fistula. The nurse cannot feel a vibration or hear a whooshing sound over it today. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record it as normal for a fistula"
+    },
+    {
+     "key": "B",
+     "text": "Report it at once, since the fistula may not be working"
+    },
+    {
+     "key": "C",
+     "text": "Wait until his next dialysis session to check it again"
+    },
+    {
+     "key": "D",
+     "text": "Massage the arm hard to restart flow"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The presence of a thrill and bruit shows the fistula has adequate blood flow and is functioning, so their absence is reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these signs show flow"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs action now"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1030",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The dialysis machine 1: how blood is cleaned",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0796",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Sol Tan, 59, on hemodialysis, asks if he should take all his usual medicines before his session. Which nursing point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He should stop all medicines while on dialysis"
+    },
+    {
+     "key": "B",
+     "text": "Dialysis has no effect on any medicine"
+    },
+    {
+     "key": "C",
+     "text": "Some may be held, as dialysis can remove them"
+    },
+    {
+     "key": "D",
+     "text": "All medicines must always be taken right before dialysis"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Some medicines are held before dialysis since the treatment removes them or they may drop the blood pressure, so the nurse checks each one with the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is many continue"
+    },
+    {
+     "key": "B",
+     "rationale": "some are removed"
+    },
+    {
+     "key": "D",
+     "rationale": "some are held"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1019",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The dialysis machine 2: nursing care before, during and after",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0840",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does hemodialysis clean the blood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Medicines are given to make the kidneys work harder"
+    },
+    {
+     "key": "B",
+     "text": "A new kidney is placed in the body"
+    },
+    {
+     "key": "C",
+     "text": "Blood runs through a dialyzer outside the body"
+    },
+    {
+     "key": "D",
+     "text": "Fluid is put into the abdomen and drained out"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hemodialysis uses a dialyzer, an artificial kidney machine: blood is removed through a catheter or fistula, pumped through the dialyzer, which takes out wastes and extra fluid, then sent back.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not dialysis"
+    },
+    {
+     "key": "B",
+     "rationale": "that is a transplant"
+    },
+    {
+     "key": "D",
+     "rationale": "that is peritoneal dialysis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1019",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The dialysis machine 1: how blood is cleaned",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

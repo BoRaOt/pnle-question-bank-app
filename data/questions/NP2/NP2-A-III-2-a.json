@@ -1,0 +1,384 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-III-2-a",
+ "questions": [
+  {
+   "id": "Q-NP2-0018",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-a",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is a main aim of nursing care in the puerperium?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To keep the mother in bed for six weeks to rest and heal"
+    },
+    {
+     "key": "B",
+     "text": "To assess the mother's body and mood, and to teach her family"
+    },
+    {
+     "key": "C",
+     "text": "To take over all care of the baby until the mother is well"
+    },
+    {
+     "key": "D",
+     "text": "To limit family visits so the mother can sleep and recover"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Postpartum nursing involves physical and psychosocial assessments and postpartum education, considering cultural expectations of parenting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "early walking is encouraged"
+    },
+    {
+     "key": "C",
+     "rationale": "parents learn to care"
+    },
+    {
+     "key": "D",
+     "rationale": "family support helps"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.893",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The aims of nursing care in the puerperium",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0021",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four mothers call the health centre a week after birth. Who should go to the hospital at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A mother with sore nipples while feeding"
+    },
+    {
+     "key": "B",
+     "text": "A mother with yellow-white lochia on day 7 after birth"
+    },
+    {
+     "key": "C",
+     "text": "A mother with calf pain and shortness of breath"
+    },
+    {
+     "key": "D",
+     "text": "A mother who feels tired and sleeps poorly"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Calf pain, redness or swelling with shortness of breath or chest pain is a danger sign needing immediate care; the others are not.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sore nipples need care soon"
+    },
+    {
+     "key": "B",
+     "rationale": "lochia alba is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "fatigue is common"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.91",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Going home: teaching, danger signs and follow-up visits",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0222",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae has four mothers on a postpartum ward this shift. Who needs her attention first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A mother whose pad is soaked in less than an hour"
+    },
+    {
+     "key": "B",
+     "text": "A mother asking how to bathe her baby"
+    },
+    {
+     "key": "C",
+     "text": "A mother with mild cramps while breastfeeding"
+    },
+    {
+     "key": "D",
+     "text": "A mother on day 1 who wants to talk about her birth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Soaking a pad in under an hour is excessive and needs immediate assessment; cramps with feeds and wanting to talk are expected; teaching can follow.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "teaching can wait"
+    },
+    {
+     "key": "C",
+     "rationale": "cramps with feeds are expected"
+    },
+    {
+     "key": "D",
+     "rationale": "talking is expected in taking-in"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.900",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The aims of nursing care in the puerperium",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0635",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-a",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to WHO, when should a mother who gave birth in a facility have her final routine postnatal contact?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At 6 weeks after birth"
+    },
+    {
+     "key": "B",
+     "text": "At 2 weeks after birth"
+    },
+    {
+     "key": "C",
+     "text": "At 6 months after birth"
+    },
+    {
+     "key": "D",
+     "text": "At 1 year after birth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO lists routine contacts within 24 hours, on day 3, between days 7 and 14, and a final clinic visit at 6 weeks.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "2 weeks falls in the third contact"
+    },
+    {
+     "key": "C",
+     "rationale": "six months is too late"
+    },
+    {
+     "key": "D",
+     "rationale": "a year is too late"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.91",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Going home: teaching, danger signs and follow-up visits",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0636",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-a",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A lying-in clinic is planning breastfeeding support for the first weeks. Which plan best fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach feeding on a strict schedule of every four hours, day and night"
+    },
+    {
+     "key": "B",
+     "text": "Teach switching breasts every minute so both sides get a turn"
+    },
+    {
+     "key": "C",
+     "text": "Teach latch, feeding on demand, emptying one breast first, and hand expression"
+    },
+    {
+     "key": "D",
+     "text": "Teach giving water between feeds so the baby does not get thirsty"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Milk works by supply and demand; newborns feed about every 2 to 3 hours; emptying one breast before switching gives both foremilk and hindmilk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "feeds follow the baby"
+    },
+    {
+     "key": "B",
+     "rationale": "switching too fast misses hindmilk"
+    },
+    {
+     "key": "D",
+     "rationale": "breastmilk is enough"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.898",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breastfeeding in the first weeks: supply, sore nipples, engorgement",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0657",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before Ana goes home from the birthing clinic, the nurse reviews danger signs with her and her husband. Which teaching point fits WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait a week if bleeding gets heavier"
+    },
+    {
+     "key": "B",
+     "text": "Go at once if bleeding increases instead of decreasing"
+    },
+    {
+     "key": "C",
+     "text": "Fever with weakness can wait for the 6-week visit"
+    },
+    {
+     "key": "D",
+     "text": "Convulsions can be watched at home"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO: go immediately if bleeding increases rather than decreases, convulsions, fever and too weak to get out of bed, among others.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "heavier bleeding needs care now"
+    },
+    {
+     "key": "C",
+     "rationale": "fever with weakness needs care now"
+    },
+    {
+     "key": "D",
+     "rationale": "convulsions need care now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.91",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Going home: teaching, danger signs and follow-up visits",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0809",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-a",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea taught a mother when to seek care after birth. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will go to the health centre soon if my lochia smells foul"
+    },
+    {
+     "key": "B",
+     "text": "A foul smell from my lochia is normal"
+    },
+    {
+     "key": "C",
+     "text": "I will wait for my 6-week visit if my breast is red and sore"
+    },
+    {
+     "key": "D",
+     "text": "I can ignore pain on passing urine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO: go to the health centre as soon as possible for foul-smelling lochia, red tender breasts or sore nipples, and pain on passing urine.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "foul lochia is not normal"
+    },
+    {
+     "key": "C",
+     "rationale": "red sore breasts need care soon"
+    },
+    {
+     "key": "D",
+     "rationale": "pain on voiding needs care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.91",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Going home: teaching, danger signs and follow-up visits",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-7-a",
+ "questions": [
+  {
+   "id": "Q-NP2-0011",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-7-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy is caring for a woman who has just entered the active phase in a district hospital. What should she do first with the partograph?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until the birth to fill it in"
+    },
+    {
+     "key": "B",
+     "text": "Start plotting labour progress on it"
+    },
+    {
+     "key": "C",
+     "text": "Use it only if a problem appears"
+    },
+    {
+     "key": "D",
+     "text": "Give it to the woman to fill in"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Progress of the first stage is plotted on a partograph once the woman enters the active phase; the Philippine guideline recommends its routine use.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is filled in during labour"
+    },
+    {
+     "key": "C",
+     "rationale": "it is used routinely"
+    },
+    {
+     "key": "D",
+     "rationale": "staff record it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.113",
+     "origin": "who"
+    },
+    {
+     "name": "Intrapartum and Immediate Postpartum Care Guidelines, DOH and POGS, 2012",
+     "page": "p.26",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The partograph 1: what goes on it",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0110",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-7-a",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the purpose of the alert line on the partograph?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To flag slower progress so the woman is reassessed early"
+    },
+    {
+     "key": "B",
+     "text": "To show the hour when the baby will be born"
+    },
+    {
+     "key": "C",
+     "text": "To mark the time the waters broke"
+    },
+    {
+     "key": "D",
+     "text": "To show the mother's blood pressure"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When the plot passes to the right of the alert line, the woman is reassessed, referral is considered and monitoring increases.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it does not predict birth time"
+    },
+    {
+     "key": "C",
+     "rationale": "rupture time is recorded separately"
+    },
+    {
+     "key": "D",
+     "rationale": "BP is charted separately"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.72",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The partograph 2: alert line, action line and what to do",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0601",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-7-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A new nurse asks what is recorded on the partograph. What should the senior nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The time of birth and the baby's weight"
+    },
+    {
+     "key": "B",
+     "text": "The mother's blood pressure and her weight"
+    },
+    {
+     "key": "C",
+     "text": "The medicines given to her after the birth"
+    },
+    {
+     "key": "D",
+     "text": "The baby's condition, labour progress and the mother's condition"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The partograph records client information, fetal heart rate, amniotic fluid, moulding, cervical dilatation, descent, contractions, drugs, pulse, blood pressure, temperature and urine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it records much more than birth time"
+    },
+    {
+     "key": "B",
+     "rationale": "it records more than BP"
+    },
+    {
+     "key": "C",
+     "rationale": "it covers labour, not after"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.115",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The partograph 1: what goes on it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0603",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-7-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a birthing home far from the hospital, a woman's partograph has crossed to the right of the alert line. Referral will take a long time. What should the midwife do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until the plot crosses the action line, then refer"
+    },
+    {
+     "key": "B",
+     "text": "Wait until morning, then decide"
+    },
+    {
+     "key": "C",
+     "text": "Refer her now without waiting for the action line"
+    },
+    {
+     "key": "D",
+     "text": "Start pushing to finish the labour"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO: if referral takes a long time, refer immediately and do not wait to cross the action line.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting delays care"
+    },
+    {
+     "key": "B",
+     "rationale": "delay is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "pushing before full dilatation is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.72",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The partograph 2: alert line, action line and what to do",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0606",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-7-a",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Abby leads a team at a district hospital that is reviewing its labour tools this year. Which plan reflects WHO's newer guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop charting labour and rely on staff memory"
+    },
+    {
+     "key": "B",
+     "text": "Learn the WHO Labour Care Guide, which builds on the old partograph"
+    },
+    {
+     "key": "C",
+     "text": "Keep a fixed hourly rate as the sole test of normal progress"
+    },
+    {
+     "key": "D",
+     "text": "Use the labour chart for women with problems and skip the rest"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO revised the partograph into the Labour Care Guide to monitor women and babies and support shared decisions; a fixed 1 cm per hour rate alone is no longer used to judge normal progress.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "charting continues for every woman"
+    },
+    {
+     "key": "C",
+     "rationale": "a fixed rate alone is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "all women in labour are monitored"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Labour Care Guide: User's Manual, 2021",
+     "page": "p.9",
+     "origin": "who"
+    },
+    {
+     "name": "WHO Recommendations: Intrapartum Care for a Positive…, 2018",
+     "page": "p.12",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The partograph 2: alert line, action line and what to do",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0622",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-7-a",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit midwife is setting up how her team monitors labour. Which plan best fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chart the baby's heart, contractions, cervix and the mother's signs on the partograph"
+    },
+    {
+     "key": "B",
+     "text": "Keep the notes in her head and write them up after the birth"
+    },
+    {
+     "key": "C",
+     "text": "Chart only the cervix at the end of labour"
+    },
+    {
+     "key": "D",
+     "text": "Chart only when the doctor visits"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Findings are recorded regularly in the labour record and partograph, including fetal heart rate, contractions, dilatation and maternal signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "memory is unreliable"
+    },
+    {
+     "key": "C",
+     "rationale": "charting is ongoing"
+    },
+    {
+     "key": "D",
+     "rationale": "charting does not wait for the doctor"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.72",
+     "origin": "who"
+    },
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.115",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The partograph 1: what goes on it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0808",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-7-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The midwife reviews a woman's partograph and sees meconium-stained fluid recorded at the last exam. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ignore it, since fluid colour is not on the chart"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the birth before telling anyone"
+    },
+    {
+     "key": "C",
+     "text": "Record it and stop checking the fetal heart"
+    },
+    {
+     "key": "D",
+     "text": "Report it and watch the baby's heart closely"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Amniotic fluid colour is recorded on the partograph at each exam; meconium staining shows the fetus passed stool and is a reason to monitor closely and report.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluid colour is charted"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting delays action"
+    },
+    {
+     "key": "C",
+     "rationale": "the fetal heart is still checked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.116",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.979",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The partograph 1: what goes on it",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

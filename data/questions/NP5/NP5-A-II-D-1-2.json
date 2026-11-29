@@ -1,0 +1,114 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-D-1-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0577",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-1-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy taught mindfulness to Rosa, 32, with anxiety. Which statement by Rosa shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I only do it when I take my pills.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I notice my thoughts without judging.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I try to push my worries out of my mind.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I think about the future to plan for every problem.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "Mindfulness is present-centred, nonjudgmental awareness in which each thought or feeling is acknowledged and accepted, and it helps with stress, anxiety and depression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a practice on its own"
+    },
+    {
+     "key": "C",
+     "rationale": "mindfulness accepts thoughts"
+    },
+    {
+     "key": "D",
+     "rationale": "mindfulness is present-centred"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.83",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Complementary and alternative therapies, and the Philippine law on traditional medicine",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0590",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When a nurse supports a client's use of traditional remedies, what must the nurse also do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell the client to stop all traditional care"
+    },
+    {
+     "key": "B",
+     "text": "Ask about all herbs and remedies used"
+    },
+    {
+     "key": "C",
+     "text": "Ignore the remedies"
+    },
+    {
+     "key": "D",
+     "text": "Report the healer to the police"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nurses allow traditional remedies where possible but gather a thorough history of medicines, herbs, plants and foods to avoid interactions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "traditional remedies can be included"
+    },
+    {
+     "key": "C",
+     "rationale": "they may interact with medicines"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.241",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Complementary and alternative therapies, and the Philippine law on traditional medicine",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

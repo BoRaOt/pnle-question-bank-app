@@ -1,0 +1,2142 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-1-1",
+ "questions": [
+  {
+   "id": "Q-NP4-0051",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which three areas does the Glasgow Coma Scale score?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eye opening, verbal response and motor response"
+    },
+    {
+     "key": "B",
+     "text": "Pupil size, eye opening and motor response"
+    },
+    {
+     "key": "C",
+     "text": "Orientation, memory and mood"
+    },
+    {
+     "key": "D",
+     "text": "Pulse, blood pressure and breathing pattern"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The Glasgow Coma Scale adds scores for eye opening, verbal response and motor response to rate the level of consciousness.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pupils are checked in the neuro exam but are not scored"
+    },
+    {
+     "key": "C",
+     "rationale": "these are mental status items, not coma scale areas"
+    },
+    {
+     "key": "D",
+     "rationale": "these are vital signs watched for rising skull pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1131",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the nervous system at the bedside",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0054",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which statement best explains why nerve signals slow down in multiple sclerosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Antibodies block the chemical signal where nerve meets muscle"
+    },
+    {
+     "key": "B",
+     "text": "Brain cells that make dopamine slowly die off"
+    },
+    {
+     "key": "C",
+     "text": "A blood clot cuts off blood supply to part of the brain"
+    },
+    {
+     "key": "D",
+     "text": "The fatty covering of the nerve fibres is destroyed and scarred"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In multiple sclerosis an immune attack destroys the myelin sheath around nerve fibres, scar lesions form, and nerve impulses travel poorly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this describes myasthenia gravis, not multiple sclerosis"
+    },
+    {
+     "key": "B",
+     "rationale": "this describes Parkinson's disease, a different illness"
+    },
+    {
+     "key": "C",
+     "rationale": "this describes an ischemic stroke, a sudden event"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1233",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.680",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis 1: what happens and how it shows",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0055",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 41, has heat-sensitive multiple sclerosis. After a long walk on a hot afternoon in Laguna, her leg weakness and blurred vision become worse. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Help her rest in a cool place and bring her body temperature down"
+    },
+    {
+     "key": "B",
+     "text": "Call an ambulance because she is having a new relapse"
+    },
+    {
+     "key": "C",
+     "text": "Give the corticosteroid that was ordered for relapses"
+    },
+    {
+     "key": "D",
+     "text": "Encourage her to finish the walk to build strength"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In heat-sensitive multiple sclerosis, symptoms may worsen for a while when body temperature rises after a warm setting or exercise; cooling is the first step.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a short heat-linked worsening is not the same as a relapse"
+    },
+    {
+     "key": "C",
+     "rationale": "relapse medicine is not the first step for heat effects"
+    },
+    {
+     "key": "D",
+     "rationale": "more exercise in the heat keeps her temperature up"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1243, p.1241",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis 2: living with it",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0056",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 72, is admitted to a ward in Tarlac with Parkinson's disease. He walks with short shuffling steps and leans forward. After recording these findings, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage him to walk faster to build his strength"
+    },
+    {
+     "key": "B",
+     "text": "Start fall precautions as agency policy states"
+    },
+    {
+     "key": "C",
+     "text": "Keep him on strict bed rest until discharge"
+    },
+    {
+     "key": "D",
+     "text": "Give his next medicine dose an hour early"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A forward-bent posture with a shuffling gait puts a client with Parkinson's disease at high risk for falls, so fall precautions are started.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "walking faster does not fix a shuffling gait"
+    },
+    {
+     "key": "C",
+     "rationale": "bed rest invites immobility problems such as pressure injury"
+    },
+    {
+     "key": "D",
+     "rationale": "doses are given on schedule, not early"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1175, p.1186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Parkinson's disease 1: the four main signs",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0057",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Villanueva, 68, with Parkinson's disease is starting selegiline, a monoamine oxidase inhibitor. Which foods should the nurse teach him to avoid?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fresh fish cooked at home"
+    },
+    {
+     "key": "B",
+     "text": "Boiled eggs and plain rice"
+    },
+    {
+     "key": "C",
+     "text": "Aged cheese and cured or smoked meats"
+    },
+    {
+     "key": "D",
+     "text": "Fresh fruit and green vegetables"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clients taking monoamine oxidase inhibitors avoid tyramine foods and drinks, such as cheese, aged, smoked or cured foods, beer and red wine, to prevent dangerous high blood pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fresh fish is not on the tyramine list"
+    },
+    {
+     "key": "B",
+     "rationale": "eggs and rice are not listed tyramine foods"
+    },
+    {
+     "key": "D",
+     "rationale": "fresh produce is not a listed tyramine food"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1183",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Parkinson's disease 2: medicines, safety, eating and moving",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0058",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Flores, 39, has myasthenia gravis. Her pyridostigmine is due at 7 a.m. and breakfast arrives at 8 a.m. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it with breakfast to protect her stomach"
+    },
+    {
+     "key": "B",
+     "text": "Hold it until her weakness becomes worse"
+    },
+    {
+     "key": "C",
+     "text": "Give it after breakfast so she eats first"
+    },
+    {
+     "key": "D",
+     "text": "Give it on time, about an hour before the meal"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Anticholinesterase medicines are given on time, because delay worsens weakness, and a dose about one hour before meals helps chewing and swallowing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "giving it with food misses the help with chewing"
+    },
+    {
+     "key": "B",
+     "rationale": "holding the dose lets weakness grow"
+    },
+    {
+     "key": "C",
+     "rationale": "after the meal is too late to help her eat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1253, p.1255",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Myasthenia gravis 1: weakness that worsens with use",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0059",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 44, has myasthenia gravis and a chest infection. She suddenly becomes much weaker, her cough is weak, and she cannot clear her secretions. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check her breathing and keep suction and airway equipment ready"
+    },
+    {
+     "key": "B",
+     "text": "Give her next pyridostigmine dose early"
+    },
+    {
+     "key": "C",
+     "text": "Offer sips of water to ease her throat"
+    },
+    {
+     "key": "D",
+     "text": "Send her for an edrophonium test"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Myasthenic crisis is an emergency with breathing failure from weak breathing muscles, so keeping breathing adequate comes first, with suction and emergency equipment at the bedside.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "more medicine first could cause cholinergic crisis"
+    },
+    {
+     "key": "C",
+     "rationale": "water risks aspiration with weak swallowing"
+    },
+    {
+     "key": "D",
+     "rationale": "testing waits until breathing is safe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1250, p.1254",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Myasthenia gravis 2: medicines and the two crises",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0060",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Sison, 48, has myasthenia gravis with drooping eyelids, and her eyes are dry and red by midday. After checking her eyes, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tape her eyelids fully open so she can see"
+    },
+    {
+     "key": "B",
+     "text": "Give artificial tears during the day as ordered"
+    },
+    {
+     "key": "C",
+     "text": "Place a warm heating pad over both closed eyes"
+    },
+    {
+     "key": "D",
+     "text": "Check whether she has a resting tremor of the hands"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Care in myasthenia gravis includes artificial tears during the day and an eye patch if needed to prevent damage to the cornea.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "taping the lids open dries the eyes further"
+    },
+    {
+     "key": "C",
+     "rationale": "heat is not the eye care described for this illness"
+    },
+    {
+     "key": "D",
+     "rationale": "a resting tremor belongs to Parkinson's disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1255",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The three degenerative diseases side by side",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0069",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dela Paz, 33, has taken phenytoin for epilepsy for a year. At a clinic in General Santos the nurse notes swollen gums, jerky eye movements and slurred speech. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Early signs of an ischemic stroke"
+    },
+    {
+     "key": "B",
+     "text": "Signs of a cholinergic crisis"
+    },
+    {
+     "key": "C",
+     "text": "Side effects of his seizure medicine"
+    },
+    {
+     "key": "D",
+     "text": "A flare of myasthenia gravis"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Gum enlargement, nystagmus and unclear speech are listed side effects of phenytoin, and some anti-seizure medicine levels are checked to prevent toxicity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stroke signs come on suddenly with one-sided weakness"
+    },
+    {
+     "key": "B",
+     "rationale": "cholinergic crisis follows too much cholinesterase inhibitor"
+    },
+    {
+     "key": "D",
+     "rationale": "myasthenia causes weakness that improves with rest"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1199, p.1198",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the nervous system: nursing points",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0264",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Garcia, 34, has relapsing-remitting multiple sclerosis. She is admitted with new weakness of both legs that began two days ago, and the provider orders a medicine to shorten this attack. Which medicine group does the nurse expect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A muscle relaxant such as baclofen"
+    },
+    {
+     "key": "B",
+     "text": "A corticosteroid"
+    },
+    {
+     "key": "C",
+     "text": "A bladder relaxant such as oxybutynin"
+    },
+    {
+     "key": "D",
+     "text": "An anticonvulsant such as carbamazepine"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In multiple sclerosis, corticosteroids are used to treat acute relapses and shorten their length by their anti-inflammatory effect.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "baclofen eases muscle spasticity, not an attack"
+    },
+    {
+     "key": "C",
+     "rationale": "oxybutynin is for bladder problems in this illness"
+    },
+    {
+     "key": "D",
+     "rationale": "carbamazepine is used for tingling and burning pain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1241",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis 1: what happens and how it shows",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0265",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 50, has multiple sclerosis with numb feet and is going home to Batangas. Which safety teaching is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use a heating pad on the feet at night for comfort"
+    },
+    {
+     "key": "B",
+     "text": "Stay in bed for most of the day to avoid falls"
+    },
+    {
+     "key": "C",
+     "text": "Test the bath water temperature and lower the water heater setting"
+    },
+    {
+     "key": "D",
+     "text": "Drink less water so he leaks less urine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Numb skin cannot feel heat, so the nurse teaches checking bath water and heating pads and lowering the water heater to prevent burns.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a heating pad on numb feet can burn them"
+    },
+    {
+     "key": "B",
+     "rationale": "staying in bed is the opposite of the advice to stay active"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids of 2,000 to 3,000 mL a day are advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1243",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis 2: living with it",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0266",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Belen, 80, has late-stage Parkinson's disease. She coughs and drools during meals, takes a long time to finish, and has lost weight. Which nursing problem is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Impaired speech from her soft, monotone voice"
+    },
+    {
+     "key": "B",
+     "text": "Constipation from slow movement"
+    },
+    {
+     "key": "C",
+     "text": "Chronic confusion from later disease"
+    },
+    {
+     "key": "D",
+     "text": "Risk of aspiration from weak swallowing muscles"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In later Parkinson's disease, rigid throat muscles make chewing and swallowing hard, placing the client at risk for aspiration and malnutrition; coughing at meals points to this.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "speech problems are real but not the airway danger"
+    },
+    {
+     "key": "B",
+     "rationale": "constipation is a listed problem but not the most urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "confusion can occur later but does not explain the coughing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1175, p.1179",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Parkinson's disease 1: the four main signs",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0267",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Aquino, 74, has taken carbidopa-levodopa for many years. His wife says he now sees people who are not there and has new writhing, uncontrolled movements. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Long-term side effects of levodopa"
+    },
+    {
+     "key": "B",
+     "text": "Early side effects of starting levodopa"
+    },
+    {
+     "key": "C",
+     "text": "Urinary retention from an anticholinergic medicine"
+    },
+    {
+     "key": "D",
+     "text": "Worsening resting tremor from the disease itself"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Long-term use of levodopa may cause hallucinations, psychosis and dyskinesia, while nausea, low blood pressure and drowsiness are the early effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "early effects are nausea, low blood pressure and drowsiness"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a risk of anticholinergics in men with an enlarged prostate"
+    },
+    {
+     "key": "D",
+     "rationale": "writhing movements are not the resting tremor of the disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1182",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Parkinson's disease 2: medicines, safety, eating and moving",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0268",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Navarro, 33, is in hospital for a flare of myasthenia gravis. The nurse works with a nursing aide. Which task may the nurse hand to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Checking how well she can cough and breathe deeply"
+    },
+    {
+     "key": "B",
+     "text": "Turning and repositioning her on a regular schedule"
+    },
+    {
+     "key": "C",
+     "text": "Assessing her swallowing before each meal"
+    },
+    {
+     "key": "D",
+     "text": "Watching for crisis signs and deciding when to call"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Repositioning to prevent pressure injury may be handed to an aide; checks of cough, breathing and swallowing and judging crisis signs need nursing judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "breathing checks are assessments for the nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "swallowing checks are assessments for the nurse"
+    },
+    {
+     "key": "D",
+     "rationale": "judging crisis signs needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1255, p.1254",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Myasthenia gravis 1: weakness that worsens with use",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0269",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a neurology ward in Cagayan de Oro has four clients with myasthenia gravis. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client whose eyelids droop more by evening"
+    },
+    {
+     "key": "B",
+     "text": "A client who sees double when she reads for a long time in the afternoon"
+    },
+    {
+     "key": "C",
+     "text": "A client whose cough is weak and who is short of breath"
+    },
+    {
+     "key": "D",
+     "text": "A client who feels tired after her morning bath"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Weak breathing muscles can lead to breathing failure in myasthenia gravis, so the client with a weak cough and breathlessness is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "drooping eyelids are an expected early sign"
+    },
+    {
+     "key": "B",
+     "rationale": "double vision after use is an expected sign"
+    },
+    {
+     "key": "D",
+     "rationale": "tiredness after activity is expected and eased by rest"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1249, p.1248",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Myasthenia gravis 2: medicines and the two crises",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0270",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Herrera, 69, has Parkinson's disease and an enlarged prostate, and he started benztropine three days ago. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He drools less at meals than he did before the medicine"
+    },
+    {
+     "key": "B",
+     "text": "His hand tremor is a little smaller than last week"
+    },
+    {
+     "key": "C",
+     "text": "His voice is still soft and low when he speaks to visitors"
+    },
+    {
+     "key": "D",
+     "text": "He has not passed urine for ten hours and his lower belly is full"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Anticholinergics such as benztropine control tremor and drooling, but men with an enlarged prostate are watched for urinary retention, which is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "less drooling is a wanted effect of the medicine"
+    },
+    {
+     "key": "B",
+     "rationale": "a smaller tremor is a wanted effect of the medicine"
+    },
+    {
+     "key": "C",
+     "rationale": "a soft voice is a sign of the disease itself"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1182, p.1175",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The three degenerative diseases side by side",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0301",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Over two hours, a client with a brain tumour in a Cebu hospital ward shows blood pressure going from 130/80 up to 170/70, pulse falling from 88 to 52, and an irregular breathing pattern. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of shock from internal blood loss"
+    },
+    {
+     "key": "B",
+     "text": "A usual blood pressure response to pain"
+    },
+    {
+     "key": "C",
+     "text": "Signs of rising pressure inside the skull"
+    },
+    {
+     "key": "D",
+     "text": "Signs of low blood sugar from fasting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A widening gap between systolic and diastolic pressure, a slow pulse and irregular breathing together form Cushing's triad, a sign of increased intracranial pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "shock gives low blood pressure and a fast pulse"
+    },
+    {
+     "key": "B",
+     "rationale": "pain raises the pulse rather than slowing it"
+    },
+    {
+     "key": "D",
+     "rationale": "low blood sugar does not widen the pulse pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.661, p.662",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the nervous system at the bedside",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0302",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bautista, 50, had a lumbar puncture an hour ago in a Davao City ward. The nurse is working with a nursing aide. Which task may the nurse hand to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Asking her whether she has a headache that is worse sitting up"
+    },
+    {
+     "key": "B",
+     "text": "Checking her neck for stiffness and her pupils for change"
+    },
+    {
+     "key": "C",
+     "text": "Deciding whether her vital sign changes need a report"
+    },
+    {
+     "key": "D",
+     "text": "Helping her stay lying flat and offering her drinks"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The aide may help a stable client with positioning and drinks; assessing headache, neck stiffness and neuro signs and judging findings need nursing judgment and stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "screening for post-puncture headache is an assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "neck and pupil checks are neuro assessments for the nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "judging when to report needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1138",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tests of the brain and nerves: scans, lumbar puncture, brain-wave and nerve tests",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0305",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 38, has relapsing-remitting multiple sclerosis and has been in remission for a year. During a phone follow-up from his health centre in Pasig, he reports several things. Which should the nurse report to the provider?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tiredness that is worse in the afternoon"
+    },
+    {
+     "key": "B",
+     "text": "Feeling better after a cool shower on a hot day"
+    },
+    {
+     "key": "C",
+     "text": "New double vision and numb legs for the past two days"
+    },
+    {
+     "key": "D",
+     "text": "An energy rating of 6 on a scale of 1 to 10"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A relapse is an attack of new or worse neurological signs; new double vision and numbness after a long remission point to one and are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "afternoon tiredness is a common, expected symptom"
+    },
+    {
+     "key": "B",
+     "rationale": "cooling helps heat-sensitive symptoms and is not a warning"
+    },
+    {
+     "key": "D",
+     "rationale": "this rating meets the usual goal of at least 5"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1235, p.1238, p.1240",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis 1: what happens and how it shows",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0306",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Tan, 36, has multiple sclerosis with bladder urgency. She says she drinks only three glasses of water a day so she will not leak at work. Her urine is dark. What is the priority teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the water limit and wear a pad at work"
+    },
+    {
+     "key": "B",
+     "text": "Stop drinking after lunch and void only when the urge comes"
+    },
+    {
+     "key": "C",
+     "text": "Ask for a stronger dose of her bladder medicine instead"
+    },
+    {
+     "key": "D",
+     "text": "Drink enough fluid each day and use the toilet on a set schedule"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For bladder problems in multiple sclerosis, the nurse teaches scheduled toileting to avoid incontinence and an adequate fluid intake of 2,000 to 3,000 mL a day.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "limiting water keeps her dehydrated"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting for the urge is the opposite of scheduled toileting"
+    },
+    {
+     "key": "C",
+     "rationale": "medicine changes do not replace needed fluids"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1243",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis 2: living with it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0307",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa says her husband, who has Parkinson's disease, has a hand that shakes while it rests on his lap but steadies when he reaches for his cup. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A resting tremor usually fades during purposeful movement"
+    },
+    {
+     "key": "B",
+     "text": "The steadier hand means his disease is getting better"
+    },
+    {
+     "key": "C",
+     "text": "This is an intention tremor that grows worse with movement"
+    },
+    {
+     "key": "D",
+     "text": "The shaking stops only because his medicine has started working"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The tremor of Parkinson's disease is a resting tremor: it disappears with purposeful, voluntary movement and shows when the limb is at rest.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a fading tremor during movement is the usual pattern, not recovery"
+    },
+    {
+     "key": "C",
+     "rationale": "intention tremor is seen in multiple sclerosis and worsens with use"
+    },
+    {
+     "key": "D",
+     "rationale": "the tremor fades with movement whether or not medicine is acting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1174, p.1238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Parkinson's disease 1: the four main signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0308",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 29-year-old woman in a Manila hospital has had blurred vision and tingling legs on and off. Her spinal fluid shows raised protein, more white cells, myelin basic protein and immunoglobulin G, and MRI shows lesions in two areas. Which condition do these results support?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Guillain-Barre syndrome"
+    },
+    {
+     "key": "B",
+     "text": "Multiple sclerosis"
+    },
+    {
+     "key": "C",
+     "text": "Myasthenia gravis"
+    },
+    {
+     "key": "D",
+     "text": "Bacterial meningitis"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Spinal fluid with myelin basic protein and raised immunoglobulin G, plus MRI lesions in at least two areas, is the test pattern described for multiple sclerosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "spinal fluid protein can rise in it, but MRI lesions are not its sign"
+    },
+    {
+     "key": "C",
+     "rationale": "this is tested by response to an edrophonium injection"
+    },
+    {
+     "key": "D",
+     "rationale": "infection gives cloudy fluid, not myelin protein and two lesions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1238",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.674",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis 1: what happens and how it shows",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0309",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Mendoza, 70, has Parkinson's disease and is stable on a medical ward in Pampanga. The nurse works with a nursing aide. Which task may the nurse hand to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Checking his chewing and swallowing before meals"
+    },
+    {
+     "key": "B",
+     "text": "Deciding whether his new hallucinations need a report"
+    },
+    {
+     "key": "C",
+     "text": "Helping him bathe, giving him time to do what he can"
+    },
+    {
+     "key": "D",
+     "text": "Teaching him to use his new communication board"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Help with hygiene for a stable client may be handed to an aide; swallowing checks, judging new symptoms and teaching need nursing judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a swallowing check is an assessment for the nurse"
+    },
+    {
+     "key": "B",
+     "rationale": "judging a new symptom needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching a new skill is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Parkinson's disease 2: medicines, safety, eating and moving",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0310",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Castillo, 58, has myasthenia gravis and asks for something for constipation. A relative has brought him a laxative that contains magnesium. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let him take it, since laxatives are safe in his illness"
+    },
+    {
+     "key": "B",
+     "text": "Give it at the same time as his pyridostigmine"
+    },
+    {
+     "key": "C",
+     "text": "Stop his pyridostigmine while he is constipated"
+    },
+    {
+     "key": "D",
+     "text": "Ask the provider before he uses a magnesium laxative"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In myasthenia gravis, some medicines can worsen symptoms, including antacids and laxatives that contain magnesium, so the nurse checks with the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "magnesium products can worsen weakness in this illness"
+    },
+    {
+     "key": "B",
+     "rationale": "taking them together does not remove the risk"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping his main medicine would worsen weakness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1255, p.1253",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Myasthenia gravis 1: weakness that worsens with use",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0311",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a neurology ward in Quezon City receives four reports at once. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with myasthenia gravis who took extra doses and has small pupils and heavy secretions"
+    },
+    {
+     "key": "B",
+     "text": "A client with Parkinson's disease whose resting tremor gets worse whenever he feels anxious or upset"
+    },
+    {
+     "key": "C",
+     "text": "A client with multiple sclerosis who reports more fatigue this afternoon than she had this morning"
+    },
+    {
+     "key": "D",
+     "text": "A client with myasthenia gravis whose eyelids droop and who sees double in the evening"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Too much cholinesterase inhibitor can cause cholinergic crisis, a form of breathing failure with small pupils, slow pulse and more secretions; this client is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a tremor that rises with anxiety is not a danger sign"
+    },
+    {
+     "key": "C",
+     "rationale": "afternoon fatigue is an expected symptom"
+    },
+    {
+     "key": "D",
+     "rationale": "evening drooping of the eyelids is an expected sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1250",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Myasthenia gravis 2: medicines and the two crises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0312",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught Mr. Salazar, 66, about his new carbidopa-levodopa. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I can skip doses on days when my tremor is mild"
+    },
+    {
+     "key": "B",
+     "text": "I will stand up slowly because it can make my blood pressure drop"
+    },
+    {
+     "key": "C",
+     "text": "I will take an extra dose whenever I feel stiff"
+    },
+    {
+     "key": "D",
+     "text": "Seeing things that are not there is expected, so I will not mention it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Low blood pressure is an early side effect of carbidopa-levodopa, so rising slowly is safe practice; doses are taken on schedule and hallucinations are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "doses are kept on schedule for steady levels"
+    },
+    {
+     "key": "C",
+     "rationale": "extra doses are not taught and add side effects"
+    },
+    {
+     "key": "D",
+     "rationale": "hallucinations are a side effect to report"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1182, p.1186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Parkinson's disease 2: medicines, safety, eating and moving",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0313",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Valdez, 35, has myasthenia gravis and lives in Antipolo. She calls the clinic to say she has had fever and a cough since yesterday. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to double her pyridostigmine until the fever is gone"
+    },
+    {
+     "key": "B",
+     "text": "Advise rest at home and a call back next week if still unwell"
+    },
+    {
+     "key": "C",
+     "text": "Advise her to be seen today, as infection can bring on worse weakness"
+    },
+    {
+     "key": "D",
+     "text": "Tell her a magnesium-based antacid will settle the cough"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Infection and fever can cause an exacerbation of myasthenia gravis, which may lead to a crisis, so the client is seen promptly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "extra doses can cause cholinergic crisis"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting a week risks a crisis"
+    },
+    {
+     "key": "D",
+     "rationale": "magnesium products can worsen myasthenia gravis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1249, p.1255",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The three degenerative diseases side by side",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0316",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which statement best explains why muscle weakness in myasthenia gravis grows with activity?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The fatty covering around nerves in the brain is destroyed"
+    },
+    {
+     "key": "B",
+     "text": "Antibodies block the chemical signal from binding at the muscle"
+    },
+    {
+     "key": "C",
+     "text": "Brain cells that make dopamine slowly die off"
+    },
+    {
+     "key": "D",
+     "text": "Muscle fibres waste away from long disuse"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In myasthenia gravis antibodies bind to muscle receptor sites and stop acetylcholine from binding, so the signal across the junction fails and weakness grows with activity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "myelin loss is the cause of multiple sclerosis"
+    },
+    {
+     "key": "C",
+     "rationale": "dopamine loss is the cause of Parkinson's disease"
+    },
+    {
+     "key": "D",
+     "rationale": "disuse wasting does not ease with rest"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1246, p.1233",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The three degenerative diseases side by side",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0325",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Gutierrez, 29, a jeepney driver in Davao, is going home on a new anti-seizure medicine. Which discharge plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take the medicine until a full year passes without seizures, then stop it"
+    },
+    {
+     "key": "B",
+     "text": "Take an extra dose whenever he feels a seizure may be coming on"
+    },
+    {
+     "key": "C",
+     "text": "Take every dose as directed, keep blood level checks, never stop it without the provider"
+    },
+    {
+     "key": "D",
+     "text": "Take a double dose the next day whenever he misses a dose, so his level stays the same"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The plan centres on taking the medicine as directed, keeping blood level checks to prevent toxicity, and never stopping without the provider, which could bring on more seizures or status epilepticus.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping on his own can bring status epilepticus"
+    },
+    {
+     "key": "B",
+     "rationale": "extra doses are not his to decide and risk toxicity"
+    },
+    {
+     "key": "D",
+     "rationale": "doubling doses risks toxicity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1198",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the nervous system: nursing points",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0328",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lagman, 45, is in status epilepticus in the emergency room of a hospital in Legazpi. Phenytoin is ordered by vein. The nurse has checked the order and the IV line. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it as a fast push so the seizure stops sooner"
+    },
+    {
+     "key": "B",
+     "text": "Put him on a cardiac monitor before the slow infusion starts"
+    },
+    {
+     "key": "C",
+     "text": "Give it by mouth with water instead"
+    },
+    {
+     "key": "D",
+     "text": "Skip the monitor and check a blood level after the dose"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Phenytoin given by vein for status epilepticus must be given slowly with the client on cardiac monitoring because it can cause arrhythmias.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a fast push raises the risk of heart rhythm problems"
+    },
+    {
+     "key": "C",
+     "rationale": "a client who is seizing cannot swallow safely"
+    },
+    {
+     "key": "D",
+     "rationale": "blood levels do not replace heart monitoring during the infusion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1197, p.1199",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the nervous system: nursing points",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0329",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Pacing, 79, has Alzheimer disease and lives with her daughter in Quezon City. The daughter asks which change in her mother should make her call the health centre at once. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Forgetting the names of relatives she has not seen in years"
+    },
+    {
+     "key": "B",
+     "text": "Walking more slowly than usual on a cold morning"
+    },
+    {
+     "key": "C",
+     "text": "Sudden new confusion or disorientation, even though she is often forgetful"
+    },
+    {
+     "key": "D",
+     "text": "Wanting a longer nap than usual in the afternoon"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In older adults with dementia, mental status is hard to judge, but sudden confusion or disorientation is never a good sign and needs further investigation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "old memory loss is expected in her illness and is not new"
+    },
+    {
+     "key": "B",
+     "rationale": "slower walking alone is not the warning sign taught"
+    },
+    {
+     "key": "D",
+     "rationale": "a longer nap alone is not a sign that needs urgent review"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.663",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the nervous system at the bedside",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0330",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dizon, 66, takes metformin for type 2 diabetes and is scheduled for a head CT scan with contrast given through a vein. His kidney test shows severe loss of kidney function. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the metformin dose with sips of water as usual"
+    },
+    {
+     "key": "B",
+     "text": "Ask about seafood allergy and then send him for the scan"
+    },
+    {
+     "key": "C",
+     "text": "Give extra fluids and send him for the contrast scan"
+    },
+    {
+     "key": "D",
+     "text": "Tell the provider before the contrast is given"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With severe kidney disease, a client taking metformin who receives contrast through a vein risks lactic acidosis, so the nurse notifies the provider before going ahead.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "giving the dose ignores the lactic acidosis risk"
+    },
+    {
+     "key": "B",
+     "rationale": "allergy checks are needed but do not remove this risk"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids help after the scan but do not remove the risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1139",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tests of the brain and nerves: scans, lumbar puncture, brain-wave and nerve tests",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0332",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse in a neurology clinic in Iloilo reviews four clients with multiple sclerosis who are waiting to be seen. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client who has had tingling and burning in both hands for several months now"
+    },
+    {
+     "key": "B",
+     "text": "A client who reports new weakness and partial paralysis of both legs today"
+    },
+    {
+     "key": "C",
+     "text": "A client who says tiredness is worse in the afternoon"
+    },
+    {
+     "key": "D",
+     "text": "A client who wants to ask about using a cooling vest"
+    }
+   ],
+   "answer": "B",
+   "rationale": "New or worsening neurological signs such as sudden paralysis suggest a relapse and need prompt review; long-standing tingling, afternoon fatigue and a question can wait.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "long-standing tingling is not a new change"
+    },
+    {
+     "key": "C",
+     "rationale": "afternoon fatigue is a common, expected symptom"
+    },
+    {
+     "key": "D",
+     "rationale": "a question about cooling is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1235, p.1238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis 1: what happens and how it shows",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0333",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ramos, 45, has multiple sclerosis and double vision that makes cooking and reading hard. The ward team in Naga plans her discharge. To whom should the nurse refer her for help with her vision in daily tasks?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A speech therapist"
+    },
+    {
+     "key": "B",
+     "text": "A dietitian"
+    },
+    {
+     "key": "C",
+     "text": "An occupational therapist"
+    },
+    {
+     "key": "D",
+     "text": "A physical therapist for stretching"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Occupational therapists help clients with visual problems through scanning techniques, changes to the home and an eye patch when double vision is present.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "speech therapists help with speaking and its muscles"
+    },
+    {
+     "key": "B",
+     "rationale": "a dietitian helps with food and weight, not vision"
+    },
+    {
+     "key": "D",
+     "rationale": "stretching programmes manage spasticity, not double vision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1242",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis 2: living with it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0334",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ocampo, 76, has Parkinson's disease and his lunch tray has just arrived on a medical ward in Bulacan. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Feed him quickly so the food stays warm"
+    },
+    {
+     "key": "B",
+     "text": "Give him thin water first so his dry mouth is wet before eating"
+    },
+    {
+     "key": "C",
+     "text": "Leave the tray and come back in an hour"
+    },
+    {
+     "key": "D",
+     "text": "Watch his chewing and swallowing as he starts to eat"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nursing care in Parkinson's disease includes watching the client's ability to chew and swallow and his food and fluid intake, because swallowing can fail.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clients with this illness need extra time, not haste"
+    },
+    {
+     "key": "B",
+     "rationale": "thickened liquids are used when swallowing is weak"
+    },
+    {
+     "key": "C",
+     "rationale": "leaving him misses the swallowing check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1186, p.1185",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Parkinson's disease 1: the four main signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0335",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Gonzales, 71, with Parkinson's disease, is scheduled for physical therapy at 7 a.m. Every morning at that hour he is stiff, slow and tired, and the session ends early. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask to move therapy to late morning, when he moves best"
+    },
+    {
+     "key": "B",
+     "text": "Give an extra medicine dose before 7 a.m."
+    },
+    {
+     "key": "C",
+     "text": "Cancel therapy until his stiffness is gone"
+    },
+    {
+     "key": "D",
+     "text": "Hurry him through the session before he tires"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Appointments and activities are planned for late morning or when the client functions best, to avoid rushing and fatigue.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "extra doses are not a nursing choice and add side effects"
+    },
+    {
+     "key": "C",
+     "rationale": "therapy helps prevent falls and keep movement"
+    },
+    {
+     "key": "D",
+     "rationale": "rushing is what the care plan tries to avoid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Parkinson's disease 2: medicines, safety, eating and moving",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0336",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Domingo, 27, tells the nurse at a clinic in Cavite that her eyelids droop and she sees double by evening, her jaw tires while chewing, and she feels stronger after a night's sleep. Which condition do these findings suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Multiple sclerosis"
+    },
+    {
+     "key": "B",
+     "text": "Myasthenia gravis"
+    },
+    {
+     "key": "C",
+     "text": "Parkinson's disease"
+    },
+    {
+     "key": "D",
+     "text": "Ischemic stroke"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Weakness of eye, face and jaw muscles that grows with use and improves with rest or sleep is the hallmark of myasthenia gravis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "double vision occurs in it, but not weakness that eases after rest"
+    },
+    {
+     "key": "C",
+     "rationale": "its signs are tremor, rigidity and slowness"
+    },
+    {
+     "key": "D",
+     "rationale": "stroke weakness is sudden and does not ease with sleep"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1248, p.1236",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Myasthenia gravis 1: weakness that worsens with use",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0337",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bernardo, 52, has myasthenia gravis and took several extra pyridostigmine tablets. He now has small pupils, a slow pulse, heavy secretions, cramps and weak breathing. The nurse has called for help and is supporting his breathing. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give another dose of pyridostigmine"
+    },
+    {
+     "key": "B",
+     "text": "Prepare neostigmine so the provider can give it at once"
+    },
+    {
+     "key": "C",
+     "text": "Have atropine ready, as the provider may order it"
+    },
+    {
+     "key": "D",
+     "text": "Give a magnesium antacid to ease the cramps"
+    }
+   ],
+   "answer": "C",
+   "rationale": "These are signs of cholinergic crisis from too much cholinesterase inhibitor; atropine may be given and repeated, and it brings rapid improvement.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more of the same medicine worsens this crisis"
+    },
+    {
+     "key": "B",
+     "rationale": "neostigmine is used in myasthenic crisis, not this one"
+    },
+    {
+     "key": "D",
+     "rationale": "magnesium products can worsen myasthenia gravis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1250, p.1255",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Myasthenia gravis 2: medicines and the two crises",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0338",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a neurology ward in Lipa, the nurse is planning the morning work. Which client may be given to the nursing aide for help?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with myasthenia gravis whose cough became weak an hour ago"
+    },
+    {
+     "key": "B",
+     "text": "A client newly admitted with a multiple sclerosis relapse who needs a full assessment"
+    },
+    {
+     "key": "C",
+     "text": "A client just admitted with a stroke who needs a first swallow screen"
+    },
+    {
+     "key": "D",
+     "text": "A client with stable Parkinson's disease who needs help walking with his walker"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Help with walking for a stable client may be given to an aide; new changes, admission assessments and swallow screens need a nurse's judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a new weak cough needs a nurse's assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "an admission assessment is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "a swallow screen is done by a trained nurse or therapist"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The three degenerative diseases side by side",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

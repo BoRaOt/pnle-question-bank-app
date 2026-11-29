@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-A-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0055",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients on a surgical ward in Baguio call the nurse at once after their operations. Which client should she see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oya, with mild pain at the incision"
+    },
+    {
+     "key": "B",
+     "text": "Nilo, with sudden breathlessness and chest pain"
+    },
+    {
+     "key": "C",
+     "text": "Rafa, who needs help to the bathroom"
+    },
+    {
+     "key": "D",
+     "text": "Paz, asking for a meal"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Pulmonary embolism is a medical emergency; signs include sudden shortness of breath, chest pain sharper on inhalation and tachycardia, and immobility is a risk factor.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.637",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary embolism as an emergency",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0630",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a pulmonary embolism so dangerous?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It usually dissolves on its own within hours"
+    },
+    {
+     "key": "B",
+     "text": "It mainly affects the left side of the heart muscle"
+    },
+    {
+     "key": "C",
+     "text": "It blocks lung flow and strains the heart"
+    },
+    {
+     "key": "D",
+     "text": "It causes mild leg pain in most people"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A PE blocks blood flow to the lungs, raising pulmonary artery pressure that affects the right heart and can worsen right-sided heart failure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it can be fatal"
+    },
+    {
+     "key": "B",
+     "rationale": "it raises pulmonary pressure on the right"
+    },
+    {
+     "key": "D",
+     "rationale": "that is DVT"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.637",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary embolism as an emergency",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0645",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are sequential compression devices used for clients on bed rest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They lower blood pressure"
+    },
+    {
+     "key": "B",
+     "text": "They warm the legs"
+    },
+    {
+     "key": "C",
+     "text": "They help leg blood flow"
+    },
+    {
+     "key": "D",
+     "text": "They replace walking forever"
+    }
+   ],
+   "answer": "C",
+   "rationale": "VTE prophylaxis is a standard of care; sequential compression devices intermittently inflate and deflate around the legs to assist blood movement and lower clot risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not their purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not their purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "they reduce risk while immobile"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary embolism as an emergency",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0822",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 60, three days after hip surgery, suddenly gasps for breath, is anxious and coughs blood-streaked sputum. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Call for help and give oxygen"
+    },
+    {
+     "key": "B",
+     "text": "Massage her legs to ease cramps"
+    },
+    {
+     "key": "C",
+     "text": "Reassure her it is just anxiety"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to walk to clear her lungs"
+    }
+   ],
+   "answer": "A",
+   "rationale": "PE is an emergency marked by sudden breathlessness, anxiety, chest pain and sometimes blood-streaked cough, and surgery and bed rest raise the risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this may dislodge clots"
+    },
+    {
+     "key": "C",
+     "rationale": "signs suggest PE"
+    },
+    {
+     "key": "D",
+     "rationale": "exertion is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.636, p.637",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pulmonary embolism as an emergency",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

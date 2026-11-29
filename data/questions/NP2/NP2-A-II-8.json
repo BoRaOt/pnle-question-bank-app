@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-II-8",
+ "questions": [
+  {
+   "id": "Q-NP2-0209",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-8",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is restitution during birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The bending of the head onto the chest as it descends"
+    },
+    {
+     "key": "B",
+     "text": "The first entry of the head into the inlet of the pelvis"
+    },
+    {
+     "key": "C",
+     "text": "The delivery of the placenta after the baby is born"
+    },
+    {
+     "key": "D",
+     "text": "The turning of the head once born, so the shoulders can pass"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Restitution is the rotation of the head once born, as the shoulders turn to an oblique diameter to pass under the pubic arch.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is flexion"
+    },
+    {
+     "key": "B",
+     "rationale": "that is engagement"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the third stage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.699",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The cardinal movements of the baby during birth",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0604",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-8",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "After the head and its turning, which shoulder is usually delivered first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The back shoulder, with upward traction"
+    },
+    {
+     "key": "B",
+     "text": "Both shoulders together by pulling the head"
+    },
+    {
+     "key": "C",
+     "text": "The front shoulder, with gentle downward traction"
+    },
+    {
+     "key": "D",
+     "text": "The shoulder nearest the mother's spine, by pulling the arm"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After external rotation, the anterior shoulder is delivered with gentle downward traction, then the posterior shoulder with upward traction.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the back shoulder comes second"
+    },
+    {
+     "key": "B",
+     "rationale": "pulling the head is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "pulling the arm is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.688",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The cardinal movements of the baby during birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0623",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the baby's head turn to face the mother's thigh after it is born?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The shoulders rotate to pass under the pubic arch"
+    },
+    {
+     "key": "B",
+     "text": "The baby is looking for the breast"
+    },
+    {
+     "key": "C",
+     "text": "The cord pulls the head sideways"
+    },
+    {
+     "key": "D",
+     "text": "The midwife turns it by hand to show the face"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After the head delivers, the shoulders rotate to an oblique diameter for easier passage under the pubic arch, followed by external rotation of the head toward the thigh.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is not feeding"
+    },
+    {
+     "key": "C",
+     "rationale": "the cord does not turn the head"
+    },
+    {
+     "key": "D",
+     "rationale": "it turns on its own"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.688",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The cardinal movements of the baby during birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

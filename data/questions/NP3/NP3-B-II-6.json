@@ -1,0 +1,1032 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-B-II-6",
+ "questions": [
+  {
+   "id": "Q-NP3-0093",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should the nurse ask \"What is your name?\" instead of \"Are you Juan Cruz?\"",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is quicker to ask"
+    },
+    {
+     "key": "B",
+     "text": "An open question avoids a false yes"
+    },
+    {
+     "key": "C",
+     "text": "Closed questions are rude"
+    },
+    {
+     "key": "D",
+     "text": "It saves checking the armband"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Patients are correctly identified by asking their name as an open-ended question rather than a closed one.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "the armband is checked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.43",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hand-offs, patient identification and pressure injury prevention as quality targets",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0098",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy's team has planned a hand hygiene project and tried it on the ward for one month. What should the team do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start a different project at once"
+    },
+    {
+     "key": "B",
+     "text": "Study the data to see if the goal was met"
+    },
+    {
+     "key": "C",
+     "text": "End the project because it was tried"
+    },
+    {
+     "key": "D",
+     "text": "Reward the nurse who planned it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In Plan, Do, Study, Act, the study step reviews and analyses the data collected to see whether outcomes were achieved.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the cycle is not finished"
+    },
+    {
+     "key": "C",
+     "rationale": "the cycle continues"
+    },
+    {
+     "key": "D",
+     "rationale": "not the next step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.228",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The improvement cycle on a real ward problem",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0100",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Wena's ward audited hand hygiene and shared the results with staff each month. Which finding shows the feedback worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hand hygiene rates rose over the next months"
+    },
+    {
+     "key": "B",
+     "text": "The audit forms were filed neatly"
+    },
+    {
+     "key": "C",
+     "text": "Staff stopped reading the reports"
+    },
+    {
+     "key": "D",
+     "text": "One nurse was named as worst at hand hygiene"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Audit of IPC practices with timely feedback to staff is a core component, with hand hygiene compliance as a main outcome.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not an outcome"
+    },
+    {
+     "key": "C",
+     "rationale": "not an outcome"
+    },
+    {
+     "key": "D",
+     "rationale": "not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Guidelines on Core Components of Infection Prevention…, WHO, 2016",
+     "page": "p.62",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Nursing audit and feedback",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0192",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a root cause analysis done after an incident?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To find the person to discipline"
+    },
+    {
+     "key": "B",
+     "text": "To close the case quickly"
+    },
+    {
+     "key": "C",
+     "text": "To find why it happened and prevent it again"
+    },
+    {
+     "key": "D",
+     "text": "To decide who pays the costs"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A root cause analysis asks what happened, why it happened and what can be done to prevent it from happening again.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the aim"
+    },
+    {
+     "key": "B",
+     "rationale": "not the aim"
+    },
+    {
+     "key": "D",
+     "rationale": "not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.185",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Looking for root causes after an incident",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0195",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Pia gave a patient's medicine one hour late. No harm came to the patient. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Say nothing, since no harm was done"
+    },
+    {
+     "key": "B",
+     "text": "Change the time on the chart"
+    },
+    {
+     "key": "C",
+     "text": "Check the patient, then report it as agency policy says"
+    },
+    {
+     "key": "D",
+     "text": "Wait to see if anyone notices"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In a reporting culture, errors and near misses are reported without fear so that system causes can be found.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "errors are reported"
+    },
+    {
+     "key": "B",
+     "rationale": "dishonest in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "errors are reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "A culture of safety: reporting without blame",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0199",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Maya starts her morning shift on a busy medical ward. She gets hand-off reports on four clients. Which client should she see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man whose breathing has turned noisy and fast"
+    },
+    {
+     "key": "B",
+     "text": "A woman waiting for her discharge papers"
+    },
+    {
+     "key": "C",
+     "text": "A man due for a bath this morning"
+    },
+    {
+     "key": "D",
+     "text": "A woman asking for her lunch menu"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hand-off is a crucial time for accurate information; errors in communication can cause patients to be treated wrongly.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stable in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "stable in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "stable in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.140",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hand-offs, patient identification and pressure injury prevention as quality targets",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0294",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Carlo's team studied the results of a new turning schedule and found pressure injuries fell only a little. What should the team do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decide on further changes and repeat the cycle"
+    },
+    {
+     "key": "B",
+     "text": "Stop the project since it did not work well"
+    },
+    {
+     "key": "C",
+     "text": "Hide the results from the ward staff"
+    },
+    {
+     "key": "D",
+     "text": "Blame the staff who forgot to turn patients"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In the act step the team identifies barriers, strengths and weaknesses and decides if more changes are needed; the cycle is continuous.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the cycle continues"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not open"
+    },
+    {
+     "key": "D",
+     "rationale": "not a system approach"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.228",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The improvement cycle on a real ward problem",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0296",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lou is asked to audit hand hygiene on her ward. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Watch the nurses she gets along with best"
+    },
+    {
+     "key": "B",
+     "text": "Agree on what to check and how to record it"
+    },
+    {
+     "key": "C",
+     "text": "Report the results to the manager before collecting data"
+    },
+    {
+     "key": "D",
+     "text": "Tell staff they will be punished for poor scores"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In the plan step the nurse decides what will be measured and what data are needed, with a timeline for data collection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "biased in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not correct"
+    },
+    {
+     "key": "D",
+     "rationale": "not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.228",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing audit and feedback",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0298",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse gave the wrong drug because two look-alike drugs were stored together. The root cause analysis found a system issue. What should the unit do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Change the labels and storage of those drugs"
+    },
+    {
+     "key": "B",
+     "text": "Fire the nurse who made the error"
+    },
+    {
+     "key": "C",
+     "text": "Tell nurses to be careful"
+    },
+    {
+     "key": "D",
+     "text": "Stop using one of the drugs at once"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A root cause analysis that finds a system issue leads to system changes, such as new labelling and storage of look-alike, sound-alike medicines.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not a system fix"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not effective"
+    },
+    {
+     "key": "D",
+     "rationale": "not the finding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Looking for root causes after an incident",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0722",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana's ward used the improvement cycle to reduce falls. After six months, falls dropped and stayed low for three more months. How should she judge the project?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It failed, as some falls still happened"
+    },
+    {
+     "key": "B",
+     "text": "The change worked, as the gain was kept over time"
+    },
+    {
+     "key": "C",
+     "text": "Unclear, as no one complained"
+    },
+    {
+     "key": "D",
+     "text": "It worked, as the staff liked it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An improvement is confirmed when collected data show the situation improved over time, and the gain must be sustained before the team can be confident.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "improvement is not zero"
+    },
+    {
+     "key": "C",
+     "rationale": "complaints are not data"
+    },
+    {
+     "key": "D",
+     "rationale": "opinion is not data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.181",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The improvement cycle on a real ward problem",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0723",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The ward manager reviews four events from the week. Which event should she look into first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A drug given to the wrong patient, who then had a rash"
+    },
+    {
+     "key": "B",
+     "text": "A near miss with a wrong drug caught before giving"
+    },
+    {
+     "key": "C",
+     "text": "A late meal tray on the ward"
+    },
+    {
+     "key": "D",
+     "text": "A broken chair in the waiting room"
+    }
+   ],
+   "answer": "A",
+   "rationale": "An event that reached and harmed a patient needs attention first; a near miss is an incident that did not cause harm.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "no harm done"
+    },
+    {
+     "key": "C",
+     "rationale": "lower harm in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "lower harm in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.166",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "A culture of safety: reporting without blame",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0738",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the Swiss cheese model explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Faults in several layers line up to cause harm"
+    },
+    {
+     "key": "B",
+     "text": "One person's mistake is the cause of most harm"
+    },
+    {
+     "key": "C",
+     "text": "Harm is random and cannot be stopped"
+    },
+    {
+     "key": "D",
+     "text": "Equipment failures are the main cause of harm"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The model shows that a fault in one layer is usually not enough; harm occurs when faults in several layers line up.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the model"
+    },
+    {
+     "key": "C",
+     "rationale": "not the model"
+    },
+    {
+     "key": "D",
+     "rationale": "not the model"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.99",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Looking for root causes after an incident",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0739",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the Braden Scale used?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To measure the size of a wound"
+    },
+    {
+     "key": "B",
+     "text": "To score pain each shift"
+    },
+    {
+     "key": "C",
+     "text": "To rate fall risk"
+    },
+    {
+     "key": "D",
+     "text": "To find a patient's risk of pressure injury"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Braden Scale is a standardised, evidence-based tool to assess and document a patient's risk of pressure injuries; the lower the score, the higher the risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not its purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "not its purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "not its purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.338",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hand-offs, patient identification and pressure injury prevention as quality targets",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0740",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Cora leads a project to raise hand hygiene on her ward. Using WHO advice, what should she plan first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A single poster on the wall"
+    },
+    {
+     "key": "B",
+     "text": "Punishing staff who forget"
+    },
+    {
+     "key": "C",
+     "text": "A multimodal strategy with several parts"
+    },
+    {
+     "key": "D",
+     "text": "One lecture for new staff"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO advises multimodal strategies, which combine several components and are the most effective way to raise hand hygiene compliance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one part only"
+    },
+    {
+     "key": "B",
+     "rationale": "not the strategy"
+    },
+    {
+     "key": "D",
+     "rationale": "one part only"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Guidelines on Core Components of Infection Prevention…, WHO, 2016",
+     "page": "p.54",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Care bundles that prevent hospital infections",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0742",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A ward audited charts for fall risk checks each shift. The rate rose from half to nearly all charts after feedback. How should the nurse judge this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The feedback improved practice"
+    },
+    {
+     "key": "B",
+     "text": "The audit made no difference"
+    },
+    {
+     "key": "C",
+     "text": "The charts must be wrong"
+    },
+    {
+     "key": "D",
+     "text": "Falls must have stopped completely"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses assess fall risk every shift, and audit with feedback can show whether practice improved.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the rate rose"
+    },
+    {
+     "key": "C",
+     "rationale": "no reason given"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not shown"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.176",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing audit and feedback",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0744",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rey's audit found that allergy checks were missing on many medication charts. What should the team do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop all medicines until the next audit"
+    },
+    {
+     "key": "B",
+     "text": "Remind staff to check allergies before each medicine"
+    },
+    {
+     "key": "C",
+     "text": "Leave the charts as they are"
+    },
+    {
+     "key": "D",
+     "text": "Ask patients to check their own charts"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Health professionals ask about allergies before giving medicines, and checking for allergies is part of every administration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "unsafe in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs action"
+    },
+    {
+     "key": "D",
+     "rationale": "not their role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.251",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Nursing audit and feedback",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0746",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A ward team learns the improvement cycle. Which order of steps is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do, plan, act, study"
+    },
+    {
+     "key": "B",
+     "text": "Study, act, plan, do"
+    },
+    {
+     "key": "C",
+     "text": "Act, study, do, plan"
+    },
+    {
+     "key": "D",
+     "text": "Plan, do, study, act"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The cycle begins with a plan and ends with an action: plan, do, study, act.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "wrong order in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "wrong order in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "wrong order in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.181",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The improvement cycle on a real ward problem",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0747",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse on Nurse Mara's ward gave the wrong drug because two look-alike medicines were stored side by side. What should the manager do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Suspend the nurse at once"
+    },
+    {
+     "key": "B",
+     "text": "Post the nurse's name on the board"
+    },
+    {
+     "key": "C",
+     "text": "Fix the storage and console the nurse"
+    },
+    {
+     "key": "D",
+     "text": "Tell staff to try harder"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In the Just Culture model, a simple human error is managed by consoling the person and changing processes such as labelling and storage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a human error"
+    },
+    {
+     "key": "B",
+     "rationale": "shaming in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not effective"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "A culture of safety: reporting without blame",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0791",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ruel notices that two vials with similar labels sit next to each other in the medicine cabinet. No error has happened yet. What should he do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it so the storage can be changed"
+    },
+    {
+     "key": "B",
+     "text": "Leave them, since no error has happened"
+    },
+    {
+     "key": "C",
+     "text": "Remove one vial and throw it away"
+    },
+    {
+     "key": "D",
+     "text": "Tell only his friend on the next shift"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Storing drugs with confusingly similar names near one another is a workplace design factor in errors, and reporting near misses gives free lessons.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "prevention matters in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "not his decision"
+    },
+    {
+     "key": "D",
+     "rationale": "the system needs to know"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.247",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "A culture of safety: reporting without blame",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

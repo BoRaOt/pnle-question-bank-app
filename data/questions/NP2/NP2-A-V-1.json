@@ -1,0 +1,654 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-V-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0033",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which surge causes the mature egg to be released from the ovary?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Progesterone from the corpus luteum"
+    },
+    {
+     "key": "B",
+     "text": "Prolactin from the pituitary"
+    },
+    {
+     "key": "C",
+     "text": "Oxytocin from the pituitary"
+    },
+    {
+     "key": "D",
+     "text": "Luteinizing hormone (LH)"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Rising estradiol triggers the LH surge, which causes ovulation, the release of the mature egg.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "progesterone comes from the corpus luteum after ovulation"
+    },
+    {
+     "key": "B",
+     "rationale": "prolactin is for milk"
+    },
+    {
+     "key": "C",
+     "rationale": "oxytocin is for contractions and letdown"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.167",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The menstrual cycle 1: the hormones and the ovary",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0040",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ella is planning a class for couples who want to get pregnant. Which plan fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach that the fertile time starts up to a week before ovulation; track ovulation"
+    },
+    {
+     "key": "B",
+     "text": "Teach that sex on the first day of the period gives the best chance of pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "Teach that the egg lives for about two weeks after it is released"
+    },
+    {
+     "key": "D",
+     "text": "Teach that tracking ovulation signs does not help couples conceive"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Teaching points: track ovulation by basal body temperature, ovulation kits or cervical mucus; the fertile period begins up to a week before ovulation and continues to the day after.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the first day of menses is not fertile"
+    },
+    {
+     "key": "C",
+     "rationale": "the egg does not live that long"
+    },
+    {
+     "key": "D",
+     "rationale": "tracking helps timing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The menstrual cycle 2: the uterus, ovulation and the fertile days",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0139",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Lisa, 19, at a school clinic was taught self-care for painful periods. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will ignore any pain at all, since all period pain is normal"
+    },
+    {
+     "key": "B",
+     "text": "I will stop eating during my period so the cramps go away"
+    },
+    {
+     "key": "C",
+     "text": "I will avoid all movement and stay in bed during my period"
+    },
+    {
+     "key": "D",
+     "text": "I will use heat, relaxation and exercise, and report pain that stops my day"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nursing care for dysmenorrhea includes self-care such as heat therapy, relaxation and exercise; dysmenorrhea pain interferes with daily life.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "severe pain should be reported"
+    },
+    {
+     "key": "B",
+     "rationale": "eating continues as usual"
+    },
+    {
+     "key": "C",
+     "rationale": "exercise helps the pain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.278",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Painful, heavy, absent or irregular periods",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0233",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which hormone starts the growth of a group of ovarian follicles each cycle?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Follicle-stimulating hormone (FSH)"
+    },
+    {
+     "key": "B",
+     "text": "Luteinizing hormone (LH)"
+    },
+    {
+     "key": "C",
+     "text": "Progesterone"
+    },
+    {
+     "key": "D",
+     "text": "hCG"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The cycle is initiated by rising FSH levels, causing a cohort of ovarian follicles to grow and secrete estrogen.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "LH triggers ovulation later"
+    },
+    {
+     "key": "C",
+     "rationale": "progesterone follows ovulation"
+    },
+    {
+     "key": "D",
+     "rationale": "hCG is a pregnancy hormone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.167",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The menstrual cycle 1: the hormones and the ovary",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0240",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit plans a session on how the uterus prepares for pregnancy each month. Which content plan is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The lining thins before ovulation and then thickens during the period itself"
+    },
+    {
+     "key": "B",
+     "text": "Estrogen thickens the lining; progesterone enriches it; falling progesterone brings the period"
+    },
+    {
+     "key": "C",
+     "text": "Progesterone alone controls every part of the uterine cycle each month"
+    },
+    {
+     "key": "D",
+     "text": "The lining of the uterus stays exactly the same all month long"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Estrogen drives the proliferative phase; after ovulation progesterone drives the secretory phase; declining progesterone triggers menstruation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the lining thickens before ovulation"
+    },
+    {
+     "key": "C",
+     "rationale": "estrogen also plays a role"
+    },
+    {
+     "key": "D",
+     "rationale": "the lining changes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.165",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The menstrual cycle 2: the uterus, ovulation and the fertile days",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0769",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 16-year-old at a school clinic asks what the corpus luteum does. The nurse has explained ovulation. What should she teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It releases the egg from the ovary once each month"
+    },
+    {
+     "key": "B",
+     "text": "It makes progesterone for about 14 days, then breaks down if not pregnant"
+    },
+    {
+     "key": "C",
+     "text": "It makes the breast milk for the baby after the birth each time"
+    },
+    {
+     "key": "D",
+     "text": "It stores sperm in the tube until the next ovulation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After ovulation, the empty follicle becomes the corpus luteum, which secretes progesterone for about 14 days before degenerating if pregnancy has not occurred.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the follicle releases the egg"
+    },
+    {
+     "key": "C",
+     "rationale": "milk is made in the breast"
+    },
+    {
+     "key": "D",
+     "rationale": "sperm are not stored there"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.167",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The menstrual cycle 1: the hormones and the ovary",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0770",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman trying to conceive says she has sex only on day 1 of her period each month. Which finding should the nurse report or address?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her timing is ideal for pregnancy"
+    },
+    {
+     "key": "B",
+     "text": "She should stop trying for a year"
+    },
+    {
+     "key": "C",
+     "text": "Her timing misses the fertile window"
+    },
+    {
+     "key": "D",
+     "text": "She needs surgery at once"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The fertile window begins up to a week before ovulation and continues until the day after; intercourse at least every other day in this window is advised.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "day 1 is not fertile"
+    },
+    {
+     "key": "B",
+     "rationale": "no need to stop"
+    },
+    {
+     "key": "D",
+     "rationale": "surgery is not indicated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The menstrual cycle 2: the uterus, ovulation and the fertile days",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0771",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the difference between primary and secondary amenorrhea?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primary is painful periods each month; secondary is heavy periods each month"
+    },
+    {
+     "key": "B",
+     "text": "Primary is no first period by 16; secondary is periods that stop"
+    },
+    {
+     "key": "C",
+     "text": "Primary is in older women; secondary is in teenagers only"
+    },
+    {
+     "key": "D",
+     "text": "Both terms mean the same thing and are used interchangeably"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Primary amenorrhea is absence of menarche by age 16; secondary is absence of menstruation for three or more cycles after menarche.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain is dysmenorrhea"
+    },
+    {
+     "key": "C",
+     "rationale": "age groups are reversed"
+    },
+    {
+     "key": "D",
+     "rationale": "the two terms differ"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.276",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Painful, heavy, absent or irregular periods",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0772",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Where is the egg normally fertilized?",
+   "options": [
+    {
+     "key": "A",
+     "text": "In the uterus"
+    },
+    {
+     "key": "B",
+     "text": "In the vagina near the cervix"
+    },
+    {
+     "key": "C",
+     "text": "In the ovary"
+    },
+    {
+     "key": "D",
+     "text": "In the fallopian tube"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fertilization reactions occur in the fallopian tube; the zygote then travels to the uterus.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the uterus is where it implants"
+    },
+    {
+     "key": "B",
+     "rationale": "the vagina is not the site"
+    },
+    {
+     "key": "C",
+     "rationale": "the ovary releases the egg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.168",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The menstrual cycle 1: the hormones and the ovary",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0793",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Joy, 17, says her periods started 2 years ago and she worries because the bleeding sometimes comes late. She has no other symptoms. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her she must have a hormone disease"
+    },
+    {
+     "key": "B",
+     "text": "Send her for surgery to check her uterus"
+    },
+    {
+     "key": "C",
+     "text": "Ask about her cycle history and teach her to track her periods"
+    },
+    {
+     "key": "D",
+     "text": "Tell her that her periods must come on the same date each month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Care starts with a detailed menstrual history; tracking cycles with calendars or apps helps communication with providers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no disease is suggested yet"
+    },
+    {
+     "key": "B",
+     "rationale": "surgery is not the first step"
+    },
+    {
+     "key": "D",
+     "rationale": "cycles can vary"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.280, p.277",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The menstrual cycle 1: the hormones and the ovary",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0794",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a clinic for couples trying to conceive, four couples ask questions. Whose concern should the nurse address first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with sudden severe one-sided pelvic pain after treatment"
+    },
+    {
+     "key": "B",
+     "text": "A couple asking how to read the results of an ovulation kit"
+    },
+    {
+     "key": "C",
+     "text": "A man asking whether loose underwear helps his sperm count"
+    },
+    {
+     "key": "D",
+     "text": "A couple asking how often they should have sex each week"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Sudden severe pain may signal a complication such as an ectopic pregnancy, which needs urgent evaluation; the others are teaching questions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "kit teaching can wait"
+    },
+    {
+     "key": "C",
+     "rationale": "clothing advice can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "timing advice can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.200, p.572",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The menstrual cycle 2: the uterus, ovulation and the fertile days",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0795",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can long-lasting amenorrhea from stress, weight loss or heavy exercise harm the bones?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The body stores too much calcium"
+    },
+    {
+     "key": "B",
+     "text": "Periods build bone each month"
+    },
+    {
+     "key": "C",
+     "text": "Low estrogen leads to bone loss"
+    },
+    {
+     "key": "D",
+     "text": "Exercise always weakens bones"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypothalamic amenorrhea from weight loss, stress or exercise can cause osteoporosis from bone loss linked to estrogen deficiency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "calcium storage is not the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "periods do not build bone"
+    },
+    {
+     "key": "D",
+     "rationale": "exercise usually helps bone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.277",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Painful, heavy, absent or irregular periods",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

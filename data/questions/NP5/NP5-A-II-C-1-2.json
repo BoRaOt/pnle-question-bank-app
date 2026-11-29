@@ -1,0 +1,929 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-C-1-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0032",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rina, 26, sobs and says, \"I'm a failure. I can't do anything right.\" Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"You sound very discouraged. Tell me what's been happening.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Cheer up, things will get better.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Everyone feels that way sometimes.\""
+    },
+    {
+     "key": "D",
+     "text": "\"You're not a failure; you're smart.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "Reflecting the feeling and offering a broad lead encourage the client to talk; arguing, generalising and false reassurance block expression of feelings.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is false reassurance"
+    },
+    {
+     "key": "C",
+     "rationale": "this is generalising"
+    },
+    {
+     "key": "D",
+     "rationale": "this is arguing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.43, p.46",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 1: the anxious, the sad and the suicidal person",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0035",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rodel, 45, shouts, \"This hospital is useless!\" Nurse Bea stays calm. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Defend the hospital's good record"
+    },
+    {
+     "key": "B",
+     "text": "Ignore him until he stops"
+    },
+    {
+     "key": "C",
+     "text": "Listen without defending and invite him to say more"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to calm down or leave"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When clients express criticism, the nurse listens without criticising or being defensive to find the reasons for the anger and to defuse it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is defensive response"
+    },
+    {
+     "key": "B",
+     "rationale": "avoids the issue"
+    },
+    {
+     "key": "D",
+     "rationale": "this is threatening"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.47",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 2: the angry, the suspicious and the over-active person",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0131",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains countertransference?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A boundary the client sets"
+    },
+    {
+     "key": "B",
+     "text": "The client's feelings toward the nurse from the past"
+    },
+    {
+     "key": "C",
+     "text": "A planned technique to build trust"
+    },
+    {
+     "key": "D",
+     "text": "The nurse's unconscious feelings toward a client"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Countertransference is the health worker's unconscious feeling toward the client, which can harm the relationship if not recognised through reflection and supervision.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is the nurse's feeling"
+    },
+    {
+     "key": "B",
+     "rationale": "that is transference"
+    },
+    {
+     "key": "C",
+     "rationale": "it is unconscious"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.65",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Boundaries, transference and countertransference",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0133",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Pido, 34, is in the day room of a psychiatric ward. He tells the nurse the TV is sending him secret messages. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Which channel sends them?\""
+    },
+    {
+     "key": "B",
+     "text": "\"What do the messages say to you?\""
+    },
+    {
+     "key": "C",
+     "text": "\"Let's not talk about the TV.\""
+    },
+    {
+     "key": "D",
+     "text": "\"The TV can't send messages.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "The nurse does not challenge delusions but explores their nature and assesses for risk to self or others.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "feeds the delusion"
+    },
+    {
+     "key": "C",
+     "rationale": "changing the subject"
+    },
+    {
+     "key": "D",
+     "rationale": "this is arguing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.474",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 3: the person with false beliefs, voices or confusion",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0134",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bert, 38, keeps looking at his phone and interrupting as Nurse Liza discusses his drinking. He says, \"You don't get it.\" Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"You need to stop drinking now.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Fine, we won't discuss it.\""
+    },
+    {
+     "key": "C",
+     "text": "\"This seems hard to talk about.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Put your phone away and listen.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "In motivational interviewing the nurse adjusts to resistance and does not argue; resistance may show as interrupting or looking at a phone; the focus is validating feelings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "arguing raises resistance"
+    },
+    {
+     "key": "B",
+     "rationale": "this is passive"
+    },
+    {
+     "key": "D",
+     "rationale": "this is aggressive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.49",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Resistance, testing and other blocks in the relationship",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0135",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In the working phase, four clients ask for Nurse Mae at once. Which client should she see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sali, who wants to practise a job interview"
+    },
+    {
+     "key": "B",
+     "text": "Lino, who tells her he has started hoarding his pills"
+    },
+    {
+     "key": "C",
+     "text": "Rosa, who wants to discuss her art project"
+    },
+    {
+     "key": "D",
+     "text": "Ted, who wants help with his budget plan"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hoarding pills can be preparation for a lethal overdose; this highlights the importance of direct observation of medicine taking in high-risk clients.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.512",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The working stage",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0232",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Joan, 30, is waiting for surgery in a district hospital. She grips the bed rail and says her heart is pounding and she cannot think. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Let me explain the whole surgery now.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I'm here with you. Breathe slowly with me.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Why are you so nervous?\""
+    },
+    {
+     "key": "D",
+     "text": "\"There's nothing to be scared of.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "With severe anxiety the nurse stays with the client and uses short, simple statements in a calm voice; teaching waits until anxiety lessens.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she cannot take in detail"
+    },
+    {
+     "key": "C",
+     "rationale": "this is why question"
+    },
+    {
+     "key": "D",
+     "rationale": "this is dismisses her"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.236",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 1: the anxious, the sad and the suicidal person",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0235",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lando, 38, believes staff are poisoning his food and refuses meals. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Insist he eat what is served"
+    },
+    {
+     "key": "B",
+     "text": "Skip meals until he trusts staff"
+    },
+    {
+     "key": "C",
+     "text": "Agree that the food may be poisoned"
+    },
+    {
+     "key": "D",
+     "text": "Offer sealed or packaged food he can open himself"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The nurse does not challenge delusions but explores them and assesses risk; meeting nutrition needs safely comes first, and options that respect his fear support intake.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "arguing raises distrust"
+    },
+    {
+     "key": "B",
+     "rationale": "nutrition is a basic need"
+    },
+    {
+     "key": "C",
+     "rationale": "this supports the delusion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.474",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.277",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 2: the angry, the suspicious and the over-active person",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0497",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the nurse mainly do during the working phase of the relationship?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Say goodbye and review progress"
+    },
+    {
+     "key": "B",
+     "text": "Help the client work toward goals"
+    },
+    {
+     "key": "C",
+     "text": "Review the chart before meeting"
+    },
+    {
+     "key": "D",
+     "text": "Introduce themselves and explain their role"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Most time is spent in the working phase, when the nurse uses therapeutic techniques to help clients express thoughts and feelings and develop goals and a plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is termination"
+    },
+    {
+     "key": "C",
+     "rationale": "this is pre-orientation"
+    },
+    {
+     "key": "D",
+     "rationale": "this is orientation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.185",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The working stage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0500",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Josie, 35, is in the working phase with Nurse Liza. She says she keeps going back to her ex even though he hurts her. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Why would you do something so foolish?\""
+    },
+    {
+     "key": "B",
+     "text": "\"Everyone makes that mistake.\""
+    },
+    {
+     "key": "C",
+     "text": "\"What do you think draws you back to him?\""
+    },
+    {
+     "key": "D",
+     "text": "\"You should leave him for good.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "In the working phase nurses help clients explore thoughts and feelings; reflecting asks clients what they think and helps them find their own solutions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "why and belittling"
+    },
+    {
+     "key": "B",
+     "rationale": "this is generalising"
+    },
+    {
+     "key": "D",
+     "rationale": "this is giving advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.43",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The working stage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0501",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Celia, 30, says, \"Therapy is a waste of time.\" Nurse Jo has worked with her for a week. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"You feel it isn't helping. Tell me more.\""
+    },
+    {
+     "key": "B",
+     "text": "\"You're wrong; it works for most people.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Why do you always complain?\""
+    },
+    {
+     "key": "D",
+     "text": "\"Then don't come anymore.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "When clients criticise, nurses listen without being defensive; restating and exploring help find reasons for dissatisfaction instead of arguing.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is arguing"
+    },
+    {
+     "key": "C",
+     "rationale": "why and generalising"
+    },
+    {
+     "key": "D",
+     "rationale": "passive and dismissive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.47",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Resistance, testing and other blocks in the relationship",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0504",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should the nurse avoid arguing with a client who resists change?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Arguing is always against the law"
+    },
+    {
+     "key": "B",
+     "text": "It makes the client defend the old habit"
+    },
+    {
+     "key": "C",
+     "text": "The client is always right"
+    },
+    {
+     "key": "D",
+     "text": "Arguing takes too much time"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Arguing pushes the client to defend the old behaviour and argue against change, so the nurse validates feelings instead.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the reason is therapeutic"
+    },
+    {
+     "key": "C",
+     "rationale": "nurses may present reality"
+    },
+    {
+     "key": "D",
+     "rationale": "time is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.49",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Resistance, testing and other blocks in the relationship",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0515",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients on a psychiatric ward ask for Nurse Rey at the same time. Which client should he respond to first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dante, yelling threats at a visitor"
+    },
+    {
+     "key": "B",
+     "text": "Mon, who talks rapidly about plans"
+    },
+    {
+     "key": "C",
+     "text": "Lea, who is suspicious but calm"
+    },
+    {
+     "key": "D",
+     "text": "Sol, who asks for a snack"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Verbal and nonverbal warning cues, such as threats and clenched fists, signal escalation to violence; the more cues, the greater the risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.27",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 2: the angry, the suspicious and the over-active person",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0516",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bea, 29, has schizophrenia and is on a rehabilitation ward. She tells the nurse the voices say she is worthless. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"What else do the voices say about others?\""
+    },
+    {
+     "key": "B",
+     "text": "\"The voices aren't real, so ignore them.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Do the voices tell you to do anything?\""
+    },
+    {
+     "key": "D",
+     "text": "\"You're not worthless.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "When a client hears voices, the nurse determines whether the voices encourage harm to self or others; hallucinations feel very real.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is misses safety"
+    },
+    {
+     "key": "B",
+     "rationale": "dismisses her experience"
+    },
+    {
+     "key": "D",
+     "rationale": "this is arguing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.87",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 3: the person with false beliefs, voices or confusion",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0520",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rudy, 40, who has built trust with Nurse Joel, says he drinks \"only a little,\" but yesterday he described heavy drinking every weekend. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him he is lying"
+    },
+    {
+     "key": "B",
+     "text": "Gently point out the difference between the two statements"
+    },
+    {
+     "key": "C",
+     "text": "Change the topic to his job"
+    },
+    {
+     "key": "D",
+     "text": "Accept the new statement to keep peace"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Confronting, used only in the working phase after trust is established, presents reality or challenges a client's assumptions to help break destructive routines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is aggressive"
+    },
+    {
+     "key": "C",
+     "rationale": "this avoids the issue"
+    },
+    {
+     "key": "D",
+     "rationale": "this misses a key issue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.45",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The working stage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0523",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Gino, 25, refuses to talk and says, \"Leave me alone.\" Nurse Pia has been assigned to him. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I'll come back when you're nicer.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I'll sit with you. You don't have to talk.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Why won't you talk to me?\""
+    },
+    {
+     "key": "D",
+     "text": "\"You must talk to get better.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "Offering self and providing presence shows the client is valued; simply sitting with a client for a few minutes creates a caring connection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is judgmental"
+    },
+    {
+     "key": "C",
+     "rationale": "why questions feel accusing"
+    },
+    {
+     "key": "D",
+     "rationale": "pressure raises resistance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.44",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Resistance, testing and other blocks in the relationship",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0813",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is transference important for the nurse to recognise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It only happens with children"
+    },
+    {
+     "key": "B",
+     "text": "It means the nurse did something wrong"
+    },
+    {
+     "key": "C",
+     "text": "It shows the client is psychotic"
+    },
+    {
+     "key": "D",
+     "text": "The reaction may come from the client's past"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Transference is the client's unconscious feeling toward someone, based on a past important relationship; the nurse considers it when analysing cues.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it happens with adults"
+    },
+    {
+     "key": "B",
+     "rationale": "it comes from the client's past"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a normal process"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.65",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Boundaries, transference and countertransference",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

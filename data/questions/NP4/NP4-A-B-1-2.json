@@ -1,0 +1,556 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-B-1-2",
+ "questions": [
+  {
+   "id": "Q-NP4-0027",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which type of jaundice is most often caused by a gallstone blocking the bile duct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Haemolytic jaundice"
+    },
+    {
+     "key": "B",
+     "text": "Obstructive jaundice"
+    },
+    {
+     "key": "C",
+     "text": "Hepatocellular jaundice"
+    },
+    {
+     "key": "D",
+     "text": "Newborn jaundice"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Obstructive, or post-hepatic, jaundice is most often caused by a gallstone blocking the common bile duct.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "haemolytic jaundice is from red cell breakdown"
+    },
+    {
+     "key": "C",
+     "rationale": "hepatocellular jaundice is from liver cell damage"
+    },
+    {
+     "key": "D",
+     "rationale": "newborn jaundice is usually haemolytic and brief"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.818",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Jaundice: three causes",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0034",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 48, had a laparoscopic cholecystectomy today. He has right shoulder pain. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain it is common and help him walk"
+    },
+    {
+     "key": "B",
+     "text": "Call an emergency team for a heart attack"
+    },
+    {
+     "key": "C",
+     "text": "Keep him in bed to rest the shoulder"
+    },
+    {
+     "key": "D",
+     "text": "Apply a tight sling to his shoulder"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Right shoulder pain is common after laparoscopic cholecystectomy because of the carbon dioxide used; walking helps, and it resolves in 2 to 3 days.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this pain has a known surgical cause"
+    },
+    {
+     "key": "C",
+     "rationale": "walking, not rest, helps it"
+    },
+    {
+     "key": "D",
+     "rationale": "a sling is not the care described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1537",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gallbladder surgery and bile drain care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0129",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does gallbladder pain often come after a fatty meal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fat triggers bile release against a stone"
+    },
+    {
+     "key": "B",
+     "text": "Fat irritates the lining of the stomach"
+    },
+    {
+     "key": "C",
+     "text": "Fat raises the blood sugar quickly"
+    },
+    {
+     "key": "D",
+     "text": "Fat blocks the opening of the appendix"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bile helps digest fats, so fatty food makes the gallbladder release bile; a stone blocking the duct then causes pain, and a low-fat diet is advised.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stomach irritation is gastritis"
+    },
+    {
+     "key": "C",
+     "rationale": "blood sugar is not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "the appendix is not involved"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.817",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1536",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gallstones and inflammation of the gallbladder",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0231",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 55, is going home after gallbladder removal with pain medicine. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat fatty food right away to test digestion"
+    },
+    {
+     "key": "B",
+     "text": "Stop the pain medicine and use alcohol for pain"
+    },
+    {
+     "key": "C",
+     "text": "Eat low-fat at first; report yellow eyes"
+    },
+    {
+     "key": "D",
+     "text": "Ignore light-coloured stools if she feels well"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After cholecystectomy a low-fat diet is kept at first because fat breakdown is slower, and jaundice signs such as yellow eyes, pale stools and dark urine are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fatty food can upset the gut early"
+    },
+    {
+     "key": "B",
+     "rationale": "alcohol is not a pain reliever to use"
+    },
+    {
+     "key": "D",
+     "rationale": "pale stools are a jaundice sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1536, p.1537",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gallbladder surgery and bile drain care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0523",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 45, has gallstones and now has fever, yellow eyes, dark urine and severe right upper pain. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it, as the duct may be blocked"
+    },
+    {
+     "key": "B",
+     "text": "Give her a fatty meal to empty the gallbladder"
+    },
+    {
+     "key": "C",
+     "text": "Treat the pain at home with a heat pack"
+    },
+    {
+     "key": "D",
+     "text": "Wait a week to see if it passes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Cholecystitis with fever and jaundice suggests the common bile duct is blocked and surgery may be needed, so it is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fatty meals worsen pain"
+    },
+    {
+     "key": "C",
+     "rationale": "home care delays treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting risks complications"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.827, p.828",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gallstones and inflammation of the gallbladder",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0525",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 60, is the day after open gallbladder surgery. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessing his incision for infection"
+    },
+    {
+     "key": "B",
+     "text": "Judging whether his drain output is normal"
+    },
+    {
+     "key": "C",
+     "text": "Helping him walk in the hallway"
+    },
+    {
+     "key": "D",
+     "text": "Teaching him the low-fat diet"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Helping with walking may go to an aide; wound assessment, judging drain output and teaching are nursing roles.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "wound assessment is a nursing role"
+    },
+    {
+     "key": "B",
+     "rationale": "judging output needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1537",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gallbladder surgery and bile drain care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0528",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 52, is two days after gallbladder surgery. Her eyes have turned yellow and her stools are pale. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage more walking to clear the colour"
+    },
+    {
+     "key": "B",
+     "text": "Report it, as a stone may remain"
+    },
+    {
+     "key": "C",
+     "text": "Give a fatty meal to test digestion"
+    },
+    {
+     "key": "D",
+     "text": "Record it and check again next week"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Jaundice after cholecystectomy, with yellow eyes and pale stools, can mean remaining gallstones or other complications and is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "walking does not clear jaundice"
+    },
+    {
+     "key": "C",
+     "rationale": "fatty food is avoided early"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1537",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gallbladder surgery and bile drain care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0537",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 50, has gallstones with mild symptoms and is not a surgery candidate. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A high-fat diet to flush the stones"
+    },
+    {
+     "key": "B",
+     "text": "Strict bed rest for a month"
+    },
+    {
+     "key": "C",
+     "text": "A low-fat diet and the ordered medicine"
+    },
+    {
+     "key": "D",
+     "text": "No change, since mild stones never cause problems"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For mild gallstone symptoms or clients not fit for surgery, a low-fat diet and medicine such as ursodiol to dissolve stones may be used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fat triggers gallbladder pain"
+    },
+    {
+     "key": "B",
+     "rationale": "bed rest does not treat gallstones"
+    },
+    {
+     "key": "D",
+     "rationale": "stones can block ducts later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1535, p.1536",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gallstones and inflammation of the gallbladder",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0538",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 50, is going home after laparoscopic cholecystectomy. Which finding at follow-up best shows good recovery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His incision is red, warm and draining"
+    },
+    {
+     "key": "B",
+     "text": "His eyes have turned yellow this week"
+    },
+    {
+     "key": "C",
+     "text": "He has had a fever since discharge"
+    },
+    {
+     "key": "D",
+     "text": "His shoulder pain is gone and his wound is clean"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Shoulder pain after laparoscopic surgery should resolve in 2 to 3 days, and a clean incision shows no infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "redness and drainage suggest infection"
+    },
+    {
+     "key": "B",
+     "rationale": "yellow eyes suggest a blocked duct"
+    },
+    {
+     "key": "C",
+     "rationale": "fever suggests infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1537",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gallbladder surgery and bile drain care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0685",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 52, was admitted with cholecystitis and given an IV drip and pain medicine. Which finding best shows care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She has more vomiting than yesterday"
+    },
+    {
+     "key": "B",
+     "text": "Her pain is lower and she is not vomiting"
+    },
+    {
+     "key": "C",
+     "text": "Her eyes have turned yellow"
+    },
+    {
+     "key": "D",
+     "text": "Her pulse is rising and blood pressure falling"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Gallbladder care aims at pain relief and preventing fluid loss; less pain and keeping fluids down show it is working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more vomiting risks fluid loss"
+    },
+    {
+     "key": "C",
+     "rationale": "new jaundice suggests a blocked duct"
+    },
+    {
+     "key": "D",
+     "rationale": "rising pulse and falling pressure suggest fluid loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.828",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gallstones and inflammation of the gallbladder",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

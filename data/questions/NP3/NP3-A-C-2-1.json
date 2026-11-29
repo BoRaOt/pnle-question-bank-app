@@ -1,0 +1,497 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-C-2-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0046",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Corazon, 63, has COPD and her blood gas shows a high carbon dioxide. Her bicarbonate is also high. A student asks why. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her lungs are making extra bicarbonate"
+    },
+    {
+     "key": "B",
+     "text": "Her kidneys are keeping bicarbonate to balance the acid"
+    },
+    {
+     "key": "C",
+     "text": "Her diet is too high in baking soda"
+    },
+    {
+     "key": "D",
+     "text": "The test result must be wrong"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In chronic respiratory acidosis such as COPD, the kidneys compensate by retaining bicarbonate, so the body adapts to a higher CO2.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the kidneys conserve it"
+    },
+    {
+     "key": "C",
+     "rationale": "not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "it fits compensation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.342",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The three defences: buffers, lungs and kidneys",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0132",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A blood pH below 7.35 is called what?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alkalosis"
+    },
+    {
+     "key": "B",
+     "text": "Hypercapnia"
+    },
+    {
+     "key": "C",
+     "text": "Acidosis"
+    },
+    {
+     "key": "D",
+     "text": "Hypoxemia"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Normal blood pH is 7.35 to 7.45; below 7.35 is acidosis and above 7.45 is alkalosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a pH above 7.45"
+    },
+    {
+     "key": "B",
+     "rationale": "that is high carbon dioxide"
+    },
+    {
+     "key": "D",
+     "rationale": "that is low blood oxygen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.515",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What do acid and base mean in the body?",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0249",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a cardiac arrest, a patient's blood pH drops suddenly while the team works. Which body defence acts within seconds?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blood chemical buffers"
+    },
+    {
+     "key": "B",
+     "text": "The kidneys, by excreting acid"
+    },
+    {
+     "key": "C",
+     "text": "The lungs, by exhaling CO2"
+    },
+    {
+     "key": "D",
+     "text": "The liver, by storing acid"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Blood buffers adjust pH in seconds, the lungs adjust it in minutes by exhaling CO2, and the kidneys take hours to days.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they take hours to days"
+    },
+    {
+     "key": "C",
+     "rationale": "they take minutes"
+    },
+    {
+     "key": "D",
+     "rationale": "not one of the pH defences named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anatomy and Physiology 2e, OpenStax, 2022",
+     "page": "p.1218",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The three defences: buffers, lungs and kidneys",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0449",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does a higher hydrogen ion level do to the blood pH?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It lowers the pH"
+    },
+    {
+     "key": "B",
+     "text": "It raises the pH"
+    },
+    {
+     "key": "C",
+     "text": "It keeps the pH the same"
+    },
+    {
+     "key": "D",
+     "text": "It turns the blood neutral at 7"
+    }
+   ],
+   "answer": "A",
+   "rationale": "pH measures hydrogen ion concentration: with more acid and more hydrogen ions, the pH is lower; with more base, it is higher.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "more hydrogen means more acid"
+    },
+    {
+     "key": "C",
+     "rationale": "pH reflects hydrogen ions"
+    },
+    {
+     "key": "D",
+     "rationale": "that is the pH of water"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.338",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What do acid and base mean in the body?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0450",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lito, 34, a student nurse, asks his preceptor how the body handles a metabolic acid build-up within minutes. What should the preceptor teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The kidneys make urine more alkaline at once"
+    },
+    {
+     "key": "B",
+     "text": "The heart rate slows to save oxygen"
+    },
+    {
+     "key": "C",
+     "text": "The breathing rate rises to blow off carbon dioxide"
+    },
+    {
+     "key": "D",
+     "text": "The breathing rate falls to keep carbon dioxide"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Respiratory compensation for metabolic acidosis increases the breathing rate to drive off CO2; it can happen within minutes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the kidneys work slowly"
+    },
+    {
+     "key": "B",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "D",
+     "rationale": "that is the response to alkalosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.343",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The three defences: buffers, lungs and kidneys",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0452",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lagman, 60, had surgery and received several doses of an opioid. He is now drowsy with slow, shallow breathing. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let him sleep since he is comfortable"
+    },
+    {
+     "key": "B",
+     "text": "Assess airway and breathing and get urgent help"
+    },
+    {
+     "key": "C",
+     "text": "Give his next opioid dose on time"
+    },
+    {
+     "key": "D",
+     "text": "Offer him a drink of water"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Opioids and sedatives can cause respiratory acidosis by decreasing ventilation; with signs of hypercapnia, the nurse assesses airway, breathing and circulation and seeks urgent help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "slow breathing can cause CO2 build-up"
+    },
+    {
+     "key": "C",
+     "rationale": "this deepens sedation"
+    },
+    {
+     "key": "D",
+     "rationale": "not the priority"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.342",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What do acid and base mean in the body?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0465",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Gonzaga, 55, has diabetes and is breathing deeply and fast. She is confused and her blood pressure is low. Her blood test shows ketones. Which problem should the nurse act on first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Simple anxiety that needs calm talk"
+    },
+    {
+     "key": "B",
+     "text": "Respiratory alkalosis from hyperventilation"
+    },
+    {
+     "key": "C",
+     "text": "Possible metabolic acidosis, reported at once"
+    },
+    {
+     "key": "D",
+     "text": "Dehydration only, needing water by mouth"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Rapid breathing, confusion and hypotension with ketones suggest metabolic acidosis from diabetic ketoacidosis; the provider is notified quickly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the signs point to acidosis"
+    },
+    {
+     "key": "B",
+     "rationale": "the cause is metabolic"
+    },
+    {
+     "key": "D",
+     "rationale": "she is confused and hypotensive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What do acid and base mean in the body?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0466",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae asks a new nurse which body system corrects pH most slowly. Which answer shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"The lungs, over several days.\""
+    },
+    {
+     "key": "B",
+     "text": "\"The blood buffers, over a week.\""
+    },
+    {
+     "key": "C",
+     "text": "\"The skin, by sweating out acid.\""
+    },
+    {
+     "key": "D",
+     "text": "\"The kidneys, over hours to days.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "The renal system adjusts blood pH by excreting hydrogen ions and saving bicarbonate, but this takes hours to days.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the lungs act in minutes"
+    },
+    {
+     "key": "B",
+     "rationale": "they act in seconds"
+    },
+    {
+     "key": "C",
+     "rationale": "not a pH defence named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anatomy and Physiology 2e, OpenStax, 2022",
+     "page": "p.1218",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The three defences: buffers, lungs and kidneys",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0771",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the normal range of blood pH?",
+   "options": [
+    {
+     "key": "A",
+     "text": "7.00 to 7.20"
+    },
+    {
+     "key": "B",
+     "text": "7.25 to 7.35"
+    },
+    {
+     "key": "C",
+     "text": "7.35 to 7.45"
+    },
+    {
+     "key": "D",
+     "text": "7.45 to 7.55"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Both textbooks used give the normal blood pH as 7.35 to 7.45.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is acidosis"
+    },
+    {
+     "key": "B",
+     "rationale": "this is below normal"
+    },
+    {
+     "key": "D",
+     "rationale": "this is alkalosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.339",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.515",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What do acid and base mean in the body?",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

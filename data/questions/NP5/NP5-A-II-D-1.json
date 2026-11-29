@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-D-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0041",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is electroconvulsive therapy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A seizure induced under anaesthesia"
+    },
+    {
+     "key": "B",
+     "text": "A nasal spray derived from an anaesthetic drug"
+    },
+    {
+     "key": "C",
+     "text": "Talking therapy that changes negative thoughts"
+    },
+    {
+     "key": "D",
+     "text": "A magnetic coil placed on the head while the client is awake"
+    }
+   ],
+   "answer": "A",
+   "rationale": "ECT is the use of electrical currents under anaesthesia to produce a seizure; it is approved for treatment-resistant or severe depression.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is esketamine"
+    },
+    {
+     "key": "C",
+     "rationale": "that is CBT"
+    },
+    {
+     "key": "D",
+     "rationale": "that is transcranial magnetic stimulation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.147",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Electroconvulsive therapy 1: what it is and who it is for",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0553",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rina is teaching Mang Ben, 55, who has severe depression that did not respond to medicines, about planned ECT at a Manila hospital. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He will be under anaesthesia"
+    },
+    {
+     "key": "B",
+     "text": "He will not need to give consent"
+    },
+    {
+     "key": "C",
+     "text": "He will be awake so he can report pain"
+    },
+    {
+     "key": "D",
+     "text": "It works by removing a part of the brain"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For ECT the client is sedated and given anaesthesia, electrodes are placed on one or both temples, and the client wakes after the procedure.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "informed consent is required"
+    },
+    {
+     "key": "C",
+     "rationale": "it is done under anaesthesia"
+    },
+    {
+     "key": "D",
+     "rationale": "no tissue is removed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Electroconvulsive therapy 1: what it is and who it is for",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0581",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rudy, 50, has just woken after ECT and is back on the ward. His vital signs are stable. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start a group therapy session right away"
+    },
+    {
+     "key": "B",
+     "text": "Let him walk alone to the bathroom"
+    },
+    {
+     "key": "C",
+     "text": "Give him a large drink of water at once"
+    },
+    {
+     "key": "D",
+     "text": "Check his gag reflex first"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After ECT the nurse monitors vital signs, assesses cognitive status, checks the gag reflex before fluids and walking, and places the client on fall precautions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "recovery checks come first"
+    },
+    {
+     "key": "B",
+     "rationale": "he is placed on fall precautions"
+    },
+    {
+     "key": "C",
+     "rationale": "the gag reflex is checked first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Electroconvulsive therapy 1: what it is and who it is for",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

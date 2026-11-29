@@ -1,0 +1,389 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-3-2",
+ "questions": [
+  {
+   "id": "Q-NP4-0178",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Jun, 30, splashed a cleaning chemical into his eye at a factory in Valenzuela and was irrigated with sterile saline at the clinic. Which finding best shows the first aid has worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His pain and redness are easing and he sees better"
+    },
+    {
+     "key": "B",
+     "text": "His eye is still red and he cannot open it"
+    },
+    {
+     "key": "C",
+     "text": "He rubbed the eye and says it feels better"
+    },
+    {
+     "key": "D",
+     "text": "His vision is more blurred than when he arrived"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A chemical eye burn causes pain, redness, tearing and blurred vision; irrigation is the nursing action, and less pain and better vision show it is working.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "ongoing redness and closure show no improvement"
+    },
+    {
+     "key": "C",
+     "rationale": "rubbing the eye is to be avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "worsening blur shows harm continues"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.755, p.756",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eye injuries 1: foreign bodies and chemical burns",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0179",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught Mrs. Reyes, 50, who has blood in the front chamber of her eye after a blow. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will lie flat so blood can drain from my eye"
+    },
+    {
+     "key": "B",
+     "text": "I will stay in bed with the head of my bed raised"
+    },
+    {
+     "key": "C",
+     "text": "I can walk around the ward as much as I like"
+    },
+    {
+     "key": "D",
+     "text": "I will rub my eye gently each hour to clear the blood"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Blood in the front chamber of the eye is treated with strict bed rest and the head of the bed raised, and the eye is not rubbed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat is not the position used"
+    },
+    {
+     "key": "C",
+     "rationale": "strict bed rest is ordered"
+    },
+    {
+     "key": "D",
+     "rationale": "rubbing the eye is to be avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.755, p.756",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eye injuries 2: blows, penetrating wounds and fractures around the eye",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0411",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 40, has a ruptured globe after a work accident and is waiting for the eye doctor. The nurse works with a nursing aide. Which task may go to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Putting a rigid shield over the injured eye"
+    },
+    {
+     "key": "B",
+     "text": "Checking his vision and pupils for change"
+    },
+    {
+     "key": "C",
+     "text": "Helping him with eating and grooming"
+    },
+    {
+     "key": "D",
+     "text": "Deciding whether his pain needs a report"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Help with daily tasks may go to an aide; applying the shield, assessing the eye and judging symptoms need nursing judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "placing the shield is part of nursing care for the injury"
+    },
+    {
+     "key": "B",
+     "rationale": "vision and pupil checks are assessments"
+    },
+    {
+     "key": "D",
+     "rationale": "judging pain needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.755",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eye injuries 1: foreign bodies and chemical burns",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0412",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Javier, 28, has an orbital fracture from a fistfight. Cold compresses, pain relief and eye protection were started. Which finding best shows the care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He now sees double when he looks up"
+    },
+    {
+     "key": "B",
+     "text": "He has new numbness of the cheek below the eye"
+    },
+    {
+     "key": "C",
+     "text": "His eye movements are more limited than before"
+    },
+    {
+     "key": "D",
+     "text": "Swelling and bruising around the eye are going down"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Orbital fracture causes swelling, bruising, double vision and limited eye movement; cold compresses reduce swelling, so less swelling shows the care works.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "new double vision is a worsening sign"
+    },
+    {
+     "key": "B",
+     "rationale": "new numbness below the eye is a worsening sign"
+    },
+    {
+     "key": "C",
+     "rationale": "more limited movement is a worsening sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.755",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eye injuries 2: blows, penetrating wounds and fractures around the eye",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0414",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Sonia, 45, splashed bleach into her eye while cleaning in Caloocan and comes to the health centre in pain. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Patch the eye and send her home"
+    },
+    {
+     "key": "B",
+     "text": "Irrigate the eye with sterile saline or clean water"
+    },
+    {
+     "key": "C",
+     "text": "Put in antibiotic ointment and wait for the doctor"
+    },
+    {
+     "key": "D",
+     "text": "Test her vision with the eye chart"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A chemical eye burn is treated with irrigation using sterile saline or water as the first nursing action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "patching delays washing the chemical out"
+    },
+    {
+     "key": "C",
+     "rationale": "ointment does not remove the chemical"
+    },
+    {
+     "key": "D",
+     "rationale": "testing waits until the eye is washed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.755",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eye injuries 1: foreign bodies and chemical burns",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0437",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 35, had a foreign body removed from his eye and has a corneal abrasion. Which finding at follow-up best shows healing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Less pain, less tearing and clearer vision"
+    },
+    {
+     "key": "B",
+     "text": "More light sensitivity than yesterday"
+    },
+    {
+     "key": "C",
+     "text": "A new white spot on the cornea"
+    },
+    {
+     "key": "D",
+     "text": "He has been rubbing the eye to ease itching"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A corneal abrasion causes pain, foreign body sensation, tearing, redness, blurring and light sensitivity; fewer symptoms show healing, while a white spot suggests an ulcer.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "more light sensitivity shows no healing"
+    },
+    {
+     "key": "C",
+     "rationale": "a white or yellow spot suggests a corneal ulcer"
+    },
+    {
+     "key": "D",
+     "rationale": "rubbing the eye is to be avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.753, p.756",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eye injuries 1: foreign bodies and chemical burns",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0438",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a rigid shield placed over an eye with a penetrating injury, rather than a pressure dressing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It keeps light out so the pupil can rest"
+    },
+    {
+     "key": "B",
+     "text": "It protects the eye without pressing on it"
+    },
+    {
+     "key": "C",
+     "text": "It holds the eyelids firmly closed"
+    },
+    {
+     "key": "D",
+     "text": "It stops the eye from producing tears"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A ruptured or penetrated globe is protected with a rigid eye shield, which guards the eye from further trauma without pressing on it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "light control is not its purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "pressing the lids closed would press the eye"
+    },
+    {
+     "key": "D",
+     "rationale": "tear production is not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.755, p.756",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eye injuries 2: blows, penetrating wounds and fractures around the eye",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

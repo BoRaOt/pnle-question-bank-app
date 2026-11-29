@@ -1,0 +1,1008 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-A-3-1",
+ "questions": [
+  {
+   "id": "Q-NP4-0004",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can long-term constipation lead to haemorrhoids?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hard stool infects the skin around the anus"
+    },
+    {
+     "key": "B",
+     "text": "Constipation blocks blood flow to the legs"
+    },
+    {
+     "key": "C",
+     "text": "Laxatives damage the anal veins"
+    },
+    {
+     "key": "D",
+     "text": "Straining swells the veins of the anus"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Straining with defecation can cause haemorrhoids, swollen veins in the rectum and anus, or anal fissures.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "infection is not how haemorrhoids form"
+    },
+    {
+     "key": "B",
+     "rationale": "leg blood flow is not the link"
+    },
+    {
+     "key": "C",
+     "rationale": "straining, not laxatives, is the cause described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1212",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Constipation and stool impaction",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0015",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bautista, 55, is two days after abdominal surgery. Her abdomen is swollen, she has not passed gas, and she is vomiting. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mild pain at the incision"
+    },
+    {
+     "key": "B",
+     "text": "A request to walk in the hall"
+    },
+    {
+     "key": "C",
+     "text": "These signs of a possible ileus"
+    },
+    {
+     "key": "D",
+     "text": "Using the incentive spirometer"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Paralytic ileus is common after abdominal surgery and shows as distension, no gas and vomiting; the nurse reports it and diet is not advanced.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild incision pain is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "walking is encouraged"
+    },
+    {
+     "key": "D",
+     "rationale": "spirometer use is good care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.805",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "When the bowel stops moving after surgery or illness",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0020",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 70, has had watery diarrhoea for two days. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Four loose stools yesterday"
+    },
+    {
+     "key": "B",
+     "text": "Mild cramping just before her stools"
+    },
+    {
+     "key": "C",
+     "text": "Thirst that eases with drinking"
+    },
+    {
+     "key": "D",
+     "text": "Dizziness, fast pulse, little urine"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Moderate to severe dehydration shows low urine output, dizziness, fast pulse and low blood pressure; signs of dehydration are a high priority.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "loose stools are the illness itself"
+    },
+    {
+     "key": "B",
+     "rationale": "mild cramps are common"
+    },
+    {
+     "key": "C",
+     "rationale": "thirst that eases is mild"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.807",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diarrhea in adults",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0022",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 70, took a mild stimulant laxative last night for constipation. Which finding this morning best shows it worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He has no stool and more cramps"
+    },
+    {
+     "key": "B",
+     "text": "He passed a soft, formed stool"
+    },
+    {
+     "key": "C",
+     "text": "He has watery stools all morning"
+    },
+    {
+     "key": "D",
+     "text": "He refuses breakfast because of bloating"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The goal of constipation care is a normal bowel pattern; a soft, formed stool shows the laxative worked without causing diarrhoea.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no stool shows it did not work"
+    },
+    {
+     "key": "C",
+     "rationale": "watery stools show too strong an effect"
+    },
+    {
+     "key": "D",
+     "rationale": "bloating shows ongoing constipation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.805, p.806",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stomach and bowel medicines: nursing points",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0111",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Tan, 32, has IBS with diarrhoea. Loperamide has been prescribed. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take it with very cold drinks to work faster"
+    },
+    {
+     "key": "B",
+     "text": "Stop all fluids while taking it"
+    },
+    {
+     "key": "C",
+     "text": "Take it whenever she feels anxious"
+    },
+    {
+     "key": "D",
+     "text": "Take it as prescribed and keep drinking fluids"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Antidiarrhoeals may be used in IBS with diarrhoea; fluids are encouraged to prevent dehydration, but cold liquids are avoided because they increase motility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cold drinks can increase motility"
+    },
+    {
+     "key": "B",
+     "rationale": "fluids prevent dehydration"
+    },
+    {
+     "key": "C",
+     "rationale": "it is taken as prescribed, not for anxiety"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1604, p.1605",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.807",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0116",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a home for the aged in Cavite has four residents. Which resident should the nurse assess first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A resident with no stool for five days, a hard belly and vomiting"
+    },
+    {
+     "key": "B",
+     "text": "A resident who had a soft stool this morning"
+    },
+    {
+     "key": "C",
+     "text": "A resident who asks for prune juice"
+    },
+    {
+     "key": "D",
+     "text": "A resident who drinks a warm drink before breakfast"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Severe constipation can lead to impaction with distension and even vomiting; no stool beyond 72 hours with these signs needs prompt assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a normal stool is reassuring"
+    },
+    {
+     "key": "C",
+     "rationale": "a juice request is not urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "a warm drink is a helpful habit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.805",
+     "origin": "us_open"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1212",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Constipation and stool impaction",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0202",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is a paralytic ileus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bowel contents not moving because peristalsis has stopped"
+    },
+    {
+     "key": "B",
+     "text": "A twist in the bowel that blocks it"
+    },
+    {
+     "key": "C",
+     "text": "A hernia trapped in the groin"
+    },
+    {
+     "key": "D",
+     "text": "Bleeding from swollen veins in the oesophagus"
+    }
+   ],
+   "answer": "A",
+   "rationale": "An ileus is a non-mechanical blockage: nothing blocks the bowel, but peristalsis is not moving the contents forward, often after abdominal surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a twist is a volvulus, a mechanical blockage"
+    },
+    {
+     "key": "C",
+     "rationale": "a trapped hernia is a mechanical cause"
+    },
+    {
+     "key": "D",
+     "rationale": "this describes varices"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1610, p.1609",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "When the bowel stops moving after surgery or illness",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0207",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Velasco, 60, has diarrhoea from gastroenteritis on a ward in Iloilo. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him a laxative to clear the bowel"
+    },
+    {
+     "key": "B",
+     "text": "Encourage fluids and check for signs of dehydration"
+    },
+    {
+     "key": "C",
+     "text": "Limit his fluids to reduce stools"
+    },
+    {
+     "key": "D",
+     "text": "Give him cold drinks to slow the bowel"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Keeping up fluid intake is the priority for diarrhoea, with IV fluids as ordered and checks for dehydration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a laxative worsens diarrhoea"
+    },
+    {
+     "key": "C",
+     "rationale": "limiting fluids worsens dehydration"
+    },
+    {
+     "key": "D",
+     "rationale": "cold drinks can increase gut motility"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.806",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1545, p.1605",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diarrhea in adults",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0223",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ramos, 40, an accountant in Makati, has IBS and has been taught about it. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wheat, onions and dairy will help my symptoms"
+    },
+    {
+     "key": "B",
+     "text": "I will stay active and avoid foods that set off my symptoms"
+    },
+    {
+     "key": "C",
+     "text": "Cold water will calm my bowel when I have diarrhoea"
+    },
+    {
+     "key": "D",
+     "text": "I should rest in bed most of the day"
+    }
+   ],
+   "answer": "B",
+   "rationale": "IBS care includes more physical activity and avoiding poorly absorbed foods such as wheat, onions and dairy; cold liquids are avoided in diarrhoea.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these foods can increase symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "cold liquids increase motility"
+    },
+    {
+     "key": "D",
+     "rationale": "activity helps symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1604, p.1605",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0480",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 80, has had no bowel movement for five days. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Passing gas twice today"
+    },
+    {
+     "key": "B",
+     "text": "Eating his usual breakfast"
+    },
+    {
+     "key": "C",
+     "text": "Drinking six glasses of water"
+    },
+    {
+     "key": "D",
+     "text": "Vomiting with a swollen, hard abdomen"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Chronic constipation can cause impaction, distension and, in severe cases, vomiting from stool backing up, which is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "passing gas is a reassuring sign"
+    },
+    {
+     "key": "B",
+     "rationale": "normal eating is reassuring"
+    },
+    {
+     "key": "C",
+     "rationale": "good fluid intake is helpful"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1212",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Constipation and stool impaction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0481",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 75, has had diarrhoea for three days. Her potassium is low and her perineal skin is red. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Replacing fluids and electrolytes as ordered"
+    },
+    {
+     "key": "B",
+     "text": "Treating the skin with cream only"
+    },
+    {
+     "key": "C",
+     "text": "Giving her a high-fibre meal"
+    },
+    {
+     "key": "D",
+     "text": "Limiting her drinks to stop the diarrhoea"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Diarrhoea causes fluid and electrolyte loss, especially potassium; replacing them is the priority, with skin care also given.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "skin care alone misses the fluid loss"
+    },
+    {
+     "key": "C",
+     "rationale": "fibre does not correct low potassium"
+    },
+    {
+     "key": "D",
+     "rationale": "limiting drinks worsens dehydration"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1541",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.806",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diarrhea in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0483",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 45, has IBS. He now has fresh blood in his stool and has lost weight. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Usual IBS symptoms needing no change"
+    },
+    {
+     "key": "B",
+     "text": "Signs of too much fibre"
+    },
+    {
+     "key": "C",
+     "text": "Alarm signs that need further testing"
+    },
+    {
+     "key": "D",
+     "text": "A normal effect of stress"
+    }
+   ],
+   "answer": "C",
+   "rationale": "IBS is usually managed without tests, but alarm findings such as fresh blood in the stool, weight loss or iron deficiency lead to testing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are not usual IBS symptoms"
+    },
+    {
+     "key": "B",
+     "rationale": "fibre does not cause bleeding and weight loss"
+    },
+    {
+     "key": "D",
+     "rationale": "stress does not explain bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.808",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0484",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 48, has an ileus after bowel surgery and asks when he can eat. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He may eat a full meal now to wake the bowel"
+    },
+    {
+     "key": "B",
+     "text": "He should stay in bed so the bowel can rest"
+    },
+    {
+     "key": "C",
+     "text": "He can drink cold soda to help the gas pass"
+    },
+    {
+     "key": "D",
+     "text": "Food will start once he passes gas and bowel sounds return"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After abdominal surgery, diet is not upgraded until the client passes gas and bowel sounds return, starting with clear liquids; walking encourages peristalsis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "eating now risks vomiting"
+    },
+    {
+     "key": "B",
+     "rationale": "walking helps the bowel recover"
+    },
+    {
+     "key": "C",
+     "rationale": "fizzy drinks are not the plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.805",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1527",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "When the bowel stops moving after surgery or illness",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0486",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which type of irritable bowel syndrome has diarrhoea as the main stool pattern?",
+   "options": [
+    {
+     "key": "A",
+     "text": "IBS-C"
+    },
+    {
+     "key": "B",
+     "text": "IBS-D"
+    },
+    {
+     "key": "C",
+     "text": "IBS-M"
+    },
+    {
+     "key": "D",
+     "text": "IBS-A"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In IBS-D diarrhoea is the main pattern; IBS-C is mainly constipation and IBS-M alternates between the two.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "IBS-C is mainly constipation"
+    },
+    {
+     "key": "C",
+     "rationale": "IBS-M is mixed"
+    },
+    {
+     "key": "D",
+     "rationale": "IBS-A is not a named subclass"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1600",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0502",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are stimulant laxatives such as senna tried before enemas for simple constipation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Enemas are never safe in adults"
+    },
+    {
+     "key": "B",
+     "text": "Milder steps are used first, then stronger ones if needed"
+    },
+    {
+     "key": "C",
+     "text": "Senna works by softening the skin of the anus"
+    },
+    {
+     "key": "D",
+     "text": "Enemas cause constipation to return faster"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A mild stimulant laxative is tried first; stronger laxatives, suppositories or enemas are used when oral medicines are not effective.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "enemas are used when milder steps fail"
+    },
+    {
+     "key": "C",
+     "rationale": "senna stimulates the bowel, not the skin"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the reason given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.806",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stomach and bowel medicines: nursing points",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0505",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Rosa, 86, has a faecal impaction, and digital removal has been ordered. Who should perform it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A trained nurse or health professional"
+    },
+    {
+     "key": "B",
+     "text": "The nursing aide on duty"
+    },
+    {
+     "key": "C",
+     "text": "A family member at the bedside"
+    },
+    {
+     "key": "D",
+     "text": "Lola Rosa herself"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Digital disimpaction carries risks of injury, bleeding and infection, so it is done only by trained healthcare professionals.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the aide is not trained for this procedure"
+    },
+    {
+     "key": "C",
+     "rationale": "families are not trained for this procedure"
+    },
+    {
+     "key": "D",
+     "rationale": "she cannot do it safely"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1213",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Constipation and stool impaction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0506",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a rehabilitation ward in Bulacan has four clients with bowel problems. Which client should be seen first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with IBS who has gas after meals"
+    },
+    {
+     "key": "B",
+     "text": "A client with IBS who now has a fever and fast pulse"
+    },
+    {
+     "key": "C",
+     "text": "A client starting a morning bowel training routine"
+    },
+    {
+     "key": "D",
+     "text": "A client who asks about fibre supplements"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In bowel disorders, fever, fast heart rate and lethargy are signs to report because of complications such as perforation or bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "gas after meals is a usual symptom"
+    },
+    {
+     "key": "C",
+     "rationale": "a training routine is planned care"
+    },
+    {
+     "key": "D",
+     "rationale": "a fibre question can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.808",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0677",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 70, is constipated after starting an opioid. A mild stimulant did not help. What should the nurse expect next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stopping all fluids to firm the stool"
+    },
+    {
+     "key": "B",
+     "text": "Waiting two weeks before acting"
+    },
+    {
+     "key": "C",
+     "text": "A stronger laxative, suppository or enema"
+    },
+    {
+     "key": "D",
+     "text": "Adding more opioid to relax the bowel"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Mild stimulant laxatives are tried first; if they fail, stronger laxatives, rectal suppositories or enemas are used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluids help, not harm, constipation"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting raises the risk of impaction"
+    },
+    {
+     "key": "D",
+     "rationale": "opioids worsen constipation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.806",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1611",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Constipation and stool impaction",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

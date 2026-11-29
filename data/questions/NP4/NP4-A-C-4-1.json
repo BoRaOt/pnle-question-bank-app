@@ -1,0 +1,944 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-4-1",
+ "questions": [
+  {
+   "id": "Q-NP4-0254",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does earwax build up more often in older adults?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They swim more often than younger people"
+    },
+    {
+     "key": "B",
+     "text": "Their ear canals grow wider with age"
+    },
+    {
+     "key": "C",
+     "text": "They make no earwax at all"
+    },
+    {
+     "key": "D",
+     "text": "The consistency of their earwax changes"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Earwax impaction affects all ages but is more common in older adults because the consistency and make-up of their earwax change.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "swimming is linked with outer ear infection"
+    },
+    {
+     "key": "B",
+     "rationale": "wider canals are not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "they still make earwax"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.762",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Outer ear problems: wax, foreign bodies and infection",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0255",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pia's 2-year-old has a middle ear infection treated with an antibiotic. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Finish the antibiotic and watch for worse pain or fever"
+    },
+    {
+     "key": "B",
+     "text": "Stop the antibiotic once the fever is gone, to avoid side effects"
+    },
+    {
+     "key": "C",
+     "text": "Clean the inside of his ear with cotton swabs"
+    },
+    {
+     "key": "D",
+     "text": "Expect him to pull at his ears for months afterwards"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Middle ear infection is treated with antibiotics and pain relievers; teaching covers taking medicines as ordered and watching for worsening signs such as complications.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stopping early risks the infection coming back"
+    },
+    {
+     "key": "C",
+     "rationale": "cotton swabs irritate the ear canal"
+    },
+    {
+     "key": "D",
+     "rationale": "ongoing ear pulling may mean pain or infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.767, p.766",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Middle ear infection, and its complications",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0256",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 42, had surgery to repair a perforated eardrum and is going home with antibiotic ear drops. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the drops once the pain goes away completely"
+    },
+    {
+     "key": "B",
+     "text": "Use the drops as ordered and keep the ear dry"
+    },
+    {
+     "key": "C",
+     "text": "Swim daily to keep the ear clean"
+    },
+    {
+     "key": "D",
+     "text": "Put the drops right onto the eardrum"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Antibiotic ear drops prevent infection of a perforated eardrum, and water is kept out of the ear during bathing or swimming.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "drops are used for the course ordered"
+    },
+    {
+     "key": "C",
+     "rationale": "water is kept out of the ear"
+    },
+    {
+     "key": "D",
+     "rationale": "drops run down the canal wall, not onto the eardrum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.769",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.454",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care after ear surgery",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0257",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ocampo, 52, has Meniere's disease. At the clinic she suddenly says the room is spinning and her ear is ringing. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Walk her to the toilet before it gets worse"
+    },
+    {
+     "key": "B",
+     "text": "Give her salty crackers to settle her stomach"
+    },
+    {
+     "key": "C",
+     "text": "Help her lie down safely so she does not fall"
+    },
+    {
+     "key": "D",
+     "text": "Have her turn her head quickly to stop the spinning"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Meniere's attacks bring severe vertigo, and some people lose balance and fall, so keeping her safe from falls comes first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "walking during vertigo risks a fall"
+    },
+    {
+     "key": "B",
+     "rationale": "salt is limited in Meniere's disease"
+    },
+    {
+     "key": "D",
+     "rationale": "head movement worsens vertigo"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.1, p.3",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.770",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Meniere's disease",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0258",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Rosa, 76, gets brief spinning dizziness when she turns over in bed. Her doctor diagnoses benign positional vertigo. After the nurse checks her safety, what is the next step?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her in bed for a week without moving her head"
+    },
+    {
+     "key": "B",
+     "text": "Start a low-salt diet and a diuretic"
+    },
+    {
+     "key": "C",
+     "text": "Arrange a hearing aid fitting"
+    },
+    {
+     "key": "D",
+     "text": "Prepare her for a head repositioning manoeuvre such as the Epley"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Benign positional vertigo is treated with head repositioning techniques such as the Epley manoeuvre, while drug or diet changes suit other inner ear problems.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "long bed rest is not the treatment"
+    },
+    {
+     "key": "B",
+     "rationale": "diet and diuretics are used in Meniere's disease"
+    },
+    {
+     "key": "C",
+     "rationale": "a hearing aid does not treat positional vertigo"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.770",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Other causes of dizziness and inner ear disease",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0259",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ernesto, 82, has hearing loss from ageing. His daughter asks what causes it. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It comes from slow changes in the inner ear nerve"
+    },
+    {
+     "key": "B",
+     "text": "It is caused by hard wax blocking the ear canals"
+    },
+    {
+     "key": "C",
+     "text": "It is caused by a hole in the eardrum"
+    },
+    {
+     "key": "D",
+     "text": "It will go away once his ears are cleaned"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hearing loss with ageing, presbycusis, is sensorineural loss from gradual nerve degeneration; wax or a perforated eardrum cause conductive loss.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "wax causes conductive hearing loss"
+    },
+    {
+     "key": "C",
+     "rationale": "a perforated eardrum causes conductive loss"
+    },
+    {
+     "key": "D",
+     "rationale": "cleaning does not fix nerve loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.265",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hearing loss: conductive, sensorineural and with ageing",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0260",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dizon, 70, takes furosemide and has new ringing in his ears. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him ringing is a normal part of ageing"
+    },
+    {
+     "key": "B",
+     "text": "Report it, as some diuretics can harm the inner ear"
+    },
+    {
+     "key": "C",
+     "text": "Give him an extra dose to clear the fluid in his ears"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to clean his ears with cotton swabs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Loop diuretics such as furosemide are ototoxic and can cause hearing loss, ringing or dizziness; adjusting the medicine may prevent further damage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "new ringing is not simply ageing"
+    },
+    {
+     "key": "C",
+     "rationale": "an extra dose adds to the risk"
+    },
+    {
+     "key": "D",
+     "rationale": "cotton swabs irritate the ear"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.771",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Talking with a person who hears poorly, hearing aids, and ear medicines",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0419",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse is giving softening drops for earwax to Mrs. Lim, 72. After putting in the drops, what should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Have her sit up at once so the drops run out"
+    },
+    {
+     "key": "B",
+     "text": "Push a cotton swab in to spread the drops"
+    },
+    {
+     "key": "C",
+     "text": "Have her lie on her other side for 15 to 20 minutes"
+    },
+    {
+     "key": "D",
+     "text": "Irrigate the ear right away with very cold water"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After softening drops, a cotton ball is placed at the opening and the client lies on the opposite side for 15 to 20 minutes; irrigation water must not be too hot or cold.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sitting up lets the drops run out"
+    },
+    {
+     "key": "B",
+     "rationale": "cotton swabs are not pushed into the ear"
+    },
+    {
+     "key": "D",
+     "rationale": "cold water can cause dizziness or pain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.762",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Outer ear problems: wax, foreign bodies and infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0420",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 60, has had ear discharge for months. Today he has a fever, pain and swelling behind the ear. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put warm oil in the ear behind a cotton plug and recheck next week"
+    },
+    {
+     "key": "B",
+     "text": "Clean the ear with a cotton swab"
+    },
+    {
+     "key": "C",
+     "text": "Advise rest and fluids at home"
+    },
+    {
+     "key": "D",
+     "text": "Report it promptly, as the nearby bone may be infected"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Long-standing middle ear infection can lead to mastoiditis, infection of the bone behind the ear, or meningitis, so new fever and swelling there are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "home remedies delay treatment of a serious infection"
+    },
+    {
+     "key": "B",
+     "rationale": "cotton swabs irritate the ear"
+    },
+    {
+     "key": "C",
+     "rationale": "rest at home delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.767",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Middle ear infection, and its complications",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0421",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 35, had ear surgery for a perforated eardrum. On the day of discharge, what is the priority teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep water out of the ear while it heals"
+    },
+    {
+     "key": "B",
+     "text": "Clean the ear with cotton swabs every day"
+    },
+    {
+     "key": "C",
+     "text": "Return to scuba diving next week"
+    },
+    {
+     "key": "D",
+     "text": "Put cooking oil in the ear to soften the scab"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After repair of a perforated eardrum, water is kept out of the ear to prevent infection; sudden pressure changes such as diving can cause rupture.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cotton swabs irritate the ear"
+    },
+    {
+     "key": "C",
+     "rationale": "pressure changes in diving can rupture the eardrum"
+    },
+    {
+     "key": "D",
+     "rationale": "oils are not part of the care described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.769",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Care after ear surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0422",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ronnie, 17, swims daily in a river in Laguna. He now has an itchy, painful, red and swollen ear canal with discharge and muffled hearing. Which condition do these findings suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Earwax impaction"
+    },
+    {
+     "key": "B",
+     "text": "Outer ear infection"
+    },
+    {
+     "key": "C",
+     "text": "Meniere's disease"
+    },
+    {
+     "key": "D",
+     "text": "Middle ear infection with a bulging eardrum"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Outer ear infection shows decreased hearing, itching, tenderness, swelling, redness, ear pain and discharge, and recent swimming is a common cause.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "wax causes fullness without redness and discharge"
+    },
+    {
+     "key": "C",
+     "rationale": "Meniere's causes vertigo and ringing"
+    },
+    {
+     "key": "D",
+     "rationale": "a bulging eardrum is seen in middle ear infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.763, p.764",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Outer ear problems: wax, foreign bodies and infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0423",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 58, has Meniere's disease and is admitted with frequent vertigo. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teaching him about his low-salt diet"
+    },
+    {
+     "key": "B",
+     "text": "Assessing his hearing after an attack"
+    },
+    {
+     "key": "C",
+     "text": "Walking beside him to the bathroom"
+    },
+    {
+     "key": "D",
+     "text": "Deciding whether his vomiting needs medicine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Helping a client walk safely may go to an aide; teaching, assessing hearing and judging symptoms need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching is a nursing role"
+    },
+    {
+     "key": "B",
+     "rationale": "hearing assessment is a nursing role"
+    },
+    {
+     "key": "D",
+     "rationale": "judging the need for medicine needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.1",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Meniere's disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0424",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 40, has motion sickness and must travel by bus to Baguio. After he takes his ordered meclizine, what should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sit at the back of the bus and read during the trip"
+    },
+    {
+     "key": "B",
+     "text": "Move his head around often to adjust"
+    },
+    {
+     "key": "C",
+     "text": "Look out of the side window at passing things"
+    },
+    {
+     "key": "D",
+     "text": "Sit in the front and fix his eyes on a still object"
+    }
+   ],
+   "answer": "D",
+   "rationale": "To prevent motion sickness and vertigo, clients focus on a stable object, sit in the front seat and avoid excess head movement.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "reading at the back worsens the mismatch"
+    },
+    {
+     "key": "B",
+     "rationale": "head movement worsens symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "moving scenery worsens symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.770",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Other causes of dizziness and inner ear disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0425",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a medical ward in Cebu has four clients. Which client needs attention first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client on gentamicin who now has ringing ears and poor balance"
+    },
+    {
+     "key": "B",
+     "text": "A client with age-related hearing loss who wants the TV louder"
+    },
+    {
+     "key": "C",
+     "text": "A client with wax who says his ear feels full"
+    },
+    {
+     "key": "D",
+     "text": "A client whose hearing aid needs a new battery before visitors come"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Gentamicin and other aminoglycosides are ototoxic; new ringing and balance problems may signal damage, and the medicine may need adjusting.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "long-standing age-related loss is stable"
+    },
+    {
+     "key": "C",
+     "rationale": "ear fullness from wax is not urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "a battery change can wait a little"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.771",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hearing loss: conductive, sensorineural and with ageing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0426",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bacani, 49, with Meniere's disease, had gentamicin injected into her middle ear to control vertigo. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Less spinning than before"
+    },
+    {
+     "key": "B",
+     "text": "Worse hearing in that ear"
+    },
+    {
+     "key": "C",
+     "text": "Following her low-salt diet"
+    },
+    {
+     "key": "D",
+     "text": "Asking about vestibular therapy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Gentamicin injected into the middle ear controls vertigo but raises the risk of hearing loss by damaging inner ear hair cells, so worse hearing is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "less spinning is the aim"
+    },
+    {
+     "key": "C",
+     "rationale": "a low-salt diet is part of her care"
+    },
+    {
+     "key": "D",
+     "rationale": "therapy is a reasonable question"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.3",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.771",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Meniere's disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0428",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Flores, 69, has hearing loss and is admitted for surgery tomorrow. What is the priority for safe communication?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her family the plans instead of telling her"
+    },
+    {
+     "key": "B",
+     "text": "Assume she understands if she nods"
+    },
+    {
+     "key": "C",
+     "text": "Speak to her only when her family is present to repeat it"
+    },
+    {
+     "key": "D",
+     "text": "Find out how she communicates best and use that way"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Care begins by assessing the degree of hearing loss and preferred ways to communicate, then using them, such as written notes and assistive devices, and checking understanding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she has the right to her own information"
+    },
+    {
+     "key": "B",
+     "rationale": "nodding does not confirm understanding"
+    },
+    {
+     "key": "C",
+     "rationale": "she needs information directly"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.772",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Talking with a person who hears poorly, hearing aids, and ear medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0430",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse is giving ear drops to Mrs. Navarro, 40. She is lying with the affected ear up. What should the nurse do before instilling the drops?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pull the outer ear down and back"
+    },
+    {
+     "key": "B",
+     "text": "Pull the outer ear up and back"
+    },
+    {
+     "key": "C",
+     "text": "Pull the outer ear straight forward"
+    },
+    {
+     "key": "D",
+     "text": "Push the drops straight onto the eardrum"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For an adult, the pinna is pulled up and back to straighten the canal; drops fall on the canal wall and the client stays lying for five minutes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "down and back is used for infants"
+    },
+    {
+     "key": "C",
+     "rationale": "forward does not straighten the adult canal"
+    },
+    {
+     "key": "D",
+     "rationale": "drops go on the canal wall, not the eardrum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.454",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Talking with a person who hears poorly, hearing aids, and ear medicines",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

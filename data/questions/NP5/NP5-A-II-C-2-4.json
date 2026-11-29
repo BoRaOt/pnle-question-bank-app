@@ -1,0 +1,492 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-C-2-4",
+ "questions": [
+  {
+   "id": "Q-NP5-0037",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best describes epilepsy according to the WHO mhGAP guide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A contagious illness spread by saliva"
+    },
+    {
+     "key": "B",
+     "text": "A chronic brain disorder with recurrent unprovoked seizures"
+    },
+    {
+     "key": "C",
+     "text": "A curse caused by spirits"
+    },
+    {
+     "key": "D",
+     "text": "A single seizure from high fever"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Epilepsy is a chronic noncommunicable brain disorder characterised by recurrent unprovoked seizures; with proper treatment it can be well controlled in most people.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not infectious"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a cultural belief"
+    },
+    {
+     "key": "D",
+     "rationale": "it involves recurrent unprovoked seizures"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.59",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Epilepsy and seizures under mhGAP 2: long-term care and teaching",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0040",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ray gave first aid to Joel, 18, during a convulsion at a school clinic. Which finding shows his care was correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Joel was left alone to rest"
+    },
+    {
+     "key": "B",
+     "text": "A spoon was placed in his mouth to protect his tongue"
+    },
+    {
+     "key": "C",
+     "text": "Joel was held down firmly"
+    },
+    {
+     "key": "D",
+     "text": "Joel was on his side and timed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In a convulsion, time it, place the person on their side, loosen clothing, put something soft under the head, do not leave them alone and put nothing in the mouth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "do not leave the person alone"
+    },
+    {
+     "key": "B",
+     "rationale": "nothing goes in the mouth"
+    },
+    {
+     "key": "C",
+     "rationale": "restraint is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.61",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Epilepsy and seizures under mhGAP 1: the emergency",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0238",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Neri, 26, has epilepsy and is planning a pregnancy. The nurse has listened to her plans. What should the nurse raise first with the team?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She should take folate and avoid valproate"
+    },
+    {
+     "key": "B",
+     "text": "She should stop all medicine at once"
+    },
+    {
+     "key": "C",
+     "text": "Pregnancy will cure her epilepsy"
+    },
+    {
+     "key": "D",
+     "text": "She cannot become pregnant"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For women of childbearing age with epilepsy, the guide advises folate to prevent neural tube defects and avoiding valproate.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "abrupt stopping is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "this is untrue"
+    },
+    {
+     "key": "D",
+     "rationale": "she can, with planning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.71",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Epilepsy and seizures under mhGAP 2: long-term care and teaching",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0535",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to mhGAP teaching for families, when is a seizure a medical emergency?",
+   "options": [
+    {
+     "key": "A",
+     "text": "When it lasts longer than 5 minutes"
+    },
+    {
+     "key": "B",
+     "text": "When it lasts 10 seconds"
+    },
+    {
+     "key": "C",
+     "text": "Only if the person bites the tongue"
+    },
+    {
+     "key": "D",
+     "text": "Only at night"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The guide teaches that seizures lasting more than 5 minutes are a medical emergency and help should be sought immediately.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "brief seizures are common"
+    },
+    {
+     "key": "C",
+     "rationale": "duration is the key sign"
+    },
+    {
+     "key": "D",
+     "rationale": "timing of day is not the rule"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.72",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Epilepsy and seizures under mhGAP 1: the emergency",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0536",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Rey, 19, has epilepsy and has been on treatment for six months. Which finding shows his care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He drinks heavily on weekends"
+    },
+    {
+     "key": "B",
+     "text": "He takes his medicine daily, seizure-free"
+    },
+    {
+     "key": "C",
+     "text": "He stopped his medicine last month"
+    },
+    {
+     "key": "D",
+     "text": "He now swims alone in the river"
+    }
+   ],
+   "answer": "B",
+   "rationale": "With good adherence most people with epilepsy live normal lives, so daily medicine and no seizures show the plan is working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "alcohol raises risk"
+    },
+    {
+     "key": "C",
+     "rationale": "this risks seizures"
+    },
+    {
+     "key": "D",
+     "rationale": "this is unsafe activity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.72",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Epilepsy and seizures under mhGAP 2: long-term care and teaching",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0538",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gina teaches the family of Ana, 12, who has epilepsy, in a barangay in Negros. Which teaching point fits mhGAP?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She may skip her medicine on good days"
+    },
+    {
+     "key": "B",
+     "text": "Ana must stop school"
+    },
+    {
+     "key": "C",
+     "text": "Put something in her mouth during a seizure"
+    },
+    {
+     "key": "D",
+     "text": "Ana should not swim without company"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Families are told the person should not cook over an open fire or swim without company, should avoid sleep loss and heavy drinking, and can live normally with good adherence.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "adherence is needed"
+    },
+    {
+     "key": "B",
+     "rationale": "she can have a normal life"
+    },
+    {
+     "key": "C",
+     "rationale": "nothing goes in the mouth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.72",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Epilepsy and seizures under mhGAP 1: the emergency",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0549",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 40, on an antiepileptic medicine, wants to stop it today because he has had no seizures for months. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He can stop at once since he is well"
+    },
+    {
+     "key": "B",
+     "text": "Switch to herbal pills instead"
+    },
+    {
+     "key": "C",
+     "text": "Double the dose before stopping"
+    },
+    {
+     "key": "D",
+     "text": "Stopping abruptly can bring fits back"
+    }
+   ],
+   "answer": "D",
+   "rationale": "All anticonvulsant medicines should be discontinued slowly, because stopping them abruptly can cause seizure breakthrough.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "abrupt stopping is risky"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.73",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Epilepsy and seizures under mhGAP 1: the emergency",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0550",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under mhGAP, which history suggests epilepsy is likely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Two or more seizures, on separate days, this year"
+    },
+    {
+     "key": "B",
+     "text": "A seizure during a high fever once"
+    },
+    {
+     "key": "C",
+     "text": "One faint after standing for a long time"
+    },
+    {
+     "key": "D",
+     "text": "Shaking only when stressed, with eyes closed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Epilepsy is likely when a person has had two or more seizures, on separate days, within the past year.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a single provoked seizure"
+    },
+    {
+     "key": "C",
+     "rationale": "this suggests syncope"
+    },
+    {
+     "key": "D",
+     "rationale": "may be a pseudoseizure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.69",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Epilepsy and seizures under mhGAP 2: long-term care and teaching",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0815",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man is found jerking on the floor of a market in Davao. He is stiff and unresponsive. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hold his arms down to stop the jerking"
+    },
+    {
+     "key": "B",
+     "text": "Pour water on his face"
+    },
+    {
+     "key": "C",
+     "text": "Keep his head still and check breathing"
+    },
+    {
+     "key": "D",
+     "text": "Give him something to drink"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For a person who is convulsing or unresponsive and stiff, the guide first checks for head or neck injury, keeps the head and neck stable and checks airway, breathing and circulation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "restraint is not advised"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not first aid"
+    },
+    {
+     "key": "D",
+     "rationale": "nothing by mouth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.61",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Epilepsy and seizures under mhGAP 1: the emergency",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

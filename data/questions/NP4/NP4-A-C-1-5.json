@@ -1,0 +1,517 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-1-5",
+ "questions": [
+  {
+   "id": "Q-NP4-0076",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a medical ward in Ilocos has four clients with polyneuropathy. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with mild numbness of the toes"
+    },
+    {
+     "key": "B",
+     "text": "A client who is newly having trouble breathing"
+    },
+    {
+     "key": "C",
+     "text": "A client with burning feet at night"
+    },
+    {
+     "key": "D",
+     "text": "A client asking about loose-fitting clothes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Polyneuropathy care is prioritised by severity; breathing trouble may need breathing support and comes before pain or numbness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild numbness is lower priority"
+    },
+    {
+     "key": "C",
+     "rationale": "burning pain matters but breathing comes first"
+    },
+    {
+     "key": "D",
+     "rationale": "a clothing question can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.706, p.707",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nerve damage in the hands and feet",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0077",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Cuenca, 45, has Bell's palsy affecting the right side of his face. At his follow-up visit, which finding best shows he is recovering?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He can feel light touch on his right cheek"
+    },
+    {
+     "key": "B",
+     "text": "He can chew well on the right side"
+    },
+    {
+     "key": "C",
+     "text": "His smile is even again on both sides"
+    },
+    {
+     "key": "D",
+     "text": "His eyes follow the nurse's finger in all directions"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Bell's palsy temporarily paralyses the facial muscles, which are moved by the facial nerve; an even smile shows those muscles are working again.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "face feeling is the trigeminal nerve's work"
+    },
+    {
+     "key": "B",
+     "rationale": "chewing muscles are run by the trigeminal nerve"
+    },
+    {
+     "key": "D",
+     "rationale": "eye movements are run by other cranial nerves"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1428",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.582",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Trigeminal neuralgia and Bell's palsy",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0347",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught Mr. Mangubat, 60, who has diabetes and numb feet, about foot care. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will look at my feet every day, even between the toes"
+    },
+    {
+     "key": "B",
+     "text": "I can walk barefoot at home because the floor is clean"
+    },
+    {
+     "key": "C",
+     "text": "I will wait a week before showing a sore to the doctor"
+    },
+    {
+     "key": "D",
+     "text": "I will soak my feet in very hot water to wake the nerves"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Clients with diabetes check their feet daily including between the toes, wear footwear at all times, and report breaks in the skin that do not heal.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "going barefoot is to be avoided at all times"
+    },
+    {
+     "key": "C",
+     "rationale": "skin breaks that do not heal are reported promptly"
+    },
+    {
+     "key": "D",
+     "rationale": "numb feet cannot feel heat, so hot soaks risk burns"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.904",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.705",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nerve damage in the hands and feet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0348",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does Bell's palsy make one side of the face droop?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The trigeminal nerve that gives face feeling is damaged"
+    },
+    {
+     "key": "B",
+     "text": "The facial nerve that moves the expression muscles stops working"
+    },
+    {
+     "key": "C",
+     "text": "A clot blocks blood flow to one side of the brain"
+    },
+    {
+     "key": "D",
+     "text": "The nerve that lifts the eyelid is paralysed"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Bell's palsy temporarily paralyses the muscles of facial expression, which are moved by the facial nerve, so one side of the face droops.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the trigeminal nerve carries face feeling and chewing"
+    },
+    {
+     "key": "C",
+     "rationale": "this describes a stroke, not Bell's palsy"
+    },
+    {
+     "key": "D",
+     "rationale": "the eyelid-lifting nerve is the oculomotor nerve"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1428",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.582",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Trigeminal neuralgia and Bell's palsy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0350",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In polyneuropathy, damage to which type of nerve causes dizziness from drops in blood pressure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Motor nerves"
+    },
+    {
+     "key": "B",
+     "text": "Sensory nerves"
+    },
+    {
+     "key": "C",
+     "text": "Cranial nerves"
+    },
+    {
+     "key": "D",
+     "text": "Autonomic nerves"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Autonomic nerves control organs and functions that are not under conscious control; their damage causes dizziness from blood pressure drops and bowel or bladder loss.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "motor nerve damage causes weakness and twitching"
+    },
+    {
+     "key": "B",
+     "rationale": "sensory nerve damage causes numbness and burning"
+    },
+    {
+     "key": "C",
+     "rationale": "cranial nerves are not the type described for this sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.705",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nerve damage in the hands and feet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0361",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a diabetes clinic in Cebu sees four clients with numb feet from nerve damage. Which client needs attention first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client whose toes have felt numb for a year"
+    },
+    {
+     "key": "B",
+     "text": "A client who asks which shoes are best for walking"
+    },
+    {
+     "key": "C",
+     "text": "A client with a sore on the foot that has not healed in two weeks"
+    },
+    {
+     "key": "D",
+     "text": "A client who feels pins and needles in the evening"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A break in the skin of the foot that does not heal is reported at once in diabetes, to prevent infection and possible amputation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "long-standing numbness is not new"
+    },
+    {
+     "key": "B",
+     "rationale": "a shoe question can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "pins and needles are a common symptom"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.904",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nerve damage in the hands and feet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0362",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Arturo, 67, walks into a health centre in Bulacan saying the left side of his face dropped this morning. Which finding should the nurse act on at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Food collects in his left cheek when he eats"
+    },
+    {
+     "key": "B",
+     "text": "He has less taste on the front of his tongue"
+    },
+    {
+     "key": "C",
+     "text": "He drools a little from the left corner of his mouth"
+    },
+    {
+     "key": "D",
+     "text": "His left arm is weak and his speech is slurred"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A drooping face with a weak arm and slurred speech fits the stroke warning signs and means calling for help at once, rather than assuming Bell's palsy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "food pooling fits facial muscle weakness"
+    },
+    {
+     "key": "B",
+     "rationale": "taste loss fits facial nerve weakness"
+    },
+    {
+     "key": "C",
+     "rationale": "drooling fits facial muscle weakness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1219",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.582",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Trigeminal neuralgia and Bell's palsy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0700",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ignacio, 66, has diabetes with numb feet and is on a medical ward. His toenails are long and he asks the nursing aide to cut them. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Arrange for a podiatrist or specially trained nurse to trim them"
+    },
+    {
+     "key": "B",
+     "text": "Let the aide trim them carefully using clean, sterile nail scissors"
+    },
+    {
+     "key": "C",
+     "text": "Trim them herself after soaking his feet in hot water"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to trim them himself when he gets home"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In hospital, only podiatrists or specially trained nurses trim the toenails of clients with diabetes to prevent injury and infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "an aide is not trained for this task"
+    },
+    {
+     "key": "C",
+     "rationale": "hot soaks risk burns on numb feet"
+    },
+    {
+     "key": "D",
+     "rationale": "home trimming is risky with numb feet"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.904",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.705",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nerve damage in the hands and feet",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0701",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Orbe, 38, comes to a clinic in Nueva Ecija with sudden drooping of the right side of her face. What is the nurse's priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reassure her that this is Bell's palsy and will pass"
+    },
+    {
+     "key": "B",
+     "text": "Check for other stroke signs, such as arm weakness and slurred speech"
+    },
+    {
+     "key": "C",
+     "text": "Apply a warm compress and send her home to rest"
+    },
+    {
+     "key": "D",
+     "text": "Teach her face exercises before her visit ends"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A drooping face can be a stroke sign, so the other stroke signs are checked first; Bell's palsy is only temporary facial paralysis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "assuming Bell's palsy may miss a stroke"
+    },
+    {
+     "key": "C",
+     "rationale": "sending her home may delay stroke care"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching comes after danger is ruled out"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1219, p.1428",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Trigeminal neuralgia and Bell's palsy",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

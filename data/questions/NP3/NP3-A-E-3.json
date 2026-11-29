@@ -1,0 +1,654 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-E-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0069",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the TNM system, what does the letter N describe?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Size of the main tumour"
+    },
+    {
+     "key": "B",
+     "text": "Spread to distant organs"
+    },
+    {
+     "key": "C",
+     "text": "Spread to lymph nodes"
+    },
+    {
+     "key": "D",
+     "text": "Grade of the cells"
+    }
+   ],
+   "answer": "C",
+   "rationale": "TNM stands for tumour size and extent (T), lymph node involvement (N) and metastasis (M).",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is T"
+    },
+    {
+     "key": "B",
+     "rationale": "that is M"
+    },
+    {
+     "key": "D",
+     "rationale": "grading is separate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1278",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Grading and staging",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0074",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Toto, 60, on chemotherapy, has painful mouth sores. He asks what to eat. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Crispy and salty snacks to boost appetite"
+    },
+    {
+     "key": "B",
+     "text": "Spicy food to kill mouth germs"
+    },
+    {
+     "key": "C",
+     "text": "Soft, bland foods; avoid coarse, salty, sharp ones"
+    },
+    {
+     "key": "D",
+     "text": "Skip meals until the sores heal"
+    }
+   ],
+   "answer": "C",
+   "rationale": "With severe mucositis, foods that are coarse, salty or sharp cause intense pain, so the nurse helps choose tolerable foods.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they hurt sore mouths"
+    },
+    {
+     "key": "B",
+     "rationale": "spice irritates in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "nutrition is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1289",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemotherapy 2: low blood counts, mouth sores, nausea and hair loss",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0079",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jun, 22, with leukemia, started chemotherapy yesterday. His labs now show high potassium and phosphorus and low calcium, and his urine output is dropping. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal effects of a good diet"
+    },
+    {
+     "key": "B",
+     "text": "Signs of tumour lysis syndrome"
+    },
+    {
+     "key": "C",
+     "text": "A simple bladder infection"
+    },
+    {
+     "key": "D",
+     "text": "Expected dehydration only"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Tumour lysis syndrome, from rapid breakdown of cancer cells, causes high potassium, phosphorus and uric acid, low calcium and kidney failure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the picture"
+    },
+    {
+     "key": "C",
+     "rationale": "not the picture"
+    },
+    {
+     "key": "D",
+     "rationale": "the pattern is TLS"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.434",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer emergencies 2: fever with low white cells; tumour breakdown syndrome",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0180",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "At a barangay health fair, the nurse taught Mang Ramon, a smoker, about lung cancer warning signs. Which statement shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"A cough is normal for every smoker.\""
+    },
+    {
+     "key": "B",
+     "text": "\"A lasting cough needs a check.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Coughing up blood is the one sign that matters.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Lung cancer always causes pain first.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "Lung cancer symptoms are often linked with smoking and dismissed, delaying care; low-dose CT is used for regular screening of those at risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a changing cough needs review"
+    },
+    {
+     "key": "C",
+     "rationale": "earlier signs matter"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not true"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1273",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung cancer 1: risk, signs and diagnosis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0267",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the removal of an entire lung called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lobectomy"
+    },
+    {
+     "key": "B",
+     "text": "Wedge resection"
+    },
+    {
+     "key": "C",
+     "text": "Thoracentesis"
+    },
+    {
+     "key": "D",
+     "text": "Pneumonectomy"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Pneumonectomy removes an entire lung; lobectomy removes a lobe; wedge resection removes a portion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "removal of one lobe"
+    },
+    {
+     "key": "B",
+     "rationale": "removal of a small part"
+    },
+    {
+     "key": "C",
+     "rationale": "drainage of fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.786",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung cancer 2: lung surgery and nursing care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0276",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 58, has a high-grade cancer and asks why his doctor wants strong treatment quickly. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "High grade means the cancer is nearly gone"
+    },
+    {
+     "key": "B",
+     "text": "Grade shows only the tumour's size"
+    },
+    {
+     "key": "C",
+     "text": "These cells look very abnormal and spread fast"
+    },
+    {
+     "key": "D",
+     "text": "Grade decides which vitamin to take"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Grading describes how abnormal and aggressive the cells are; poorly differentiated and undifferentiated cells are expected to grow and spread rapidly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it means aggressive cells"
+    },
+    {
+     "key": "B",
+     "rationale": "grade describes cells"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not related"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1278",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Grading and staging",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0599",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Kim and an aide care for patients on chemotherapy. Which task can go to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plan a new diet for a patient losing weight"
+    },
+    {
+     "key": "B",
+     "text": "Teach a patient about mouth sores"
+    },
+    {
+     "key": "C",
+     "text": "Record how much each stable patient eats"
+    },
+    {
+     "key": "D",
+     "text": "Decide if a patient needs a feeding tube"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Assistive personnel cannot plan care, teach or make clinical judgments, but they can carry out routine tasks such as recording intake.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "planning needs the nurse"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching needs the nurse"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Eating problems and nutrition during cancer treatment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0625",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tan, 66, has smoked for 40 years and asks how lung cancer is screened. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise a yearly plain chest X-ray only"
+    },
+    {
+     "key": "B",
+     "text": "Explain low-dose CT screening"
+    },
+    {
+     "key": "C",
+     "text": "Advise sputum tests every week"
+    },
+    {
+     "key": "D",
+     "text": "Tell him screening is not possible"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Low-dose CT scans should be used for regular lung cancer screening in people at risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the recommended test"
+    },
+    {
+     "key": "C",
+     "rationale": "not the screening test"
+    },
+    {
+     "key": "D",
+     "rationale": "it is in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1273",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung cancer 1: risk, signs and diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0627",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Fely, 64, after a lung lobectomy, has a chest tube with continuous bubbling in the water seal chamber. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The tube is working normally"
+    },
+    {
+     "key": "B",
+     "text": "The tube is blocked by a clot"
+    },
+    {
+     "key": "C",
+     "text": "A possible air leak in the system"
+    },
+    {
+     "key": "D",
+     "text": "The lung has fully healed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Tidaling shows a patent tube, but continuous bubbling in the water seal chamber may indicate an air leak.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "constant bubbling suggests a leak"
+    },
+    {
+     "key": "B",
+     "rationale": "not this sign"
+    },
+    {
+     "key": "D",
+     "rationale": "not this sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung cancer 2: lung surgery and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0630",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ilagan, 60, had lung surgery and has a chest tube. He wants to skip his pain medicine to avoid \"getting hooked\". What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pain relief helps him cough and breathe deeply"
+    },
+    {
+     "key": "B",
+     "text": "Pain medicine is not needed after lung surgery"
+    },
+    {
+     "key": "C",
+     "text": "He should take it only at bedtime"
+    },
+    {
+     "key": "D",
+     "text": "Skipping it speeds healing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "With a chest tube, pain is managed to the client's goals so he can splint, cough and deep breathe to expand the lung.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pain is managed"
+    },
+    {
+     "key": "C",
+     "rationale": "given as needed for comfort"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not true"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.159",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung cancer 2: lung surgery and nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0781",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a cold cap sometimes offered during chemotherapy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To lower hair loss from the drugs"
+    },
+    {
+     "key": "B",
+     "text": "To prevent fever during treatment"
+    },
+    {
+     "key": "C",
+     "text": "To stop nausea and vomiting"
+    },
+    {
+     "key": "D",
+     "text": "To prevent mouth sores"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A cold cap cools the scalp, lowering follicle metabolism and drug uptake there, to reduce chemotherapy hair loss.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Chemotherapy 2: low blood counts, mouth sores, nausea and hair loss",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0786",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which oncological emergency is linked to excess antidiuretic hormone from tumour cells?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tumour lysis syndrome"
+    },
+    {
+     "key": "B",
+     "text": "SIADH"
+    },
+    {
+     "key": "C",
+     "text": "Superior vena cava syndrome"
+    },
+    {
+     "key": "D",
+     "text": "Spinal cord compression"
+    }
+   ],
+   "answer": "B",
+   "rationale": "SIADH occurs when cancerous tumours produce excess antidiuretic hormone, leading to water retention and low sodium.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "from cell breakdown"
+    },
+    {
+     "key": "C",
+     "rationale": "from vein compression"
+    },
+    {
+     "key": "D",
+     "rationale": "from pressure on the cord"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.434",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancer emergencies 2: fever with low white cells; tumour breakdown syndrome",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

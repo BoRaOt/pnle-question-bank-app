@@ -1,0 +1,492 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-E-5",
+ "questions": [
+  {
+   "id": "Q-NP5-0216",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ising, 82, has dementia with agitation and suspicious ideas. A new order is written for an antipsychotic. Which safety point should the nurse raise with the team?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They improve memory and thinking if they are given early"
+    },
+    {
+     "key": "B",
+     "text": "They have no special risk in older people"
+    },
+    {
+     "key": "C",
+     "text": "They are first choice before any other approach"
+    },
+    {
+     "key": "D",
+     "text": "They raise the risk of stroke and death in this group"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In older adults with psychosis from dementia, antipsychotics raise the chance of stroke and death, so they are considered only when symptoms persist or harm is imminent.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they do not treat cognition"
+    },
+    {
+     "key": "B",
+     "rationale": "older adults with dementia face added risks"
+    },
+    {
+     "key": "C",
+     "rationale": "they are considered only if symptoms persist or harm is imminent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.47, p.108",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Nursing care for confusion: safety, orientation, routine",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0343",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Pacing, 78, became confused and restless overnight in the medical ward. She now has new urinary incontinence and is shivering. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start a memory programme for early dementia"
+    },
+    {
+     "key": "B",
+     "text": "Wait a few days to see if it passes"
+    },
+    {
+     "key": "C",
+     "text": "Give a sedative so she sleeps"
+    },
+    {
+     "key": "D",
+     "text": "Collect a urine sample for testing"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A urinary tract infection is a leading cause of delirium in older adults, with sudden confusion, incontinence and shivering as clues, so a urine sample is taken promptly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sudden confusion is not dementia"
+    },
+    {
+     "key": "B",
+     "rationale": "delirium can signal a serious illness"
+    },
+    {
+     "key": "C",
+     "rationale": "sedatives can worsen delirium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.442",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Delirium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0344",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the most common form of dementia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lewy body dementia"
+    },
+    {
+     "key": "B",
+     "text": "Delirium"
+    },
+    {
+     "key": "C",
+     "text": "Alzheimer disease"
+    },
+    {
+     "key": "D",
+     "text": "Vascular dementia"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Dementia is an umbrella term for many neurocognitive disorders; the most common form is Alzheimer disease, which accounts for most cases.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it causes about 5 percent of cases"
+    },
+    {
+     "key": "B",
+     "rationale": "delirium is not a form of dementia"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a type but not the most common"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.443, p.445",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dementia in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0345",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Fidel, 74, has delirium after hip surgery and keeps asking what day it is. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the lights off all day to help him rest"
+    },
+    {
+     "key": "B",
+     "text": "Apply soft restraints so he does not wander or fall"
+    },
+    {
+     "key": "C",
+     "text": "Ask visitors to stay away until he is clear"
+    },
+    {
+     "key": "D",
+     "text": "Keep a clock and calendar in view"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Delirium care includes a calm, well-lit room, a clock and calendar the client can see, family visits, and making sure hearing aids and glasses are worn.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a dark room adds to confusion"
+    },
+    {
+     "key": "B",
+     "rationale": "restraint is not the first step"
+    },
+    {
+     "key": "C",
+     "rationale": "family presence helps orientation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care for confusion: safety, orientation, routine",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0346",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is delirium treated as an urgent problem?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It means the client has a psychotic disorder"
+    },
+    {
+     "key": "B",
+     "text": "It may signal a life-threatening medical condition"
+    },
+    {
+     "key": "C",
+     "text": "It always becomes dementia if not treated"
+    },
+    {
+     "key": "D",
+     "text": "It is caused only by old age"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Delirium is a short-lived confusion that usually comes on suddenly and may point to a dangerous medical illness; it clears when the cause is treated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a medical, not primary psychiatric, state"
+    },
+    {
+     "key": "C",
+     "rationale": "delirium resolves when the cause is treated"
+    },
+    {
+     "key": "D",
+     "rationale": "delirium has many medical causes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.441",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Delirium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0361",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which feature best tells delirium apart from dementia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Delirium never affects attention"
+    },
+    {
+     "key": "B",
+     "text": "Delirium declines slowly over many years of life"
+    },
+    {
+     "key": "C",
+     "text": "Delirium starts suddenly and can clear"
+    },
+    {
+     "key": "D",
+     "text": "Delirium is a form of Alzheimer disease"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Delirium begins suddenly and resolves when the underlying condition is treated, while dementia is a gradual, progressive decline in cognition.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "impaired attention is a mark of delirium"
+    },
+    {
+     "key": "B",
+     "rationale": "that describes dementia"
+    },
+    {
+     "key": "D",
+     "rationale": "Alzheimer disease is a dementia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.441, p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Delirium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0362",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Domingo, 76, has dementia. His daughter, his main carer, says she is exhausted and cries often. The nurse has listened to her concerns. What is the next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her that caring is a child's duty"
+    },
+    {
+     "key": "B",
+     "text": "Ask about her mood and offer respite help"
+    },
+    {
+     "key": "C",
+     "text": "Focus only on his medicines"
+    },
+    {
+     "key": "D",
+     "text": "Advise her to place him in a care home at once"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The guide asks whether the carer has difficulty coping or a depressed mood and advises psychosocial help such as respite care, community support and psychoeducation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this ignores carer strain"
+    },
+    {
+     "key": "C",
+     "rationale": "the carer's strain also needs care"
+    },
+    {
+     "key": "D",
+     "rationale": "this skips support options"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.106",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dementia in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0363",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Edna is planning care for Lola Fely, 79, who has delirium from pneumonia, with a nursing assistant on the shift. Which task should she assign to the nursing assistant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decide whether she needs a sedative at night"
+    },
+    {
+     "key": "B",
+     "text": "Assess her level of consciousness each hour"
+    },
+    {
+     "key": "C",
+     "text": "Teach the family how delirium differs from dementia"
+    },
+    {
+     "key": "D",
+     "text": "Help her put on her glasses and hearing aid"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Making sure clients wear their hearing aids and glasses is a routine orienting measure for delirium that can be assigned; assessment, teaching and medicine decisions stay with licensed staff.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is a medical and nursing decision"
+    },
+    {
+     "key": "B",
+     "rationale": "assessment is the nurse's role"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching is the nurse's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.443, p.442",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care for confusion: safety, orientation, routine",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0807",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rey is teaching the family of Lola Carmen, 80, newly diagnosed with Alzheimer-type dementia, at their home in Iloilo. Which teaching point is most accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "With the right medicine her memory will return to normal within months"
+    },
+    {
+     "key": "B",
+     "text": "She will need no help with daily tasks at any stage"
+    },
+    {
+     "key": "C",
+     "text": "The decline is gradual, but good care helps"
+    },
+    {
+     "key": "D",
+     "text": "Her confusion will clear once an infection is treated"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Major neurocognitive disorder is gradual, progressive and irreversible, yet careful assessment and nursing care make people safer and improve their quality of life.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the decline is not reversible"
+    },
+    {
+     "key": "B",
+     "rationale": "later stages need help with ADLs"
+    },
+    {
+     "key": "D",
+     "rationale": "that describes delirium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.444",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dementia in mental health care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

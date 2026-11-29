@@ -1,0 +1,114 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-4-e",
+ "questions": [
+  {
+   "id": "Q-NP2-0715",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-e",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which woman has the greatest risk of uterine rupture?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with a previous caesarean"
+    },
+    {
+     "key": "B",
+     "text": "A woman in her first labour"
+    },
+    {
+     "key": "C",
+     "text": "A woman with a small baby"
+    },
+    {
+     "key": "D",
+     "text": "A woman with intact membranes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Uterine rupture is seen more commonly in women with a previous caesarean birth or other uterine surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "first labour is not the main risk"
+    },
+    {
+     "key": "C",
+     "rationale": "small babies are not the risk"
+    },
+    {
+     "key": "D",
+     "rationale": "intact membranes are not the risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.866",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rupture of the uterus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0741",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-e",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A woman attempting a vaginal birth after a previous operative birth suddenly has severe pain, then her contractions stop and the fetal heart is lost. The team acted at once. Which outcome shows the response was right?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She was given oxytocin to restart her contractions"
+    },
+    {
+     "key": "B",
+     "text": "She was rushed to emergency surgery with blood ready"
+    },
+    {
+     "key": "C",
+     "text": "She was helped to walk to ease the pain"
+    },
+    {
+     "key": "D",
+     "text": "She was watched for an hour before deciding"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Suspected uterine rupture: call for help, prepare for emergency caesarean, and order blood products because haemorrhage risk is high.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "oxytocin worsens rupture"
+    },
+    {
+     "key": "C",
+     "rationale": "walking delays care"
+    },
+    {
+     "key": "D",
+     "rationale": "delay is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.867",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rupture of the uterus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

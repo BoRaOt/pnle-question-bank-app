@@ -1,0 +1,762 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-B-7",
+ "questions": [
+  {
+   "id": "Q-NP5-0157",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is cardioversion synchronised to the R wave?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So it can be used when there is no pulse"
+    },
+    {
+     "key": "B",
+     "text": "So it fires at the right moment"
+    },
+    {
+     "key": "C",
+     "text": "So the shock is stronger than defibrillation"
+    },
+    {
+     "key": "D",
+     "text": "So no consent is needed"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In synced cardioversion the monitor finds the R waves and fires at the peak of the R wave, so the shock lands at the right point of the cycle.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is used with a pulse"
+    },
+    {
+     "key": "C",
+     "rationale": "cardioversion uses low energy"
+    },
+    {
+     "key": "D",
+     "rationale": "consent is still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.209",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Shocks to restore rhythm: emergency and planned",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0159",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ador, 70, takes a beta-blocker and now has a heart rate of 40, dizziness and low blood pressure. The provider orders external pacing. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for a permanent pacemaker"
+    },
+    {
+     "key": "B",
+     "text": "Give his next beta-blocker dose"
+    },
+    {
+     "key": "C",
+     "text": "Place the pacing pads as ordered"
+    },
+    {
+     "key": "D",
+     "text": "Ask him to stand to raise his pressure"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Transcutaneous pacing places electrode pads on the chest to keep an adequate rate in symptomatic bradycardia or heart block, as a temporary step before a permanent pacemaker.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "temporary pacing is needed now"
+    },
+    {
+     "key": "B",
+     "rationale": "it may be the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "this is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1413",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Slow rhythms and heart blocks",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0256",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which rhythm has no pattern, no measurable waves and no cardiac output?",
+   "options": [
+    {
+     "key": "A",
+     "text": "First-degree heart block"
+    },
+    {
+     "key": "B",
+     "text": "Ventricular fibrillation"
+    },
+    {
+     "key": "C",
+     "text": "Sinus tachycardia"
+    },
+    {
+     "key": "D",
+     "text": "Atrial flutter"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In ventricular fibrillation the ventricles only quiver with no wave pattern, so the heart does not pump and there is no output; it is the most dangerous rhythm.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this has waves"
+    },
+    {
+     "key": "C",
+     "rationale": "this has clear waves"
+    },
+    {
+     "key": "D",
+     "rationale": "this has flutter waves"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.198",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rhythms from the lower chambers: the lethal ones",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0258",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Belen, 70, has new atrial fibrillation. She suddenly cannot move her right arm and her speech is slurred. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait to see if it passes"
+    },
+    {
+     "key": "B",
+     "text": "Call for urgent stroke help"
+    },
+    {
+     "key": "C",
+     "text": "Give a sleeping pill"
+    },
+    {
+     "key": "D",
+     "text": "Check her blood sugar only and leave"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clients with atrial fibrillation have an increased risk of stroke because blood pools in the atria; sudden weakness and slurred speech need urgent help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stroke is time-critical"
+    },
+    {
+     "key": "C",
+     "rationale": "this hides signs"
+    },
+    {
+     "key": "D",
+     "rationale": "stroke help is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.195",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rhythms from the upper chambers",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0260",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy is reading a monitor strip for Mang Pio, 61, in a CCU. She counts 9 R waves over six seconds. What heart rate does this show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "54 beats per minute"
+    },
+    {
+     "key": "B",
+     "text": "9 beats per minute"
+    },
+    {
+     "key": "C",
+     "text": "90 beats per minute"
+    },
+    {
+     "key": "D",
+     "text": "900 beats per minute"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The quick method is to count the R waves over six seconds and multiply by ten, so 9 R waves give 90 beats per minute.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this multiplies by 6"
+    },
+    {
+     "key": "B",
+     "rationale": "this forgets to multiply"
+    },
+    {
+     "key": "D",
+     "rationale": "this multiplies by 100"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading a rhythm strip in steps",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0661",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben teaches a student a systematic way to read a rhythm strip in a CCU in Manila. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check the P waves only if the rate is normal"
+    },
+    {
+     "key": "B",
+     "text": "Guess the rhythm from the patient's look"
+    },
+    {
+     "key": "C",
+     "text": "Look only at the QRS shape"
+    },
+    {
+     "key": "D",
+     "text": "Rate, then regularity, then P waves"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A systematic approach calculates the rate, determines regularity using R to R distances, and assesses the P waves, which show where the beat began.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "P waves are always assessed"
+    },
+    {
+     "key": "B",
+     "rationale": "the strip is analysed"
+    },
+    {
+     "key": "C",
+     "rationale": "a full approach is used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.186, p.187",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading a rhythm strip in steps",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0663",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which rhythm is described as irregularly irregular with a wavy baseline and no clear P waves?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sinus bradycardia"
+    },
+    {
+     "key": "B",
+     "text": "Normal sinus rhythm"
+    },
+    {
+     "key": "C",
+     "text": "Ventricular tachycardia"
+    },
+    {
+     "key": "D",
+     "text": "Atrial fibrillation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Atrial fibrillation is an irregular atrial rhythm with no clear P waves and a wavy line because the atria quiver.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is regular and slow"
+    },
+    {
+     "key": "B",
+     "rationale": "this is regular with P waves"
+    },
+    {
+     "key": "C",
+     "rationale": "this has wide fast complexes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.195",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rhythms from the upper chambers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0664",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lito, 48, on the monitor, suddenly becomes unresponsive with no pulse, and the screen shows a flat line. CPR has started. Which treatment fits this rhythm?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Synchronised cardioversion"
+    },
+    {
+     "key": "B",
+     "text": "Defibrillate at once"
+    },
+    {
+     "key": "C",
+     "text": "Continue CPR; it is not shockable"
+    },
+    {
+     "key": "D",
+     "text": "Stop CPR since there is no rhythm"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Asystole has no electrical impulses and shows a flat line; CPR and emergency care go on, but a shock will not help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this needs a pulse"
+    },
+    {
+     "key": "B",
+     "rationale": "asystole is not shockable"
+    },
+    {
+     "key": "D",
+     "rationale": "this is CPR continues"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.199",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rhythms from the lower chambers: the lethal ones",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0665",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients on a telemetry unit have abnormal rhythms. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rey, with third-degree heart block and dizziness"
+    },
+    {
+     "key": "B",
+     "text": "Lea, with occasional early atrial beats"
+    },
+    {
+     "key": "C",
+     "text": "Mon, with first-degree block and no symptoms"
+    },
+    {
+     "key": "D",
+     "text": "Sol, with sinus tachycardia from fever"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Some rhythms, including VT, VF and complete (third-degree) heart block, can swiftly end in cardiac arrest and need emergency help.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "usually not treated"
+    },
+    {
+     "key": "C",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.191",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Slow rhythms and heart blocks",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0666",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rudy, 65, with atrial fibrillation, says he feels dizzy and short of breath. His blood pressure is lower than usual. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage him to walk to raise his pressure"
+    },
+    {
+     "key": "B",
+     "text": "Give him a large meal"
+    },
+    {
+     "key": "C",
+     "text": "Report signs of reduced cardiac output at once"
+    },
+    {
+     "key": "D",
+     "text": "Recheck the rhythm tomorrow"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Atrial fibrillation can reduce cardiac output, causing fatigue, dizziness, fainting, chest pain and breathlessness, and these signs are reported immediately.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the issue"
+    },
+    {
+     "key": "D",
+     "rationale": "symptoms need prompt action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.195",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rhythms from the upper chambers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0667",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains the difference between cardioversion and defibrillation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are the same procedure"
+    },
+    {
+     "key": "B",
+     "text": "Cardioversion is used only for asystole"
+    },
+    {
+     "key": "C",
+     "text": "Defibrillation needs a pulse; cardioversion does not"
+    },
+    {
+     "key": "D",
+     "text": "Cardioversion needs a pulse; defibrillation does not"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Cardioversion uses low-energy shocks only for a dysrhythmia with a pulse, while defibrillation is given when the client has no pulse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they differ in timing and use"
+    },
+    {
+     "key": "B",
+     "rationale": "asystole is not shockable"
+    },
+    {
+     "key": "C",
+     "rationale": "this reverses the rule"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.208, p.209",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Shocks to restore rhythm: emergency and planned",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0670",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a planned cardioversion, Nurse Rio sees a staff member holding the bed rail. Which finding should he report and correct at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The client has pads on the chest"
+    },
+    {
+     "key": "B",
+     "text": "Someone is touching the bed"
+    },
+    {
+     "key": "C",
+     "text": "The monitor shows marks above the R waves"
+    },
+    {
+     "key": "D",
+     "text": "The client signed consent"
+    }
+   ],
+   "answer": "B",
+   "rationale": "To keep the environment safe, everyone must stay clear of the client during the shock; no one touches the client or bed, and oxygen equipment is moved away.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is correct"
+    },
+    {
+     "key": "C",
+     "rationale": "this means sync is on"
+    },
+    {
+     "key": "D",
+     "rationale": "this is correct"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.209",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Shocks to restore rhythm: emergency and planned",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0679",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy measures R to R distances and finds they are never equal, with no clear P waves. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Call it third-degree block"
+    },
+    {
+     "key": "B",
+     "text": "Report a likely atrial fibrillation"
+    },
+    {
+     "key": "C",
+     "text": "Record normal sinus rhythm"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it since the pulse is felt"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Atrial fibrillation is irregularly irregular, with R to R distances never equal and no clear P waves because the atria quiver.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that has P waves"
+    },
+    {
+     "key": "C",
+     "rationale": "the rhythm is irregular"
+    },
+    {
+     "key": "D",
+     "rationale": "irregularity needs reporting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.186",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading a rhythm strip in steps",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0680",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rhythm strip shows a regular rhythm at a rate below 60 with normal P waves and QRS complexes. How should the nurse interpret it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Atrial fibrillation"
+    },
+    {
+     "key": "B",
+     "text": "Ventricular fibrillation"
+    },
+    {
+     "key": "C",
+     "text": "Asystole"
+    },
+    {
+     "key": "D",
+     "text": "Sinus bradycardia"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Sinus bradycardia is a rate less than 60 beats per minute with regular PR and QRS intervals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is irregular"
+    },
+    {
+     "key": "B",
+     "rationale": "that is chaotic"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a flat line"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.439",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rhythms from the upper chambers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

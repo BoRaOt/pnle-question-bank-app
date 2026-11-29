@@ -1,0 +1,821 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-B-I-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0085",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 62, is going home with sublingual nitroglycerin. What should the nurse teach about storage?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep them in a clear pill box in the sun"
+    },
+    {
+     "key": "B",
+     "text": "Keep them loose in his shirt pocket"
+    },
+    {
+     "key": "C",
+     "text": "Keep them in the bathroom"
+    },
+    {
+     "key": "D",
+     "text": "Keep tablets in the original container away from light"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nitroglycerin tablets are stored in their original container and protected from light.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "light harms them"
+    },
+    {
+     "key": "B",
+     "rationale": "not the advice"
+    },
+    {
+     "key": "C",
+     "rationale": "not the advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.590",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching about medicines: purpose, timing, side effects, storage",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0086",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 55, uses an insulin pen and wants to share it with her diabetic sister to save money. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sharing is safe as long as a new needle is used"
+    },
+    {
+     "key": "B",
+     "text": "Share only with family members"
+    },
+    {
+     "key": "C",
+     "text": "Never share a pen, even with a new needle"
+    },
+    {
+     "key": "D",
+     "text": "Wipe the pen with alcohol before sharing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Insulin pens must never be used for more than one person because blood can back up into the cartridge, even when the needle is changed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "blood can enter the cartridge"
+    },
+    {
+     "key": "B",
+     "rationale": "still unsafe in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "still unsafe in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.504",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching devices: inhalers, insulin pens, glucose meters",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0087",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ilagan, 29, on HIV medicines, skips doses because they upset his stomach. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him skipping is harmless"
+    },
+    {
+     "key": "B",
+     "text": "Work with him to manage the side effects"
+    },
+    {
+     "key": "C",
+     "text": "Advise him to stop until he feels better"
+    },
+    {
+     "key": "D",
+     "text": "Report him to his employer"
+    }
+   ],
+   "answer": "B",
+   "rationale": "ART side effects such as stomach upset lead patients to skip doses, which is dangerous, so side effects are managed to support adherence.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is dangerous"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "breaks confidentiality in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.967",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping patients take medicines as prescribed",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0189",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Fely, 70, takes warfarin and shows the nurse a long list of supplements and herbs. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No concern, since herbs and supplements are natural"
+    },
+    {
+     "key": "B",
+     "text": "A sign she can now stop taking her warfarin"
+    },
+    {
+     "key": "C",
+     "text": "A sign she needs more warfarin"
+    },
+    {
+     "key": "D",
+     "text": "A bleeding risk that needs review with the prescriber"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Medicines and supplements such as ginger, aspirin and NSAIDs raise bleeding risk, and warfarin requires INR monitoring.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they can raise bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.363",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching about medicines: purpose, timing, side effects, storage",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0190",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Gomez, 60, was taught to use his inhaler with a spacer. Which finding shows he has learned it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He shows the correct steps on his own"
+    },
+    {
+     "key": "B",
+     "text": "He says the leaflet was clear and easy to read"
+    },
+    {
+     "key": "C",
+     "text": "He asks his son to do the steps for him"
+    },
+    {
+     "key": "D",
+     "text": "He keeps the spacer in the box"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A return demonstration of a psychomotor skill confirms learning; a spacer improves inhaler drug delivery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not a demonstration"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not independent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.749",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching devices: inhalers, insulin pens, glucose meters",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0281",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does adherence mean for a patient with a long-term illness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stopping the medicines as soon as the patient feels well"
+    },
+    {
+     "key": "B",
+     "text": "Following the plan agreed with the care team"
+    },
+    {
+     "key": "C",
+     "text": "Taking extra doses whenever symptoms get worse"
+    },
+    {
+     "key": "D",
+     "text": "Changing doses without asking the prescriber"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Education helps patients understand their condition, make informed decisions and adhere to and comply with treatment plans.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not adherence"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not adherence"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not adherence"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.718",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping patients take medicines as prescribed",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0696",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What should a patient know about each medicine before going home?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The colour and shape of each tablet he takes"
+    },
+    {
+     "key": "B",
+     "text": "Its purpose, how to take it and its side effects"
+    },
+    {
+     "key": "C",
+     "text": "Which pharmacy near home sells the cheapest brand"
+    },
+    {
+     "key": "D",
+     "text": "The name of the company that makes it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Pain control teaching, for example, includes detailed instructions on prescribed medicines, dosage and potential side effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not enough"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not enough"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not enough"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching about medicines: purpose, timing, side effects, storage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0697",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan, 48, is learning to check her blood sugar with a fingerstick meter. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Squeeze the finger hard to get more blood out"
+    },
+    {
+     "key": "B",
+     "text": "Use the first drop always"
+    },
+    {
+     "key": "C",
+     "text": "Wipe away the first drop and use the second"
+    },
+    {
+     "key": "D",
+     "text": "Prick the very same spot on the finger each time"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For capillary glucose, the first drop is wiped away and the second used; the finger is not milked because tissue fluid can affect the sample.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it dilutes the sample"
+    },
+    {
+     "key": "B",
+     "rationale": "the second is used"
+    },
+    {
+     "key": "D",
+     "rationale": "not the advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.407",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching devices: inhalers, insulin pens, glucose meters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0699",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ising, 80, takes six medicines and often forgets doses. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him all six pills together at once each morning"
+    },
+    {
+     "key": "B",
+     "text": "Involve his family and plan a simple schedule with him"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to take them whenever he happens to remember"
+    },
+    {
+     "key": "D",
+     "text": "Stop some medicines on her own"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Teaching for older adults adapts to cognitive changes, uses clear language and includes family or caregivers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not safe"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not reliable"
+    },
+    {
+     "key": "D",
+     "rationale": "not her decision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping patients take medicines as prescribed",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0702",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ocampo, 58, on long-term transplant medicines, ran out of tablets for two days. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Two days off the medicine is harmless for her"
+    },
+    {
+     "key": "B",
+     "text": "Double the next dose to make up for missed days"
+    },
+    {
+     "key": "C",
+     "text": "Stop them for good since she managed without"
+    },
+    {
+     "key": "D",
+     "text": "Never run out; keep a supply and refill early"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Transplant patients are taught not to miss a dose and to ensure they do not run out of medicine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "risks rejection in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not safe"
+    },
+    {
+     "key": "C",
+     "rationale": "they are lifelong"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.826",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping patients take medicines as prescribed",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0715",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are patients taught to finish their full course of antibiotics?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Antibiotics work only on the last day"
+    },
+    {
+     "key": "B",
+     "text": "Finishing makes the next illness milder"
+    },
+    {
+     "key": "C",
+     "text": "Stopping early can let the infection return"
+    },
+    {
+     "key": "D",
+     "text": "Leftover pills can be shared with family"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After surgery, patients are taught why every dose of the antibiotic course they were given should be taken.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not safe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching about medicines: purpose, timing, side effects, storage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0716",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Within which body region should insulin injection sites be rotated?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Between a new region each day"
+    },
+    {
+     "key": "B",
+     "text": "Within one chosen region"
+    },
+    {
+     "key": "C",
+     "text": "In the same exact spot every time"
+    },
+    {
+     "key": "D",
+     "text": "In the buttocks, away from the belly"
+    }
+   ],
+   "answer": "B",
+   "rationale": "One anatomic region is chosen for consistent absorption, and sites are rotated within that region.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no longer needed"
+    },
+    {
+     "key": "C",
+     "rationale": "sites are rotated"
+    },
+    {
+     "key": "D",
+     "rationale": "not the advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.504",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching devices: inhalers, insulin pens, glucose meters",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0717",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Belen, 50, with hepatitis B, wants to stop her antiviral because she feels well. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop it once liver tests are normal"
+    },
+    {
+     "key": "B",
+     "text": "Take it only when tired"
+    },
+    {
+     "key": "C",
+     "text": "Switch to herbal tea"
+    },
+    {
+     "key": "D",
+     "text": "Keep taking it and keep follow-up visits"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Teaching in hepatitis includes maintaining the medicine regimen and follow-up schedule.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "usually lifelong in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "not how it works"
+    },
+    {
+     "key": "C",
+     "rationale": "not a substitute"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.970",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping patients take medicines as prescribed",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0789",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Edgar, 66, starts an ACE inhibitor for high blood pressure. Before he goes home, the nurse checks what he learned. Which statement needs no further teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I can use salt substitutes freely to cut sodium.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I will stop the pill if my mouth tastes odd.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I will avoid salt substitutes and report a lasting cough.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I will take it only on days my pressure is high.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Patients on ACE inhibitors avoid salt substitutes and potassium-rich foods and report a persistent cough or angioedema.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "many contain potassium"
+    },
+    {
+     "key": "B",
+     "rationale": "taste change resolves"
+    },
+    {
+     "key": "D",
+     "rationale": "taken as directed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.244",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching about medicines: purpose, timing, side effects, storage",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0790",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse watch a patient use a device instead of only explaining it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Watching saves the nurse time on a busy shift"
+    },
+    {
+     "key": "B",
+     "text": "Seeing the skill done confirms it is learned"
+    },
+    {
+     "key": "C",
+     "text": "Patients like having someone watch them"
+    },
+    {
+     "key": "D",
+     "text": "Explaining a skill does not help patients learn"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Return demonstration of a psychomotor skill shows the patient can perform what was taught.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "it is useful too"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.68",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching devices: inhalers, insulin pens, glucose meters",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-C-2-3-b",
+ "questions": [
+  {
+   "id": "Q-NP3-0047",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rosa reviews the patients on her surgical ward this morning for acid-base risks. Which one is most at risk of metabolic alkalosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with severe diarrhoea since yesterday"
+    },
+    {
+     "key": "B",
+     "text": "A man with long-standing kidney failure"
+    },
+    {
+     "key": "C",
+     "text": "A woman admitted with diabetic ketoacidosis"
+    },
+    {
+     "key": "D",
+     "text": "A man on nasogastric suction for three days"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Prolonged vomiting and nasogastric suction remove stomach acid, causing metabolic alkalosis; losses below the stomach cause acidosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diarrhoea causes acidosis"
+    },
+    {
+     "key": "B",
+     "rationale": "kidney failure causes acidosis"
+    },
+    {
+     "key": "C",
+     "rationale": "DKA is acidosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Metabolic alkalosis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0133",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does severe diarrhoea cause metabolic acidosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bicarbonate is lost in the stool"
+    },
+    {
+     "key": "B",
+     "text": "Acid is lost in the stool"
+    },
+    {
+     "key": "C",
+     "text": "Too much oxygen enters the blood"
+    },
+    {
+     "key": "D",
+     "text": "The lungs stop working"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Metabolic acidosis can be caused by increased loss of bicarbonate from severe diarrhoea; losses below the stomach remove base.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "base is lost"
+    },
+    {
+     "key": "C",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Metabolic acidosis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0250",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Esteban, 57, had metabolic alkalosis from vomiting. The vomiting was treated and his potassium replaced. Which finding shows the treatment is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His breathing has become very slow"
+    },
+    {
+     "key": "B",
+     "text": "He is more confused today"
+    },
+    {
+     "key": "C",
+     "text": "His blood gas values have returned to normal"
+    },
+    {
+     "key": "D",
+     "text": "His potassium is falling again"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Signs of improvement in acid-base imbalance include normal blood gas values, normal electrolytes and a regular breathing pattern.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "slow breathing is compensation for alkalosis"
+    },
+    {
+     "key": "B",
+     "rationale": "confusion is a sign of alkalosis"
+    },
+    {
+     "key": "D",
+     "rationale": "hypokalemia worsens alkalosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.343",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Metabolic alkalosis",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0458",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 66, with kidney disease, has metabolic acidosis. Her son asks why she is breathing so deeply and fast. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her lungs are trying to hold more carbon dioxide"
+    },
+    {
+     "key": "B",
+     "text": "Her lungs are blowing off carbon dioxide"
+    },
+    {
+     "key": "C",
+     "text": "She is anxious about being in the hospital"
+    },
+    {
+     "key": "D",
+     "text": "She has a new infection in her lungs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Rapid breathing in metabolic acidosis is the lungs trying to remove excess CO2 to resolve the acidosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the response to alkalosis"
+    },
+    {
+     "key": "C",
+     "rationale": "the pattern is compensation"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Metabolic acidosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0459",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pacita, 73, takes antacids many times a day for heartburn and also uses baking soda in water. She now has a high bicarbonate. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take more baking soda whenever the heartburn starts"
+    },
+    {
+     "key": "B",
+     "text": "Switch to drinking vinegar after each meal"
+    },
+    {
+     "key": "C",
+     "text": "Stop the baking soda; review antacids with the provider"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it, since home remedies are always safe"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Adding base to the body, as with sodium bicarbonate, can cause metabolic alkalosis, so bicarbonate intake is stopped and reviewed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it adds base"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "they can cause alkalosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Metabolic alkalosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0472",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lao, 52, is going home after diabetic ketoacidosis. He asks what will prevent another episode. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Skip insulin on days when he cannot eat"
+    },
+    {
+     "key": "B",
+     "text": "Keep tight control of his blood sugar as advised"
+    },
+    {
+     "key": "C",
+     "text": "Drink less water to avoid urinating"
+    },
+    {
+     "key": "D",
+     "text": "Eat more sweets for energy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Diabetic ketoacidosis is a common cause of metabolic acidosis from ketones produced without insulin; treatment includes fluids and tight glucose management.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lack of insulin causes ketones"
+    },
+    {
+     "key": "C",
+     "rationale": "hydration is part of care"
+    },
+    {
+     "key": "D",
+     "rationale": "this raises sugar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Metabolic acidosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0473",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which breathing change is seen in metabolic alkalosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A faster breathing rate"
+    },
+    {
+     "key": "B",
+     "text": "Breathing with no change"
+    },
+    {
+     "key": "C",
+     "text": "Breath holding with each sentence"
+    },
+    {
+     "key": "D",
+     "text": "A slower breathing rate"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In metabolic alkalosis, the breathing rate falls as the lungs try to keep CO2 to raise the acidity of the blood.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is seen in acidosis"
+    },
+    {
+     "key": "B",
+     "rationale": "the lungs respond"
+    },
+    {
+     "key": "C",
+     "rationale": "not the sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Metabolic alkalosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0772",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Ditas, 70, in sepsis with poor perfusion, has a new low pH and low bicarbonate. Her breathing is fast. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Notify the provider promptly for treatment"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the next scheduled gas"
+    },
+    {
+     "key": "C",
+     "text": "Slow her breathing with coaching"
+    },
+    {
+     "key": "D",
+     "text": "Give oral fluids only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Lactic acidosis from poor tissue oxygenation is a common cause of metabolic acidosis in hospital; the provider is notified quickly for treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "delay is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "the fast breathing is compensation"
+    },
+    {
+     "key": "D",
+     "rationale": "she needs prompt review"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Metabolic acidosis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

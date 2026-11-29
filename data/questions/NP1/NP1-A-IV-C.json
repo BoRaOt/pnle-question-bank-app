@@ -1,0 +1,7297 @@
+{
+ "subject": "NP1",
+ "tos_line": "NP1-A-IV-C",
+ "questions": [
+  {
+   "id": "Q-NP1-0063",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does WHO mean when it calls primary health care a whole-of-society approach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only hospitals provide health care"
+    },
+    {
+     "key": "B",
+     "text": "Everyone works for everyone's health, close to home"
+    },
+    {
+     "key": "C",
+     "text": "Only doctors decide on care"
+    },
+    {
+     "key": "D",
+     "text": "Care is given far from home"
+    }
+   ],
+   "answer": "B",
+   "rationale": "PHC is a whole-of-society approach that focuses on people's needs close to their everyday environment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "PHC is not hospital-only"
+    },
+    {
+     "key": "C",
+     "rationale": "PHC is not doctor-only"
+    },
+    {
+     "key": "D",
+     "rationale": "PHC is close to where people live"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0064",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a nurse review the client's information and make a plan before a home visit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To shorten the visit to a few minutes"
+    },
+    {
+     "key": "B",
+     "text": "To avoid talking with the family"
+    },
+    {
+     "key": "C",
+     "text": "To prepare the care and the needed supplies"
+    },
+    {
+     "key": "D",
+     "text": "To decide the diagnosis before meeting the client"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Before the visit, the nurse reviews the client's information, makes a plan and takes the supplies needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "shortening is not the purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "talking with the family is part of the visit"
+    },
+    {
+     "key": "D",
+     "rationale": "assessment happens during the visit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0074",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse in a Nueva Ecija town treats the whole town as her client. What does this show about community health nursing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It cares only for patients in a ward"
+    },
+    {
+     "key": "B",
+     "text": "It treats only one family at a time"
+    },
+    {
+     "key": "C",
+     "text": "It improves the health of whole communities"
+    },
+    {
+     "key": "D",
+     "text": "It is limited to giving medicines"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Public and community health nursing focuses on improving the health of communities and populations.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ward care is hospital nursing"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not limited to one family"
+    },
+    {
+     "key": "D",
+     "rationale": "medicines are one small part"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.78",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0164",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What target did the 1978 Alma-Ata Declaration set for the year 2000?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A hospital in every barangay of the country by 2000"
+    },
+    {
+     "key": "B",
+     "text": "Free medicines for the rich"
+    },
+    {
+     "key": "C",
+     "text": "Health for all, to lead productive lives"
+    },
+    {
+     "key": "D",
+     "text": "The end of all diseases"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Alma-Ata aimed for a level of health for all that would let people lead productive lives.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hospitals were not the target"
+    },
+    {
+     "key": "B",
+     "rationale": "the aim was for all people"
+    },
+    {
+     "key": "D",
+     "rationale": "ending all disease was not the target"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0165",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a rural health unit in Bicol, clients complain of long waits. By the DOH clinic standard, how soon should a client be seen after registration?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Within one hour"
+    },
+    {
+     "key": "B",
+     "text": "Within two hours"
+    },
+    {
+     "key": "C",
+     "text": "Within 15 minutes"
+    },
+    {
+     "key": "D",
+     "text": "By the end of the day"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clients shall be seen by a health staff within 15 minutes of registration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one hour is longer than the standard"
+    },
+    {
+     "key": "B",
+     "rationale": "two hours is far longer"
+    },
+    {
+     "key": "D",
+     "rationale": "end of day is not the standard"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0175",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town in Ilocos passes an ordinance that cuts salt in school canteen food before children develop high blood pressure. Which level of prevention is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primordial prevention"
+    },
+    {
+     "key": "B",
+     "text": "Primary prevention by treating high blood pressure"
+    },
+    {
+     "key": "C",
+     "text": "Tertiary prevention"
+    },
+    {
+     "key": "D",
+     "text": "Rehabilitation"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Primordial prevention stops risk factors from developing, for example by changing the conditions that cause them.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "primary prevention here treats risk factors already present"
+    },
+    {
+     "key": "C",
+     "rationale": "tertiary limits harm after disease"
+    },
+    {
+     "key": "D",
+     "rationale": "rehabilitation restores function"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0265",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother in Leyte asks Nurse Liza what her family's primary care provider does. What does the UHC Act say primary care is?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Care only in the provincial hospital"
+    },
+    {
+     "key": "B",
+     "text": "First-contact, continuous, coordinated care"
+    },
+    {
+     "key": "C",
+     "text": "Emergency surgery"
+    },
+    {
+     "key": "D",
+     "text": "Care only for the poor"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Primary care is initial-contact, accessible, continuous, comprehensive and coordinated care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hospitals give higher levels of care"
+    },
+    {
+     "key": "C",
+     "rationale": "surgery is not primary care"
+    },
+    {
+     "key": "D",
+     "rationale": "it is for all"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0276",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a Manila barangay, families with low income and unsafe housing have more illness than richer families nearby. What does this pattern show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Illness is only about personal choices"
+    },
+    {
+     "key": "B",
+     "text": "Housing has no link with health"
+    },
+    {
+     "key": "C",
+     "text": "Social determinants shape health"
+    },
+    {
+     "key": "D",
+     "text": "Richer families take more medicine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Social determinants are the nonmedical conditions where people live, work and play that shape health outcomes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "choices are only part"
+    },
+    {
+     "key": "B",
+     "rationale": "housing is a determinant"
+    },
+    {
+     "key": "D",
+     "rationale": "medicine is not the explanation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0387",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In WHO's definition, what does primary health care aim to ensure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The highest possible health, fairly shared"
+    },
+    {
+     "key": "B",
+     "text": "The lowest possible cost of hospital care"
+    },
+    {
+     "key": "C",
+     "text": "Free medicines for every family"
+    },
+    {
+     "key": "D",
+     "text": "A doctor posted in every barangay"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO says PHC aims at the highest possible level of health and well-being and their equitable distribution.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cost is not the stated aim"
+    },
+    {
+     "key": "C",
+     "rationale": "free medicines are not the aim"
+    },
+    {
+     "key": "D",
+     "rationale": "staffing is not the aim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0388",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a barangay health workers' seminar, the nurse explains that the Alma-Ata conference of 1978 set a target year for health for all. How many years after the conference was that target year?",
+   "options": [
+    {
+     "key": "A",
+     "text": "12 years"
+    },
+    {
+     "key": "B",
+     "text": "20 years"
+    },
+    {
+     "key": "C",
+     "text": "22 years"
+    },
+    {
+     "key": "D",
+     "text": "40 years"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The target was the year 2000; 2000 minus 1978 is 22 years.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a subtraction slip"
+    },
+    {
+     "key": "B",
+     "rationale": "rounds the decades"
+    },
+    {
+     "key": "D",
+     "rationale": "the gap from Alma-Ata to Astana"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0389",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman with a mild sore throat for two days plans to skip her registered rural health unit and line up at the provincial hospital's specialist clinic. What should the nurse advise first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Go to the provincial hospital as planned"
+    },
+    {
+     "key": "B",
+     "text": "See her primary care provider first"
+    },
+    {
+     "key": "C",
+     "text": "Ask PhilHealth for a referral slip"
+    },
+    {
+     "key": "D",
+     "text": "Buy antibiotics at a pharmacy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "It is not an emergency, so her primary care provider is the first contact and coordinates any higher care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "skips the first contact for a mild problem"
+    },
+    {
+     "key": "C",
+     "rationale": "PhilHealth does not coordinate referrals"
+    },
+    {
+     "key": "D",
+     "rationale": "self-medication skips assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0390",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In an upland barangay, mothers form a club that runs its own weighing day and learns to cook cheap nutritious meals, with the midwife only advising. Which component of primary health care does the club show best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Integrated health services at the station"
+    },
+    {
+     "key": "B",
+     "text": "Multisectoral action by other agencies"
+    },
+    {
+     "key": "C",
+     "text": "Specialist care brought closer to home"
+    },
+    {
+     "key": "D",
+     "text": "Empowered communities caring for themselves"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The mothers take part and care for themselves, which is engaging and empowering communities for self-care and self-reliance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the club is not a clinic service"
+    },
+    {
+     "key": "B",
+     "rationale": "no other sector acts here"
+    },
+    {
+     "key": "C",
+     "rationale": "no specialist is involved"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0391",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A neighbourhood association and the health centre have agreed on a plan to stop garbage clogging the canal behind their houses. What should the nurse do next to show intersectoral collaboration?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give each family a leaflet on handwashing"
+    },
+    {
+     "key": "B",
+     "text": "Bring the engineering office and the school in"
+    },
+    {
+     "key": "C",
+     "text": "Refer children with diarrhoea to the hospital"
+    },
+    {
+     "key": "D",
+     "text": "Write the plan again without the association"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Intersectoral collaboration brings sectors outside health, such as public works and education, into the effort.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching alone stays within health"
+    },
+    {
+     "key": "C",
+     "rationale": "referral treats cases, not the canal"
+    },
+    {
+     "key": "D",
+     "rationale": "this drops participation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-0392",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A public health nurse forms a support group of pregnant teenagers who live in three different barangays and have never met. What makes this group a community in the textbook's sense?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They live in the same place"
+    },
+    {
+     "key": "B",
+     "text": "They are registered at one hospital"
+    },
+    {
+     "key": "C",
+     "text": "They were chosen by the barangay captains"
+    },
+    {
+     "key": "D",
+     "text": "They share a personal attribute"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A community shares at least one characteristic; here it is a personal attribute, being pregnant teenagers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they live in three barangays"
+    },
+    {
+     "key": "B",
+     "rationale": "registration is not the test"
+    },
+    {
+     "key": "C",
+     "rationale": "being chosen is not a shared trait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-0393",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lito reads that his city has passed an ordinance that bans smoking in all public places for everyone, smokers and non-smokers alike, to cut heart and lung disease. Which level of prevention is the ordinance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primordial"
+    },
+    {
+     "key": "B",
+     "text": "Secondary"
+    },
+    {
+     "key": "C",
+     "text": "Tertiary"
+    },
+    {
+     "key": "D",
+     "text": "Quaternary"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH calls laws and policies that stop risk factors forming primordial prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it does not find disease early"
+    },
+    {
+     "key": "C",
+     "rationale": "it does not treat established disease"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not about avoiding needless care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-0394",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit wants a child nutrition program in an upland barangay where many children are underweight. Which plan best applies the principles of primary health care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nurse designs the program alone and runs it at the unit"
+    },
+    {
+     "key": "B",
+     "text": "A hospital clinic gives imported supplements in the city"
+    },
+    {
+     "key": "C",
+     "text": "Parents choose the program, farm staff give seedlings, the nurse teaches"
+    },
+    {
+     "key": "D",
+     "text": "A private firm delivers free vitamins with no local role"
+    }
+   ],
+   "answer": "C",
+   "rationale": "It is near home, run by the people, joined by another sector, and uses simple local methods.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the people take no part"
+    },
+    {
+     "key": "B",
+     "rationale": "it is far away and imported"
+    },
+    {
+     "key": "D",
+     "rationale": "no local role, no self-reliance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2, p.1-2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-0395",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a home visit, Aling Tess says she skipped her son's asthma check-up because she cannot afford the tricycle fare this month. Which nursing action addresses the social determinant behind the missed visit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach her the asthma warning signs again"
+    },
+    {
+     "key": "B",
+     "text": "Tell her the check-up is her duty as a parent"
+    },
+    {
+     "key": "C",
+     "text": "Link her with community help for transport costs"
+    },
+    {
+     "key": "D",
+     "text": "Record the missed check-up and close the case"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The barrier is economic, so connecting the family to community resources works on the cause.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching does not pay the fare"
+    },
+    {
+     "key": "B",
+     "rationale": "blame does not remove the barrier"
+    },
+    {
+     "key": "D",
+     "rationale": "closing the case ignores the need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.209, p.785",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0396",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can a nurse on a home visit find problems that a nurse in a hospital ward often cannot?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Home visits are longer than ward shifts"
+    },
+    {
+     "key": "B",
+     "text": "Families give more honest answers at home"
+    },
+    {
+     "key": "C",
+     "text": "Home nurses carry more equipment"
+    },
+    {
+     "key": "D",
+     "text": "The nurse can see the client's home environment"
+    }
+   ],
+   "answer": "D",
+   "rationale": "At home the nurse can assess the environment that helps or hinders health and recovery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "length is not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not what the source says"
+    },
+    {
+     "key": "C",
+     "rationale": "equipment is limited at home"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0397",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newly assigned rural health unit nurse wants to improve health equity in her barangays. At every client encounter, what should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask about the client's living conditions"
+    },
+    {
+     "key": "B",
+     "text": "Give each client a vitamin supplement"
+    },
+    {
+     "key": "C",
+     "text": "Refer every client to the district hospital"
+    },
+    {
+     "key": "D",
+     "text": "Collect the clients' PhilHealth numbers"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Achieving health equity begins with assessing the social determinants in every client encounter.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "treatment before assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "referral before assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "paperwork is not the equity step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.208",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0399",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "By the DOH standard for primary care facilities, a client should be seen by a health staff within how many minutes of registration?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5 minutes"
+    },
+    {
+     "key": "B",
+     "text": "15 minutes"
+    },
+    {
+     "key": "C",
+     "text": "30 minutes"
+    },
+    {
+     "key": "D",
+     "text": "60 minutes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clients are seen within 15 minutes of registration, or as the facility's Citizen's Charter says.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stricter than the standard"
+    },
+    {
+     "key": "C",
+     "rationale": "double the standard"
+    },
+    {
+     "key": "D",
+     "rationale": "four times the standard"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0402",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit checks itself against the DOH operational guide. It has a posted Citizen's Charter, a priority lane and evening emergency care, but clients now wait about 40 minutes after registering. What should the nurse conclude?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The unit fully meets the operational guide"
+    },
+    {
+     "key": "B",
+     "text": "The unit fails only if senior citizens complain"
+    },
+    {
+     "key": "C",
+     "text": "The priority lane makes the wait acceptable"
+    },
+    {
+     "key": "D",
+     "text": "The waiting time falls short of the guide"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The guide expects clients to be seen within 15 minutes of registration, so a 40-minute wait falls short.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one standard is not met"
+    },
+    {
+     "key": "B",
+     "rationale": "the standard does not depend on complaints"
+    },
+    {
+     "key": "C",
+     "rationale": "the lane does not replace the time rule"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0407",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "WHO calls primary health care the front door of what?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The health system"
+    },
+    {
+     "key": "B",
+     "text": "The hospital"
+    },
+    {
+     "key": "C",
+     "text": "The family home"
+    },
+    {
+     "key": "D",
+     "text": "The local government"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO says primary health care is the front door of the health system.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "hospitals are higher levels"
+    },
+    {
+     "key": "C",
+     "rationale": "care is close to home, not the home"
+    },
+    {
+     "key": "D",
+     "rationale": "not WHO's phrase"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.3",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0408",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse preparing a barangay talk wants to quote the 1978 declaration's own phrase for the level of health all peoples should reach by 2000. Which phrase should she quote?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Free hospital care for everyone"
+    },
+    {
+     "key": "B",
+     "text": "A socially and economically productive life"
+    },
+    {
+     "key": "C",
+     "text": "A doctor in every village"
+    },
+    {
+     "key": "D",
+     "text": "The end of all infectious disease"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Alma-Ata aimed for a level of health that permits people to lead a socially and economically productive life.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the declaration's target"
+    },
+    {
+     "key": "C",
+     "rationale": "not the declaration's target"
+    },
+    {
+     "key": "D",
+     "rationale": "not the declaration's target"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0409",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newly hired nurse explains the Universal Health Care Act to a mother who has never used the health centre. What should every Filipino do under the Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy private health insurance"
+    },
+    {
+     "key": "B",
+     "text": "Get a referral slip from the barangay"
+    },
+    {
+     "key": "C",
+     "text": "Visit a hospital once a year"
+    },
+    {
+     "key": "D",
+     "text": "Register with a primary care provider"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Act says every Filipino shall register with a public or private primary care provider of choice.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not required by the Act"
+    },
+    {
+     "key": "B",
+     "rationale": "barangays do not issue the registration"
+    },
+    {
+     "key": "C",
+     "rationale": "not a rule in the Act"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0410",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit nurse joins the municipal agriculture office and the public school to start a school vegetable garden for underweight pupils. Which principle of primary health care does this show most?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Appropriate technology"
+    },
+    {
+     "key": "B",
+     "text": "Accessibility"
+    },
+    {
+     "key": "C",
+     "text": "Self-reliance of the family"
+    },
+    {
+     "key": "D",
+     "text": "Intersectoral collaboration"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Health working with agriculture and education is intersectoral collaboration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no tool or method is the focus"
+    },
+    {
+     "key": "B",
+     "rationale": "nearness is not the point here"
+    },
+    {
+     "key": "C",
+     "rationale": "the program is run by agencies"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0411",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A public health nurse notices that most new tuberculosis cases in her town come from one crowded fishing village. Which action best reflects community health nursing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat each case that comes to the unit"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the hospital to report more cases"
+    },
+    {
+     "key": "C",
+     "text": "Assess the village's shared risks with its leaders"
+    },
+    {
+     "key": "D",
+     "text": "Send each patient to a private clinic"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Community health nurses identify, assess and respond to the needs of a population, not only each case.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "downstream care only"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting is not assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "moves cases, ignores the village"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0412",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man with high cholesterol but no heart disease is given treatment to keep his cholesterol down so he does not have a heart attack. Under the DOH adult guidelines, which level of prevention is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primordial"
+    },
+    {
+     "key": "B",
+     "text": "Primary"
+    },
+    {
+     "key": "C",
+     "text": "Secondary"
+    },
+    {
+     "key": "D",
+     "text": "Tertiary"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH lists adequate treatment of dyslipidemia to prevent ischemic heart disease as primary prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a law or policy for all"
+    },
+    {
+     "key": "C",
+     "rationale": "not screening for hidden disease"
+    },
+    {
+     "key": "D",
+     "rationale": "no heart attack has happened"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0413",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse meets a family that keeps missing clinic visits. The father works nights, the mother cannot read the appointment slips, and the clinic is two rides away. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess these living conditions with them"
+    },
+    {
+     "key": "B",
+     "text": "Scold them for missing visits"
+    },
+    {
+     "key": "C",
+     "text": "Close their family record"
+    },
+    {
+     "key": "D",
+     "text": "Report them to the barangay"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Achieving health equity begins with assessing the social determinants in every client encounter.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "blame does not remove barriers"
+    },
+    {
+     "key": "C",
+     "rationale": "the family still needs care"
+    },
+    {
+     "key": "D",
+     "rationale": "reporting is not the first step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.208",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0414",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A city health nurse must visit five homes in one afternoon, one of them in an area with recent violence. Which plan best fits safe home-visit practice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Visit the risky home last, alone and unannounced"
+    },
+    {
+     "key": "B",
+     "text": "Skip planning and decide on the street"
+    },
+    {
+     "key": "C",
+     "text": "Plan the route, carry a phone and log her schedule"
+    },
+    {
+     "key": "D",
+     "text": "Send a family member to do the visit"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nurses plan the visits, know the way, carry a phone and make sure their organization knows where they are.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no one would know she is there"
+    },
+    {
+     "key": "B",
+     "rationale": "planning comes before the visit"
+    },
+    {
+     "key": "D",
+     "rationale": "the visit needs a nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0415",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At six in the evening, a man with chest pain arrives at a rural health unit that is about to close. What should the staff do next, by the DOH guide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him to come back tomorrow morning"
+    },
+    {
+     "key": "B",
+     "text": "Give initial care and refer him to the right facility"
+    },
+    {
+     "key": "C",
+     "text": "Ask him to register for the next clinic day"
+    },
+    {
+     "key": "D",
+     "text": "Send him home with a leaflet"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The facility should receive patients in the evening and in emergencies, give initial care and refer as needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "emergencies are not turned away"
+    },
+    {
+     "key": "C",
+     "rationale": "registration can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "a leaflet ignores the emergency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0762",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bert of Negros sees many underweight children where families grow little food. Which first step best reflects primary health care as set out at Alma-Ata?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Work with agriculture and other sectors"
+    },
+    {
+     "key": "B",
+     "text": "Treat each child at the hospital"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the DOH to send food"
+    },
+    {
+     "key": "D",
+     "text": "Tell mothers to feed more"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Alma-Ata says PHC involves, besides the health sector, related sectors such as agriculture and food.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "hospital care misses the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting is not community action"
+    },
+    {
+     "key": "D",
+     "rationale": "telling ignores the food supply"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0815",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A student nurse in Davao tells Nurse Weng that primary health care is only about preventing disease. How should the nurse correct her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It runs from promotion to palliative care"
+    },
+    {
+     "key": "B",
+     "text": "It is about hospitals and the care given inside them"
+    },
+    {
+     "key": "C",
+     "text": "It covers immunization alone"
+    },
+    {
+     "key": "D",
+     "text": "It is for the poor"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO says PHC covers health promotion and disease prevention through treatment, rehabilitation and palliative care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "PHC is close to home, not hospital-only"
+    },
+    {
+     "key": "C",
+     "rationale": "it covers far more than vaccines"
+    },
+    {
+     "key": "D",
+     "rationale": "PHC is for everyone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1252",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a flood-prone barangay, the council builds covered drains and the health station trains mothers to treat drinking water at home. Which component of primary health care does the council's drain project show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Integrated health services"
+    },
+    {
+     "key": "B",
+     "text": "Empowering people for self-care"
+    },
+    {
+     "key": "C",
+     "text": "Multisectoral action on wider determinants"
+    },
+    {
+     "key": "D",
+     "text": "Palliative care close to home"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A drain built by the council is action by a sector outside health on a wider cause of illness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no health service is delivered"
+    },
+    {
+     "key": "B",
+     "rationale": "that is the mothers' training"
+    },
+    {
+     "key": "D",
+     "rationale": "palliative care relieves serious illness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1-2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1253",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which phrase does WHO use for primary health care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A hospital-based approach to disease"
+    },
+    {
+     "key": "B",
+     "text": "A whole-of-society approach to health"
+    },
+    {
+     "key": "C",
+     "text": "A free clinic for the poor only"
+    },
+    {
+     "key": "D",
+     "text": "A program run by doctors alone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO calls primary health care a whole-of-society approach to health.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "PHC is close to where people live"
+    },
+    {
+     "key": "C",
+     "rationale": "PHC is for everyone, fairly shared"
+    },
+    {
+     "key": "D",
+     "rationale": "the whole society takes part"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1254",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nursing student's report says the Declaration of Astana was signed on the fortieth anniversary of the Declaration of Alma-Ata. In what year was Astana signed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2000"
+    },
+    {
+     "key": "B",
+     "text": "2008"
+    },
+    {
+     "key": "C",
+     "text": "2015"
+    },
+    {
+     "key": "D",
+     "text": "2018"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Alma-Ata was 1978; forty years later is 2018, when the Astana conference met.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the year of the Health for All target"
+    },
+    {
+     "key": "B",
+     "rationale": "only thirty years after Alma-Ata"
+    },
+    {
+     "key": "C",
+     "rationale": "the year the SDGs began"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Astana, WHO, 2018",
+     "page": "p.5",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1255",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay sets up a covered deep well and builds toilets for every household. Which Alma-Ata element does this fulfil?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Health education"
+    },
+    {
+     "key": "B",
+     "text": "Safe water and basic sanitation"
+    },
+    {
+     "key": "C",
+     "text": "Control of locally endemic diseases"
+    },
+    {
+     "key": "D",
+     "text": "Provision of essential drugs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A covered well and toilets are an adequate supply of safe water and basic sanitation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no teaching is described"
+    },
+    {
+     "key": "C",
+     "rationale": "that targets one local disease"
+    },
+    {
+     "key": "D",
+     "rationale": "no medicines are given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1256",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man registered with his town's rural health unit wants an appointment with a heart specialist for mild chest discomfort that has bothered him for months. Under the Universal Health Care Act, who should coordinate this referral?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The man himself, at any hospital"
+    },
+    {
+     "key": "B",
+     "text": "The PhilHealth regional office"
+    },
+    {
+     "key": "C",
+     "text": "His primary care provider"
+    },
+    {
+     "key": "D",
+     "text": "The provincial governor's office"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Outside emergencies, access to higher care is coordinated by the person's primary care provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "self-referral skips the navigator"
+    },
+    {
+     "key": "B",
+     "rationale": "PhilHealth pays; it does not navigate"
+    },
+    {
+     "key": "D",
+     "rationale": "governors do not coordinate referrals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1257",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which phrase from the Universal Health Care Act describes primary care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Specialist care after a hospital referral"
+    },
+    {
+     "key": "B",
+     "text": "Initial-contact, continuous and coordinated care"
+    },
+    {
+     "key": "C",
+     "text": "Care given only in emergencies"
+    },
+    {
+     "key": "D",
+     "text": "Care paid in full by the patient"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The Act defines primary care as initial-contact, accessible, continuous, comprehensive and coordinated care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a higher level of care"
+    },
+    {
+     "key": "C",
+     "rationale": "emergencies may bypass the navigator"
+    },
+    {
+     "key": "D",
+     "rationale": "payment is not the definition"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1258",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A city health centre wants to start a program against diarrhoea in Aling Ana's neighbourhood. Which first step best shows community participation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nurse writes the full plan and announces it"
+    },
+    {
+     "key": "B",
+     "text": "The city hires an outside firm to run it"
+    },
+    {
+     "key": "C",
+     "text": "The association lists its problems and plans the program with the nurse"
+    },
+    {
+     "key": "D",
+     "text": "The health centre waits for residents to come in sick"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Participation means the people themselves plan and run the program, with the health team supporting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the people only listen"
+    },
+    {
+     "key": "B",
+     "rationale": "outsiders take over"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting is not taking part"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1259",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit replaces an expensive imported test kit that residents distrust with a simple, proven method they accept and can afford. Which principle does this show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Intersectoral collaboration"
+    },
+    {
+     "key": "B",
+     "text": "Appropriate technology"
+    },
+    {
+     "key": "C",
+     "text": "Community participation"
+    },
+    {
+     "key": "D",
+     "text": "Specialised hospital care"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A practical, sound, acceptable and affordable method is appropriate technology.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no other sector is involved"
+    },
+    {
+     "key": "C",
+     "rationale": "residents did not plan it"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a first-level change"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1260",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit nurse sees many school children with lice in one barangay this month. Which action best shows the community as the client?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat each child who comes to the unit"
+    },
+    {
+     "key": "B",
+     "text": "Refer every child to a skin specialist"
+    },
+    {
+     "key": "C",
+     "text": "Study how it spreads and plan with teachers"
+    },
+    {
+     "key": "D",
+     "text": "Tell parents to keep children at home"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Looking for the shared cause and planning with the school serves the whole community, not only each case.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is downstream care only"
+    },
+    {
+     "key": "B",
+     "rationale": "a specialist is not the first step"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not stop the spread"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Nursing Core Competency Standards, PRC, 2012",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1261",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In community health nursing, who is the main client?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The individual who comes to the clinic"
+    },
+    {
+     "key": "B",
+     "text": "The whole community as one client"
+    },
+    {
+     "key": "C",
+     "text": "The families with a sick member"
+    },
+    {
+     "key": "D",
+     "text": "The officials who fund the program"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Community health nurses care for an entire community, so the community is the client.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "individuals are cared for, but not the focus"
+    },
+    {
+     "key": "C",
+     "rationale": "healthy families count too"
+    },
+    {
+     "key": "D",
+     "rationale": "funders are partners, not the client"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1262",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit holds a cervical cancer screening day for women in a coastal barangay, testing women who feel well. Which level of prevention is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primordial"
+    },
+    {
+     "key": "B",
+     "text": "Primary"
+    },
+    {
+     "key": "C",
+     "text": "Secondary"
+    },
+    {
+     "key": "D",
+     "text": "Tertiary"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Screening women without symptoms finds cancer early: the DOH calls this secondary prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no policy for a whole population"
+    },
+    {
+     "key": "B",
+     "rationale": "it does not stop the disease starting"
+    },
+    {
+     "key": "D",
+     "rationale": "no established disease is being treated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-1263",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After his stroke, Mang Ben joins a rehabilitation program at the rural health unit to regain the use of his arm. Which level of prevention is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primary"
+    },
+    {
+     "key": "B",
+     "text": "Secondary"
+    },
+    {
+     "key": "C",
+     "text": "Quaternary"
+    },
+    {
+     "key": "D",
+     "text": "Tertiary"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH lists rehabilitation for stroke survivors as tertiary prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the stroke already happened"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not early detection"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not avoiding needless care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-1264",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family's toddler keeps getting diarrhoea. The nurse learns that the family's only water comes from an open, shared well beside a pigpen. Which domain of the social determinants is the main cause?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Economic stability"
+    },
+    {
+     "key": "B",
+     "text": "Education access and quality"
+    },
+    {
+     "key": "C",
+     "text": "Neighbourhood and built environment"
+    },
+    {
+     "key": "D",
+     "text": "Social and community context"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An unsafe water source in the surroundings belongs to the neighbourhood and built environment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no money problem is described"
+    },
+    {
+     "key": "B",
+     "rationale": "no schooling problem is described"
+    },
+    {
+     "key": "D",
+     "rationale": "no lack of social ties is described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.208",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1265",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which statement about the social determinants of health is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are mainly genetic and cannot change"
+    },
+    {
+     "key": "B",
+     "text": "They are non-medical conditions that can be changed"
+    },
+    {
+     "key": "C",
+     "text": "They matter only in big cities"
+    },
+    {
+     "key": "D",
+     "text": "They are fixed by medicines alone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "They are non-medical factors of daily life, and they are modifiable.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they come from social status, not genes"
+    },
+    {
+     "key": "C",
+     "rationale": "every community has them"
+    },
+    {
+     "key": "D",
+     "rationale": "medicines do not change living conditions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.207-208",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1266",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn reaches Aling Nena's gate and sees a large unchained dog barking in the yard and a man shouting inside. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Walk in quickly to finish the dressing"
+    },
+    {
+     "key": "B",
+     "text": "Shout to the family to tie the dog"
+    },
+    {
+     "key": "C",
+     "text": "Step back to safety and call her health centre"
+    },
+    {
+     "key": "D",
+     "text": "Leave the supplies at the gate and go"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The nurse surveys for hazards before entering; her safety comes first, and her centre should know where she is.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it ignores clear hazards"
+    },
+    {
+     "key": "B",
+     "rationale": "it still puts her at risk"
+    },
+    {
+     "key": "D",
+     "rationale": "the care is left undone without a plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1267",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When should the home visit be documented?",
+   "options": [
+    {
+     "key": "A",
+     "text": "During the visit or soon after"
+    },
+    {
+     "key": "B",
+     "text": "At the end of the month"
+    },
+    {
+     "key": "C",
+     "text": "Only if something went wrong"
+    },
+    {
+     "key": "D",
+     "text": "When the family asks for a copy"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Documentation must be completed during the visit or soon after.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "too late to be accurate"
+    },
+    {
+     "key": "C",
+     "rationale": "every visit is recorded"
+    },
+    {
+     "key": "D",
+     "rationale": "recording is not on request"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1270",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At registration, four clients arrive together: a young man for a medical certificate, a woman for family planning refills, a teenager for a dental check, and a man who is gasping for air. Who should the nurse attend to first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The young man for a certificate"
+    },
+    {
+     "key": "B",
+     "text": "The woman for family planning refills"
+    },
+    {
+     "key": "C",
+     "text": "The man with difficulty breathing"
+    },
+    {
+     "key": "D",
+     "text": "The teenager for a dental check"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Difficulty breathing is one of the conditions the DOH standard says to give priority.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a certificate can wait safely"
+    },
+    {
+     "key": "B",
+     "rationale": "a refill can wait safely"
+    },
+    {
+     "key": "D",
+     "rationale": "a routine check can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1271",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit wants to follow the DOH operational guidelines. Which practice fits them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Closing from twelve to one for lunch"
+    },
+    {
+     "key": "B",
+     "text": "Keeping a No Noon Break policy"
+    },
+    {
+     "key": "C",
+     "text": "Seeing priority clients only in the afternoon"
+    },
+    {
+     "key": "D",
+     "text": "Taking down the Citizen's Charter to save space"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH guide says a No Noon Break policy is observed at all times.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a lunch closure breaks the rule"
+    },
+    {
+     "key": "C",
+     "rationale": "priority clients are seen first"
+    },
+    {
+     "key": "D",
+     "rationale": "the charter must stay posted"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1272",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "On a day-three home visit, which finding in a newborn means the nurse must arrange immediate referral instead of continuing the routine visit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sleeping between feeds"
+    },
+    {
+     "key": "B",
+     "text": "Yellow palms and soles"
+    },
+    {
+     "key": "C",
+     "text": "A temperature of 37 degrees Celsius"
+    },
+    {
+     "key": "D",
+     "text": "A small amount of milk spit up"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH lists yellow palms and soles at any age as a newborn emergency needing immediate attention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sleep between feeds is not a sign listed"
+    },
+    {
+     "key": "C",
+     "rationale": "37 degrees is in the normal range"
+    },
+    {
+     "key": "D",
+     "rationale": "not a listed emergency sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.61",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: a first home visit to a family with a newborn",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1273",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "By the DOH MNCHN manual, when should the postpartum home visit be made?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Within 24 hours only"
+    },
+    {
+     "key": "B",
+     "text": "On the 14th day only"
+    },
+    {
+     "key": "C",
+     "text": "Within 72 hours and on the 7th day"
+    },
+    {
+     "key": "D",
+     "text": "At 6 weeks, with the first vaccines"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH manual sets the postpartum visit within 72 hours and on the 7th day postpartum.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the DOH schedule"
+    },
+    {
+     "key": "B",
+     "rationale": "too late for the first week"
+    },
+    {
+     "key": "D",
+     "rationale": "that is an immunization visit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.26",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: a first home visit to a family with a newborn",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1274",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which of these is one of the three components of primary health care that WHO names?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Specialist hospital care"
+    },
+    {
+     "key": "B",
+     "text": "Private health insurance"
+    },
+    {
+     "key": "C",
+     "text": "Free medicines for every family"
+    },
+    {
+     "key": "D",
+     "text": "Multisectoral policy and action"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO names integrated services, multisectoral policy and action, and empowered people and communities.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "specialist care is a higher level"
+    },
+    {
+     "key": "B",
+     "rationale": "insurance is a way to pay"
+    },
+    {
+     "key": "C",
+     "rationale": "free medicines are not a component"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1275",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does the Universal Health Care Act give every Filipino a primary care provider?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To replace all hospital care in the town"
+    },
+    {
+     "key": "B",
+     "text": "To collect PhilHealth premiums from members"
+    },
+    {
+     "key": "C",
+     "text": "To navigate care as the first contact"
+    },
+    {
+     "key": "D",
+     "text": "To issue birth and death certificates"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The primary care provider is the navigator, coordinator, and initial and continuing point of contact.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hospitals remain for higher care"
+    },
+    {
+     "key": "B",
+     "rationale": "PhilHealth collects premiums"
+    },
+    {
+     "key": "D",
+     "rationale": "not the provider's role in the Act"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1276",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A municipal health office wants to start a dengue clean-up program in a barangay. Which first step best shows the principle of community participation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay residents plan the clean-up with the team"
+    },
+    {
+     "key": "B",
+     "text": "The nurse sets the clean-up dates herself"
+    },
+    {
+     "key": "C",
+     "text": "The town hires workers to clean the barangay"
+    },
+    {
+     "key": "D",
+     "text": "The health office waits for dengue cases to rise"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Participation means the people plan, organise, run and control the program with the health team.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the people only follow"
+    },
+    {
+     "key": "C",
+     "rationale": "outsiders do the work for them"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting is no one's participation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1277",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a city health centre, a 70-year-old man arrives for a blood pressure refill behind six younger clients waiting for medical certificates. How should the nurse handle his turn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Make him wait for his number like the others"
+    },
+    {
+     "key": "B",
+     "text": "Bring him through the priority lane"
+    },
+    {
+     "key": "C",
+     "text": "Send him to come back the next day"
+    },
+    {
+     "key": "D",
+     "text": "Ask the younger clients to vote on it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "DOH standards set a priority lane for senior citizens.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "seniors have a priority lane"
+    },
+    {
+     "key": "C",
+     "rationale": "turning him away breaks the standard"
+    },
+    {
+     "key": "D",
+     "rationale": "priority is set by standard, not a vote"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1284",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a barangay health station with no doctor and no laboratory, a mother brings a newborn who has had a convulsion this morning. What is the nurse's best action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach the mother to watch for another convulsion"
+    },
+    {
+     "key": "B",
+     "text": "Draw blood for a test at the station"
+    },
+    {
+     "key": "C",
+     "text": "Give first care and refer the baby at once"
+    },
+    {
+     "key": "D",
+     "text": "Book a routine visit at the health centre next week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A newborn convulsion is a DOH emergency sign: give the first care the setting can, then refer immediately.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching does not replace referral"
+    },
+    {
+     "key": "B",
+     "rationale": "the station has no laboratory"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting a week ignores the danger sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": null,
+     "origin": "us_open"
+    },
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": null,
+     "origin": "who"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": null,
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: refer, manage, or teach? Community first-action questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1285",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A senior citizen at a city health centre has no danger signs and needs his usual maintenance medicine refilled. What is the best action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer him to the city hospital for the refill"
+    },
+    {
+     "key": "B",
+     "text": "Manage the refill here and teach him"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to buy it without a check"
+    },
+    {
+     "key": "D",
+     "text": "Send him to a specialist first"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Without a danger sign, primary care manages it and teaches; higher care is coordinated only when needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no reason to go higher"
+    },
+    {
+     "key": "C",
+     "rationale": "skips the primary care check"
+    },
+    {
+     "key": "D",
+     "rationale": "no sign calls for a specialist"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: refer, manage, or teach? Community first-action questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1290",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay starts weighing all children under five and giving cooking demonstrations for their mothers. Which essential element of primary health care from the Declaration of Alma-Ata does this fulfil?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Food supply and proper nutrition"
+    },
+    {
+     "key": "B",
+     "text": "Provision of essential drugs to families"
+    },
+    {
+     "key": "C",
+     "text": "Immunization against major infections"
+    },
+    {
+     "key": "D",
+     "text": "Control of locally endemic diseases"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Weighing and cooking demonstrations promote food supply and proper nutrition, one of the eight elements.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "no medicines are given"
+    },
+    {
+     "key": "C",
+     "rationale": "no vaccines are given"
+    },
+    {
+     "key": "D",
+     "rationale": "not aimed at a local disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1291",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which Philippine issuance of 1979 told the Ministry of Health to develop a strong primary health care system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Republic Act 7160"
+    },
+    {
+     "key": "B",
+     "text": "Letter of Instructions No. 949"
+    },
+    {
+     "key": "C",
+     "text": "Republic Act 11223"
+    },
+    {
+     "key": "D",
+     "text": "Executive Order No. 102"
+    }
+   ],
+   "answer": "B",
+   "rationale": "LOI 949 of 19 October 1979 instructed the Ministry of Health to develop a strong primary health care system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the 1991 Local Government Code"
+    },
+    {
+     "key": "C",
+     "rationale": "the 2019 Universal Health Care Act"
+    },
+    {
+     "key": "D",
+     "rationale": "the 1999 order on DOH functions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Letter of Instructions No. 949, s. 1979",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1292",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit screens adults without symptoms for colorectal cancer. Under the DOH adult guidelines, which level of prevention is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primordial"
+    },
+    {
+     "key": "B",
+     "text": "Primary"
+    },
+    {
+     "key": "C",
+     "text": "Tertiary"
+    },
+    {
+     "key": "D",
+     "text": "Secondary"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH calls detecting disease in people without symptoms, such as cancer screening, secondary prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no law or policy for all"
+    },
+    {
+     "key": "B",
+     "rationale": "it does not prevent disease starting"
+    },
+    {
+     "key": "C",
+     "rationale": "no established illness is being limited"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1293",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea is on a day-three postpartum home visit in a rural barangay. Which newborn finding should make her refer the baby at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fast breathing and chest in-drawing"
+    },
+    {
+     "key": "B",
+     "text": "Sleeping quietly between his feeds"
+    },
+    {
+     "key": "C",
+     "text": "A temperature of 36.8 degrees Celsius"
+    },
+    {
+     "key": "D",
+     "text": "Crying loudly when he is undressed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Fast breathing and severe chest in-drawing are DOH newborn emergency signs needing immediate attention.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a reassuring finding"
+    },
+    {
+     "key": "C",
+     "rationale": "within the normal range"
+    },
+    {
+     "key": "D",
+     "rationale": "a normal response"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.61",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: a first home visit to a family with a newborn",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1295",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In WHO's words, primary health care is what kind of approach to health?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A hospital-centred approach"
+    },
+    {
+     "key": "B",
+     "text": "A whole-of-society approach"
+    },
+    {
+     "key": "C",
+     "text": "A disease-by-disease approach"
+    },
+    {
+     "key": "D",
+     "text": "A doctor-led approach"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO defines primary health care as a whole-of-society approach to health.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hospitals are not the centre of PHC"
+    },
+    {
+     "key": "C",
+     "rationale": "PHC covers the whole person, not one disease"
+    },
+    {
+     "key": "D",
+     "rationale": "the whole society takes part"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1296",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does WHO say primary health care must act beyond the health sector?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Many causes of health lie outside health services"
+    },
+    {
+     "key": "B",
+     "text": "Clinics cost too much for towns to run"
+    },
+    {
+     "key": "C",
+     "text": "Doctors are too few in rural areas"
+    },
+    {
+     "key": "D",
+     "text": "Hospitals refuse to see simple cases"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO says factors beyond health services, such as food, education and environment, shape health.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cost is not WHO's reason"
+    },
+    {
+     "key": "C",
+     "rationale": "staffing is not the reason given"
+    },
+    {
+     "key": "D",
+     "rationale": "not what WHO states"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.3",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1297",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a fishing barangay, the council builds a covered market so fish is kept clean, and the health station joins the planning. Which component of primary health care does the council's work show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Integrated health services"
+    },
+    {
+     "key": "B",
+     "text": "Empowered people caring for themselves"
+    },
+    {
+     "key": "C",
+     "text": "Specialist care closer to home"
+    },
+    {
+     "key": "D",
+     "text": "Multisectoral policy and action"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A council market project is action by a sector outside health on a wider cause of illness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no health service is delivered"
+    },
+    {
+     "key": "B",
+     "rationale": "residents are not running it"
+    },
+    {
+     "key": "C",
+     "rationale": "no specialist is involved"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1298",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Children in a riverside barangay keep getting diarrhoea, and tests link it to the river water. What should the community health nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat each sick child and say nothing more"
+    },
+    {
+     "key": "B",
+     "text": "Push local leaders to fix the source"
+    },
+    {
+     "key": "C",
+     "text": "Ask families to move to the city"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the next health survey"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nurses who link water to illness educate the local government and public and mobilize efforts at the root cause.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "case care alone leaves the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "not a realistic or sourced action"
+    },
+    {
+     "key": "D",
+     "rationale": "delay leaves children exposed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.222",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1299",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A barangay health station plans its routine for every new mother in its area. Which plan fits the DOH MNCHN manual best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for mothers to bring babies at 6 weeks"
+    },
+    {
+     "key": "B",
+     "text": "Visit only mothers who call for help"
+    },
+    {
+     "key": "C",
+     "text": "Visit the mother at day 3 and the baby at day 30"
+    },
+    {
+     "key": "D",
+     "text": "Visit by 72 hours and day 7, mother and baby"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The manual sets the visit within 72 hours and on day 7, with the newborn seen at the same visit.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too late for the first week"
+    },
+    {
+     "key": "B",
+     "rationale": "every mother is visited"
+    },
+    {
+     "key": "C",
+     "rationale": "the newborn is seen together"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.26",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: a first home visit to a family with a newborn",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1301",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two neighbouring sitios have different child death rates. One has paved roads and a school; the other has neither. What does the textbook call this kind of preventable difference?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A genetic disorder"
+    },
+    {
+     "key": "B",
+     "text": "A random variation"
+    },
+    {
+     "key": "C",
+     "text": "A health disparity"
+    },
+    {
+     "key": "D",
+     "text": "A tertiary outcome"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Health disparities are preventable differences in health between groups.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "genes are not the cause given"
+    },
+    {
+     "key": "B",
+     "rationale": "the difference has clear causes"
+    },
+    {
+     "key": "D",
+     "rationale": "not a level of prevention"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.208",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1304",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay has three new projects: first, a midwife's prenatal clinic; second, a council-built deep well; third, a club where parents run their own child-weighing day. Which project shows empowered communities?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The second project"
+    },
+    {
+     "key": "B",
+     "text": "The first project"
+    },
+    {
+     "key": "C",
+     "text": "The third project"
+    },
+    {
+     "key": "D",
+     "text": "The first and second together"
+    }
+   ],
+   "answer": "C",
+   "rationale": "People taking part and caring for themselves is the empowerment component of PHC.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the second project is multisectoral action"
+    },
+    {
+     "key": "B",
+     "rationale": "the first project is an integrated service"
+    },
+    {
+     "key": "D",
+     "rationale": "neither is run by the people"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1305",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOH adult guidelines, which level of prevention stops risk factors from forming, usually through laws or public policies?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primordial"
+    },
+    {
+     "key": "B",
+     "text": "Primary"
+    },
+    {
+     "key": "C",
+     "text": "Secondary"
+    },
+    {
+     "key": "D",
+     "text": "Tertiary"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH defines primordial prevention as preventing risk factors, usually by legislation or policy.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "primary prevents disease in people at risk"
+    },
+    {
+     "key": "C",
+     "rationale": "secondary screens for hidden disease"
+    },
+    {
+     "key": "D",
+     "rationale": "tertiary limits complications"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1306",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A new municipal health officer asks the nurse to draft a plan that reflects all three components of primary health care for a town with frequent dengue. Which plan fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A bigger hospital ward for all dengue patients"
+    },
+    {
+     "key": "B",
+     "text": "Free insecticide sprays handed out by the town"
+    },
+    {
+     "key": "C",
+     "text": "Clinic care, a public works clean-up, resident checks"
+    },
+    {
+     "key": "D",
+     "text": "A specialist sent to the town every month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "It joins integrated services, action by another sector and empowered residents.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hospital beds treat, they do not prevent"
+    },
+    {
+     "key": "B",
+     "rationale": "a handout lacks participation"
+    },
+    {
+     "key": "D",
+     "rationale": "one specialist is not the approach"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1307",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOH adult guidelines, why is treating a person's high blood pressure to prevent a stroke called primary prevention?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blood pressure is checked by screening"
+    },
+    {
+     "key": "B",
+     "text": "The person is already disabled"
+    },
+    {
+     "key": "C",
+     "text": "It is done by law for everyone"
+    },
+    {
+     "key": "D",
+     "text": "The disease it prevents has not occurred"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Primary prevention prevents disease in people who already have a risk factor; the stroke is the disease prevented.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is secondary screening"
+    },
+    {
+     "key": "B",
+     "rationale": "no disability is present"
+    },
+    {
+     "key": "C",
+     "rationale": "that is primordial"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1308",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a line of six clients, one man has a high-grade fever and difficulty breathing. He is 30 years old. How should the nurse handle his turn?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep him in line by arrival"
+    },
+    {
+     "key": "B",
+     "text": "Give him priority"
+    },
+    {
+     "key": "C",
+     "text": "Send him home to rest"
+    },
+    {
+     "key": "D",
+     "text": "Ask the others to vote"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The guide gives priority to clients with high-grade fever or difficulty in breathing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "his condition sets priority"
+    },
+    {
+     "key": "C",
+     "rationale": "he needs care now"
+    },
+    {
+     "key": "D",
+     "rationale": "priority is set by standard"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1310",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay health worker suggests a simple, low-cost method of keeping water clean that residents already trust and can keep up themselves. Which principle does this best fit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Appropriate technology"
+    },
+    {
+     "key": "B",
+     "text": "Specialised care"
+    },
+    {
+     "key": "C",
+     "text": "Health in all policies"
+    },
+    {
+     "key": "D",
+     "text": "Universal insurance"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Practical, acceptable methods the community can afford to keep up are appropriate technology.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "no specialist care is involved"
+    },
+    {
+     "key": "C",
+     "rationale": "no policy is described"
+    },
+    {
+     "key": "D",
+     "rationale": "insurance is not the topic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1-2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1313",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nursing student Ana writes in her report that Astana in 2018 replaced the Declaration of Alma-Ata with new values. How should her clinical instructor judge this statement?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Right: Astana replaced Alma-Ata"
+    },
+    {
+     "key": "B",
+     "text": "Right: Alma-Ata had no values"
+    },
+    {
+     "key": "C",
+     "text": "Wrong: Astana reaffirmed Alma-Ata's values"
+    },
+    {
+     "key": "D",
+     "text": "Wrong: Astana came before Alma-Ata"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Astana reaffirmed its commitment to all of Alma-Ata's values and principles, in particular justice and solidarity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Astana renewed, it did not replace"
+    },
+    {
+     "key": "B",
+     "rationale": "Alma-Ata stated clear values"
+    },
+    {
+     "key": "D",
+     "rationale": "Astana came forty years after"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Astana, WHO, 2018",
+     "page": "p.5",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1316",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A tricycle driver with a mild cough for a week asks the nurse if he can go straight to the provincial hospital's specialists. He is registered at the rural health unit. What should the nurse tell him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "See his primary care provider first"
+    },
+    {
+     "key": "B",
+     "text": "Go straight to the provincial specialists"
+    },
+    {
+     "key": "C",
+     "text": "Get a pass from the barangay captain"
+    },
+    {
+     "key": "D",
+     "text": "Buy cough medicine and skip the check"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Outside emergencies, the primary care provider coordinates access to higher care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "skips the navigator for a mild problem"
+    },
+    {
+     "key": "C",
+     "rationale": "captains do not coordinate referrals"
+    },
+    {
+     "key": "D",
+     "rationale": "self-treatment skips assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1317",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nursing student tells her group that primary health care means the free clinic for the poor. Which correction should the clinical instructor give?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is the clinic for people who pay"
+    },
+    {
+     "key": "B",
+     "text": "It is care given only by doctors"
+    },
+    {
+     "key": "C",
+     "text": "It is the hospital's emergency room"
+    },
+    {
+     "key": "D",
+     "text": "Best health for everyone, fairly shared"
+    }
+   ],
+   "answer": "D",
+   "rationale": "PHC aims at the highest possible health and well-being for all, with equitable distribution.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "PHC is for everyone, not one group"
+    },
+    {
+     "key": "B",
+     "rationale": "the whole society takes part"
+    },
+    {
+     "key": "C",
+     "rationale": "PHC is close to everyday life, not the ER"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1318",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town has a rural health unit, two barangay health stations, a district hospital and the regional apex hospital, all working under one coordinated plan. What is this group called under the Universal Health Care Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A local health board of the town"
+    },
+    {
+     "key": "B",
+     "text": "A Malasakit Center in the hospital"
+    },
+    {
+     "key": "C",
+     "text": "A service delivery unit"
+    },
+    {
+     "key": "D",
+     "text": "A health care provider network"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Act calls primary to tertiary providers giving integrated care a health care provider network.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the board sets local policy"
+    },
+    {
+     "key": "B",
+     "rationale": "that is a help desk in hospitals"
+    },
+    {
+     "key": "C",
+     "rationale": "not the Act's term for the group"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1321",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse reads her health centre's annual report. It says the primary care provider decides which hospital each non-emergency patient goes to and tracks the result. How does this practice measure up to the Universal Health Care Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It fits the Act's navigator role"
+    },
+    {
+     "key": "B",
+     "text": "It breaks the Act: patients must choose freely"
+    },
+    {
+     "key": "C",
+     "text": "It breaks the Act: hospitals decide referrals"
+    },
+    {
+     "key": "D",
+     "text": "It does not matter under the Act"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The Act makes the primary care provider the navigator and coordinator of access to higher care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "free choice is of the primary care provider"
+    },
+    {
+     "key": "C",
+     "rationale": "hospitals receive, they do not navigate"
+    },
+    {
+     "key": "D",
+     "rationale": "the Act sets this role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1322",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza has four home visits this afternoon. What should she do before leaving the health centre?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Review records, plan, pack and check directions"
+    },
+    {
+     "key": "B",
+     "text": "Leave at once to save time"
+    },
+    {
+     "key": "C",
+     "text": "Ask the families to come to her instead"
+    },
+    {
+     "key": "D",
+     "text": "Bring every supply the health centre has"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Before a visit the nurse reviews the client's information, plans, takes the needed supplies and knows the directions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "skips the planning step"
+    },
+    {
+     "key": "C",
+     "rationale": "the visit is meant for the home"
+    },
+    {
+     "key": "D",
+     "rationale": "bring what is needed, not everything"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1323",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Where was the 1978 International Conference on Primary Health Care held?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Astana, Kazakhstan"
+    },
+    {
+     "key": "B",
+     "text": "Geneva, Switzerland"
+    },
+    {
+     "key": "C",
+     "text": "Manila, Philippines"
+    },
+    {
+     "key": "D",
+     "text": "Alma-Ata, USSR"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The declaration was made at Alma-Ata, USSR, in September 1978.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Astana hosted the 2018 conference"
+    },
+    {
+     "key": "B",
+     "rationale": "WHO's home city, not the conference"
+    },
+    {
+     "key": "C",
+     "rationale": "not where it was held"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1324",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A new rural health unit has no laboratory of its own. How can it still offer laboratory tests under the DOH standards?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send samples to a barangay health station"
+    },
+    {
+     "key": "B",
+     "text": "Stop offering any tests"
+    },
+    {
+     "key": "C",
+     "text": "Outsource them through a contract"
+    },
+    {
+     "key": "D",
+     "text": "Ask clients to buy test kits"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Services not present in the PCF may be outsourced by contract; laboratory services may be in-house or outsourced.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stations have no laboratory"
+    },
+    {
+     "key": "B",
+     "rationale": "tests are part of its services"
+    },
+    {
+     "key": "D",
+     "rationale": "not a DOH option"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.11",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1325",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A sanitation inspector and a nurse inspect food stalls at a fiesta for safe handling. Which population-based service of a government primary care facility is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rehabilitation"
+    },
+    {
+     "key": "B",
+     "text": "Health protection"
+    },
+    {
+     "key": "C",
+     "text": "Individual consultation"
+    },
+    {
+     "key": "D",
+     "text": "Tertiary prevention"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH lists food safety under health protection, a population-based service.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no one is being rehabilitated"
+    },
+    {
+     "key": "C",
+     "rationale": "it serves the public, not one person"
+    },
+    {
+     "key": "D",
+     "rationale": "no disease is being limited"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.12",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1326",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At registration on a busy day, the nurse has a man for a medical certificate, a senior citizen for a refill, and a pregnant woman for a check-up. Which clients belong in the priority lane?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The man for the certificate"
+    },
+    {
+     "key": "B",
+     "text": "The pregnant woman, not the senior"
+    },
+    {
+     "key": "C",
+     "text": "The senior citizen and the pregnant woman"
+    },
+    {
+     "key": "D",
+     "text": "No one, since none is an emergency"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pregnant women and senior citizens use the priority lane, emergency or not.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a certificate is not a priority case"
+    },
+    {
+     "key": "B",
+     "rationale": "seniors are in the lane too"
+    },
+    {
+     "key": "D",
+     "rationale": "the lane is not only for emergencies"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1327",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why did the Declaration of Alma-Ata name agriculture, housing and public works in a health text?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Those sectors pay for most health centres"
+    },
+    {
+     "key": "B",
+     "text": "Those sectors employ most of the nurses"
+    },
+    {
+     "key": "C",
+     "text": "Health needs other sectors working with it"
+    },
+    {
+     "key": "D",
+     "text": "Health workers must build the houses"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Alma-Ata says PHC involves all related sectors besides health and needs their coordinated effort.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "funding is not the reason given"
+    },
+    {
+     "key": "B",
+     "rationale": "not a staffing point"
+    },
+    {
+     "key": "D",
+     "rationale": "nurses do not build houses"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1329",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit nurse wants to start a children's dental program. Which step best shows intersectoral collaboration?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Order more dental chairs for the unit"
+    },
+    {
+     "key": "B",
+     "text": "Train the unit's midwife in dental care"
+    },
+    {
+     "key": "C",
+     "text": "Run toothbrushing in class with the school"
+    },
+    {
+     "key": "D",
+     "text": "Charge a small fee for each visit"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Working with education, a sector outside health, is intersectoral collaboration.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "equipment stays within health"
+    },
+    {
+     "key": "B",
+     "rationale": "training stays within health"
+    },
+    {
+     "key": "D",
+     "rationale": "fees are not collaboration"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1330",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health centre posts its Citizen's Charter, keeps a priority lane and closes at noon. Clients are seen within 15 minutes of registration. Which judgment fits the DOH guide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It fully meets the guide"
+    },
+    {
+     "key": "B",
+     "text": "It falls short: no noon break allowed"
+    },
+    {
+     "key": "C",
+     "text": "It falls short: the charter is not needed"
+    },
+    {
+     "key": "D",
+     "text": "It falls short: 15 minutes is too slow"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The guide requires a No Noon Break policy at all times, so a noon closure falls short.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one standard is broken"
+    },
+    {
+     "key": "C",
+     "rationale": "the charter is required"
+    },
+    {
+     "key": "D",
+     "rationale": "15 minutes is the standard"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1331",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is one of the five domains of the social determinants of health?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blood type"
+    },
+    {
+     "key": "B",
+     "text": "Neighbourhood and built environment"
+    },
+    {
+     "key": "C",
+     "text": "Genetic inheritance"
+    },
+    {
+     "key": "D",
+     "text": "Age at first vaccine"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The five domains include the neighbourhood and built environment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "biological, not social"
+    },
+    {
+     "key": "C",
+     "rationale": "genes are not modifiable social factors"
+    },
+    {
+     "key": "D",
+     "rationale": "not a domain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1333",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A municipal health officer asks a nurse to plan a clean-water program for an upland barangay using the principles of primary health care. Which plan fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The town installs an imported filter without asking residents"
+    },
+    {
+     "key": "B",
+     "text": "Water is trucked in from the city indefinitely"
+    },
+    {
+     "key": "C",
+     "text": "Residents choose a simple method; public works helps"
+    },
+    {
+     "key": "D",
+     "text": "The nurse teaches boiling, with no other help"
+    }
+   ],
+   "answer": "C",
+   "rationale": "It joins participation, intersectoral work, appropriate technology and accessibility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no participation, may not fit"
+    },
+    {
+     "key": "B",
+     "rationale": "not self-reliant or sustainable"
+    },
+    {
+     "key": "D",
+     "rationale": "health acting alone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2, p.1-2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1334",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the textbook call the social determinants of health 'modifiable'?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are written in a person's genes"
+    },
+    {
+     "key": "B",
+     "text": "They change as a person ages"
+    },
+    {
+     "key": "C",
+     "text": "They depend on blood type"
+    },
+    {
+     "key": "D",
+     "text": "They come from conditions that can change"
+    }
+   ],
+   "answer": "D",
+   "rationale": "They are determined by social status, not fixed biology, so they can be changed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "genes are not modifiable"
+    },
+    {
+     "key": "B",
+     "rationale": "age is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "biology is not the source"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.208",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1336",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the difference between primary health care and primary care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They mean exactly the same thing in law"
+    },
+    {
+     "key": "B",
+     "text": "PHC is the approach; primary care, a service"
+    },
+    {
+     "key": "C",
+     "text": "Primary care is wider in scope than PHC"
+    },
+    {
+     "key": "D",
+     "text": "PHC is private while primary care is public"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Primary health care is the whole-of-society approach; primary care is first-contact care inside it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they differ in scope"
+    },
+    {
+     "key": "C",
+     "rationale": "primary care is one piece of PHC"
+    },
+    {
+     "key": "D",
+     "rationale": "ownership is not the difference"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.2",
+     "origin": "who"
+    },
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1339",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A public health nurse forms a support group for parents of children with asthma who live in different barangays but share the same need. What makes the group a community?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They all live in the same place"
+    },
+    {
+     "key": "B",
+     "text": "They all use the same hospital"
+    },
+    {
+     "key": "C",
+     "text": "A shared trait and a shared goal"
+    },
+    {
+     "key": "D",
+     "text": "They were picked by the mayor"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A community shares at least one characteristic: a place, a personal attribute or a common goal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they live in different barangays"
+    },
+    {
+     "key": "B",
+     "rationale": "hospital use is not the test"
+    },
+    {
+     "key": "D",
+     "rationale": "selection is not a shared trait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1340",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a day-three visit, a nurse finds a baby with a temperature of 37.2 degrees Celsius who feeds well but has severe chest in-drawing. Which finding changes the plan to an urgent referral?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The temperature finding"
+    },
+    {
+     "key": "B",
+     "text": "The feeding finding"
+    },
+    {
+     "key": "C",
+     "text": "The breathing finding"
+    },
+    {
+     "key": "D",
+     "text": "The baby's age of three days"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Severe chest in-drawing is a DOH newborn emergency; 37.2 degrees is in the normal range.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "within the normal range"
+    },
+    {
+     "key": "B",
+     "rationale": "a reassuring finding"
+    },
+    {
+     "key": "D",
+     "rationale": "age alone is not a sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.61",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: a first home visit to a family with a newborn",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1341",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A pregnant woman is brought to the rural health unit bleeding heavily, and the district hospital is the closest place that can help. What does the Universal Health Care Act allow?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Waiting for a primary care appointment"
+    },
+    {
+     "key": "B",
+     "text": "Registering with a new provider first"
+    },
+    {
+     "key": "C",
+     "text": "Asking PhilHealth for approval first"
+    },
+    {
+     "key": "D",
+     "text": "Going straight to higher care"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In emergency or serious cases, access to higher care need not wait for primary care coordination.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delay is dangerous in an emergency"
+    },
+    {
+     "key": "B",
+     "rationale": "registration is not the first step"
+    },
+    {
+     "key": "C",
+     "rationale": "PhilHealth approval is not required first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1342",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit nurse explains to a barangay council why the town should invest in its health stations before a bigger hospital. Which WHO idea supports her best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "PHC is the health system's front door"
+    },
+    {
+     "key": "B",
+     "text": "Hospitals are the base of universal care"
+    },
+    {
+     "key": "C",
+     "text": "Specialists should be the first contact"
+    },
+    {
+     "key": "D",
+     "text": "Health stations replace all the hospitals"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO calls primary health care the front door of the health system.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "WHO calls PHC the cornerstone, not hospitals"
+    },
+    {
+     "key": "C",
+     "rationale": "specialists are not the first contact"
+    },
+    {
+     "key": "D",
+     "rationale": "hospitals keep their role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Primary Health Care, WHO",
+     "page": "p.3",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is primary health care?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1343",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The DOH Health Promotion Bureau asks a provincial nurse to propose a program in line with its mandate under the Universal Health Care Act. Which proposal fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A private clinic for paying patients"
+    },
+    {
+     "key": "B",
+     "text": "A hospital ward for one disease"
+    },
+    {
+     "key": "C",
+     "text": "A population-wide program across social determinants"
+    },
+    {
+     "key": "D",
+     "text": "A scholarship for medical specialists"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Act tells the Bureau to run population-wide health promotion programs across the social determinants of health.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not population-wide promotion"
+    },
+    {
+     "key": "B",
+     "rationale": "treatment of one disease is not promotion"
+    },
+    {
+     "key": "D",
+     "rationale": "training specialists is another mandate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.8",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1344",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a home visit give the nurse information a ward nurse often cannot get?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Home visits last longer than shifts"
+    },
+    {
+     "key": "B",
+     "text": "The nurse sees the client's home environment"
+    },
+    {
+     "key": "C",
+     "text": "Families always tell the truth at home"
+    },
+    {
+     "key": "D",
+     "text": "Home visits use more equipment"
+    }
+   ],
+   "answer": "B",
+   "rationale": "At home the nurse can assess the environment that helps or hinders the client's health and recovery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "length is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not what the source says"
+    },
+    {
+     "key": "D",
+     "rationale": "equipment is limited at home"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1346",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Arriving at a house, the nurse sees a man shouting and throwing things in the yard. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Enter quickly and finish the visit"
+    },
+    {
+     "key": "B",
+     "text": "Try to calm the angry man by herself"
+    },
+    {
+     "key": "C",
+     "text": "Step back to safety and call her office"
+    },
+    {
+     "key": "D",
+     "text": "Leave the supplies at the gate"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The nurse surveys for hazards before entering; her safety comes first and her office should know where she is.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ignores a clear hazard"
+    },
+    {
+     "key": "B",
+     "rationale": "puts her in danger alone"
+    },
+    {
+     "key": "D",
+     "rationale": "the care is left without a plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1347",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "The Declaration of Astana was signed on the anniversary of the Declaration of Alma-Ata. Which anniversary?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The fortieth"
+    },
+    {
+     "key": "B",
+     "text": "The tenth"
+    },
+    {
+     "key": "C",
+     "text": "The twenty-fifth"
+    },
+    {
+     "key": "D",
+     "text": "The fiftieth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Astana met in 2018, on the fortieth anniversary of Alma-Ata.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "only ten years passed"
+    },
+    {
+     "key": "C",
+     "rationale": "1978 to 2003 is not Astana"
+    },
+    {
+     "key": "D",
+     "rationale": "fifty years would be 2028"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Astana, WHO, 2018",
+     "page": "p.5",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1348",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a barangay health station, a mother brings a newborn who will not suckle. Which action is right?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach a better latch and wait a week"
+    },
+    {
+     "key": "B",
+     "text": "Book a visit for next week"
+    },
+    {
+     "key": "C",
+     "text": "Draw blood at the station"
+    },
+    {
+     "key": "D",
+     "text": "Give first care and refer at once"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A newborn not feeding well is a DOH emergency; give first care and refer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching does not replace referral"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting ignores the sign"
+    },
+    {
+     "key": "C",
+     "rationale": "stations have no laboratory"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.61",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: refer, manage, or teach? Community first-action questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1350",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After a heart attack, Mang Ruben joins a cardiac rehabilitation program near his town. Which DOH level of prevention is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tertiary"
+    },
+    {
+     "key": "B",
+     "text": "Secondary"
+    },
+    {
+     "key": "C",
+     "text": "Primary"
+    },
+    {
+     "key": "D",
+     "text": "Primordial"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Rehabilitation for heart attack survivors is tertiary prevention in the DOH guidelines.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not early detection"
+    },
+    {
+     "key": "C",
+     "rationale": "the disease already happened"
+    },
+    {
+     "key": "D",
+     "rationale": "not a policy for all"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1351",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two barangays run nutrition programs. In Barangay Uno the nurse designs and runs everything; in Barangay Dos the parents plan it and the nurse supports them. What makes Dos closer to primary health care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It costs less than Uno's program"
+    },
+    {
+     "key": "B",
+     "text": "The people plan and run it"
+    },
+    {
+     "key": "C",
+     "text": "It has more nurses on its staff"
+    },
+    {
+     "key": "D",
+     "text": "It uses imported food supplements"
+    }
+   ],
+   "answer": "B",
+   "rationale": "PHC promotes maximum community self-reliance and participation in planning and running care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cost is not the difference described"
+    },
+    {
+     "key": "C",
+     "rationale": "staffing is not the difference"
+    },
+    {
+     "key": "D",
+     "rationale": "imports are not a principle"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1352",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse supervisor reads that her office's new imported diagnostic machine sits unused, because residents distrust it and no one can repair it. Which judgment best fits the principles of primary health care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It fails: not acceptable or sustainable"
+    },
+    {
+     "key": "B",
+     "text": "It succeeds because the machine is modern"
+    },
+    {
+     "key": "C",
+     "text": "It fails participation alone"
+    },
+    {
+     "key": "D",
+     "text": "It succeeds because it was expensive"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Technology must be practical, socially acceptable and affordable for the community to maintain.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "modern is not the test"
+    },
+    {
+     "key": "C",
+     "rationale": "the main failure is the technology"
+    },
+    {
+     "key": "D",
+     "rationale": "cost does not equal fit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1-2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1354",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a day-three visit, the midwife checks the mother. Which check belongs to the DOH postpartum visit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her blood type and Rh factor"
+    },
+    {
+     "key": "B",
+     "text": "Bleeding or signs of infection"
+    },
+    {
+     "key": "C",
+     "text": "Her school records"
+    },
+    {
+     "key": "D",
+     "text": "Her eye glasses"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The postpartum visit checks the mother for bleeding or infections.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a listed postpartum check"
+    },
+    {
+     "key": "C",
+     "rationale": "not a health check"
+    },
+    {
+     "key": "D",
+     "rationale": "not a listed check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.26",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: a first home visit to a family with a newborn",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1355",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a postpartum home visit, the nurse finds the five-day-old baby has yellow palms and soles. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put the baby in the sun and recheck next week"
+    },
+    {
+     "key": "B",
+     "text": "Teach the mother to feed more and wait"
+    },
+    {
+     "key": "C",
+     "text": "Refer the baby at once"
+    },
+    {
+     "key": "D",
+     "text": "Record it and finish the routine visit"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Yellow palms and soles at any age is a DOH newborn emergency needing immediate attention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delays needed care"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching does not replace referral"
+    },
+    {
+     "key": "D",
+     "rationale": "the routine visit stops"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.61",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: a first home visit to a family with a newborn",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1356",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the Universal Health Care Act, primary care is described as initial-contact, accessible, continuous, comprehensive and what?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Curative only"
+    },
+    {
+     "key": "B",
+     "text": "Coordinated"
+    },
+    {
+     "key": "C",
+     "text": "Hospital-based"
+    },
+    {
+     "key": "D",
+     "text": "Specialist-led"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The Act defines primary care as initial-contact, accessible, continuous, comprehensive and coordinated care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "primary care also prevents"
+    },
+    {
+     "key": "C",
+     "rationale": "it is first-contact, not hospital care"
+    },
+    {
+     "key": "D",
+     "rationale": "primary care providers are not specialists"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1357",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother tells the nurse she keeps missing her child's check-ups because she lost her job and cannot pay the fare. Which domain is affecting the child's care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Education access and quality"
+    },
+    {
+     "key": "B",
+     "text": "Economic stability"
+    },
+    {
+     "key": "C",
+     "text": "Social and community context"
+    },
+    {
+     "key": "D",
+     "text": "Neighbourhood and built environment"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Income and the ability to pay for transport belong to economic stability.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no schooling problem is described"
+    },
+    {
+     "key": "C",
+     "rationale": "no loss of social ties is described"
+    },
+    {
+     "key": "D",
+     "rationale": "no environmental problem is described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.209",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1361",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rico sees many farmers with pesticide skin rashes from the same cooperative. Which action best shows community health nursing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat each rash as it comes to the unit"
+    },
+    {
+     "key": "B",
+     "text": "Refer every farmer to a skin specialist"
+    },
+    {
+     "key": "C",
+     "text": "Tell the farmers to stop farming"
+    },
+    {
+     "key": "D",
+     "text": "Assess the shared exposure with the cooperative"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Community health nurses assess and respond to the needs of the group and act with partners.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "case-by-case care only"
+    },
+    {
+     "key": "B",
+     "rationale": "specialist referral is not first"
+    },
+    {
+     "key": "C",
+     "rationale": "not a realistic or sourced action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.72, p.85-86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1362",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother who just moved to a new town asks the health centre nurse what she should do so her family is covered by the system. What should the nurse advise first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Register with a primary care provider"
+    },
+    {
+     "key": "B",
+     "text": "Buy private insurance for each child"
+    },
+    {
+     "key": "C",
+     "text": "Visit the city hospital for a check-up"
+    },
+    {
+     "key": "D",
+     "text": "Wait until someone in the family is sick"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Every Filipino shall register with a public or private primary care provider of choice.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not required by the Act"
+    },
+    {
+     "key": "C",
+     "rationale": "the hospital is not the first stop"
+    },
+    {
+     "key": "D",
+     "rationale": "registration comes before illness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Primary health care versus primary care: not the same thing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1363",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse's monthly report lists: home visits, a barangay health assessment, a talk to the council about clean water, and outbreak tracing. What do these activities have in common?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are community health nursing interventions"
+    },
+    {
+     "key": "B",
+     "text": "They are hospital nursing tasks"
+    },
+    {
+     "key": "C",
+     "text": "They are only clerical duties"
+    },
+    {
+     "key": "D",
+     "text": "They are tasks for doctors only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Health teaching, community assessment, advocacy and outbreak response are community health nursing interventions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "none happen in a hospital ward"
+    },
+    {
+     "key": "C",
+     "rationale": "they are clinical and public health work"
+    },
+    {
+     "key": "D",
+     "rationale": "nurses lead these tasks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.85-86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1364",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "By the DOH guide for primary care facilities, which clients use the priority lane?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clients who arrive first in the morning"
+    },
+    {
+     "key": "B",
+     "text": "Clients with PhilHealth cards"
+    },
+    {
+     "key": "C",
+     "text": "Barangay officials"
+    },
+    {
+     "key": "D",
+     "text": "Pregnant women, persons with disability, seniors"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The guide sets a priority lane for pregnant women, persons with disabilities and senior citizens.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "arrival order is not priority"
+    },
+    {
+     "key": "B",
+     "rationale": "coverage does not set priority"
+    },
+    {
+     "key": "C",
+     "rationale": "officials have no priority"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1366",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the Declaration of Alma-Ata, what does appropriate technology mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The newest equipment on the market"
+    },
+    {
+     "key": "B",
+     "text": "Machines imported from abroad"
+    },
+    {
+     "key": "C",
+     "text": "Technology chosen by doctors alone"
+    },
+    {
+     "key": "D",
+     "text": "Practical, sound and acceptable methods"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Alma-Ata wants methods and technology that are practical, scientifically sound and socially acceptable.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "new is not the test"
+    },
+    {
+     "key": "B",
+     "rationale": "origin is not the test"
+    },
+    {
+     "key": "C",
+     "rationale": "the community must accept it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1-2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1369",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Inside the home, an anxious mother asks why the nurse has come. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain the purpose of her visit"
+    },
+    {
+     "key": "B",
+     "text": "Start the examination without explaining"
+    },
+    {
+     "key": "C",
+     "text": "Ask the mother to sign a consent form first"
+    },
+    {
+     "key": "D",
+     "text": "Leave and come back another day"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The textbook's nurse eased an anxious mother by explaining the purpose of the visit first.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "skips the greeting and purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "a form does not explain the visit"
+    },
+    {
+     "key": "D",
+     "rationale": "the visit can go ahead"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.787",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1370",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A man with no danger signs comes to the rural health unit for his usual maintenance refill. What is the best action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer him to the city hospital"
+    },
+    {
+     "key": "B",
+     "text": "Manage the refill there and teach"
+    },
+    {
+     "key": "C",
+     "text": "Send him to a specialist first"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to buy without a check"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Without a danger sign, primary care manages and teaches; higher care is coordinated only when needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no reason to go higher"
+    },
+    {
+     "key": "C",
+     "rationale": "no sign calls for a specialist"
+    },
+    {
+     "key": "D",
+     "rationale": "skips the check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: refer, manage, or teach? Community first-action questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1371",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a barangay assembly, a nurse explains the Alma-Ata target to elderly residents. Which target should she describe?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Health for all by the year 2000"
+    },
+    {
+     "key": "B",
+     "text": "A hospital in every town by 1990"
+    },
+    {
+     "key": "C",
+     "text": "Free medicines for all by 2010"
+    },
+    {
+     "key": "D",
+     "text": "A doctor for every family by 2000"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Alma-Ata aimed at a level of health for all peoples by the year 2000.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the declaration's target"
+    },
+    {
+     "key": "C",
+     "rationale": "not the declaration's target"
+    },
+    {
+     "key": "D",
+     "rationale": "not the declaration's target"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1372",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health centre plans home visits to older adults in an area known for loose dogs and narrow alleys. Which plan best fits safe home-visit practice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Visit by night when the streets are quiet"
+    },
+    {
+     "key": "B",
+     "text": "Plan routes, carry phones, report schedules, survey homes"
+    },
+    {
+     "key": "C",
+     "text": "Send a barangay tanod instead of a nurse"
+    },
+    {
+     "key": "D",
+     "text": "Stop all home visits in that area"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Planning, a phone, the office knowing the schedule and surveying for hazards keep the nurse safe.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "night visits add risk"
+    },
+    {
+     "key": "C",
+     "rationale": "the visit needs a nurse"
+    },
+    {
+     "key": "D",
+     "rationale": "the clients still need care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1373",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse reviews a barangay plan that labels its yearly blood sugar screening of adults without symptoms as primary prevention. How should she judge the label under DOH guidelines?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Right: any screening is primary"
+    },
+    {
+     "key": "B",
+     "text": "Wrong: screening is tertiary"
+    },
+    {
+     "key": "C",
+     "text": "Wrong: screening people without symptoms is secondary"
+    },
+    {
+     "key": "D",
+     "text": "Right: blood sugar is a risk factor"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The DOH classes detecting disease in people without symptoms as secondary prevention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "screening is secondary"
+    },
+    {
+     "key": "B",
+     "rationale": "tertiary limits established disease"
+    },
+    {
+     "key": "D",
+     "rationale": "the activity detects disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1374",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the DOH want the first postpartum visit made so early?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mothers forget their babies' names quickly"
+    },
+    {
+     "key": "B",
+     "text": "Vaccines must all be given on day one"
+    },
+    {
+     "key": "C",
+     "text": "Most newborn deaths are in week one"
+    },
+    {
+     "key": "D",
+     "text": "Families move away after a week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Most neonatal deaths occur in the first week, half of them in the first two days.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason given"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason given"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.22",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: a first home visit to a family with a newborn",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1375",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit writes a one-line rule to guide its nurses in community first-action questions. Which rule fits the playlist best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer every single client to be safe"
+    },
+    {
+     "key": "B",
+     "text": "Danger sign: refer; none: manage, teach"
+    },
+    {
+     "key": "C",
+     "text": "Teach first in every case"
+    },
+    {
+     "key": "D",
+     "text": "Treat everything at the station"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Danger signs mean referral, other cases are managed and taught, and shared causes need community action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it overloads the hospitals"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching cannot replace referral"
+    },
+    {
+     "key": "D",
+     "rationale": "some cases need higher care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.222",
+     "origin": "us_open"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.61",
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: refer, manage, or teach? Community first-action questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1376",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In community health nursing, who is the client?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Each patient who walks in"
+    },
+    {
+     "key": "B",
+     "text": "The local health officer"
+    },
+    {
+     "key": "C",
+     "text": "The community as a whole"
+    },
+    {
+     "key": "D",
+     "text": "The barangay council"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Community health nurses care for an entire community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "individuals are cared for but not the focus"
+    },
+    {
+     "key": "B",
+     "rationale": "the officer is a colleague"
+    },
+    {
+     "key": "D",
+     "rationale": "the council is a partner"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1377",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do community health nurses look for upstream factors?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To act on root causes of problems"
+    },
+    {
+     "key": "B",
+     "text": "To treat each sick case much faster"
+    },
+    {
+     "key": "C",
+     "text": "To avoid working with families"
+    },
+    {
+     "key": "D",
+     "text": "To cut the cost of medicines"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Upstream factors are the root causes; acting on them prevents problems, not just treats them.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is downstream care"
+    },
+    {
+     "key": "C",
+     "rationale": "families remain part of the work"
+    },
+    {
+     "key": "D",
+     "rationale": "cost is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.87",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1378",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newborn is being referred urgently from a remote barangay. How should the baby travel?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alone in a box lined with warm blankets"
+    },
+    {
+     "key": "B",
+     "text": "With a neighbour, while the mother rests"
+    },
+    {
+     "key": "C",
+     "text": "Skin-to-skin with mother, breastfeeding on the way"
+    },
+    {
+     "key": "D",
+     "text": "Unwrapped so the fever goes down"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO advises keeping the baby warm skin-to-skin with the mother, covered, and breastfeeding on the way.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the baby needs warmth and the mother"
+    },
+    {
+     "key": "B",
+     "rationale": "the mother should go too"
+    },
+    {
+     "key": "D",
+     "rationale": "cold is dangerous for newborns"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.155",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Worked case: a first home visit to a family with a newborn",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1379",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health centre nurse starts every first visit by asking families about income, schooling, housing and who helps them. Why is this a sound practice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Equity begins with assessing these conditions"
+    },
+    {
+     "key": "B",
+     "text": "It shortens every consultation for the nurse"
+    },
+    {
+     "key": "C",
+     "text": "It replaces the physical examination"
+    },
+    {
+     "key": "D",
+     "text": "It decides who pays the fees"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Achieving health equity begins with assessing the social determinants in every client encounter.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it may lengthen the visit"
+    },
+    {
+     "key": "C",
+     "rationale": "it adds to the exam"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not about fees"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.208",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1381",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newly licensed nurse is assigned alone to a remote barangay health station. According to the national nursing core competency standards, what may a beginning nurse be expected to do there?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Perform surgery at the station"
+    },
+    {
+     "key": "B",
+     "text": "Set the national health budget"
+    },
+    {
+     "key": "C",
+     "text": "Manage the village health facility"
+    },
+    {
+     "key": "D",
+     "text": "Issue PhilHealth membership cards"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The 2012 standards expect a beginning nurse to manage a community or village-based health facility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "outside a nurse's scope"
+    },
+    {
+     "key": "B",
+     "rationale": "it is a national task"
+    },
+    {
+     "key": "D",
+     "rationale": "it is PhilHealth's task"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Nursing Core Competency Standards, PRC, 2012",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1384",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "It is 12:15 at a rural health unit and a mother with a feverish child walks in. The staff are about to eat. What should happen under the DOH guide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She is seen: no noon break"
+    },
+    {
+     "key": "B",
+     "text": "She waits until one o'clock in the afternoon"
+    },
+    {
+     "key": "C",
+     "text": "She is told to go to the hospital"
+    },
+    {
+     "key": "D",
+     "text": "She registers and comes back tomorrow"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The guide requires a No Noon Break policy at all times.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lunch closures break the rule"
+    },
+    {
+     "key": "C",
+     "rationale": "a fever can be handled here"
+    },
+    {
+     "key": "D",
+     "rationale": "she can be seen today"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Running a health centre clinic day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1385",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before a new feeding program begins, the barangay health station nurse asks the parents' association to list its problems and choose the activities. Which principle of primary health care is the nurse applying?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Appropriate technology"
+    },
+    {
+     "key": "B",
+     "text": "Intersectoral collaboration"
+    },
+    {
+     "key": "C",
+     "text": "Community participation"
+    },
+    {
+     "key": "D",
+     "text": "Accessibility of services"
+    }
+   ],
+   "answer": "C",
+   "rationale": "People planning and choosing their own program is community participation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no tool or method is chosen"
+    },
+    {
+     "key": "B",
+     "rationale": "no other sector is involved"
+    },
+    {
+     "key": "D",
+     "rationale": "location is not the point"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The principles of primary health care in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1386",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the end of a home visit, the client still needs two more wound dressings this week. What should the nurse do before leaving?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Schedule the next visit and record this one"
+    },
+    {
+     "key": "B",
+     "text": "Tell the client to come to the hospital"
+    },
+    {
+     "key": "C",
+     "text": "Leave dressings for the neighbours to apply"
+    },
+    {
+     "key": "D",
+     "text": "End care because the visit is done"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The nurse concludes the visit, schedules the next one based on need and documents it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "care can continue at home"
+    },
+    {
+     "key": "C",
+     "rationale": "neighbours are not trained"
+    },
+    {
+     "key": "D",
+     "rationale": "care is not finished"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1387",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A supervisor reviews a nurse's home visit records and finds that notes are written at the end of each month. How should the supervisor judge this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Acceptable: monthly is enough"
+    },
+    {
+     "key": "B",
+     "text": "Acceptable if the family agrees"
+    },
+    {
+     "key": "C",
+     "text": "Not acceptable: notes are due soon after visits"
+    },
+    {
+     "key": "D",
+     "text": "Not acceptable: notes are needed before the visit"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Documentation must be completed during the visit or soon after.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a month is too late"
+    },
+    {
+     "key": "B",
+     "rationale": "family agreement does not change the rule"
+    },
+    {
+     "key": "D",
+     "rationale": "notes record what happened"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The home visit: purpose, steps and safety",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1388",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An exam option says the barangay health station nurse should run a complete blood count for a client. Why is this option a trap?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blood counts are not useful in clinics"
+    },
+    {
+     "key": "B",
+     "text": "Nurses cannot draw blood"
+    },
+    {
+     "key": "C",
+     "text": "Clients refuse blood tests"
+    },
+    {
+     "key": "D",
+     "text": "Health stations have no laboratory services"
+    }
+   ],
+   "answer": "D",
+   "rationale": "By DOH standard, health stations have no laboratory; primary care facilities have them in-house or outsourced.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.11",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: refer, manage, or teach? Community first-action questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1389",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A clinic orders a full panel of tests for every client with a simple cold, though the results never change the care. Which kind of prevention is being ignored?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Quaternary prevention"
+    },
+    {
+     "key": "B",
+     "text": "Primary prevention"
+    },
+    {
+     "key": "C",
+     "text": "Health protection"
+    },
+    {
+     "key": "D",
+     "text": "Primordial prevention"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Quaternary prevention protects clients from interventions that may do more harm than good.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "no disease is being prevented"
+    },
+    {
+     "key": "C",
+     "rationale": "no hazard is controlled"
+    },
+    {
+     "key": "D",
+     "rationale": "no policy is involved"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.64",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Health promotion, protection and prevention in the community",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1391",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "By the DOH MNCHN manual, when is the postpartum visit made?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Within the first 24 hours after birth"
+    },
+    {
+     "key": "B",
+     "text": "Within 72 hours and on day 7"
+    },
+    {
+     "key": "C",
+     "text": "On the 14th day alone"
+    },
+    {
+     "key": "D",
+     "text": "At 6 weeks, with vaccines"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The manual sets the postpartum visit within 72 hours and on the 7th day.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the DOH schedule"
+    },
+    {
+     "key": "C",
+     "rationale": "too late for the first week"
+    },
+    {
+     "key": "D",
+     "rationale": "that is a later visit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.26",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: a first home visit to a family with a newborn",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1392",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A town's health office runs talks on preventing common illnesses in every purok. Which essential element of primary health care from the Declaration of Alma-Ata does this fulfil?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Provision of essential drugs"
+    },
+    {
+     "key": "B",
+     "text": "Education on prevailing health problems"
+    },
+    {
+     "key": "C",
+     "text": "Safe water and basic sanitation"
+    },
+    {
+     "key": "D",
+     "text": "Treatment of common diseases"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Teaching about common health problems and how to prevent them is the education element.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no medicines are given"
+    },
+    {
+     "key": "C",
+     "rationale": "no water or toilets are involved"
+    },
+    {
+     "key": "D",
+     "rationale": "talks prevent; they do not treat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1393",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse sees ten families on one street with diarrhoea in a week, all using one water line. Which action fits the situation best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat each sick family and do nothing more"
+    },
+    {
+     "key": "B",
+     "text": "Refer all families to the hospital"
+    },
+    {
+     "key": "C",
+     "text": "Teach handwashing and wait"
+    },
+    {
+     "key": "D",
+     "text": "Care for families and fix the water source"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A shared cause needs community action with other sectors, along with care for each family.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the cause stays"
+    },
+    {
+     "key": "B",
+     "rationale": "most need primary care"
+    },
+    {
+     "key": "C",
+     "rationale": "the source stays"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.222",
+     "origin": "us_open"
+    },
+    {
+     "name": "Declaration of Alma-Ata (1978)",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Traps: refer, manage, or teach? Community first-action questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1394",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "For a newborn with yellow palms and soles, a nurse gives the family a leaflet on jaundice and schedules a visit next week. How should her supervisor judge this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Safe: teaching came first"
+    },
+    {
+     "key": "B",
+     "text": "Unsafe: this sign needs referral now"
+    },
+    {
+     "key": "C",
+     "text": "Safe: the visit is booked"
+    },
+    {
+     "key": "D",
+     "text": "Unsafe: the leaflet was too long to read"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Yellow palms and soles is a newborn emergency; teaching never replaces a needed referral.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching does not replace referral"
+    },
+    {
+     "key": "C",
+     "rationale": "a week is too late"
+    },
+    {
+     "key": "D",
+     "rationale": "length is not the issue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.33",
+     "origin": "philippine"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.61",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Traps: refer, manage, or teach? Community first-action questions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,1194 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-A-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0001",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which kind of surgery is done right away to save the person's life?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Elective surgery planned weeks ahead"
+    },
+    {
+     "key": "B",
+     "text": "Urgent surgery within a day or two"
+    },
+    {
+     "key": "C",
+     "text": "Cosmetic surgery chosen by the person"
+    },
+    {
+     "key": "D",
+     "text": "Emergent surgery"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Emergent surgery is done immediately to preserve life, such as control of haemorrhage; urgent surgery is done within 24 to 48 hours; elective is scheduled.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it can be delayed safely"
+    },
+    {
+     "key": "B",
+     "rationale": "it is done within 24 to 48 hours"
+    },
+    {
+     "key": "C",
+     "rationale": "it is elective"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kinds of surgery and the three phases of care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0005",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "It is the morning of surgery for Mrs. Uy, 62. Which step should the nurse do next before she leaves the ward?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her a full breakfast"
+    },
+    {
+     "key": "B",
+     "text": "Let her keep her rings on loose"
+    },
+    {
+     "key": "C",
+     "text": "Check ID bands; remove dentures and jewelry"
+    },
+    {
+     "key": "D",
+     "text": "Leave the consent for the surgeon to find"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Before surgery, the nurse confirms ID and allergy bands, removes dentures, glasses and pierced jewelry, tapes rings that cannot be removed and has the client void.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she is NPO"
+    },
+    {
+     "key": "B",
+     "rationale": "rings are removed or taped"
+    },
+    {
+     "key": "D",
+     "rationale": "the chart is checked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.213",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The morning of surgery: checklist, medicines given beforehand and hand-over",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0007",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 60, asks whether he should bathe before his operation tomorrow. Under WHO guidance, what should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid bathing for two days"
+    },
+    {
+     "key": "B",
+     "text": "Bathe or shower beforehand with soap"
+    },
+    {
+     "key": "C",
+     "text": "Rub alcohol all over his body"
+    },
+    {
+     "key": "D",
+     "text": "Bathe only after surgery"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO says it is good clinical practice for patients to bathe or shower before surgery and suggests plain or antimicrobial soap may be used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bathing is good practice"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "before is advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Global Guidelines for the Prevention of Surgical Site…, WHO, 2018",
+     "page": "p.59",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Preventing wound infection: what the evidence says",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0008",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Ditas, 60, will have abdominal surgery tomorrow morning at the district hospital. What should the nurse teach first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "How to remove her own stitches"
+    },
+    {
+     "key": "B",
+     "text": "How to adjust her IV rate"
+    },
+    {
+     "key": "C",
+     "text": "How to skip meals after surgery"
+    },
+    {
+     "key": "D",
+     "text": "Deep breathing and the incentive spirometer"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Preoperative teaching includes deep breathing and incentive spirometry to expand the lungs and prevent atelectasis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not done by patients"
+    },
+    {
+     "key": "B",
+     "rationale": "not her role"
+    },
+    {
+     "key": "C",
+     "rationale": "diet is progressed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching before surgery: breathing, coughing, leg exercises, pain plan",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0101",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which medicine taken before surgery raises the risk of bleeding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Paracetamol"
+    },
+    {
+     "key": "B",
+     "text": "Omeprazole"
+    },
+    {
+     "key": "C",
+     "text": "Aspirin"
+    },
+    {
+     "key": "D",
+     "text": "Vitamin B complex"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Antiplatelets such as aspirin, anticoagulants, NSAIDs and some herbal supplements raise the risk of bleeding during surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not listed for bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "not listed for bleeding"
+    },
+    {
+     "key": "D",
+     "rationale": "not listed for bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.202",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing a patient before surgery: risks to find",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0108",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 50, is having surgery in the morning. He asks why he must not eat or drink beforehand. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An empty stomach lowers aspiration risk"
+    },
+    {
+     "key": "B",
+     "text": "Fasting helps the wound heal"
+    },
+    {
+     "key": "C",
+     "text": "Fasting lowers his blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "Fasting is done only to lose weight"
+    }
+   ],
+   "answer": "A",
+   "rationale": "NPO status before surgery reduces the risk of aspiration during anaesthesia by minimising gastric secretions; failure to comply can cancel surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.201",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Getting the body ready: fasting, skin, bowel and bladder",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0201",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Who is responsible for getting a patient's signed consent for surgery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The surgeon"
+    },
+    {
+     "key": "B",
+     "text": "The circulating nurse"
+    },
+    {
+     "key": "C",
+     "text": "The patient's family"
+    },
+    {
+     "key": "D",
+     "text": "The hospital cashier"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Obtaining signed consent is the surgeon's responsibility; nurses assist, witness the signature and clarify facts.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the nurse witnesses"
+    },
+    {
+     "key": "C",
+     "rationale": "the patient consents"
+    },
+    {
+     "key": "D",
+     "rationale": "not their role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.200",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Consent for surgery: the nurse's part",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0208",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Galang, 70, wears a wedding ring that will not come off before surgery. What should the nurse teach the family?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He must go without surgery"
+    },
+    {
+     "key": "B",
+     "text": "The ring should be cut off at once"
+    },
+    {
+     "key": "C",
+     "text": "Rings are safe during any surgery"
+    },
+    {
+     "key": "D",
+     "text": "The ring can be taped in place"
+    }
+   ],
+   "answer": "D",
+   "rationale": "To prevent loss or damage, valuables are removed, and rings that cannot be removed are taped in place.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the ring can be taped"
+    },
+    {
+     "key": "B",
+     "rationale": "not the first step"
+    },
+    {
+     "key": "C",
+     "rationale": "they are a risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.213",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The morning of surgery: checklist, medicines given beforehand and hand-over",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0649",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ruiz, 30, has right lower abdominal pain and is booked for an appendectomy within the day. His pain suddenly gets worse and his fever rises. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Worsening signs before an urgent surgery"
+    },
+    {
+     "key": "B",
+     "text": "Normal pain that needs no report"
+    },
+    {
+     "key": "C",
+     "text": "A reason to change it to elective surgery"
+    },
+    {
+     "key": "D",
+     "text": "Anxiety about the operation"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Appendectomy is an urgent surgery done for an acute condition; worsening signs while waiting are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "worsening needs reporting"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not elective"
+    },
+    {
+     "key": "D",
+     "rationale": "the signs are physical"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kinds of surgery and the three phases of care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0650",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ernesto, 64, is booked for surgery next week. He takes ginkgo biloba from a health shop. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him herbals never matter"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to double it for strength"
+    },
+    {
+     "key": "C",
+     "text": "Report it, as some herbals raise bleeding"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it as it is not a medicine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Herbal supplements such as chamomile and ginkgo biloba can increase bleeding risk and interfere with anaesthesia, so they are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they can in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "it is still reported"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.202",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing a patient before surgery: risks to find",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0651",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can a patient still say no after signing the surgical form?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The form expires after one hour"
+    },
+    {
+     "key": "B",
+     "text": "The nurse can cancel it for them"
+    },
+    {
+     "key": "C",
+     "text": "Signing has no legal meaning"
+    },
+    {
+     "key": "D",
+     "text": "Consent is ongoing and can be withdrawn"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients have the right to withdraw consent before surgery, and providers must respect their decision; consent is an ongoing process.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "it has meaning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.200",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Consent for surgery: the nurse's part",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0653",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On the surgical ward, Nurse Joy has four patients booked for operations today. Who needs breathing teaching first because of the highest lung risk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A smoker with COPD for a belly operation"
+    },
+    {
+     "key": "B",
+     "text": "A young athlete having knee arthroscopy"
+    },
+    {
+     "key": "C",
+     "text": "A woman having a mole removed"
+    },
+    {
+     "key": "D",
+     "text": "A man having a wrist cast"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Teaching deep breathing, coughing and incentive spirometry helps prevent atelectasis and pneumonia, which matter most in high-risk patients such as those with lung disease.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lower lung risk"
+    },
+    {
+     "key": "C",
+     "rationale": "minor in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not surgery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching before surgery: breathing, coughing, leg exercises, pain plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0654",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Remy, 58, has hair at her planned incision site. Under WHO guidance, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shave the area with a razor"
+    },
+    {
+     "key": "B",
+     "text": "Wax the area the night before"
+    },
+    {
+     "key": "C",
+     "text": "Leave it, or clip only if needed"
+    },
+    {
+     "key": "D",
+     "text": "Shave the whole abdomen"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO recommends that hair either not be removed or, if absolutely necessary, be removed only with a clipper; shaving is strongly discouraged.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "shaving is strongly discouraged"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Global Guidelines for the Prevention of Surgical Site…, WHO, 2018",
+     "page": "p.83",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Getting the body ready: fasting, skin, bowel and bladder",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0655",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pia, 50, is being sent to the operating room. What should the nurse teach her to do just before leaving the ward?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink a full glass of water"
+    },
+    {
+     "key": "B",
+     "text": "Put on her jewelry for the photo"
+    },
+    {
+     "key": "C",
+     "text": "Take her own sleeping pill"
+    },
+    {
+     "key": "D",
+     "text": "Empty her bladder"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Voiding just before the operation keeps her comfortable and helps prevent problems during surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she is NPO"
+    },
+    {
+     "key": "B",
+     "rationale": "jewelry is removed"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.213",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The morning of surgery: checklist, medicines given beforehand and hand-over",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0656",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which leg care is taught before surgery to help prevent deep vein clots?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leg exercises and early walking"
+    },
+    {
+     "key": "B",
+     "text": "Massaging the calves firmly"
+    },
+    {
+     "key": "C",
+     "text": "Crossing the legs in bed"
+    },
+    {
+     "key": "D",
+     "text": "Keeping the legs still for days"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Leg exercises and early mobilisation enhance blood flow and reduce cardiovascular complications including DVT.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "massage is avoided"
+    },
+    {
+     "key": "C",
+     "rationale": "it slows flow"
+    },
+    {
+     "key": "D",
+     "rationale": "stillness causes stasis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching before surgery: breathing, coughing, leg exercises, pain plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0674",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During Aling Mila's operation, a student asks whether the surgeon will rinse the incision with an antibiotic solution to prevent infection. What does WHO guidance say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "WHO advises antibiotic rinses for every wound"
+    },
+    {
+     "key": "B",
+     "text": "WHO advises rinsing the incision with alcohol"
+    },
+    {
+     "key": "C",
+     "text": "WHO suggests not using antibiotic wound irrigation"
+    },
+    {
+     "key": "D",
+     "text": "WHO says rinses prevent every complication"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO suggests that antibiotic irrigation of the incision should not be used to prevent surgical site infection; it suggests considering aqueous povidone-iodine irrigation instead in some wounds.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "antibiotic irrigation is not advised"
+    },
+    {
+     "key": "B",
+     "rationale": "alcohol rinsing is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "no measure prevents everything"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Global Guidelines for the Prevention of Surgical Site…, WHO, 2018",
+     "page": "p.20",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Preventing wound infection: what the evidence says",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0678",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Simeon, 79, a retired farmer, is scheduled for surgery next week. Which preoperative finding needs the most attention?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His wish for a window bed"
+    },
+    {
+     "key": "B",
+     "text": "His choice of hospital food"
+    },
+    {
+     "key": "C",
+     "text": "Signs of dehydration and poor nutrition"
+    },
+    {
+     "key": "D",
+     "text": "His visiting schedule"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Older adults have more surgical risk from delayed healing, slower renal excretion, less muscle and higher dehydration risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a risk"
+    },
+    {
+     "key": "B",
+     "rationale": "not a risk"
+    },
+    {
+     "key": "D",
+     "rationale": "not a risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.192",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Surgery in older adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0681",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a hernia repair often called elective surgery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is planned and can wait safely"
+    },
+    {
+     "key": "B",
+     "text": "It must be done within minutes"
+    },
+    {
+     "key": "C",
+     "text": "It is done only for cosmetic reasons"
+    },
+    {
+     "key": "D",
+     "text": "It needs no consent"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Elective surgeries are scheduled in advance, and outcomes are not significantly affected if they are delayed; hernia repair is an example.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is emergent"
+    },
+    {
+     "key": "C",
+     "rationale": "not the definition"
+    },
+    {
+     "key": "D",
+     "rationale": "consent is always needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kinds of surgery and the three phases of care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0682",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tan, 60, is about to sign a surgical consent but has just received a sedative. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let him sign quickly before he sleeps"
+    },
+    {
+     "key": "B",
+     "text": "Sign for him as the witness"
+    },
+    {
+     "key": "C",
+     "text": "Ask a visitor to sign instead"
+    },
+    {
+     "key": "D",
+     "text": "Delay signing and tell the surgeon"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nurses witness the client's signature as valid consent and clarify the surgeon's facts; consent must be the client's own informed choice.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not valid consent"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not allowed"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not valid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.200",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Consent for surgery: the nurse's part",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0683",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Basa's chart shows he ate breakfast an hour ago, and his operation under general anaesthesia is due now. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A normal situation needing no action"
+    },
+    {
+     "key": "B",
+     "text": "A fasting breach to report before the procedure"
+    },
+    {
+     "key": "C",
+     "text": "A reason to give more fluids by mouth"
+    },
+    {
+     "key": "D",
+     "text": "A sign the patient is very healthy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Adherence to NPO guidelines is stressed because failure to comply can lead to surgery cancellation to prevent complications during anaesthesia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it raises aspiration risk"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not relevant"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.201",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Getting the body ready: fasting, skin, bowel and bladder",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0755",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are patients taught to hold a pillow over the incision when they cough after surgery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It keeps the wound warm"
+    },
+    {
+     "key": "B",
+     "text": "It supports the wound while coughing"
+    },
+    {
+     "key": "C",
+     "text": "It stops the need to cough"
+    },
+    {
+     "key": "D",
+     "text": "It prevents fever"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Patients are taught to cough effectively and splint the incision to clear secretions with less pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "coughing is still needed"
+    },
+    {
+     "key": "D",
+     "rationale": "not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching before surgery: breathing, coughing, leg exercises, pain plan",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0758",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lacson, 55, takes an ACE inhibitor and a diuretic for blood pressure. She is due for surgery. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop all her medicines on her own"
+    },
+    {
+     "key": "B",
+     "text": "Give a double dose on the morning"
+    },
+    {
+     "key": "C",
+     "text": "Report her medicines so the team can plan"
+    },
+    {
+     "key": "D",
+     "text": "Tell her medicines have no effect on surgery"
+    }
+   ],
+   "answer": "C",
+   "rationale": "ACE inhibitors can increase the risk of hypotension during surgery and diuretics raise the risk of low potassium and low blood pressure, so they are reviewed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not her decision"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "they can in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.202",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing a patient before surgery: risks to find",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

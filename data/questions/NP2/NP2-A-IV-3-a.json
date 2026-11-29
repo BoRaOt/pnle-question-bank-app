@@ -1,0 +1,281 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-3-a",
+ "questions": [
+  {
+   "id": "Q-NP2-0227",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman with severe pre-eclampsia is at a barangay birthing home far from the hospital. What should the midwife do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep her at the birthing home for the birth"
+    },
+    {
+     "key": "B",
+     "text": "Send her home to rest and return in a week"
+    },
+    {
+     "key": "C",
+     "text": "Wait until she has a convulsion before referring"
+    },
+    {
+     "key": "D",
+     "text": "Arrange urgent referral to a hospital that can manage her"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Women with complications are referred to an appropriate level of care; severe pre-eclampsia needs hospital management with magnesium sulfate and monitoring.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she needs hospital care"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting for convulsion is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Antenatal Care for a Positive…, 2016",
+     "page": "p.19",
+     "origin": "who"
+    },
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.202",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Managing a high-risk pregnancy: monitoring, rest, referral",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0688",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An Rh-negative woman at 28 weeks has an Rh-positive partner and a negative antibody screen. What should the nurse anticipate first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rh immune globulin as ordered to prevent sensitization"
+    },
+    {
+     "key": "B",
+     "text": "No action at all until her next pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "An immediate caesarean birth"
+    },
+    {
+     "key": "D",
+     "text": "A blood transfusion for the mother"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Rh immune globulin is given to Rh-negative women at 28 weeks and when exposure to fetal blood may occur, and again within 72 hours after birth.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "prevention is in this pregnancy"
+    },
+    {
+     "key": "C",
+     "rationale": "surgery is not indicated"
+    },
+    {
+     "key": "D",
+     "rationale": "transfusion is not indicated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.579",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blood group mismatch between mother and baby",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0689",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman at 36 weeks has two BP readings of 165/112 four hours apart and proteinuria 2+. How should the nurse classify this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Severe pre-eclampsia"
+    },
+    {
+     "key": "B",
+     "text": "Gestational hypertension"
+    },
+    {
+     "key": "C",
+     "text": "Mild pre-eclampsia"
+    },
+    {
+     "key": "D",
+     "text": "Normal for late pregnancy"
+    }
+   ],
+   "answer": "A",
+   "rationale": "SBP 160 or higher and/or DBP 110 or higher after 20 weeks with proteinuria indicates severe pre-eclampsia.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "proteinuria and severe range rule this out"
+    },
+    {
+     "key": "C",
+     "rationale": "the BP is in the severe range"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.197",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Managing a high-risk pregnancy: monitoring, rest, referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0690",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-a",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are pregnant women with HIV started on antiretroviral therapy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To cure the mother of HIV before the baby is born"
+    },
+    {
+     "key": "B",
+     "text": "To stop the baby from needing any HIV care after the birth"
+    },
+    {
+     "key": "C",
+     "text": "To suppress the virus and lower the chance the baby gets HIV"
+    },
+    {
+     "key": "D",
+     "text": "To end the need for her to come to prenatal visits"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The virus can cross the placenta, but viral suppression with ART and good prenatal care significantly reduce transmission.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ART does not cure HIV"
+    },
+    {
+     "key": "B",
+     "rationale": "the baby still needs care"
+    },
+    {
+     "key": "D",
+     "rationale": "prenatal visits still continue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.567",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Infections in pregnancy: HIV, hepatitis B, syphilis, tuberculosis, urinary infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0813",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-a",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a pregnant woman with known aortic disease watched especially closely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pregnancy raises the risk of a tear in the aorta"
+    },
+    {
+     "key": "B",
+     "text": "Pregnancy cures most aortic disease for a time"
+    },
+    {
+     "key": "C",
+     "text": "Aortic disease only matters after the birth"
+    },
+    {
+     "key": "D",
+     "text": "Aortic disease always stops the baby from growing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In patients with aortic diseases, the greatest risk during pregnancy includes aortic dissection or rupture, which can be fatal.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pregnancy does not cure it"
+    },
+    {
+     "key": "C",
+     "rationale": "risk is during pregnancy"
+    },
+    {
+     "key": "D",
+     "rationale": "growth effects are not the risk named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.566",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Heart disease in pregnancy",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

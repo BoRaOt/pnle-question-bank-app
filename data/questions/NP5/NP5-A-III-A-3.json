@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-A-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0053",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Twenty minutes into a blood transfusion, Rico, 40, becomes short of breath, feverish and hypotensive, with crackles. The nurse has stopped the transfusion. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait an hour to see if it passes"
+    },
+    {
+     "key": "B",
+     "text": "Give a fever pill and continue the shift"
+    },
+    {
+     "key": "C",
+     "text": "Restart the transfusion more slowly"
+    },
+    {
+     "key": "D",
+     "text": "Notify the provider and support breathing"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Transfusion-related acute lung injury causes cyanosis, dyspnoea, fever, hypoxaemia, hypotension and non-cardiac pulmonary oedema; the nurse follows agency policy and manages symptoms.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it needs prompt action"
+    },
+    {
+     "key": "B",
+     "rationale": "this may be lung injury"
+    },
+    {
+     "key": "C",
+     "rationale": "the reaction needs assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.83",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute lung injury",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0255",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients in a Davao hospital ICU have new findings this morning. Which client should the nurse attend to first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ana, whose oxygen will not rise"
+    },
+    {
+     "key": "B",
+     "text": "Cel, asking for pain medicine"
+    },
+    {
+     "key": "C",
+     "text": "Dan, with slightly raised blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "Ben, with a mild cough after surgery"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Gastric aspiration is a direct cause of ARDS, and hypoxaemia that does not improve with oxygen is a key finding of ARDS.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1417",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute lung injury",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0627",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana cares for Mang Totoy, 58, admitted with sepsis. She notices his breathing is faster and his oxygen is falling. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assume it is anxiety from the ICU"
+    },
+    {
+     "key": "B",
+     "text": "Report it; sepsis can injure the lungs"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the next scheduled vital signs"
+    },
+    {
+     "key": "D",
+     "text": "Lower his oxygen to test his breathing"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Sepsis is an indirect cause of ARDS, in which widespread lung inflammation after an insult fills the alveoli with fluid and lowers gas exchange.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sepsis can injure the lungs"
+    },
+    {
+     "key": "C",
+     "rationale": "changes need action now"
+    },
+    {
+     "key": "D",
+     "rationale": "this is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1417",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute lung injury",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0643",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Pacing, 66, received several units of blood after surgery. The provider suspects transfusion-related lung injury. Which medication-safety step fits first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the next unit with a pain reliever"
+    },
+    {
+     "key": "B",
+     "text": "Stop the blood and follow policy"
+    },
+    {
+     "key": "C",
+     "text": "Speed up the remaining blood to finish faster"
+    },
+    {
+     "key": "D",
+     "text": "Leave the line running while calling the family"
+    }
+   ],
+   "answer": "B",
+   "rationale": "TRALI is acute lung injury from antibodies in donor blood; if a reaction occurs, agency policy is followed to manage mild to severe reactions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the cause must be addressed"
+    },
+    {
+     "key": "C",
+     "rationale": "this worsens the reaction"
+    },
+    {
+     "key": "D",
+     "rationale": "stop the product first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.82",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute lung injury",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

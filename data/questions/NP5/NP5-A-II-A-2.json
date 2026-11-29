@@ -1,0 +1,1199 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-A-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0023",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Sion, 45, on a psychiatric ward, drinks water constantly and is now confused. The nurse has checked her vital signs. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage her to drink even more water"
+    },
+    {
+     "key": "B",
+     "text": "Wait for her next routine blood test in a month"
+    },
+    {
+     "key": "C",
+     "text": "Treat the confusion as worsening psychosis only"
+    },
+    {
+     "key": "D",
+     "text": "Check her serum sodium result"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nurses review laboratory results; serum sodium may be out of range from conditions such as polydipsia, which may need further intervention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this worsens the problem"
+    },
+    {
+     "key": "B",
+     "rationale": "this delays care"
+    },
+    {
+     "key": "C",
+     "rationale": "a physical cause is likely"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.90",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Physical health and laboratory checks in psychiatric assessment",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0024",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ruth has assessed Arman, 38, as high risk for suicide on a ward in Davao. Which teaching point fits the safety plan she makes with him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A short list of his coping steps"
+    },
+    {
+     "key": "B",
+     "text": "It is kept secret from him for safety"
+    },
+    {
+     "key": "C",
+     "text": "It is written by the doctor without his input"
+    },
+    {
+     "key": "D",
+     "text": "It is a long contract he signs promising not to harm himself"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For a client at high suicide risk, a safety plan is made with the client: a brief, prioritised written list of coping strategies and supports in the client's own words.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "he keeps and uses it"
+    },
+    {
+     "key": "C",
+     "rationale": "it is made with the client"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a brief coping list"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.25",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing risk: suicide, violence, self-neglect and leaving care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0025",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four older adults on a ward have their cognition checked. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lola Nena, who recalls only three of four words later"
+    },
+    {
+     "key": "B",
+     "text": "Lola Rita, who forgets where she put her glasses"
+    },
+    {
+     "key": "C",
+     "text": "Lolo Ben, newly unable to stay awake unless shaken firmly"
+    },
+    {
+     "key": "D",
+     "text": "Lolo Ed, easily distracted by noises in the hall"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Stupor, unresponsiveness unless a vigorous stimulus is applied, is a severe reduction in consciousness and needs urgent attention compared with memory or attention findings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is a memory finding"
+    },
+    {
+     "key": "B",
+     "rationale": "mild memory slips are less urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "distractibility is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 3: orientation, memory, attention, insight and judgment",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0121",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains why the nurse asks leading questions about seeing or hearing things others do not?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Because every client has hallucinations"
+    },
+    {
+     "key": "B",
+     "text": "To plant the idea of hallucinations"
+    },
+    {
+     "key": "C",
+     "text": "Clients often hide these experiences"
+    },
+    {
+     "key": "D",
+     "text": "To prove the experiences are not real"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Delusions, hallucinations and illusions feel very real, and because clients often conceal them, leading questions help bring them out.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "many do not"
+    },
+    {
+     "key": "B",
+     "rationale": "the aim is to uncover hidden experiences"
+    },
+    {
+     "key": "D",
+     "rationale": "they feel real to clients"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.87",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 2: thought process, thought content and perception",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0122",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Arnel, 30, on an antipsychotic, keeps shifting his legs and cannot sit still during the mental status exam. He says he feels restless inside. What should the nurse document and report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal behaviour needing no action"
+    },
+    {
+     "key": "B",
+     "text": "Restlessness, possibly a side effect"
+    },
+    {
+     "key": "C",
+     "text": "Flight of ideas"
+    },
+    {
+     "key": "D",
+     "text": "A sign of good energy and improved mood"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The mental status exam lists motor restlessness (akathisia) as an unexpected finding, and akathisia is a known effect of antipsychotic medicines that should be reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is an unexpected finding"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a thought pattern"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a movement problem"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.85",
+     "origin": "us_open"
+    },
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.134",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 1: appearance, behaviour, speech, mood and affect",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0123",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ariel, 62, says he feels \"useless\" since starting an antidepressant three weeks ago. His blood pressure is normal. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask more about how he feels"
+    },
+    {
+     "key": "B",
+     "text": "Record only the normal blood pressure"
+    },
+    {
+     "key": "C",
+     "text": "Tell him the pill is working since his pressure is normal"
+    },
+    {
+     "key": "D",
+     "text": "Increase the dose on his request"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Before giving an antidepressant, the nurse uses therapeutic communication to gather subjective data on how the client feels, which shows whether the medicine is working.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "mood data are key"
+    },
+    {
+     "key": "C",
+     "rationale": "blood pressure does not show mood"
+    },
+    {
+     "key": "D",
+     "rationale": "doses need an order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.84",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Subjective and objective data in mental health",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0221",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do nurses review laboratory results as part of psychiatric assessment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To check electrolytes and drug levels"
+    },
+    {
+     "key": "B",
+     "text": "To replace the mental status exam"
+    },
+    {
+     "key": "C",
+     "text": "Only to check for pregnancy"
+    },
+    {
+     "key": "D",
+     "text": "To diagnose schizophrenia by a blood test"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses review laboratory and diagnostic results, monitoring electrolytes and medicine levels as they evaluate the need for medicine adjustment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "both are needed"
+    },
+    {
+     "key": "C",
+     "rationale": "labs cover more"
+    },
+    {
+     "key": "D",
+     "rationale": "no such test is described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.90",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Physical health and laboratory checks in psychiatric assessment",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0222",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jun teaches new staff on a psychiatric unit how to protect a client at high risk for suicide. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check the room only once a week"
+    },
+    {
+     "key": "B",
+     "text": "Allow transport alone to other units"
+    },
+    {
+     "key": "C",
+     "text": "Check items that visitors bring in for objects of self-harm"
+    },
+    {
+     "key": "D",
+     "text": "Let the client keep belts if he promises to be safe"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For clients at high suicide risk, nurses use continuous monitoring, routinely remove objects that could be used for self-harm, check items brought by visitors and use safe transport.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "checks are routine"
+    },
+    {
+     "key": "B",
+     "rationale": "safe transport procedures are needed"
+    },
+    {
+     "key": "D",
+     "rationale": "objects are removed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.24",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing risk: suicide, violence, self-neglect and leaving care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0223",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Pedring, 74, recently started a sedating medicine and now needs a firm rub to wake and is slow to answer. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give his next dose as scheduled"
+    },
+    {
+     "key": "B",
+     "text": "Document it and report it"
+    },
+    {
+     "key": "C",
+     "text": "Test his long-term memory"
+    },
+    {
+     "key": "D",
+     "text": "Let him sleep since he is old"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When documenting reduced consciousness, the nurse notes the stimulus needed to arouse the client and how they respond; a deteriorating condition needs prompt help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this may deepen sedation"
+    },
+    {
+     "key": "C",
+     "rationale": "consciousness comes first"
+    },
+    {
+     "key": "D",
+     "rationale": "reduced consciousness is abnormal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 3: orientation, memory, attention, insight and judgment",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0224",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During assessment, Kardo, 27, says the voices are telling him he must hurt his roommate. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Note the remark and continue the interview"
+    },
+    {
+     "key": "B",
+     "text": "Ask him to describe his childhood"
+    },
+    {
+     "key": "C",
+     "text": "Act to protect the roommate and others now"
+    },
+    {
+     "key": "D",
+     "text": "Tell him voices cannot make him do anything"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When a client has auditory hallucinations, the nurse must determine whether the voices encourage harm to self or others; homicidal content requires safety action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "violent content needs action"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the priority"
+    },
+    {
+     "key": "D",
+     "rationale": "reassurance does not ensure safety"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.87",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 2: thought process, thought content and perception",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0225",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Belen, 55, laughs while describing her son's recent death. The nurse has noted this. Which finding should the nurse act on first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her mood is neutral"
+    },
+    {
+     "key": "B",
+     "text": "Her affect does not fit"
+    },
+    {
+     "key": "C",
+     "text": "Her posture is erect"
+    },
+    {
+     "key": "D",
+     "text": "Her speech is clear"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An abnormal finding for affect is inappropriateness for the situation, such as laughing at a loved one's death, or a mismatch between words and expression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the concern is the mismatch"
+    },
+    {
+     "key": "C",
+     "rationale": "this is an expected finding"
+    },
+    {
+     "key": "D",
+     "rationale": "this is an expected finding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 1: appearance, behaviour, speech, mood and affect",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0465",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana is teaching a student how to document a client's mood and affect at a Cebu hospital. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Affect is how emotion is shown; mood is the main emotion felt"
+    },
+    {
+     "key": "B",
+     "text": "Mood is documented only when it is elevated"
+    },
+    {
+     "key": "C",
+     "text": "Mood and affect mean exactly the same thing"
+    },
+    {
+     "key": "D",
+     "text": "Affect is the client's report of feelings; mood is what the nurse sees"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Affect is how a client shows emotion; mood is the main emotion a person expresses over time; the mental status exam records both.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "all moods are recorded"
+    },
+    {
+     "key": "C",
+     "rationale": "they are defined differently"
+    },
+    {
+     "key": "D",
+     "rationale": "this reverses the terms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 1: appearance, behaviour, speech, mood and affect",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0467",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Weng, 48, on an antipsychotic for months, has new lip smacking and tongue movements she cannot control. Which tool should the nurse use to document this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A pain rating scale"
+    },
+    {
+     "key": "B",
+     "text": "The Glasgow Coma Scale"
+    },
+    {
+     "key": "C",
+     "text": "The Abnormal Involuntary Movement Scale"
+    },
+    {
+     "key": "D",
+     "text": "The CIWA-Ar scale"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The AIMS is a tool used to document the presence of tardive dyskinesia and to follow its progression or remission over time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this rates pain"
+    },
+    {
+     "key": "B",
+     "rationale": "this rates consciousness"
+    },
+    {
+     "key": "D",
+     "rationale": "this rates alcohol withdrawal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.991",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 2: thought process, thought content and perception",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0468",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse ask a client to name four words again after another task?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It checks short-term memory"
+    },
+    {
+     "key": "B",
+     "text": "It measures the client's mood"
+    },
+    {
+     "key": "C",
+     "text": "It tests the client's long-term storage"
+    },
+    {
+     "key": "D",
+     "text": "It shows whether the client is oriented"
+    }
+   ],
+   "answer": "A",
+   "rationale": "To test short-term memory, the client repeats four unrelated words, does another task, and then recalls the words a few minutes later.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it tests cognition"
+    },
+    {
+     "key": "C",
+     "rationale": "that covers older memories"
+    },
+    {
+     "key": "D",
+     "rationale": "orientation is a separate check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.87",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 3: orientation, memory, attention, insight and judgment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0470",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mark notes that Celso, 33, jumps from topic to topic in rapid speech: \"My father drove me. The car is red. Red is a hot colour.\" The nurse has documented it. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask him to repeat four objects"
+    },
+    {
+     "key": "B",
+     "text": "Report the new thought pattern"
+    },
+    {
+     "key": "C",
+     "text": "Ignore it, since he is talking a lot"
+    },
+    {
+     "key": "D",
+     "text": "Label it word salad"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Flight of ideas is frequent shifting between topics with rapid speech; such thought disorders may precede psychosis, so further help is obtained when newly seen.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this tests memory, not thought"
+    },
+    {
+     "key": "C",
+     "rationale": "it may precede psychosis"
+    },
+    {
+     "key": "D",
+     "rationale": "the speech is not incomprehensible"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.87",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 2: thought process, thought content and perception",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0471",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea is in charge on a psychiatric ward. Which task should she assign to the nursing assistant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take a client's vital signs"
+    },
+    {
+     "key": "B",
+     "text": "Decide whether a client's lithium dose should change"
+    },
+    {
+     "key": "C",
+     "text": "Assess a client's new confusion"
+    },
+    {
+     "key": "D",
+     "text": "Interpret a client's low sodium result"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Collecting routine data such as vital signs can be assigned, while interpreting laboratory results, assessing new findings and judging medicine changes stay with licensed staff.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a prescriber decision"
+    },
+    {
+     "key": "C",
+     "rationale": "assessment is the nurse's role"
+    },
+    {
+     "key": "D",
+     "rationale": "interpretation is the nurse's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.84, p.90",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Physical health and laboratory checks in psychiatric assessment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0474",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why might a thyroid test be ordered for a client admitted with depression?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Depression always comes from the thyroid"
+    },
+    {
+     "key": "B",
+     "text": "To decide the client's diet"
+    },
+    {
+     "key": "C",
+     "text": "Thyroid tests are needed for every illness"
+    },
+    {
+     "key": "D",
+     "text": "A body condition may cause it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Physical factors, such as a thyroid disorder or heart medicines, can bring on or worsen a psychiatric condition like depression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it has many causes"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "the link here is specific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.110",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Physical health and laboratory checks in psychiatric assessment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0485",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients are on a psychiatric ward. Based on mental status findings, which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gemma, who avoids eye contact"
+    },
+    {
+     "key": "B",
+     "text": "Paolo, who looks older than his stated age"
+    },
+    {
+     "key": "C",
+     "text": "Dina, whose affect is blunted"
+    },
+    {
+     "key": "D",
+     "text": "Remy, newly confused about who he is"
+    }
+   ],
+   "answer": "D",
+   "rationale": "New confusion and inability to give name, location or day are signs of distress or impaired consciousness that need quick focused assessment and help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "blunted affect is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.85",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 1: appearance, behaviour, speech, mood and affect",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0486",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy is assessing Mila, 40, who says, \"I like to sing, and the floor is cold.\" The nurse has written down the exact words. What should she document next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clang associations"
+    },
+    {
+     "key": "B",
+     "text": "Loose associations"
+    },
+    {
+     "key": "C",
+     "text": "Flight of ideas"
+    },
+    {
+     "key": "D",
+     "text": "Racing thoughts"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In loose associations the client leaps to an unconnected idea within one sentence; clang associations link rhyming words with no logic.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "there is no rhyming"
+    },
+    {
+     "key": "C",
+     "rationale": "there is no rapid topic chain"
+    },
+    {
+     "key": "D",
+     "rationale": "these are fast, repetitive thoughts"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.87",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 2: thought process, thought content and perception",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0487",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains what the attitude and insight part of the mental status exam shows?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The client's level of consciousness"
+    },
+    {
+     "key": "B",
+     "text": "The client's gait and balance"
+    },
+    {
+     "key": "C",
+     "text": "The client's speech rate and rhythm"
+    },
+    {
+     "key": "D",
+     "text": "The client's view of their illness"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Attitude is the emotional tone toward the examiner, others or the illness; the nurse checks whether the client understands the situation and looks toward improvement.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is a separate part"
+    },
+    {
+     "key": "B",
+     "rationale": "this is motor activity"
+    },
+    {
+     "key": "C",
+     "rationale": "this is speech"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.87",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The mental status examination 3: orientation, memory, attention, insight and judgment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0489",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lorna, 33, takes a mood stabiliser that needs blood level checks. She is vomiting and has diarrhoea from a stomach virus. Which nursing action fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ignore it, since the virus is unrelated"
+    },
+    {
+     "key": "B",
+     "text": "Report her illness and check her medicine level and electrolytes"
+    },
+    {
+     "key": "C",
+     "text": "Stop all fluids until the diarrhoea ends"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to double her dose to keep levels up"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nurses monitor electrolytes and medicine levels, and poor hydration may require further intervention; lithium has a narrow margin between therapeutic and toxic levels.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluid loss affects levels"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids are needed"
+    },
+    {
+     "key": "D",
+     "rationale": "this risks toxicity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.90, p.204",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Physical health and laboratory checks in psychiatric assessment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0809",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "While being assessed, Jenny, 25, suddenly says she has chest pain and trouble breathing. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Finish the mental status exam first"
+    },
+    {
+     "key": "B",
+     "text": "Stop and get focused data and help"
+    },
+    {
+     "key": "C",
+     "text": "Tell her it is only anxiety"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to wait for the next shift"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When a client shows distress during the exam, the nurse quickly gathers focused data and calls for the level of emergency help needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "distress signs come first"
+    },
+    {
+     "key": "C",
+     "rationale": "a physical cause must be ruled out"
+    },
+    {
+     "key": "D",
+     "rationale": "this delays urgent care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Subjective and objective data in mental health",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

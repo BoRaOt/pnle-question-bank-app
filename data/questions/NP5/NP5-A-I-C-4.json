@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-C-4",
+ "questions": [
+  {
+   "id": "Q-NP5-0107",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Pepe, 52, who takes an SSRI, begins cognitive therapy and says he will stop his pills at once because therapy is enough. What should the nurse teach first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Therapy fails if he keeps taking pills"
+    },
+    {
+     "key": "B",
+     "text": "His pills will make therapy useless"
+    },
+    {
+     "key": "C",
+     "text": "Stopping an SSRI suddenly can cause discontinuation syndrome"
+    },
+    {
+     "key": "D",
+     "text": "He may stop since therapy is always better"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Abrupt discontinuation of SSRIs can cause discontinuation syndrome, so changes are planned with the prescriber even when cognitive therapy, which is very effective, is added.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the two can be combined"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping suddenly carries risks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.139, p.70",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Beck's cognitive model",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0439",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae is assigning care on a children's psychiatric unit. Which activity is best given to the nursing assistant for Paolo, 9?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Run a sorting game at playtime"
+    },
+    {
+     "key": "B",
+     "text": "Judge whether his thinking stage is delayed"
+    },
+    {
+     "key": "C",
+     "text": "Plan his therapy with his parents"
+    },
+    {
+     "key": "D",
+     "text": "Explain abstract ideas about his illness"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Piaget's concrete operational stage, 7 to 11 years, brings logical thinking, classification, sorting and patterns; a structured play activity can be assigned, while judging and planning remain the nurse's.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this needs the nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "planning is the nurse's role"
+    },
+    {
+     "key": "D",
+     "rationale": "abstract thought comes later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.78",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget's cognitive model",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0441",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rosa teaches Liza, 31, about cognitive therapy for her depression at a Pasig clinic. Which teaching point fits Beck's view?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thoughts have no effect on mood"
+    },
+    {
+     "key": "B",
+     "text": "The therapist decides her thoughts for her"
+    },
+    {
+     "key": "C",
+     "text": "Depression comes only from early childhood conflict"
+    },
+    {
+     "key": "D",
+     "text": "Negative thinking can keep depression going"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Beck developed cognitive therapy, focusing on how a self-defeating attitude maintains depression; the therapist helps the client recognise dysfunctional ideas and find a more positive view.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "thoughts shape mood"
+    },
+    {
+     "key": "B",
+     "rationale": "the client learns to challenge her own"
+    },
+    {
+     "key": "C",
+     "rationale": "this is Freud's focus"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.622",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Beck's cognitive model",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0458",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bea, 5, is admitted for surgery and cannot understand why she must not eat. Using Piaget, what should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Skip explaining since she is too young"
+    },
+    {
+     "key": "B",
+     "text": "Explain the full reason using abstract ideas"
+    },
+    {
+     "key": "C",
+     "text": "Use pictures and pretend play"
+    },
+    {
+     "key": "D",
+     "text": "Give her a written list of hospital rules"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In Piaget's preoperational stage, about 2 to 7 years, children use symbols, language and pretend play but cannot follow adult logic.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she can use symbols and play"
+    },
+    {
+     "key": "B",
+     "rationale": "abstract thought comes later"
+    },
+    {
+     "key": "D",
+     "rationale": "she cannot use adult logic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.301",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Piaget's cognitive model",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0459",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jun, 26, tells the nurse at his company clinic that his boss frowned at him. He is sure he will be fired and never work again. Which thinking pattern does this show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Catastrophising"
+    },
+    {
+     "key": "B",
+     "text": "Sublimation"
+    },
+    {
+     "key": "C",
+     "text": "Object permanence"
+    },
+    {
+     "key": "D",
+     "text": "Repression"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In cognitive therapy, the therapist helps the client recognise dysfunctional ideas and challenge catastrophising thoughts about themselves and their situations.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this channels drives into acceptable acts"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a child's cognitive skill"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a defence keeping memories out"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.622",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Beck's cognitive model",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

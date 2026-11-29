@@ -1,0 +1,1842 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-A-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0003",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is a patient-controlled analgesia (PCA) system?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A pill the patient takes whenever she likes"
+    },
+    {
+     "key": "B",
+     "text": "A device that removes pain permanently"
+    },
+    {
+     "key": "C",
+     "text": "A pump the patient presses for medicine"
+    },
+    {
+     "key": "D",
+     "text": "A machine the family controls"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A PCA lets the patient push a button to give prescribed medicine through an IV, and the nurse regularly monitors it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is an IV pump"
+    },
+    {
+     "key": "B",
+     "rationale": "not its purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "the patient presses"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1149",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Controlling pain after surgery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0004",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan, 48, after day surgery, is ready to go home. What should the nurse check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stable signs, alert, voiding and walking"
+    },
+    {
+     "key": "B",
+     "text": "That she has eaten a full meal"
+    },
+    {
+     "key": "C",
+     "text": "That her stitches are removed"
+    },
+    {
+     "key": "D",
+     "text": "That she can drive herself"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Discharge criteria include stable vital signs, effective pain management, recovery from anaesthesia with baseline alertness, voiding and safe walking.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not a stated criterion"
+    },
+    {
+     "key": "C",
+     "rationale": "not before discharge"
+    },
+    {
+     "key": "D",
+     "rationale": "not a criterion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1145",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Going home after surgery, and day surgery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0006",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 55, is wheeled into the PACU from the operating room, still sleepy from anaesthesia. Which assessment comes first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "That her airway is open and stable"
+    },
+    {
+     "key": "B",
+     "text": "That her family is in the waiting room"
+    },
+    {
+     "key": "C",
+     "text": "That her wound dressing is neat"
+    },
+    {
+     "key": "D",
+     "text": "That her pain score is zero"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In the PACU, ensuring a stable airway for oxygen delivery is the priority of care, with frequent vital signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not first"
+    },
+    {
+     "key": "C",
+     "rationale": "airway comes first"
+    },
+    {
+     "key": "D",
+     "rationale": "airway comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1138",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The recovery room: the first hour after surgery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0010",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Velez, 60, is two days after bowel surgery. His abdomen is distended, he has no bowel sounds and he cannot pass gas. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal recovery"
+    },
+    {
+     "key": "B",
+     "text": "Possible paralytic ileus"
+    },
+    {
+     "key": "C",
+     "text": "Urinary retention from the catheter"
+    },
+    {
+     "key": "D",
+     "text": "Simple hunger from fasting"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Paralytic ileus is temporary paralysis of the intestines with absent bowel sounds, no flatus or stool, distension, pain and vomiting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are warning signs"
+    },
+    {
+     "key": "C",
+     "rationale": "not the picture"
+    },
+    {
+     "key": "D",
+     "rationale": "not the picture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gut and bladder problems after surgery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0103",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does atelectasis after surgery need early action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It always clears without care"
+    },
+    {
+     "key": "B",
+     "text": "It only affects the wound"
+    },
+    {
+     "key": "C",
+     "text": "Collapsed air sacs can become pneumonia"
+    },
+    {
+     "key": "D",
+     "text": "It causes high blood sugar"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Atelectasis is the collapse of alveoli and can result in pneumonia; it is managed with position changes, early walking and incentive spirometry.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it needs action"
+    },
+    {
+     "key": "B",
+     "rationale": "it affects the lungs"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not related"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung complications after surgery",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0104",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Ines, 80, the day after hip surgery, wants to get up alone at night. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let her get up alone for independence"
+    },
+    {
+     "key": "B",
+     "text": "Teach her to call for help first"
+    },
+    {
+     "key": "C",
+     "text": "Tie her to the bed"
+    },
+    {
+     "key": "D",
+     "text": "Give her a sleeping pill"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After surgery, clients are told to ask for help when getting out of bed because of orthostatic hypotension and fall risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fall risk in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not appropriate"
+    },
+    {
+     "key": "D",
+     "rationale": "raises confusion in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Surgery in older adults",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0106",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 60, is the day after surgery. Her prophylactic antibiotic was given before the incision. Her son asks why it is not being continued for days. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It was forgotten by mistake"
+    },
+    {
+     "key": "B",
+     "text": "It is stopped only because of cost"
+    },
+    {
+     "key": "C",
+     "text": "It will be restarted daily for a week"
+    },
+    {
+     "key": "D",
+     "text": "WHO advises against continuing it after the operation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO recommends against prolonging surgical antibiotic prophylaxis after completion of the operation to prevent surgical site infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is intentionally stopped"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Global Guidelines for the Prevention of Surgical Site…, WHO, 2018",
+     "page": "p.164",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Back on the ward: the first day",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0107",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 58, has a surgical dressing applied in the operating room. The day after surgery, it has a small spot of drainage. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Remove the dressing to look inside"
+    },
+    {
+     "key": "B",
+     "text": "Mark the drainage edge and keep watching"
+    },
+    {
+     "key": "C",
+     "text": "Ignore the drainage"
+    },
+    {
+     "key": "D",
+     "text": "Change the dressing every hour"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Until the surgeon removes the first dressing, usually 24 to 48 hours after surgery, the nurse checks and reinforces it; bleeding on a dressing is circled for follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the surgeon removes the first dressing"
+    },
+    {
+     "key": "C",
+     "rationale": "it is monitored"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Drains, tubes and dressings after surgery",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0110",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 45, coughs after abdominal surgery and says something \"gave way\". The nurse sees the wound edges apart with bowel showing. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal swelling of the incision"
+    },
+    {
+     "key": "B",
+     "text": "A wound infection only"
+    },
+    {
+     "key": "C",
+     "text": "A hernia that can wait"
+    },
+    {
+     "key": "D",
+     "text": "Evisceration through a dehisced wound"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Dehiscence is separation of the wound edges; evisceration is protrusion of internal organs through a dehisced incision.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "organs are showing"
+    },
+    {
+     "key": "B",
+     "rationale": "not the picture"
+    },
+    {
+     "key": "C",
+     "rationale": "it is an emergency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Wound problems: infection, opening and bulging of organs",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0203",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "After surgery, what does a falling blood pressure with a heart rate over 100 and cold, clammy skin suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal recovery"
+    },
+    {
+     "key": "B",
+     "text": "Overhydration"
+    },
+    {
+     "key": "C",
+     "text": "Hemorrhage"
+    },
+    {
+     "key": "D",
+     "text": "Anxiety only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hemorrhage shows as decreased blood pressure from baseline with tachycardia over 100 and cold, clammy skin.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are warning signs"
+    },
+    {
+     "key": "B",
+     "rationale": "not this pattern"
+    },
+    {
+     "key": "D",
+     "rationale": "the signs are physical"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clots, bleeding and shock after surgery",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0204",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nora, 45, is going home after a hernia repair. She asks what she can do to keep her wound from getting infected. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Touch the incision often to check it"
+    },
+    {
+     "key": "B",
+     "text": "Stop the antibiotic when the pain is gone"
+    },
+    {
+     "key": "C",
+     "text": "Cover it with a home herbal paste"
+    },
+    {
+     "key": "D",
+     "text": "Keep it clean and dry; wash hands"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Incision care teaching covers keeping it clean and dry, frequent hand hygiene, not touching it needlessly and reporting signs of infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "avoid touching it"
+    },
+    {
+     "key": "B",
+     "rationale": "finish the course"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Kinds of surgery and the three phases of care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0206",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 50, is two hours after surgery with a PCA. His relative keeps pressing the button for him while he sleeps. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thank the relative for helping"
+    },
+    {
+     "key": "B",
+     "text": "Increase the PCA dose"
+    },
+    {
+     "key": "C",
+     "text": "Stop the relative and assess his breathing"
+    },
+    {
+     "key": "D",
+     "text": "Leave the PCA unchecked"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The nurse regularly monitors the PCA; opioids can cause respiratory depression, so only the patient should press the button and breathing is checked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "unsafe practice in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "monitoring is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1149",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Controlling pain after surgery",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0207",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ising, 72, is going home after surgery. What should the nurse teach the family next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report fever, redness or wound opening"
+    },
+    {
+     "key": "B",
+     "text": "Never call the clinic after discharge"
+    },
+    {
+     "key": "C",
+     "text": "Keep him in bed for a month"
+    },
+    {
+     "key": "D",
+     "text": "Stop his medicines when he feels better"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Teaching covers signs of infection, dehiscence and poor wound healing to report to the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "follow-up matters in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "early walking is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "adherence matters in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Going home after surgery, and day surgery",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0209",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana in the recovery room has an aide. Which task can the aide do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bring warm blankets for a stable patient"
+    },
+    {
+     "key": "B",
+     "text": "Decide if a patient is ready for transfer"
+    },
+    {
+     "key": "C",
+     "text": "Assess a patient's airway after extubation"
+    },
+    {
+     "key": "D",
+     "text": "Give IV pain medicine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Assistive personnel cannot assess or make clinical judgments, so transfer decisions and airway checks stay with the nurse; comfort tasks can be delegated.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this needs judgment"
+    },
+    {
+     "key": "C",
+     "rationale": "assessment is the nurse's"
+    },
+    {
+     "key": "D",
+     "rationale": "needs a nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The recovery room: the first hour after surgery",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0210",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana reviews four surgical patients for infection risk measures. Which plan goes against WHO guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clipping hair only when needed"
+    },
+    {
+     "key": "B",
+     "text": "Bathing the evening before"
+    },
+    {
+     "key": "C",
+     "text": "Shaving each site with a razor"
+    },
+    {
+     "key": "D",
+     "text": "Stopping antibiotics after surgery ends"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO strongly discourages shaving at all times; hair is left or clipped only if needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this follows guidance"
+    },
+    {
+     "key": "B",
+     "rationale": "this follows guidance"
+    },
+    {
+     "key": "D",
+     "rationale": "this follows guidance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Global Guidelines for the Prevention of Surgical Site…, WHO, 2018",
+     "page": "p.83",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Preventing wound infection: what the evidence says",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0665",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 66, in recovery has a PCA with morphine. His breathing rate is now 9 and his saturation is dropping. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Press the PCA button for more relief"
+    },
+    {
+     "key": "B",
+     "text": "Let him sleep, as he is comfortable"
+    },
+    {
+     "key": "C",
+     "text": "Give a sleeping pill"
+    },
+    {
+     "key": "D",
+     "text": "Stop the PCA; give oxygen as ordered"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Respiratory depression from opioids shows as a slow breathing rate and falling oxygen; the PCA is stopped, opioids withheld, oxygen given and naloxone given per order.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "worsens depression in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "breathing is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "worsens sedation in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The recovery room: the first hour after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0666",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When is a patient helped out of bed after surgery, according to usual guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only after the stitches are removed"
+    },
+    {
+     "key": "B",
+     "text": "After a full week of bed rest"
+    },
+    {
+     "key": "C",
+     "text": "As soon as possible, per orders"
+    },
+    {
+     "key": "D",
+     "text": "Only when the patient asks"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The client is assisted out of bed and to walk as soon as possible, per orders, to promote ventilation and prevent atelectasis and pneumonia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "early walking is advised"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "it is encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Back on the ward: the first day",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0667",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are patients after surgery given pain relief on a planned basis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It helps them breathe deeply and move"
+    },
+    {
+     "key": "B",
+     "text": "Pain relief prevents all complications"
+    },
+    {
+     "key": "C",
+     "text": "Pain medicine makes the wound close"
+    },
+    {
+     "key": "D",
+     "text": "Pain relief replaces walking"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Managing pain with prescribed medicines and non-drug strategies supports deep breathing, coughing and early movement after surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not all"
+    },
+    {
+     "key": "C",
+     "rationale": "not its action"
+    },
+    {
+     "key": "D",
+     "rationale": "walking is still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Controlling pain after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0668",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Pacing, 75, in recovery, is drowsy with shallow respirations and her saturation is falling. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage her to drink water"
+    },
+    {
+     "key": "B",
+     "text": "Support her airway and ventilation"
+    },
+    {
+     "key": "C",
+     "text": "Turn down the room temperature"
+    },
+    {
+     "key": "D",
+     "text": "Call the family to the bedside"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A stable airway for oxygen delivery is the priority in the recovery room, with close vital sign checks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not first"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not first"
+    },
+    {
+     "key": "D",
+     "rationale": "airway comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1138",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The recovery room: the first hour after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0669",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On day two after their operations, four patients ring for Nurse Ben on the surgical ward. Who needs him first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman asking when she can shower"
+    },
+    {
+     "key": "B",
+     "text": "A man with mild soreness at the incision"
+    },
+    {
+     "key": "C",
+     "text": "A woman asking about diet progression"
+    },
+    {
+     "key": "D",
+     "text": "A man with fever, crackles and falling saturation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Dyspnoea, falling saturation, crackles, cough and a fever over 38 °C suggest atelectasis or pneumonia after surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching can follow"
+    },
+    {
+     "key": "B",
+     "rationale": "expected in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching can follow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung complications after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0670",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 50, has blood soaking through her surgical dressing. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Remove the dressing to look"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it until the next check"
+    },
+    {
+     "key": "C",
+     "text": "Reinforce the dressing and notify the surgeon"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to walk to stop the bleeding"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If excessive bleeding occurs at the site, the dressing is reinforced and the surgeon told how many dressings were saturated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the surgeon removes the first dressing"
+    },
+    {
+     "key": "B",
+     "rationale": "this needs action"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clots, bleeding and shock after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0671",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a patient's diet moved slowly from nothing by mouth to clear liquids, then fuller meals after surgery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To save on hospital food"
+    },
+    {
+     "key": "B",
+     "text": "To make the patient lose weight"
+    },
+    {
+     "key": "C",
+     "text": "To prevent hunger"
+    },
+    {
+     "key": "D",
+     "text": "To let the bowel recover its movement"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After surgery, the diet is progressed from NPO to clear liquids, full liquids and regular food as peristalsis returns.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gut and bladder problems after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0672",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 55, after abdominal surgery, prefers to stay in bed. What should the nurse teach to protect his lungs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use the incentive spirometer, cough and walk early"
+    },
+    {
+     "key": "B",
+     "text": "Stay flat and still to protect the wound"
+    },
+    {
+     "key": "C",
+     "text": "Hold his breath when the wound hurts"
+    },
+    {
+     "key": "D",
+     "text": "Avoid coughing for a week"
+    }
+   ],
+   "answer": "A",
+   "rationale": "To prevent atelectasis and pneumonia, early ambulation, frequent position changes and incentive spirometry or coughing and deep breathing are encouraged.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "coughing clears secretions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lung complications after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0673",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 52, has a red, warm, tender incision with more drainage and a fever on day four. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal healing on day four"
+    },
+    {
+     "key": "B",
+     "text": "Signs of wound infection"
+    },
+    {
+     "key": "C",
+     "text": "A drug allergy to the antibiotic"
+    },
+    {
+     "key": "D",
+     "text": "Dehydration from the fever"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Surgical site infection shows redness, warmth and tenderness at the incision, increased drainage, raised white cells and fever.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are warning signs"
+    },
+    {
+     "key": "C",
+     "rationale": "not the picture"
+    },
+    {
+     "key": "D",
+     "rationale": "not the picture"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Wound problems: infection, opening and bulging of organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0675",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 48, is on the surgical ward the morning after his operation and asks who will take off his first dressing. Who usually does this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The surgeon, after one to two days"
+    },
+    {
+     "key": "B",
+     "text": "The patient on the first night"
+    },
+    {
+     "key": "C",
+     "text": "The family before discharge"
+    },
+    {
+     "key": "D",
+     "text": "The aide each morning"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The surgeon usually assesses and removes the initial dressing about 24 to 48 hours after surgery; until then the nurse checks and reinforces it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the usual practice"
+    },
+    {
+     "key": "C",
+     "rationale": "not the usual practice"
+    },
+    {
+     "key": "D",
+     "rationale": "not their role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Drains, tubes and dressings after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0676",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the term for separation of surgical wound edges?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Evisceration"
+    },
+    {
+     "key": "B",
+     "text": "Dehiscence"
+    },
+    {
+     "key": "C",
+     "text": "Hematoma"
+    },
+    {
+     "key": "D",
+     "text": "Atelectasis"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Dehiscence is the separation of surgical wound edges, exposing tissues; evisceration is organs protruding through it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is organ protrusion"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a blood collection"
+    },
+    {
+     "key": "D",
+     "rationale": "that is lung collapse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Wound problems: infection, opening and bulging of organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0677",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Mang Toto, 66, has a new colostomy. Why does the nurse make sure he can empty the pouch before he leaves hospital?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So they never need to change it"
+    },
+    {
+     "key": "B",
+     "text": "So the nurse can stop teaching"
+    },
+    {
+     "key": "C",
+     "text": "So the stoma will close"
+    },
+    {
+     "key": "D",
+     "text": "So he can manage it at home"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Before discharge with a new ostomy, the nurse ensures the patient or caregiver can empty the pouch and knows complication signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.608",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Going home after surgery, and day surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0679",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In the day-surgery unit, Nurse Joy is preparing four patients to go home this afternoon. Who should stay for review first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman who walked and voided"
+    },
+    {
+     "key": "B",
+     "text": "A man still drowsy and dizzy standing"
+    },
+    {
+     "key": "C",
+     "text": "A man with mild soreness at the site"
+    },
+    {
+     "key": "D",
+     "text": "A woman waiting for her ride"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Patients leave only when alert to baseline with stable vital signs, controlled pain, voiding and safe ambulation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "meets criteria in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "expected in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "routine in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1145",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Going home after surgery, and day surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0680",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Fe, 82, will stay with her son's family after her hip operation. Her granddaughter wants to stop her from tripping at night. Which teaching fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let her walk alone at night"
+    },
+    {
+     "key": "B",
+     "text": "Remove her glasses to rest her eyes"
+    },
+    {
+     "key": "C",
+     "text": "Rise slowly; use glasses and hearing aid"
+    },
+    {
+     "key": "D",
+     "text": "Keep the room dark at all times"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Postoperative care encourages hearing aids and eyeglasses and asks clients to request help when getting up because of falls risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fall risk in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "aids help safety"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Surgery in older adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0687",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are vital signs checked so often during the first hour in the recovery room?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To spot changes as anaesthesia fades"
+    },
+    {
+     "key": "B",
+     "text": "To keep the patient awake"
+    },
+    {
+     "key": "C",
+     "text": "To fill the chart quickly"
+    },
+    {
+     "key": "D",
+     "text": "To decide the hospital bill"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In the PACU, vital signs are checked often, starting every five minutes for the first fifteen minutes then every fifteen if stable, to assess physiological stability.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1138",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The recovery room: the first hour after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0688",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, 64, will go home on oral opioid pain medicine after surgery. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take extra when the pain is mild"
+    },
+    {
+     "key": "B",
+     "text": "Share it with family who have pain"
+    },
+    {
+     "key": "C",
+     "text": "Drink alcohol with it to sleep"
+    },
+    {
+     "key": "D",
+     "text": "Take it as prescribed; know side effects"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Pain control teaching includes detailed instructions on prescribed pain medicines, dosage and side effects, plus non-drug strategies.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not safe"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not safe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.207",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Controlling pain after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0689",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae has an aide on a surgical ward. One patient is bleeding through a dressing; another is stable and needs help walking. Which task fits the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reinforce the bleeding patient's dressing"
+    },
+    {
+     "key": "B",
+     "text": "Decide if the bleeding patient needs fluids"
+    },
+    {
+     "key": "C",
+     "text": "Walk the second patient as ordered"
+    },
+    {
+     "key": "D",
+     "text": "Call the surgeon about the bleeding"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Wound care and judgments about unstable patients stay with the nurse; routine help with walking a stable patient can be delegated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "needs the nurse"
+    },
+    {
+     "key": "B",
+     "rationale": "this needs judgment"
+    },
+    {
+     "key": "D",
+     "rationale": "reporting is the nurse's"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Clots, bleeding and shock after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0690",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A patient's abdominal wound opens and bowel shows. Which first step should the nurse take while calling the surgeon?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Push the bowel back inside"
+    },
+    {
+     "key": "B",
+     "text": "Cover it with sterile saline gauze"
+    },
+    {
+     "key": "C",
+     "text": "Apply a dry adhesive bandage"
+    },
+    {
+     "key": "D",
+     "text": "Sit the patient straight up"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For evisceration, cover the wound with a sterile nonadherent or saline dressing, place the client in low Fowler's, limit movement and coughing and notify the surgeon.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "a moist nonadherent dressing is used"
+    },
+    {
+     "key": "D",
+     "rationale": "low Fowler's reduces tension"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Wound problems: infection, opening and bulging of organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0757",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four patients had their urinary catheters removed this morning after surgery. Who should the nurse check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman who voided twice already"
+    },
+    {
+     "key": "B",
+     "text": "A man asking for juice"
+    },
+    {
+     "key": "C",
+     "text": "A woman who wants to shower"
+    },
+    {
+     "key": "D",
+     "text": "A man not voiding many hours later"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After catheter removal, the client is expected to void within eight hours; if not, bladder scanning or intermittent catheterisation per policy is needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she is voiding"
+    },
+    {
+     "key": "B",
+     "rationale": "routine in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "routine in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Gut and bladder problems after surgery",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

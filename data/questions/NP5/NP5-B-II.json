@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-II",
+ "questions": [
+  {
+   "id": "Q-NP5-0086",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What must every entry in a client's record include?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nurse's personal opinion of the client"
+    },
+    {
+     "key": "B",
+     "text": "Only the doctor's orders"
+    },
+    {
+     "key": "C",
+     "text": "Abbreviations to save time"
+    },
+    {
+     "key": "D",
+     "text": "The date, time and writer's signature"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Each entry carries the date, the time and the writer's signature, and records are kept objective, factual and professional.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "entries are objective"
+    },
+    {
+     "key": "B",
+     "rationale": "nurses document care"
+    },
+    {
+     "key": "C",
+     "rationale": "abbreviations are avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0187",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is it said that \"if it wasn't documented, it wasn't done\"?",
+   "options": [
+    {
+     "key": "A",
+     "text": "In court, undocumented care is treated as not given"
+    },
+    {
+     "key": "B",
+     "text": "It applies only to medicines"
+    },
+    {
+     "key": "C",
+     "text": "It means verbal reports are enough"
+    },
+    {
+     "key": "D",
+     "text": "It means nurses must document before giving care"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses are legally bound to record care, and courts assume that care missing from the record was never given.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it applies to all care"
+    },
+    {
+     "key": "C",
+     "rationale": "written records are needed"
+    },
+    {
+     "key": "D",
+     "rationale": "care is documented after it is done"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0288",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Abby is charting on Mang Ely, 58, who refused lunch and was pacing. Which entry best meets documentation standards?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Pt. ref. lunch, ++ agit.\""
+    },
+    {
+     "key": "B",
+     "text": "\"1230: Declined lunch; paced 20 minutes.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Patient was difficult all day.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Patient seems to hate the food here.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "Documentation should be objective, factual and professional with proper terms, and abbreviations should be avoided in legal documentation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "abbreviations are avoided"
+    },
+    {
+     "key": "C",
+     "rationale": "this is subjective and vague"
+    },
+    {
+     "key": "D",
+     "rationale": "this is opinion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0597",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must nurses document care in a timely manner?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Delays can cause errors"
+    },
+    {
+     "key": "B",
+     "text": "It is needed only for billing"
+    },
+    {
+     "key": "C",
+     "text": "Timeliness is not important"
+    },
+    {
+     "key": "D",
+     "text": "It allows the nurse to finish early"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Interventions must be documented in a timely manner, since delayed documentation can lead to errors and lack of documentation is a failure to communicate.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it supports safe care"
+    },
+    {
+     "key": "C",
+     "rationale": "it prevents errors"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.150",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0620",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jun is documenting that he called the provider about Lito, 35, whose blood pressure dropped. Which detail must the note include?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His opinion of the doctor's response"
+    },
+    {
+     "key": "B",
+     "text": "Time, person told and actions taken"
+    },
+    {
+     "key": "C",
+     "text": "Nothing, since the doctor will write a note"
+    },
+    {
+     "key": "D",
+     "text": "Only that he \"called the doctor\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "A note about calling the provider records when it happened, who was told and what the nurse did next.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "opinions are avoided"
+    },
+    {
+     "key": "C",
+     "rationale": "the nurse documents too"
+    },
+    {
+     "key": "D",
+     "rationale": "details are needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.38",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-A-3-2",
+ "questions": [
+  {
+   "id": "Q-NP4-0010",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 50, had gastric bypass surgery two years ago. She is tired and pale. After assessing her, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her this is normal tiredness"
+    },
+    {
+     "key": "B",
+     "text": "Report for checks of iron, vitamin D and calcium"
+    },
+    {
+     "key": "C",
+     "text": "Advise more coffee for energy"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to eat less to avoid weight gain"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After bariatric surgery that reroutes the gut, iron, vitamin D and calcium deficiencies are watched for; tiredness and pallor suggest anaemia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are not normal after bypass"
+    },
+    {
+     "key": "C",
+     "rationale": "coffee does not treat deficiency"
+    },
+    {
+     "key": "D",
+     "rationale": "eating less worsens deficiency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1418",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.785",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Malabsorption 2: short bowel and after stomach or bowel surgery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0106",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 35, was just told she has celiac disease at a clinic in Cebu. What should the nurse teach about her diet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid rice and corn"
+    },
+    {
+     "key": "B",
+     "text": "Oats are always safe to eat"
+    },
+    {
+     "key": "C",
+     "text": "Avoid wheat, barley and rye; read labels"
+    },
+    {
+     "key": "D",
+     "text": "Avoid all meat and fish"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Celiac disease is triggered by gluten from wheat, barley and rye; rice and corn are gluten-free, and labels are read because oats may be contaminated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rice and corn are gluten-free"
+    },
+    {
+     "key": "B",
+     "rationale": "oats may be contaminated with gluten"
+    },
+    {
+     "key": "D",
+     "rationale": "meat and fish do not contain gluten"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.809, p.810",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Malabsorption 1: celiac disease and lactose intolerance",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0122",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught Mr. Lim, 55, about malabsorption after part of his small intestine was removed. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fatty stools are normal and need no report"
+    },
+    {
+     "key": "B",
+     "text": "Losing weight means my surgery worked"
+    },
+    {
+     "key": "C",
+     "text": "I will report fatty, foul stools and weight loss"
+    },
+    {
+     "key": "D",
+     "text": "I can skip my vitamin supplements"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Malabsorption shows as diarrhoea, fatty stools, bloating and unintended weight loss; these are reported, and supplements are taken as ordered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fatty stools are a sign of malabsorption"
+    },
+    {
+     "key": "B",
+     "rationale": "weight loss is a warning sign here"
+    },
+    {
+     "key": "D",
+     "rationale": "supplements replace what is not absorbed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.787, p.785",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Malabsorption 2: short bowel and after stomach or bowel surgery",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0218",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four adults are booked at a Baguio gut clinic this afternoon. Whose problem should the nurse look at first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with celiac disease, dizzy after days of diarrhoea"
+    },
+    {
+     "key": "B",
+     "text": "A client with celiac disease asking about rice flour"
+    },
+    {
+     "key": "C",
+     "text": "A client with lactose intolerance who has gas after milk"
+    },
+    {
+     "key": "D",
+     "text": "A client who wants gluten-free bread recipes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Diarrhoea in celiac disease can cause dehydration, shown by fast heart rate and low blood pressure, which needs prompt care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a food question can wait"
+    },
+    {
+     "key": "C",
+     "rationale": "gas after milk is expected in lactose intolerance"
+    },
+    {
+     "key": "D",
+     "rationale": "recipes can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.810",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Malabsorption 1: celiac disease and lactose intolerance",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0485",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 40, newly diagnosed with celiac disease, is on the ward. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Checking that his meal tray matches the gluten-free order"
+    },
+    {
+     "key": "B",
+     "text": "Teaching him how to read food labels"
+    },
+    {
+     "key": "C",
+     "text": "Assessing him for signs of malabsorption"
+    },
+    {
+     "key": "D",
+     "text": "Deciding whether he needs vitamin replacement"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Checking a tray against an order may go to an aide; teaching, assessing malabsorption and deciding on replacement need the nurse or an order.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "teaching is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "assessment is a nursing role"
+    },
+    {
+     "key": "D",
+     "rationale": "replacement needs judgment and an order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.810",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Malabsorption 1: celiac disease and lactose intolerance",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0487",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 60, has malabsorption after bowel surgery and started a diet plan with supplements. Which finding best shows it is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "More fatty stools than before"
+    },
+    {
+     "key": "B",
+     "text": "Weight loss of 2 kg this week"
+    },
+    {
+     "key": "C",
+     "text": "Fewer loose stools and a stable weight"
+    },
+    {
+     "key": "D",
+     "text": "New bloating after meals"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Improved absorption shows as less diarrhoea and fatty stools and a stable weight; worsening stools, weight loss and bloating show it is not working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more fatty stools show worse absorption"
+    },
+    {
+     "key": "B",
+     "rationale": "weight loss shows poor absorption"
+    },
+    {
+     "key": "D",
+     "rationale": "new bloating is a malabsorption sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.787",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Malabsorption 2: short bowel and after stomach or bowel surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0490",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Javier, 45, had stomach surgery and develops cramps, sweating and diarrhoea right after a large sweet meal. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him another sweet drink to raise his sugar"
+    },
+    {
+     "key": "B",
+     "text": "Have him lie down and assess him, then review his meal pattern"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to eat a larger meal next time"
+    },
+    {
+     "key": "D",
+     "text": "Walk him quickly around the ward"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Dumping syndrome after stomach surgery causes nausea, cramps and diarrhoea as food passes too fast; the nurse assesses and teaches diet changes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more sweet food worsens dumping"
+    },
+    {
+     "key": "C",
+     "rationale": "larger meals worsen dumping"
+    },
+    {
+     "key": "D",
+     "rationale": "walking quickly is not the first step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.1418",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Malabsorption 2: short bowel and after stomach or bowel surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0507",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which protein triggers the damage in celiac disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lactose"
+    },
+    {
+     "key": "B",
+     "text": "Casein"
+    },
+    {
+     "key": "C",
+     "text": "Gluten"
+    },
+    {
+     "key": "D",
+     "text": "Albumin"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Celiac disease is an autoimmune disorder triggered by gluten, a protein in wheat, barley and rye.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lactose is a milk sugar"
+    },
+    {
+     "key": "B",
+     "rationale": "casein is a milk protein, not the trigger"
+    },
+    {
+     "key": "D",
+     "rationale": "albumin is a blood protein"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.809",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Malabsorption 1: celiac disease and lactose intolerance",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0683",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a busy medical floor, Mrs. Reyes, 58, is being treated for malabsorption. What part of her care can a nursing aide do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Recording the number and type of her stools"
+    },
+    {
+     "key": "B",
+     "text": "Assessing her for signs of vitamin deficiency"
+    },
+    {
+     "key": "C",
+     "text": "Teaching her about her supplements"
+    },
+    {
+     "key": "D",
+     "text": "Deciding whether her stool changes need a report"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Recording stool counts may go to an aide; assessment, teaching and judging changes need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "assessment is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching is a nursing role"
+    },
+    {
+     "key": "D",
+     "rationale": "judging changes needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.787",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Malabsorption 2: short bowel and after stomach or bowel surgery",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

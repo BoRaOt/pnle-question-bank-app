@@ -1,0 +1,330 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-II-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0087",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which best explains charting by exception?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only abnormal findings are written out in detail"
+    },
+    {
+     "key": "B",
+     "text": "Every finding is written in full each shift"
+    },
+    {
+     "key": "C",
+     "text": "Notes are organised by subjective and objective data"
+    },
+    {
+     "key": "D",
+     "text": "Only discharge details are recorded"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Charting by exception uses a list of normal findings; nurses confirm normal findings and write brief notes only for abnormal findings or communication.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is narrative charting"
+    },
+    {
+     "key": "C",
+     "rationale": "that is SOAPIE"
+    },
+    {
+     "key": "D",
+     "rationale": "that is a discharge summary"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Methods of charting in mental health settings",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0188",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana uses a DAR note for Rosa, 40, who was anxious. Which entry belongs in the \"R\" section?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Anxiety related to new admission.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Breathing slowed and she said she felt calmer.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Pulse 110, hands trembling.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Taught slow breathing for 10 minutes.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "In a DAR note, D is data from assessment, A is the nursing action and R is the client's response, showing whether the care worked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is an assessment label"
+    },
+    {
+     "key": "C",
+     "rationale": "this is data"
+    },
+    {
+     "key": "D",
+     "rationale": "this is action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Methods of charting in mental health settings",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0289",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy is writing a SOAPIE note on Mang Leo, 60, on a medical ward in Iloilo. She records his blood pressure, pulse and that he was pacing the hall. Which part of the note holds these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plan"
+    },
+    {
+     "key": "B",
+     "text": "Subjective"
+    },
+    {
+     "key": "C",
+     "text": "Objective"
+    },
+    {
+     "key": "D",
+     "text": "Interventions"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In SOAPIE, the objective section holds observable and measurable data such as vital signs and examination findings, while the subjective section holds what the client said.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is the plan of care"
+    },
+    {
+     "key": "B",
+     "rationale": "these are not his own words"
+    },
+    {
+     "key": "D",
+     "rationale": "these are actions taken"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Methods of charting in mental health settings",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0599",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A note reads: \"D: Pacing, clenched fists. A: Offered quiet room. R: Sat down and talked.\" How should the nurse interpret this format?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A discharge summary"
+    },
+    {
+     "key": "B",
+     "text": "A focused DAR note"
+    },
+    {
+     "key": "C",
+     "text": "A SOAPIE note"
+    },
+    {
+     "key": "D",
+     "text": "Charting by exception alone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Focused DAR notes are brief progress notes, each on one client problem, organised as data, action and response.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a progress note"
+    },
+    {
+     "key": "C",
+     "rationale": "it lacks those six parts"
+    },
+    {
+     "key": "D",
+     "rationale": "DAR notes are often used with it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Methods of charting in mental health settings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0602",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the \"E\" stand for in a SOAPIE note?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explanation"
+    },
+    {
+     "key": "B",
+     "text": "Examination"
+    },
+    {
+     "key": "C",
+     "text": "Evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Emergency"
+    }
+   ],
+   "answer": "C",
+   "rationale": "SOAPIE stands for subjective, objective, assessment, plan, interventions and evaluation; evaluation describes the response and whether outcomes were met.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the term"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the term"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the term"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Methods of charting in mental health settings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0621",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which type of note chronicles findings and nursing activities through the whole shift?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A narrative note"
+    },
+    {
+     "key": "B",
+     "text": "A discharge summary"
+    },
+    {
+     "key": "C",
+     "text": "Charting by exception"
+    },
+    {
+     "key": "D",
+     "text": "A DAR note"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Narrative notes are progress notes that chronicle assessment findings and nursing activities that occurred throughout the shift or visit.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is written at discharge"
+    },
+    {
+     "key": "C",
+     "rationale": "it records exceptions only"
+    },
+    {
+     "key": "D",
+     "rationale": "it focuses on one problem"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Methods of charting in mental health settings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

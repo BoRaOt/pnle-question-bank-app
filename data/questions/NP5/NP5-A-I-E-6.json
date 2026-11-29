@@ -1,0 +1,438 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-E-6",
+ "questions": [
+  {
+   "id": "Q-NP5-0015",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Trixie, 18, with bulimia nervosa, has just finished lunch on the eating disorder unit and asks to use the bathroom. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let her go to the bathroom alone to respect her privacy"
+    },
+    {
+     "key": "B",
+     "text": "Weigh her right away to check the meal"
+    },
+    {
+     "key": "C",
+     "text": "Keep watching her for about an hour"
+    },
+    {
+     "key": "D",
+     "text": "Give her a laxative to settle her stomach"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Staff watch clients at meals so food is not hidden or thrown out, and keep watching for at least an hour after eating so purging does not occur.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she may purge unobserved"
+    },
+    {
+     "key": "B",
+     "rationale": "weighing is not the immediate need"
+    },
+    {
+     "key": "D",
+     "rationale": "laxatives are misused in bulimia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.335",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care in eating disorders: weight, meals, trust",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0112",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-6",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What weight do most people with bulimia nervosa have?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Very low weight below the normal range"
+    },
+    {
+     "key": "B",
+     "text": "Normal weight or overweight"
+    },
+    {
+     "key": "C",
+     "text": "Low weight with lanugo"
+    },
+    {
+     "key": "D",
+     "text": "Weight that changes only after meals"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Most people with bulimia are of normal weight or overweight, which makes the disorder harder to detect than anorexia, though it still carries serious medical complications.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "low weight is typical of anorexia"
+    },
+    {
+     "key": "C",
+     "rationale": "this fits anorexia"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not a pattern described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.688",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bulimia nervosa and binge eating",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0119",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ella, 17, with anorexia nervosa, is admitted with very low weight. The team plans refeeding. The nurse has given her first small meal. What is the next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Serve large meals three times a day to restore her weight quickly"
+    },
+    {
+     "key": "B",
+     "text": "Watch closely for heart rhythm changes"
+    },
+    {
+     "key": "C",
+     "text": "Start tube feeding at once for faster results"
+    },
+    {
+     "key": "D",
+     "text": "Leave her alone during meals to reduce stress"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Refeeding is done with slow, measured meals, snacks and drinks, close watching and emotional support; nurses watch for refeeding syndrome and cardiac arrhythmias.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "refeeding uses slow, measured meals"
+    },
+    {
+     "key": "C",
+     "rationale": "enteral feeding is not the first effort"
+    },
+    {
+     "key": "D",
+     "rationale": "meals need observation and support"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.681, p.682",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anorexia nervosa",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0347",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bianca, 16, with anorexia nervosa, has gained some weight on the ward. She tells the nurse she feels fat and wants to die. The nurse has stayed with her. What is the next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess her for suicidal thoughts"
+    },
+    {
+     "key": "B",
+     "text": "Reassure her she looks thin enough"
+    },
+    {
+     "key": "C",
+     "text": "Reduce her meals so she feels better"
+    },
+    {
+     "key": "D",
+     "text": "Change the subject to her school work"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Suicide risk is high in clients with anorexia nervosa, so nurses must assess for suicidal ideation, especially when a client speaks of wanting to die.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this does not address the suicide risk"
+    },
+    {
+     "key": "C",
+     "rationale": "this undoes refeeding"
+    },
+    {
+     "key": "D",
+     "rationale": "avoiding the statement ignores risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.682",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anorexia nervosa",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0348",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-6",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which describes bulimia nervosa?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Binge eating without purging or other acts to prevent weight gain"
+    },
+    {
+     "key": "B",
+     "text": "Bingeing followed by purging or similar acts"
+    },
+    {
+     "key": "C",
+     "text": "Eating non-food items such as soil or paper"
+    },
+    {
+     "key": "D",
+     "text": "Severe food restriction from fear of gaining weight"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Bulimia nervosa is recurrent binge eating followed by behaviours to prevent weight gain such as purging; it occurs most often in adolescent females.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is binge-eating disorder"
+    },
+    {
+     "key": "C",
+     "rationale": "that is pica"
+    },
+    {
+     "key": "D",
+     "rationale": "that is anorexia nervosa"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.685",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bulimia nervosa and binge eating",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0349",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gwen leads a meal group on an eating disorder unit in Manila. Which teaching point fits the mealtime plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let clients eat alone in their rooms"
+    },
+    {
+     "key": "B",
+     "text": "Praise clients for eating less than their plan"
+    },
+    {
+     "key": "C",
+     "text": "Discuss calorie counts during each meal"
+    },
+    {
+     "key": "D",
+     "text": "Keep talk off food and exercise"
+    }
+   ],
+   "answer": "D",
+   "rationale": "On an eating disorder unit, the social nature of eating is stressed and mealtime conversation avoids the topics of eating and exercise, with clients observed during meals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "meals are social and observed"
+    },
+    {
+     "key": "B",
+     "rationale": "this rewards restriction"
+    },
+    {
+     "key": "C",
+     "rationale": "talk should avoid food and exercise"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.335",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Nursing care in eating disorders: weight, meals, trust",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0350",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mae, 19, admitted for an eating disorder, is found to be misusing laxatives and diuretics. Her lab results show low potassium and she has palpitations. Which is the nurse's priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Monitor her electrolytes and heart rhythm"
+    },
+    {
+     "key": "B",
+     "text": "Weigh her twice a day before meals"
+    },
+    {
+     "key": "C",
+     "text": "Increase her laxative dose under supervision"
+    },
+    {
+     "key": "D",
+     "text": "Focus first on her body image beliefs"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Purging by vomiting or misuse of laxatives and diuretics can cause low sodium and potassium with palpitations; the care plan gives daily labs and electrolyte replacement because of arrhythmia risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "weight is not the immediate danger"
+    },
+    {
+     "key": "C",
+     "rationale": "laxatives worsen the electrolyte loss"
+    },
+    {
+     "key": "D",
+     "rationale": "physical risk comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.678, p.687",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anorexia nervosa",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0364",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-6",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is lanugo in a client with anorexia nervosa?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Calluses on the knuckles from inducing vomiting"
+    },
+    {
+     "key": "B",
+     "text": "Thinning of tooth enamel from repeated vomiting"
+    },
+    {
+     "key": "C",
+     "text": "Fine, soft body hair"
+    },
+    {
+     "key": "D",
+     "text": "Swelling of the salivary glands"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Lanugo is soft, fine hair, like that on newborns, found on the skin of some clients with anorexia; it grows as the body tries to conserve heat during starvation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a purging sign"
+    },
+    {
+     "key": "B",
+     "rationale": "that is a dental sign of purging"
+    },
+    {
+     "key": "D",
+     "rationale": "that is linked to repeated vomiting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.679",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anorexia nervosa",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-C-4",
+ "questions": [
+  {
+   "id": "Q-NP5-0164",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dante Ramos, 47, in acute liver failure, starts oozing blood from old needle sites and his gums. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record it as expected and continue routine care"
+    },
+    {
+     "key": "B",
+     "text": "Report it now as a possible clotting disorder"
+    },
+    {
+     "key": "C",
+     "text": "Lower the head of the bed flat to help blood flow"
+    },
+    {
+     "key": "D",
+     "text": "Apply lotion to the sites and recheck at the next shift"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In acute liver failure, bleeding from venipuncture sites followed by oozing from every site may point to a clotting disorder such as disseminated intravascular coagulation, so the nurse reports it promptly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it may signal a serious problem"
+    },
+    {
+     "key": "C",
+     "rationale": "the head is kept elevated"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs urgent reporting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute liver failure",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0683",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lorna Diaz, 50, has liver failure and her family asks why the head of her bed stays raised. What is the best explanation from the nurse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It makes the liver heal faster by gravity"
+    },
+    {
+     "key": "B",
+     "text": "It is only for comfort and can be lowered whenever she likes"
+    },
+    {
+     "key": "C",
+     "text": "It aids drainage from the head and lowers choking risk at meals"
+    },
+    {
+     "key": "D",
+     "text": "It keeps her awake so that she does not become confused"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Keeping the head of the bed elevated helps venous drainage from the head, which lowers intracranial pressure, and also helps prevent aspiration during meals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it does not heal the liver"
+    },
+    {
+     "key": "B",
+     "rationale": "it has safety purposes"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not prevent confusion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute liver failure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0703",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which laboratory finding points to hepatic encephalopathy in a person with liver failure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A low blood ammonia level"
+    },
+    {
+     "key": "B",
+     "text": "A raised serum albumin level"
+    },
+    {
+     "key": "C",
+     "text": "A shortened prothrombin time"
+    },
+    {
+     "key": "D",
+     "text": "A raised blood ammonia level"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In liver disease, raised blood ammonia levels may indicate hepatic encephalopathy, and a decline in mental status with rising ammonia is an important cue.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ammonia rises in this condition"
+    },
+    {
+     "key": "B",
+     "rationale": "albumin usually falls in liver disease"
+    },
+    {
+     "key": "C",
+     "rationale": "prothrombin time lengthens"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.823",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute liver failure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

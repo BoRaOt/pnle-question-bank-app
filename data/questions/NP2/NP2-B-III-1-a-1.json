@@ -1,0 +1,846 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-a-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0076",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A baby is called preterm when born before which week of pregnancy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Before 34 weeks"
+    },
+    {
+     "key": "B",
+     "text": "Before 37 weeks"
+    },
+    {
+     "key": "C",
+     "text": "Before 38 weeks"
+    },
+    {
+     "key": "D",
+     "text": "Before 40 weeks"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Preterm means born before 37 completed weeks of gestation; term runs from 37 to 41 weeks and 6 days.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "34 weeks marks the end of moderate prematurity"
+    },
+    {
+     "key": "C",
+     "rationale": "babies born at 37 weeks are already term"
+    },
+    {
+     "key": "D",
+     "rationale": "40 weeks is the usual due date, not the cut-off"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.8",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1145",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Which newborns are at risk? Classifying by weeks and by weight",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0077",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A preterm baby develops respiratory distress syndrome. What is missing in the immature lungs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Surfactant"
+    },
+    {
+     "key": "B",
+     "text": "Brown fat"
+    },
+    {
+     "key": "C",
+     "text": "Glycogen"
+    },
+    {
+     "key": "D",
+     "text": "Meconium"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Respiratory distress syndrome comes from too little lung surfactant, in amount and quality, when the lungs are born immature.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "brown fat matters for keeping warm"
+    },
+    {
+     "key": "C",
+     "rationale": "glycogen matters for warmth and blood sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "meconium is not part of normal lungs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1147, p.1145",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The premature baby 1: why early birth is dangerous",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0078",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A low-birth-weight baby is given expressed breast milk by cup and spoon. Why?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She cannot yet suckle well enough at the breast"
+    },
+    {
+     "key": "B",
+     "text": "Milk given by cup is richer than milk taken at the breast"
+    },
+    {
+     "key": "C",
+     "text": "Cups prevent all feeding problems in small babies"
+    },
+    {
+     "key": "D",
+     "text": "Breastfeeding is not allowed for small babies"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Babies who cannot breastfeed are given expressed milk by cup and spoon; cup feeds are reduced as she sucks well at the breast.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the milk is the same"
+    },
+    {
+     "key": "C",
+     "rationale": "cups do not prevent all problems"
+    },
+    {
+     "key": "D",
+     "rationale": "babies who can suckle are breastfed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.84",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The premature baby 2: nursing care, feeding and warmth",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0088",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Baby Rey, 3 hours old, was treated for low blood sugar with feeding and glucose per protocol in a lying-in clinic. Which finding shows the treatment worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby is now floppy and sleeping deeply"
+    },
+    {
+     "key": "B",
+     "text": "The baby's temperature has dropped below normal"
+    },
+    {
+     "key": "C",
+     "text": "The jitteriness has stopped and the repeat sugar test is normal"
+    },
+    {
+     "key": "D",
+     "text": "The baby is breathing fast but feeding"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Treatment works when signs such as jitteriness resolve and repeat glucose testing is in the normal range.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "floppiness and lethargy are signs of low sugar"
+    },
+    {
+     "key": "B",
+     "rationale": "hypothermia is a sign of low sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "fast breathing is a new problem"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1084, p.1083",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breathing trouble and low blood sugar in newborns",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0369",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A baby born at 39 weeks weighs 2.3 kg. Why can he be called both term and low birth weight?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A baby under 2.5 kg is counted as preterm whatever the weeks"
+    },
+    {
+     "key": "B",
+     "text": "Low birth weight is a label used for preterm babies"
+    },
+    {
+     "key": "C",
+     "text": "Term depends on weeks, while low birth weight depends on weight alone"
+    },
+    {
+     "key": "D",
+     "text": "Term babies are classed by their weight for age"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Term is defined by gestational age (37 to 41 6/7 weeks) and low birth weight by weight alone (below 2.5 kg), so one baby can be both.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weeks, not weight, define term"
+    },
+    {
+     "key": "B",
+     "rationale": "a term baby can still weigh under 2.5 kg"
+    },
+    {
+     "key": "D",
+     "rationale": "weight-for-age classes are SGA, AGA and LGA"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Which newborns are at risk? Classifying by weeks and by weight",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0370",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A baby girl is born at 32 weeks in a district hospital. She is breathing and her skin feels cool. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bathe her in warm water to remove the vernix"
+    },
+    {
+     "key": "B",
+     "text": "Weigh and measure her before anything else"
+    },
+    {
+     "key": "C",
+     "text": "Give a formula feed to warm her"
+    },
+    {
+     "key": "D",
+     "text": "Place her skin-to-skin on her mother and cover them"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Preterm babies lose heat easily; immediate kangaroo care, skin-to-skin and covered, keeps her warm. Routine weighing is postponed and bathing is delayed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bathing a small baby causes heat loss"
+    },
+    {
+     "key": "B",
+     "rationale": "routine measures are postponed"
+    },
+    {
+     "key": "C",
+     "rationale": "feeding does not replace warmth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.25",
+     "origin": "who"
+    },
+    {
+     "name": "Early Essential Newborn Care, WHO, 2022",
+     "page": "p.44",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1146",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The premature baby 1: why early birth is dangerous",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0371",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Baby Mira, born at 34 weeks and weighing 1.8 kg, sucks well. Which feeding plan should the nurse make with her mother?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give preterm formula until she reaches 2.5 kg"
+    },
+    {
+     "key": "B",
+     "text": "Breastfeed from the first day using mother's own milk"
+    },
+    {
+     "key": "C",
+     "text": "Wait three days before the first feed"
+    },
+    {
+     "key": "D",
+     "text": "Feed by gastric tube even though she sucks well"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Preterm and LBW babies are fed as early as possible from the first day; those who can breastfeed are put to the breast, with mother's own milk preferred.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "formula is only if no human milk is available"
+    },
+    {
+     "key": "C",
+     "rationale": "feeding starts on the first day"
+    },
+    {
+     "key": "D",
+     "rationale": "tube feeding is for babies who cannot suck or cup-feed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.11",
+     "origin": "who"
+    },
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.84",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The premature baby 2: nursing care, feeding and warmth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0373",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rose has placed her 1.7-kg son upright on her bare chest between her breasts for kangaroo care. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dress him in a shirt, cap and socks before covering them both"
+    },
+    {
+     "key": "B",
+     "text": "Lay him flat on his back across her lap to rest"
+    },
+    {
+     "key": "C",
+     "text": "Turn his face straight into her chest so he feels secure"
+    },
+    {
+     "key": "D",
+     "text": "Secure him to her chest with a cloth that keeps his airway clear"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The baby is tied firmly to the mother's chest with a binder that keeps the airway open, head turned to one side, then both are covered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he wears only a nappy, hat and socks"
+    },
+    {
+     "key": "B",
+     "rationale": "KMC keeps him upright on her chest"
+    },
+    {
+     "key": "C",
+     "rationale": "the head is turned to one side for the airway"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.25",
+     "origin": "who"
+    },
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.83",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Kangaroo mother care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0385",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 2-hour-old has grunting, flaring nostrils and severe chest in-drawing, with blue lips. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Offer a breastfeed to calm the baby"
+    },
+    {
+     "key": "B",
+     "text": "Open the airway and give oxygen by nasal prongs"
+    },
+    {
+     "key": "C",
+     "text": "Wait and recount the breathing in an hour"
+    },
+    {
+     "key": "D",
+     "text": "Bathe the baby to stimulate breathing"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For a newborn in severe distress or cyanosed, the airway is opened and oxygen given by nasal prongs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "feeding is unsafe with severe distress"
+    },
+    {
+     "key": "C",
+     "rationale": "danger signs cannot wait"
+    },
+    {
+     "key": "D",
+     "rationale": "bathing adds cold stress"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.77",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Breathing trouble and low blood sugar in newborns",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0386",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A baby is born limp and not breathing after drying in a birthing clinic. Which plan of steps is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hold the baby upside down by the feet and slap the back firmly"
+    },
+    {
+     "key": "B",
+     "text": "Give oxygen by face and wait for crying"
+    },
+    {
+     "key": "C",
+     "text": "Call for help, clamp the cord, move to a warm surface and ventilate"
+    },
+    {
+     "key": "D",
+     "text": "Bathe the baby in warm water to stimulate"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If the newborn is not breathing after drying, call for help, clamp and cut the cord, transfer to a warm firm surface and start ventilation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "slapping is not needed and wastes time"
+    },
+    {
+     "key": "B",
+     "rationale": "passive oxygen does not replace ventilation"
+    },
+    {
+     "key": "D",
+     "rationale": "bathing does not start breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Early Essential Newborn Care, WHO, 2022",
+     "page": "p.44",
+     "origin": "who"
+    },
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.72",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Helping a baby who does not breathe at birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0389",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A newborn weighs 1.4 kg at birth. Which weight class is she in?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low birth weight"
+    },
+    {
+     "key": "B",
+     "text": "Very low birth weight"
+    },
+    {
+     "key": "C",
+     "text": "Extremely low birth weight"
+    },
+    {
+     "key": "D",
+     "text": "Appropriate for gestational age"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Low birth weight is below 2.5 kg, very low birth weight below 1.5 kg and extremely low birth weight below 1 kg, so 1.4 kg is very low birth weight.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that class is 1.5 to under 2.5 kg"
+    },
+    {
+     "key": "C",
+     "rationale": "that class is below 1 kg"
+    },
+    {
+     "key": "D",
+     "rationale": "that class is by percentile for age, not by kilograms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Which newborns are at risk? Classifying by weeks and by weight",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0390",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In a preterm baby, breathing that stops for 15 to 20 seconds or more because breathing control is immature is called what?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Periodic breathing"
+    },
+    {
+     "key": "B",
+     "text": "Apnoea of prematurity"
+    },
+    {
+     "key": "C",
+     "text": "Respiratory distress syndrome"
+    },
+    {
+     "key": "D",
+     "text": "Meconium aspiration syndrome"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Apnoea of prematurity is a stop in breathing of 15 to 20 seconds or more, shorter if with a slow heart rate or low oxygen.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "periodic breathing has shorter pauses and is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "RDS is a surfactant problem with fast breathing"
+    },
+    {
+     "key": "D",
+     "rationale": "MAS follows meconium-stained fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1147",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The premature baby 1: why early birth is dangerous",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0391",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A student nurse asks why oxygen for a sick newborn is adjusted with a pulse oximeter. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oxygen is given to every sick newborn until the day of discharge"
+    },
+    {
+     "key": "B",
+     "text": "Oxygen flow is set as high as the flow meter allows"
+    },
+    {
+     "key": "C",
+     "text": "Oxygen is continued until the baby has grown and gained weight"
+    },
+    {
+     "key": "D",
+     "text": "Oxygen is started at 90% or below and adjusted to keep it above 90%"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Oxygen is given if saturation is 90% or less and flow is regulated to keep it above 90%; it is stopped once the baby keeps above 90% in room air.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "only babies with low saturation get oxygen"
+    },
+    {
+     "key": "B",
+     "rationale": "flow is titrated, not maximised"
+    },
+    {
+     "key": "C",
+     "rationale": "it is stopped once the baby holds above 90% in air"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.82",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The premature baby 2: nursing care, feeding and warmth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0392",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A 1.6-kg baby has been in kangaroo care for a day. Which finding shows the care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cool, pale feet with a core temperature of about 35 °C"
+    },
+    {
+     "key": "B",
+     "text": "Core temperature of 36 to 37 °C with warm, pink feet"
+    },
+    {
+     "key": "C",
+     "text": "Sleeping in an open cot most of the day"
+    },
+    {
+     "key": "D",
+     "text": "Fewer breastfeeds because he sleeps longer"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In kangaroo care the aim is a core temperature of 36 to 37 °C with warm, pink feet, and frequent breastfeeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "35 °C is too cold"
+    },
+    {
+     "key": "C",
+     "rationale": "KMC keeps him on the mother, not in a cot"
+    },
+    {
+     "key": "D",
+     "rationale": "frequent breastfeeding is encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.83",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Kangaroo mother care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0837",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A preterm infant in the special care unit has repeated episodes of apnoea. Which medicine does WHO recommend to treat this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Surfactant"
+    },
+    {
+     "key": "B",
+     "text": "Phenobarbital"
+    },
+    {
+     "key": "C",
+     "text": "Caffeine"
+    },
+    {
+     "key": "D",
+     "text": "Ampicillin"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO recommends caffeine for the treatment of apnoea in preterm infants.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "surfactant treats RDS"
+    },
+    {
+     "key": "B",
+     "rationale": "phenobarbital treats convulsions"
+    },
+    {
+     "key": "D",
+     "rationale": "ampicillin treats infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.12",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The premature baby 1: why early birth is dangerous",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

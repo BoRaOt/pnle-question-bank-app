@@ -1,0 +1,934 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-C-1-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0032",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the medical term for a low blood sodium level?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hyponatremia"
+    },
+    {
+     "key": "B",
+     "text": "Hypernatremia"
+    },
+    {
+     "key": "C",
+     "text": "Hypokalemia"
+    },
+    {
+     "key": "D",
+     "text": "Hypocalcemia"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hyponatremia means a decreased blood sodium level; hypernatremia means an elevated level.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is high sodium"
+    },
+    {
+     "key": "C",
+     "rationale": "that is low potassium"
+    },
+    {
+     "key": "D",
+     "rationale": "that is low calcium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low sodium",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0131",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "By which route must potassium never be given?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oral tablet"
+    },
+    {
+     "key": "B",
+     "text": "Slow IV infusion by pump"
+    },
+    {
+     "key": "C",
+     "text": "Mixed in IV fluids"
+    },
+    {
+     "key": "D",
+     "text": "IV push"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Potassium must never be given by IV push because it can immediately stop the heart; it is given orally or slowly in IV fluids by pump.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "oral potassium is used"
+    },
+    {
+     "key": "B",
+     "rationale": "this is the safe way"
+    },
+    {
+     "key": "C",
+     "rationale": "potassium is given in fluids"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.509",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Giving potassium safely",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0137",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Basa, 65, has kidney failure and high potassium. He says he loves bananas, oranges and tomatoes. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat more of them to protect his heart"
+    },
+    {
+     "key": "B",
+     "text": "Eat them only at night"
+    },
+    {
+     "key": "C",
+     "text": "Replace them with salt substitutes"
+    },
+    {
+     "key": "D",
+     "text": "Limit these high-potassium foods"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Kidney failure can cause hyperkalemia; mild cases are helped by lowering potassium in the diet, and bananas, oranges and tomatoes are potassium sources.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they raise potassium"
+    },
+    {
+     "key": "B",
+     "rationale": "timing does not help"
+    },
+    {
+     "key": "C",
+     "rationale": "many substitutes contain potassium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.510, p.509",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "High potassium",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0143",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Domingo, 58, takes a potassium-wasting diuretic and now feels weak, with a thready pulse and an irregular rhythm. Her potassium is low. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Place her on a cardiac monitor and report"
+    },
+    {
+     "key": "B",
+     "text": "Give her a banana and recheck tomorrow"
+    },
+    {
+     "key": "C",
+     "text": "Give an extra diuretic dose this morning"
+    },
+    {
+     "key": "D",
+     "text": "Encourage her to walk to build strength"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hypokalemia causes weakness, arrhythmias, lethargy and a thready pulse; patients are placed on continuous telemetry to detect dangerous rhythm changes.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the rhythm change needs action now"
+    },
+    {
+     "key": "C",
+     "rationale": "this lowers potassium more"
+    },
+    {
+     "key": "D",
+     "rationale": "weakness is from low potassium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.510",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.326",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low potassium",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0149",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a medical ward, Nurse Joel is handed the morning lab results for his group with sodium problems. Whose bedside comes first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with high sodium asking for water"
+    },
+    {
+     "key": "B",
+     "text": "A man with low sodium and a mild headache"
+    },
+    {
+     "key": "C",
+     "text": "A man with high sodium who is now having a seizure"
+    },
+    {
+     "key": "D",
+     "text": "A woman whose sodium is back to normal"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypernatremia can cause confusion, lethargy and even seizures as brain cells shrink; a seizing patient is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "thirst is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "she is improving now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "High sodium",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0235",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How can a marathon runner who drinks only plain water develop low sodium?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too much water without salts dilutes the blood"
+    },
+    {
+     "key": "B",
+     "text": "Running raises the sodium too high"
+    },
+    {
+     "key": "C",
+     "text": "Water forces the sodium into the bones"
+    },
+    {
+     "key": "D",
+     "text": "The heart stores sodium during exercise"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Excess water intake, or too much hypotonic IV fluid, can cause hyponatremia, as when a runner rehydrates only with water.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the sodium falls"
+    },
+    {
+     "key": "C",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "D",
+     "rationale": "not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low sodium",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0424",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A patient's sodium is well below normal and she has a new headache. What explains the headache?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Water leaves the brain cells and they shrink"
+    },
+    {
+     "key": "B",
+     "text": "Low sodium raises the blood sugar"
+    },
+    {
+     "key": "C",
+     "text": "Low sodium blocks blood flow to the brain"
+    },
+    {
+     "key": "D",
+     "text": "Water moves into the brain cells and they swell"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In hyponatremia, water moves into the brain cells and they swell, causing headache, confusion, seizures and coma.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is high sodium"
+    },
+    {
+     "key": "B",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "C",
+     "rationale": "not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low sodium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0425",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Pilar, 85, has been vomiting and has had little to drink for two days. She is irritable, very thirsty and her tongue is dry and sticky. What should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs that fit low sodium from water excess"
+    },
+    {
+     "key": "B",
+     "text": "Signs that fit high sodium from water loss"
+    },
+    {
+     "key": "C",
+     "text": "Signs of a urinary infection"
+    },
+    {
+     "key": "D",
+     "text": "Signs of normal ageing"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hypernatremia is usually caused by water loss from poor intake, vomiting or diarrhoea; signs include severe thirst, sticky mucous membranes and irritability.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the picture is water loss"
+    },
+    {
+     "key": "C",
+     "rationale": "not the picture"
+    },
+    {
+     "key": "D",
+     "rationale": "these are warning signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "High sodium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0427",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Romy, 60, has low potassium and a new order for oral potassium tablets. What should the nurse teach him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take it on an empty stomach with no water"
+    },
+    {
+     "key": "B",
+     "text": "Chew the tablet so it acts fast"
+    },
+    {
+     "key": "C",
+     "text": "Take a double dose if he misses one"
+    },
+    {
+     "key": "D",
+     "text": "Take each tablet with a large glass of water"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With oral potassium, the nurse encourages a large glass of water to help absorption and prevent gastrointestinal upset.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "water helps absorption and prevents GI upset"
+    },
+    {
+     "key": "B",
+     "rationale": "not the advice"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.326",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low potassium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0428",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is IV calcium gluconate sometimes given in severe high potassium?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To protect the heart muscle for a short time"
+    },
+    {
+     "key": "B",
+     "text": "To remove potassium through the stool"
+    },
+    {
+     "key": "C",
+     "text": "To push potassium into the cells"
+    },
+    {
+     "key": "D",
+     "text": "To raise the blood sugar"
+    }
+   ],
+   "answer": "A",
+   "rationale": "IV calcium gluconate helps stop excess potassium from affecting the heart muscle; it wears off quickly but gives time for other treatments.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is Kayexalate"
+    },
+    {
+     "key": "C",
+     "rationale": "that is insulin"
+    },
+    {
+     "key": "D",
+     "rationale": "that is dextrose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.510",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "High potassium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0429",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How is IV potassium given safely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fast in one minute to save time"
+    },
+    {
+     "key": "B",
+     "text": "Slowly over several hours by IV pump"
+    },
+    {
+     "key": "C",
+     "text": "By gravity drip without a pump"
+    },
+    {
+     "key": "D",
+     "text": "By IV push through a central line"
+    }
+   ],
+   "answer": "B",
+   "rationale": "IV potassium should always be given slowly over several hours by IV pump, because too much or too fast can cause life-threatening dysrhythmias.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too fast can cause dysrhythmias"
+    },
+    {
+     "key": "C",
+     "rationale": "a pump is used"
+    },
+    {
+     "key": "D",
+     "rationale": "push is never used"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.326",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Giving potassium safely",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0430",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mila, 45, has had severe vomiting and diarrhoea for three days. She now has muscle weakness and her pulse is irregular. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage her to rest and recheck later"
+    },
+    {
+     "key": "B",
+     "text": "Give her plain water and nothing more"
+    },
+    {
+     "key": "C",
+     "text": "Report possible low potassium; check the heart"
+    },
+    {
+     "key": "D",
+     "text": "Give her an antacid for the stomach"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Vomiting and diarrhoea are causes of hypokalemia, which causes weakness and arrhythmias; potassium imbalance can cause lethal rhythms, so heart function is monitored closely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rhythm changes need action"
+    },
+    {
+     "key": "B",
+     "rationale": "not the key action"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause of the rhythm"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.510",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.326",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low potassium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0437",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A lab panel for Mr. Reyes, 60, with renal failure shows a high magnesium and a slow heart rate. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is not eating enough magnesium"
+    },
+    {
+     "key": "B",
+     "text": "Kidney failure is limiting magnesium removal"
+    },
+    {
+     "key": "C",
+     "text": "The diuretic has lowered his magnesium"
+    },
+    {
+     "key": "D",
+     "text": "This is expected and needs no action"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hypermagnesemia usually comes from renal failure, extra magnesium or magnesium laxatives or antacids, and causes bradycardia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the level is high"
+    },
+    {
+     "key": "C",
+     "rationale": "it is high"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a danger sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.512",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading the electrolyte panel",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0446",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Chua, 70, had hyponatremia from too much hypotonic IV fluid. The fluid was stopped and her water intake limited. Which finding shows the treatment is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She now has a seizure"
+    },
+    {
+     "key": "B",
+     "text": "She is more drowsy than yesterday"
+    },
+    {
+     "key": "C",
+     "text": "She asks for more plain water"
+    },
+    {
+     "key": "D",
+     "text": "Her headache and confusion have cleared"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Treatment of hyponatremia often means limiting water or stopping hypotonic fluids; resolving headache and confusion shows improvement.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "seizures mean worsening"
+    },
+    {
+     "key": "B",
+     "rationale": "drowsiness suggests worsening"
+    },
+    {
+     "key": "C",
+     "rationale": "intake is limited"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low sodium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0447",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Arce, 63, has high sodium after a week of poor fluid intake. What should the nurse do next as ordered?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give 3 percent saline as ordered before"
+    },
+    {
+     "key": "B",
+     "text": "More water and the ordered hypotonic fluid"
+    },
+    {
+     "key": "C",
+     "text": "Restrict all of his fluids for a day"
+    },
+    {
+     "key": "D",
+     "text": "Add some salt to his meals"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Treatment for hypernatremia includes decreasing sodium intake, increasing oral water and rehydrating with a hypotonic IV solution.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is for low sodium"
+    },
+    {
+     "key": "C",
+     "rationale": "he needs water"
+    },
+    {
+     "key": "D",
+     "rationale": "sodium intake is decreased"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.508",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "High sodium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0448",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is potassium often given with loop or thiazide diuretics?",
+   "options": [
+    {
+     "key": "A",
+     "text": "These diuretics raise potassium to unsafe levels"
+    },
+    {
+     "key": "B",
+     "text": "Potassium makes the diuretic act longer"
+    },
+    {
+     "key": "C",
+     "text": "Potassium prevents the diuretic from causing thirst"
+    },
+    {
+     "key": "D",
+     "text": "These diuretics cause potassium to be lost in the urine"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Potassium is poorly conserved and is excreted by the kidneys along with water, so supplements are often needed with loop and thiazide diuretics.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they lower it"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.509",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Low potassium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0770",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why may a patient receiving IV potassium need extra fluids or a central line?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Potassium thickens the blood in the line"
+    },
+    {
+     "key": "B",
+     "text": "Potassium irritates the veins, so it needs diluting"
+    },
+    {
+     "key": "C",
+     "text": "Potassium is given only into arteries"
+    },
+    {
+     "key": "D",
+     "text": "Potassium causes the IV to clot"
+    }
+   ],
+   "answer": "B",
+   "rationale": "IV potassium irritates veins, so fluids may be given with it to dilute it, or a central line placed in a larger vein.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "it is given into veins"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.326",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Giving potassium safely",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

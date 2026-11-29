@@ -1,0 +1,178 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-4-2",
+ "questions": [
+  {
+   "id": "Q-NP2-0282",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother whose brother has haemophilia A asks about her own baby son. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It affects girls and boys equally in every family"
+    },
+    {
+     "key": "B",
+     "text": "It is caught from other children who have bleeding"
+    },
+    {
+     "key": "C",
+     "text": "It passes on the X chromosome, so a carrier mother's sons may have it"
+    },
+    {
+     "key": "D",
+     "text": "Fathers are the parents who pass it on to all of their sons and grandsons"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Haemophilia A and B are X-linked and typically passed from a healthy carrier female to her male offspring.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "girls rarely show the disease"
+    },
+    {
+     "key": "B",
+     "rationale": "it is inherited, not infectious"
+    },
+    {
+     "key": "D",
+     "rationale": "it passes through the mother's X chromosome"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anatomy and Physiology 2e, OpenStax, 2022",
+     "page": "p.774",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1247",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hemophilia",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0439",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A boy's tests show a deficiency of clotting factor IX. Which condition does this point to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Haemophilia A"
+    },
+    {
+     "key": "B",
+     "text": "Haemophilia B"
+    },
+    {
+     "key": "C",
+     "text": "Low platelet count"
+    },
+    {
+     "key": "D",
+     "text": "Leukaemia"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Haemophilia A is factor VIII deficiency; haemophilia B is factor IX deficiency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "haemophilia A is factor VIII"
+    },
+    {
+     "key": "C",
+     "rationale": "platelets are a different problem"
+    },
+    {
+     "key": "D",
+     "rationale": "leukaemia is a marrow cancer"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anatomy and Physiology 2e, OpenStax, 2022",
+     "page": "p.774",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hemophilia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0461",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, a known carrier of haemophilia, is pregnant again. Which plan should the prenatal nurse make?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record the bleeding disorder in her genetic history so risk is assessed"
+    },
+    {
+     "key": "B",
+     "text": "Leave the genetic history out since genes cannot be changed"
+    },
+    {
+     "key": "C",
+     "text": "Tell her that daughters are the children who can be affected"
+    },
+    {
+     "key": "D",
+     "text": "Plan testing for the baby after the first bleeding episode"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The prenatal genetic history documents inherited conditions such as haemophilia so risk can be assessed and planned for.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the history guides planning"
+    },
+    {
+     "key": "C",
+     "rationale": "sons, not daughters, are mainly affected"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting for a bleed is late"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1021",
+     "origin": "us_open"
+    },
+    {
+     "name": "Anatomy and Physiology 2e, OpenStax, 2022",
+     "page": "p.774",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hemophilia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

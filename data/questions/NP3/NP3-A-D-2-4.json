@@ -1,0 +1,389 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-2-4",
+ "questions": [
+  {
+   "id": "Q-NP3-0060",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 52, with rheumatoid arthritis, wakes up with stiff, painful hands that take over an hour to loosen. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to rest her hands in a cast all day"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to exercise hard until the pain stops"
+    },
+    {
+     "key": "C",
+     "text": "Ignore it since stiffness is normal at her age"
+    },
+    {
+     "key": "D",
+     "text": "Assess her pain and joints, then use heat as ordered"
+    }
+   ],
+   "answer": "D",
+   "rationale": "RA causes morning stiffness lasting over 30 minutes; nurses assess pain and use heat or cold therapy and other measures as ordered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the advice"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "it is an RA sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1405, p.1410",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rheumatoid arthritis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0256",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Simeon, 58, woke up at night with a red, hot, swollen big toe that is too painful to touch. He drinks beer every day. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report a likely gout flare for treatment"
+    },
+    {
+     "key": "B",
+     "text": "Massage the toe to ease the swelling"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to walk on it to loosen the joint"
+    },
+    {
+     "key": "D",
+     "text": "Advise more beer to relax"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The DOH guideline suspects gout with rapid onset, often overnight, of severe pain, redness and swelling in the big toe joint; alcohol is a provoking factor.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "rest is better in a flare"
+    },
+    {
+     "key": "D",
+     "rationale": "alcohol provokes flares"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.245",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Gout",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0547",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does rheumatoid arthritis usually affect the joints?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A single joint on one side"
+    },
+    {
+     "key": "B",
+     "text": "The large weight-bearing joints mostly"
+    },
+    {
+     "key": "C",
+     "text": "The joints injured in the past"
+    },
+    {
+     "key": "D",
+     "text": "Both sides, often many joints"
+    }
+   ],
+   "answer": "D",
+   "rationale": "RA is a systemic autoimmune disease of the synovial lining that is bilateral and often involves multiple joints simultaneously.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "RA is bilateral"
+    },
+    {
+     "key": "B",
+     "rationale": "it often affects hands and wrists"
+    },
+    {
+     "key": "C",
+     "rationale": "not the pattern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1405",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rheumatoid arthritis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0548",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are patients with gout advised to limit alcohol?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alcohol cures the joint pain quickly"
+    },
+    {
+     "key": "B",
+     "text": "Daily drinking raises the risk of flares"
+    },
+    {
+     "key": "C",
+     "text": "Alcohol has no link to gout"
+    },
+    {
+     "key": "D",
+     "text": "Alcohol matters for the kidneys alone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH guideline advises limiting alcohol, because more than one to two drinks a day increases the risk of gout flares.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it provokes flares"
+    },
+    {
+     "key": "C",
+     "rationale": "it does in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "it also triggers flares"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.248",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Gout",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0550",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which medicine is a commonly used disease-modifying anti-rheumatic drug?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Methotrexate"
+    },
+    {
+     "key": "B",
+     "text": "Paracetamol"
+    },
+    {
+     "key": "C",
+     "text": "Allopurinol"
+    },
+    {
+     "key": "D",
+     "text": "Salbutamol"
+    }
+   ],
+   "answer": "A",
+   "rationale": "DMARDs such as methotrexate and sulfasalazine slow or alter RA by modifying the immune response.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it relieves pain only"
+    },
+    {
+     "key": "C",
+     "rationale": "it treats gout"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a bronchodilator"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1408",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rheumatoid arthritis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0570",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana and an aide care for patients with arthritis. One with RA uses splints on both wrists. Which task can the aide do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess the skin under the splints for damage"
+    },
+    {
+     "key": "B",
+     "text": "Teach a new exercise program"
+    },
+    {
+     "key": "C",
+     "text": "Decide if the splints are still needed"
+    },
+    {
+     "key": "D",
+     "text": "Help put on the splints as taught"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The nurse reinforces splint use and assesses the skin; aides can reinforce teaching already given but not assess or teach.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "skin assessment is the nurse's"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching is the nurse's task"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1410",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rheumatoid arthritis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0775",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Ramos, 48, with rheumatoid arthritis, reports a flare with swollen, warm joints. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess pain and swelling; give ordered relief"
+    },
+    {
+     "key": "B",
+     "text": "Massage the swollen joints firmly"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to stop her DMARD"
+    },
+    {
+     "key": "D",
+     "text": "Advise hot baths for an hour"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses assess pain with scales and evaluate medicines and non-drug measures such as heat or cold therapy, massage or relaxation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the first step"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "not the first step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1410",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Rheumatoid arthritis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

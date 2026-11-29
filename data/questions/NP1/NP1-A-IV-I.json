@@ -1,0 +1,2657 @@
+{
+ "subject": "NP1",
+ "tos_line": "NP1-A-IV-I",
+ "questions": [
+  {
+   "id": "Q-NP1-0071",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Carlo of Mountain Province needs his town's causes of death for a report. Which FHSIS component holds them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Demographic data"
+    },
+    {
+     "key": "B",
+     "text": "Coverage of family planning"
+    },
+    {
+     "key": "C",
+     "text": "Environmental sanitation coverage"
+    },
+    {
+     "key": "D",
+     "text": "Morbidity and mortality data"
+    }
+   ],
+   "answer": "D",
+   "rationale": "FHSIS has three components; causes of illness and death are in morbidity and mortality data.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "demographic data hold population counts"
+    },
+    {
+     "key": "B",
+     "rationale": "coverage is about services"
+    },
+    {
+     "key": "C",
+     "rationale": "sanitation coverage is a service measure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Field Health Services Information System: what it collects",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0172",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bert of Siargao sends a client's wound photos to a doctor, who replies the next day. What kind of telemedicine is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Synchronous, live video"
+    },
+    {
+     "key": "B",
+     "text": "Asynchronous, store-and-forward"
+    },
+    {
+     "key": "C",
+     "text": "A face-to-face consultation"
+    },
+    {
+     "key": "D",
+     "text": "No telemedicine at all"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Asynchronous telemedicine stores and forwards messages, images or data for later review.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no live exchange happened"
+    },
+    {
+     "key": "C",
+     "rationale": "no one met in person"
+    },
+    {
+     "key": "D",
+     "rationale": "sending images for review is telemedicine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DILG-PhilHealth JAO 2021-0001, Guidelines on Telemedicine",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Information technology in community health: electronic records and telehealth",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0273",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A neighbour asks Nurse Lito of Samar for the HIV status of a man in their street. How does the Data Privacy Act class this kind of data?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Public data, since they are neighbours on one street"
+    },
+    {
+     "key": "B",
+     "text": "Data any relative may see"
+    },
+    {
+     "key": "C",
+     "text": "Sensitive personal information"
+    },
+    {
+     "key": "D",
+     "text": "Data no law covers"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Information about an individual's health is sensitive personal information under the Data Privacy Act.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "closeness does not make it public"
+    },
+    {
+     "key": "B",
+     "rationale": "relatives have no automatic right"
+    },
+    {
+     "key": "D",
+     "rationale": "the law covers it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0498",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit's quarterly reports often disagree with the midwives' client lists, and the same mothers are sometimes counted twice. Which plan should the nurse set up to make the data trustworthy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send the reports a week later to allow more checking time"
+    },
+    {
+     "key": "B",
+     "text": "Replace the client lists with the quarterly totals"
+    },
+    {
+     "key": "C",
+     "text": "Have two staff check each month against the client lists"
+    },
+    {
+     "key": "D",
+     "text": "Ask the provincial office to correct the numbers"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Monthly validation by at least two staff against the client lists catches double counting before reports go up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lateness makes reports untimely and fixes nothing"
+    },
+    {
+     "key": "B",
+     "rationale": "the client lists are the source to check against"
+    },
+    {
+     "key": "D",
+     "rationale": "errors are corrected where the records are kept"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.130",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Why record and report? The uses of community health data",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0499",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which of the following is one of the three major components of the Field Health Services Information System?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Coverage of public health services"
+    },
+    {
+     "key": "B",
+     "text": "Hospital bed occupancy"
+    },
+    {
+     "key": "C",
+     "text": "Staff attendance records"
+    },
+    {
+     "key": "D",
+     "text": "Medicine stock inventory"
+    }
+   ],
+   "answer": "A",
+   "rationale": "FHSIS has three components: demographic data, morbidity and mortality data, and coverage of public health services.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "bed occupancy is a hospital management figure"
+    },
+    {
+     "key": "C",
+     "rationale": "attendance is a personnel record"
+    },
+    {
+     "key": "D",
+     "rationale": "stock records are logistics, not an FHSIS component"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Field Health Services Information System: what it collects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0501",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse return the immunization card to the mother instead of keeping it at the health centre?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The centre has no space to store cards"
+    },
+    {
+     "key": "B",
+     "text": "The card is only a souvenir of the visit"
+    },
+    {
+     "key": "C",
+     "text": "The law forbids the centre to keep any records"
+    },
+    {
+     "key": "D",
+     "text": "The family keeps track of the child's status and brings it each visit"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The card helps the family track the child's immunization and helps staff at the next session.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "storage is not the reason the manual gives"
+    },
+    {
+     "key": "B",
+     "rationale": "the card is a working health record"
+    },
+    {
+     "key": "C",
+     "rationale": "the centre keeps its own lists and registers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.133",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Records at the health centre: individual, family and target lists",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0502",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After a session on the Data Privacy Act, Nurse Joan asks the barangay health workers what they will change. Which answer shows they understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "We will post the list of TB patients so neighbours stay careful"
+    },
+    {
+     "key": "B",
+     "text": "We will share results with employers who pay for care"
+    },
+    {
+     "key": "C",
+     "text": "We will keep client lists locked and shred old ones"
+    },
+    {
+     "key": "D",
+     "text": "We will throw old lists in the barangay trash bin"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Locking current lists and securely disposing of old ones are the safeguards and proper disposal the law requires.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "posting health data publicly has no legal ground"
+    },
+    {
+     "key": "B",
+     "rationale": "employers have no right to health data without consent"
+    },
+    {
+     "key": "D",
+     "rationale": "public trash disposal is improper disposal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.8, p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0503",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit will start video consultations with the provincial hospital. Which plan best follows the Philippine telemedicine order?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record every call so the doctor can review it later"
+    },
+    {
+     "key": "B",
+     "text": "Get informed consent before each call and document each consultation"
+    },
+    {
+     "key": "C",
+     "text": "Skip consent for follow-up calls of known patients"
+    },
+    {
+     "key": "D",
+     "text": "Send full records to the hospital before patients agree"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Consent before every consultation and documentation like a face-to-face visit are required by the order.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "recording needs both the physician's and the patient's consent"
+    },
+    {
+     "key": "C",
+     "rationale": "consent is needed for follow-ups too"
+    },
+    {
+     "key": "D",
+     "rationale": "data are collected only after consent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DILG-PhilHealth JAO 2021-0001, Guidelines on Telemedicine",
+     "page": "p.8, p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Information technology in community health: electronic records and telehealth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0504",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "analyzing",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The quarterly prenatal report of a rural health unit shows far fewer pregnant women than the midwives say they saw. Several new mothers' names are on the treatment records but not on the prenatal client list. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Update the prenatal client list from the treatment records"
+    },
+    {
+     "key": "B",
+     "text": "Lower the barangay's prenatal target for next year"
+    },
+    {
+     "key": "C",
+     "text": "Send the quarterly form as it is to the province"
+    },
+    {
+     "key": "D",
+     "text": "Ask the midwives to stop using treatment records"
+    }
+   ],
+   "answer": "A",
+   "rationale": "An outdated target client list is updated from the treatment records or masterlist before reporting.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "changing the target hides a recording gap"
+    },
+    {
+     "key": "C",
+     "rationale": "sending known errors misleads planning"
+    },
+    {
+     "key": "D",
+     "rationale": "treatment records are a source for the list"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.131",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Records at the health centre: individual, family and target lists",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0759",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana of Cotabato finds errors in her monthly FHSIS report just before sending it. A coworker says the numbers are close enough. Why should she correct them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Valid data guide planning and evaluation"
+    },
+    {
+     "key": "B",
+     "text": "Reports are only for her own files at the station"
+    },
+    {
+     "key": "C",
+     "text": "Errors make the report longer"
+    },
+    {
+     "key": "D",
+     "text": "The DOH never reads them"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The validity of data is important in planning, monitoring and evaluating program performance.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "FHSIS reports go to the LGU and DOH"
+    },
+    {
+     "key": "C",
+     "rationale": "length is not the issue"
+    },
+    {
+     "key": "D",
+     "rationale": "the data are used for decisions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.127",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Why record and report? The uses of community health data",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0822",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Hazel of Iloilo reviews a family record before sharing data with the town. Which detail in it is sensitive personal information under RA 10173?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The name of the barangay"
+    },
+    {
+     "key": "B",
+     "text": "A member's health condition"
+    },
+    {
+     "key": "C",
+     "text": "The number of health centres in town"
+    },
+    {
+     "key": "D",
+     "text": "The date of the town fiesta"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Sensitive personal information includes information about an individual's health.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a place name is not about a person"
+    },
+    {
+     "key": "C",
+     "rationale": "counts of centres are not personal"
+    },
+    {
+     "key": "D",
+     "rationale": "a fiesta date is not personal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1723",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A new barangay midwife asks the public health nurse why she must record every prenatal visit in the clinic records. What is the main reason?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The records protect the midwife if a patient complains"
+    },
+    {
+     "key": "B",
+     "text": "The records become data that guide program planning and resources"
+    },
+    {
+     "key": "C",
+     "text": "The records are needed only when the mother delivers"
+    },
+    {
+     "key": "D",
+     "text": "The records let the nurse grade the midwife's work"
+    }
+   ],
+   "answer": "B",
+   "rationale": "FHSIS records give local governments and the DOH the basis for planning and allocating resources.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "legal protection is a side benefit, not the purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "records are used every month, not only at delivery"
+    },
+    {
+     "key": "D",
+     "rationale": "grading staff is not the system's purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Why record and report? The uses of community health data",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1725",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay nurse enters the number of households with sanitary toilets in the barangay's annual report. Under which FHSIS component does this belong?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Demographic data"
+    },
+    {
+     "key": "B",
+     "text": "Morbidity data"
+    },
+    {
+     "key": "C",
+     "text": "Mortality data"
+    },
+    {
+     "key": "D",
+     "text": "Service coverage data"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Safe water and sanitation are environmental health services, part of the coverage of public health services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "demographic data describe the population, not services"
+    },
+    {
+     "key": "B",
+     "rationale": "morbidity data are causes of illness"
+    },
+    {
+     "key": "C",
+     "rationale": "mortality data are causes of death"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Field Health Services Information System: what it collects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1726",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "At a rural health unit, who consolidates the barangay immunization summaries into one report with a breakdown per barangay each month?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay health worker"
+    },
+    {
+     "key": "B",
+     "text": "The municipal or city nurse supervisor"
+    },
+    {
+     "key": "C",
+     "text": "The provincial FHSIS coordinator"
+    },
+    {
+     "key": "D",
+     "text": "The DOH regional office"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The municipal or city nurse supervisor consolidates the barangay data monthly into a report broken down per barangay.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "health workers help record but do not consolidate"
+    },
+    {
+     "key": "C",
+     "rationale": "the province consolidates per municipality"
+    },
+    {
+     "key": "D",
+     "rationale": "the region consolidates per province"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.187",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Field Health Services Information System: what it collects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1727",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit nurse wants to know which children in her catchment area are due for their next vaccine this month and which have missed doses. Which record should she check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay summary table"
+    },
+    {
+     "key": "B",
+     "text": "The immunization target client list"
+    },
+    {
+     "key": "C",
+     "text": "The monthly consolidation table"
+    },
+    {
+     "key": "D",
+     "text": "The quarterly form"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The immunization target client list, the register, tracks each child's doses, who is due and who defaulted.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the summary table holds monthly totals, not names"
+    },
+    {
+     "key": "C",
+     "rationale": "the consolidation table combines the month's numbers"
+    },
+    {
+     "key": "D",
+     "rationale": "the quarterly form reports totals to the province"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.182",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Records at the health centre: individual, family and target lists",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1729",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay midwife photographs a pregnant woman's swollen legs and sends the photos with her blood pressure readings to the municipal doctor, who replies the next morning. Which type of telemedicine is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Synchronous telemedicine"
+    },
+    {
+     "key": "B",
+     "text": "Asynchronous telemedicine"
+    },
+    {
+     "key": "C",
+     "text": "A face-to-face consultation"
+    },
+    {
+     "key": "D",
+     "text": "A home visit"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Data collected now and answered later is store-and-forward: asynchronous telemedicine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "synchronous is live, with both present at once"
+    },
+    {
+     "key": "C",
+     "rationale": "the doctor never saw her in person"
+    },
+    {
+     "key": "D",
+     "rationale": "a home visit brings the health worker to the patient"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DILG-PhilHealth JAO 2021-0001, Guidelines on Telemedicine",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Information technology in community health: electronic records and telehealth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1730",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit nurse is about to connect a first-time patient to a doctor by video call. What must happen before the consultation begins?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start recording so the visit is documented"
+    },
+    {
+     "key": "B",
+     "text": "Send the patient's records to the doctor without asking"
+    },
+    {
+     "key": "C",
+     "text": "Ask the patient to pay the platform fee first"
+    },
+    {
+     "key": "D",
+     "text": "Obtain the patient's informed consent and document it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Informed consent, written, electronic or recorded, is obtained and documented before any data collection or telemedicine service.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "recording needs the consent of both physician and patient"
+    },
+    {
+     "key": "B",
+     "rationale": "data are collected only after consent"
+    },
+    {
+     "key": "C",
+     "rationale": "payment is not the first legal step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DILG-PhilHealth JAO 2021-0001, Guidelines on Telemedicine",
+     "page": "p.8",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Information technology in community health: electronic records and telehealth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1731",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman's employer phones the health centre asking whether she tested positive for an infection at her last visit. The woman has not given consent. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Confirm the result since the employer pays for her care"
+    },
+    {
+     "key": "B",
+     "text": "Decline to disclose the result without her consent"
+    },
+    {
+     "key": "C",
+     "text": "Give only a yes or no answer, without details"
+    },
+    {
+     "key": "D",
+     "text": "Send the employer a copy of her record by email"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Health information is sensitive; without her specific consent or another legal ground, it is not disclosed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "paying for care gives no right to her health data"
+    },
+    {
+     "key": "C",
+     "rationale": "a yes or no still discloses sensitive information"
+    },
+    {
+     "key": "D",
+     "rationale": "sending the record is unauthorized disclosure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1732",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse discovers that a laptop holding the barangay's client lists with diagnoses was stolen and may be misused. What must the facility do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait to see whether any client complains"
+    },
+    {
+     "key": "B",
+     "text": "Buy a new laptop and restore the files quietly"
+    },
+    {
+     "key": "C",
+     "text": "Notify the National Privacy Commission and the affected clients promptly"
+    },
+    {
+     "key": "D",
+     "text": "Post a general notice without naming the problem"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A risky breach of sensitive data is promptly reported to the Commission and those affected.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting delays notification the law requires"
+    },
+    {
+     "key": "B",
+     "rationale": "restoring files does not address the breach"
+    },
+    {
+     "key": "D",
+     "rationale": "a vague notice does not describe the breach or data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1735",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which three major components make up the Field Health Services Information System?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Demographic; morbidity and mortality; coverage"
+    },
+    {
+     "key": "B",
+     "text": "Births; deaths; marriages; migration"
+    },
+    {
+     "key": "C",
+     "text": "Hospital; clinic; laboratory; pharmacy data"
+    },
+    {
+     "key": "D",
+     "text": "Vaccines; medicines; supplies; equipment"
+    }
+   ],
+   "answer": "A",
+   "rationale": "FHSIS is divided into demographic data, morbidity and mortality data, and coverage of public health services.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "those are civil registry events"
+    },
+    {
+     "key": "C",
+     "rationale": "those are facility types, not components"
+    },
+    {
+     "key": "D",
+     "rationale": "those are logistics records"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Field Health Services Information System: what it collects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1736",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A midwife has just finished the afternoon vaccine session at a barangay health station and counted the doses on the tally sheet. What should she do next with these data?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send the tally sheet to the province"
+    },
+    {
+     "key": "B",
+     "text": "Keep them until the year-end report"
+    },
+    {
+     "key": "C",
+     "text": "Copy them onto each child's birth certificate"
+    },
+    {
+     "key": "D",
+     "text": "Transfer them to the immunization target client list"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After the tally, the data are transferred to the target client list, then summarized monthly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the province gets consolidated reports, not tally sheets"
+    },
+    {
+     "key": "B",
+     "rationale": "data are summarized monthly, not yearly"
+    },
+    {
+     "key": "C",
+     "rationale": "birth certificates are civil registry documents"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.133",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Records at the health centre: individual, family and target lists",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1737",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay official asks the nurse for a copy of all prenatal records to check who is pregnant in the barangay. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a copy since the official is part of the government"
+    },
+    {
+     "key": "B",
+     "text": "Decline: health data need consent or a legal ground"
+    },
+    {
+     "key": "C",
+     "text": "Give only the names, without any of the health details"
+    },
+    {
+     "key": "D",
+     "text": "Post the list at the health station bulletin board instead"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Health information is sensitive; without consent or a legal ground, the nurse does not disclose it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "being an official is not a legal ground by itself"
+    },
+    {
+     "key": "C",
+     "rationale": "names on a prenatal list still reveal health data"
+    },
+    {
+     "key": "D",
+     "rationale": "posting is public disclosure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1738",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A patient's son asks the rural health unit nurse why his father must sign a consent form before a follow-up video call with the doctor. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Consent is needed only at the first call"
+    },
+    {
+     "key": "B",
+     "text": "Consent is needed only if the call is recorded"
+    },
+    {
+     "key": "C",
+     "text": "Consent is needed before every call, first or follow-up"
+    },
+    {
+     "key": "D",
+     "text": "Consent is only for patients who pay"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The order requires informed consent before any telemedicine service, first-time or follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "follow-ups also need consent"
+    },
+    {
+     "key": "B",
+     "rationale": "consent covers the whole service, not only recording"
+    },
+    {
+     "key": "D",
+     "rationale": "consent does not depend on payment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DILG-PhilHealth JAO 2021-0001, Guidelines on Telemedicine",
+     "page": "p.8",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Information technology in community health: electronic records and telehealth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1742",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does the DOH say every barangay health station's records matter for the whole country?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are consolidated upward into the data used for decisions"
+    },
+    {
+     "key": "B",
+     "text": "They are kept as legal evidence only"
+    },
+    {
+     "key": "C",
+     "text": "They replace the census"
+    },
+    {
+     "key": "D",
+     "text": "They are used only to evaluate the midwife"
+    }
+   ],
+   "answer": "A",
+   "rationale": "FHSIS consolidates facility data level by level into the information used for planning and decisions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "legal use is not the system's purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "FHSIS uses census-based projections, not replaces them"
+    },
+    {
+     "key": "D",
+     "rationale": "staff evaluation is not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.5",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Why record and report? The uses of community health data",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1743",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse's former co-worker, now at another agency, asks her for a client's HIV test result \"just to know.\" The client has not consented. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Share it, since the co-worker is also a health worker"
+    },
+    {
+     "key": "B",
+     "text": "Decline: no consent and no legal ground"
+    },
+    {
+     "key": "C",
+     "text": "Share it if the co-worker promises to keep it secret"
+    },
+    {
+     "key": "D",
+     "text": "Tell only whether the result was positive or not"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Health data are sensitive and confidentiality continues; without consent or a legal ground, nothing is disclosed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "being a health worker is not a legal ground"
+    },
+    {
+     "key": "C",
+     "rationale": "a promise of secrecy is not consent"
+    },
+    {
+     "key": "D",
+     "rationale": "a yes or no still discloses the result"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1745",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The municipal report shows far fewer family planning users than the midwives' client lists. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send the report as it is to meet the deadline"
+    },
+    {
+     "key": "B",
+     "text": "Recount from the client lists and correct the report"
+    },
+    {
+     "key": "C",
+     "text": "Lower next year's target to match the report"
+    },
+    {
+     "key": "D",
+     "text": "Drop clients who missed one visit"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Data are validated against the records before decisions rest on them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sending known errors misleads planning"
+    },
+    {
+     "key": "C",
+     "rationale": "changing the target hides the problem"
+    },
+    {
+     "key": "D",
+     "rationale": "dropping clients without the definition distorts counts"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.41",
+     "origin": "philippine"
+    },
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.128",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Why record and report? The uses of community health data",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1754",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A box of old client lists is found in the open trash behind the health station. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave them since they are old"
+    },
+    {
+     "key": "B",
+     "text": "Burn them in the open yard at once"
+    },
+    {
+     "key": "C",
+     "text": "Give them to a recycler"
+    },
+    {
+     "key": "D",
+     "text": "Retrieve and secure them, then dispose properly"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Leaving personal information where the public can reach it is improper disposal; records are secured and disposed of properly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "old records are still protected"
+    },
+    {
+     "key": "B",
+     "rationale": "open burning is not secure disposal"
+    },
+    {
+     "key": "C",
+     "rationale": "a recycler exposes the data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1760",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit nurse wants to find which children are due for their next vaccine and which have missed doses. Which record should she check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay summary table"
+    },
+    {
+     "key": "B",
+     "text": "The monthly consolidation table"
+    },
+    {
+     "key": "C",
+     "text": "The immunization client list"
+    },
+    {
+     "key": "D",
+     "text": "The quarterly report form"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The immunization register, the target client list, shows who is due and the defaulters.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the summary table holds totals"
+    },
+    {
+     "key": "B",
+     "rationale": "the consolidation table combines numbers"
+    },
+    {
+     "key": "D",
+     "rationale": "the quarterly form reports totals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.182",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Records at the health centre: individual, family and target lists",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1771",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay nurse records the number of households with sanitary toilets. Under which FHSIS component does this belong?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Demographic data"
+    },
+    {
+     "key": "B",
+     "text": "Service coverage"
+    },
+    {
+     "key": "C",
+     "text": "Morbidity data"
+    },
+    {
+     "key": "D",
+     "text": "Mortality data"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Safe water and sanitation are environmental health services, part of service coverage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "demographic data describe the population"
+    },
+    {
+     "key": "C",
+     "rationale": "morbidity data are causes of illness"
+    },
+    {
+     "key": "D",
+     "rationale": "mortality data are causes of death"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Field Health Services Information System: what it collects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1777",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A stolen laptop held the barangay's client lists with diagnoses and may be misused. What must the facility do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Notify the Commission and the clients promptly"
+    },
+    {
+     "key": "B",
+     "text": "Wait to see whether anyone complains"
+    },
+    {
+     "key": "C",
+     "text": "Buy a new laptop and restore it quietly"
+    },
+    {
+     "key": "D",
+     "text": "Post a vague notice on the board"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A breach of sensitive data with real risk of harm is promptly reported to the Commission and those affected.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "waiting delays required notice"
+    },
+    {
+     "key": "C",
+     "rationale": "restoring files does not address the breach"
+    },
+    {
+     "key": "D",
+     "rationale": "a vague notice does not describe the breach"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1785",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a rural health unit, Nurse Ivy is about to connect a first-time patient to a doctor by video call. What must she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start recording the call"
+    },
+    {
+     "key": "B",
+     "text": "Obtain informed consent and document it"
+    },
+    {
+     "key": "C",
+     "text": "Send the full record without asking"
+    },
+    {
+     "key": "D",
+     "text": "Collect the platform fee"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Informed consent is obtained before any data collection or telemedicine service.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "recording needs both sides' consent"
+    },
+    {
+     "key": "C",
+     "rationale": "data are collected after consent"
+    },
+    {
+     "key": "D",
+     "rationale": "payment is not the first step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DILG-PhilHealth JAO 2021-0001, Guidelines on Telemedicine",
+     "page": "p.8",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Information technology in community health: electronic records and telehealth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1786",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay's fully immunized child count is below target this year but has risen each year for three years. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Failing, since it missed the target this year"
+    },
+    {
+     "key": "B",
+     "text": "Successful, since it rose for three years"
+    },
+    {
+     "key": "C",
+     "text": "Unreadable without a fresh census"
+    },
+    {
+     "key": "D",
+     "text": "Improving, but still below target"
+    }
+   ],
+   "answer": "D",
+   "rationale": "FHSIS reads both the comparison with targets and the trend over past years.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the trend shows improvement"
+    },
+    {
+     "key": "B",
+     "rationale": "the target is still unmet"
+    },
+    {
+     "key": "C",
+     "rationale": "trend and target can be read from the reports"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.5",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Why record and report? The uses of community health data",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1787",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which are the three major components of the Field Health Services Information System?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Demographic, morbidity-mortality, coverage"
+    },
+    {
+     "key": "B",
+     "text": "Births, deaths, marriages, migration"
+    },
+    {
+     "key": "C",
+     "text": "Hospital, clinic, laboratory, pharmacy"
+    },
+    {
+     "key": "D",
+     "text": "Vaccines, medicines, supplies, equipment"
+    }
+   ],
+   "answer": "A",
+   "rationale": "FHSIS has demographic data, morbidity and mortality data, and coverage of public health services.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "those are civil registry events"
+    },
+    {
+     "key": "C",
+     "rationale": "those are facility types"
+    },
+    {
+     "key": "D",
+     "rationale": "those are logistics"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Field Health Services Information System: what it collects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1791",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a municipality, the midwives send their barangay immunization summaries each month. Who consolidates them into one report broken down per barangay?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay health worker of each area"
+    },
+    {
+     "key": "B",
+     "text": "The municipal nurse supervisor"
+    },
+    {
+     "key": "C",
+     "text": "The provincial FHSIS coordinator"
+    },
+    {
+     "key": "D",
+     "text": "The DOH regional office staff"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The municipal or city nurse supervisor consolidates monthly with a breakdown per barangay.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "BHWs help record, not consolidate"
+    },
+    {
+     "key": "C",
+     "rationale": "the province consolidates per municipality"
+    },
+    {
+     "key": "D",
+     "rationale": "the region consolidates per province"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.187",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Field Health Services Information System: what it collects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1794",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse sends her monthly report complete and accurate but two weeks late. How should her supervisor judge it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Not acceptable: reports must also be timely"
+    },
+    {
+     "key": "B",
+     "text": "Acceptable: completeness matters most"
+    },
+    {
+     "key": "C",
+     "text": "Acceptable: accuracy matters most"
+    },
+    {
+     "key": "D",
+     "text": "Not acceptable: monthly reports are not needed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Good reports are complete, timely and accurate; a late report leaves a gap above.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "completeness alone is not enough"
+    },
+    {
+     "key": "C",
+     "rationale": "accuracy alone is not enough"
+    },
+    {
+     "key": "D",
+     "rationale": "monthly reports are required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.187",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Field Health Services Information System: what it collects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1802",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the main purpose of the Field Health Services Information System?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A way to grade each midwife's performance"
+    },
+    {
+     "key": "B",
+     "text": "A basis for decisions by LGUs and DOH"
+    },
+    {
+     "key": "C",
+     "text": "A replacement for the national census count"
+    },
+    {
+     "key": "D",
+     "text": "Legal evidence kept for court cases"
+    }
+   ],
+   "answer": "B",
+   "rationale": "FHSIS provides information to LGUs and the DOH as a basis for decision-making on public health programs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "staff grading is not its purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "it uses population data, not replaces the census"
+    },
+    {
+     "key": "D",
+     "rationale": "legal use is not its purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Why record and report? The uses of community health data",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1805",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which section of the Universal Health Care Act requires providers to keep electronic health records in interoperable systems?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Section 1, Short Title"
+    },
+    {
+     "key": "B",
+     "text": "Section 37, Appropriations"
+    },
+    {
+     "key": "C",
+     "text": "Section 36, Health Information System"
+    },
+    {
+     "key": "D",
+     "text": "Section 2, Declaration of Policy"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Section 36 requires a health information system with electronic health records, uploaded through interoperable systems.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "section 1 only names the law"
+    },
+    {
+     "key": "B",
+     "rationale": "section 37 covers funding"
+    },
+    {
+     "key": "D",
+     "rationale": "section 2 states the policy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11223, Universal Health Care Act, 2019",
+     "page": "p.10",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Information technology in community health: electronic records and telehealth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1808",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a video call from a rural health unit, the doctor needs to palpate the patient's abdomen. What should happen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Continue and guess from the video"
+    },
+    {
+     "key": "B",
+     "text": "Ask the relative to press and describe it"
+    },
+    {
+     "key": "C",
+     "text": "Arrange an in-person examination first"
+    },
+    {
+     "key": "D",
+     "text": "End care without any referral"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If a physical examination is needed, the physician does not proceed until a face-to-face consultation is arranged.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "guessing risks a wrong diagnosis"
+    },
+    {
+     "key": "B",
+     "rationale": "a relative cannot replace the examination"
+    },
+    {
+     "key": "D",
+     "rationale": "care continues through referral"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DILG-PhilHealth JAO 2021-0001, Guidelines on Telemedicine",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Information technology in community health: electronic records and telehealth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1809",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit's reports often double-count the same mothers. Which plan should the nurse set up?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Two staff check monthly totals against the lists"
+    },
+    {
+     "key": "B",
+     "text": "Send reports a week later to allow checking"
+    },
+    {
+     "key": "C",
+     "text": "Replace the client lists with quarterly totals"
+    },
+    {
+     "key": "D",
+     "text": "Ask the province to fix the numbers for us"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The monthly consolidation is validated by at least two staff for double counting.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lateness fixes nothing"
+    },
+    {
+     "key": "C",
+     "rationale": "client lists are the source to check"
+    },
+    {
+     "key": "D",
+     "rationale": "errors are fixed where the records are"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.130",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Why record and report? The uses of community health data",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1810",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "During a telemedicine call at the health station, Nurse Ivy sees a patient's daughter recording it without telling the doctor. How should she judge this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Allowed, since the daughter is family"
+    },
+    {
+     "key": "B",
+     "text": "Allowed if the video is kept private"
+    },
+    {
+     "key": "C",
+     "text": "Not allowed, even with everyone's consent"
+    },
+    {
+     "key": "D",
+     "text": "Not allowed: both doctor and patient must consent"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Recording a consultation without the consent of both physician and patient is not allowed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "being family is not consent"
+    },
+    {
+     "key": "B",
+     "rationale": "privacy later does not replace consent"
+    },
+    {
+     "key": "C",
+     "rationale": "with both consents it is allowed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH-DILG-PhilHealth JAO 2021-0001, Guidelines on Telemedicine",
+     "page": "p.9",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Information technology in community health: electronic records and telehealth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1814",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A midwife at a barangay health station finishes her month's immunization records. Onto which form does she summarize her target client list?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay summary table"
+    },
+    {
+     "key": "B",
+     "text": "The quarterly form"
+    },
+    {
+     "key": "C",
+     "text": "The individual treatment record"
+    },
+    {
+     "key": "D",
+     "text": "The immunization card"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The midwife summarizes the target client list into the summary table by barangay monthly.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the quarterly form comes later, from consolidated data"
+    },
+    {
+     "key": "C",
+     "rationale": "the treatment record holds one client"
+    },
+    {
+     "key": "D",
+     "rationale": "the card belongs to the family"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.187",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "The Field Health Services Information System: what it collects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1817",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the target client list used for at the health centre?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To bill PhilHealth for each visit"
+    },
+    {
+     "key": "B",
+     "text": "To keep the family's own copy of records"
+    },
+    {
+     "key": "C",
+     "text": "To list staff on duty each day"
+    },
+    {
+     "key": "D",
+     "text": "To monitor and report a program's clients"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The target client list is a basic recording tool important in monitoring and reporting community health programs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "billing is not its purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "the family keeps the card"
+    },
+    {
+     "key": "C",
+     "rationale": "it lists clients, not staff"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Records at the health centre: individual, family and target lists",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1822",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The prenatal report is low, and several new mothers are on the treatment records but missing from the prenatal client list. What is the cause and the fix?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too few mothers: lower the target"
+    },
+    {
+     "key": "B",
+     "text": "An outdated list: update it"
+    },
+    {
+     "key": "C",
+     "text": "A wrong formula: change the multiplier"
+    },
+    {
+     "key": "D",
+     "text": "Late reporting: send it sooner"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An outdated target client list is updated from the treatment records or a masterlist.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the mothers exist on the records"
+    },
+    {
+     "key": "C",
+     "rationale": "no formula is involved"
+    },
+    {
+     "key": "D",
+     "rationale": "timing is not the cause here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.131",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Records at the health centre: individual, family and target lists",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1824",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health centre wants fewer recording errors at immunization sessions. Which routine fits the NIP manual?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record each dose at once; tally at session end"
+    },
+    {
+     "key": "B",
+     "text": "Record all doses from memory at month's end"
+    },
+    {
+     "key": "C",
+     "text": "Keep cards at the centre and count them monthly"
+    },
+    {
+     "key": "D",
+     "text": "Let parents write the doses on the list"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Each dose is recorded soon after it is given and tallied when the session ends.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "memory at month's end invites errors"
+    },
+    {
+     "key": "C",
+     "rationale": "cards are returned to the family"
+    },
+    {
+     "key": "D",
+     "rationale": "staff record, not parents"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.115, p.133",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Records at the health centre: individual, family and target lists",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1827",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A midwife asks why every prenatal visit must be recorded. What should the public health nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The records become data for program planning and resources"
+    },
+    {
+     "key": "B",
+     "text": "The records protect her if a patient complains"
+    },
+    {
+     "key": "C",
+     "text": "The records are needed only when the mother delivers"
+    },
+    {
+     "key": "D",
+     "text": "The records let the nurse grade her work"
+    }
+   ],
+   "answer": "A",
+   "rationale": "FHSIS statistics guide policy, resource allocation and prioritization.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "legal protection is a side benefit"
+    },
+    {
+     "key": "C",
+     "rationale": "records are used monthly, not only at delivery"
+    },
+    {
+     "key": "D",
+     "rationale": "grading is not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Why record and report? The uses of community health data",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1832",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the Data Privacy Act, how is information about a person's health classified?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Public information"
+    },
+    {
+     "key": "B",
+     "text": "Sensitive personal information"
+    },
+    {
+     "key": "C",
+     "text": "Privileged information only"
+    },
+    {
+     "key": "D",
+     "text": "Non-personal statistical data"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Health information is classed as sensitive personal information under the law.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "health data are not public"
+    },
+    {
+     "key": "C",
+     "rationale": "privileged information is a separate class"
+    },
+    {
+     "key": "D",
+     "rationale": "it identifies a person"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1833",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay councillor asks the nurse for the list of residents with tuberculosis to post at the barangay hall. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decline: no consent or legal ground"
+    },
+    {
+     "key": "B",
+     "text": "Give the list for the public good"
+    },
+    {
+     "key": "C",
+     "text": "Give only the names without diagnoses"
+    },
+    {
+     "key": "D",
+     "text": "Post it at the health station instead"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Sensitive data are processed only with consent or a ground the law names; posting fits none.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "public good is not a named ground"
+    },
+    {
+     "key": "C",
+     "rationale": "names on a TB list still reveal health data"
+    },
+    {
+     "key": "D",
+     "rationale": "posting anywhere is public disclosure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1836",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A family planning intake form asks for the client's religion, income, political party and number of pets. Which privacy principle does the form most clearly break?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Transparency: telling the purpose"
+    },
+    {
+     "key": "B",
+     "text": "Accountability of the controller"
+    },
+    {
+     "key": "C",
+     "text": "Proportionality: only what the purpose needs"
+    },
+    {
+     "key": "D",
+     "text": "The right to data portability"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Proportionality means collecting only data adequate and not excessive for the purpose.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the purpose may be told, but too much is asked"
+    },
+    {
+     "key": "B",
+     "rationale": "accountability is about responsibility, not the amount"
+    },
+    {
+     "key": "D",
+     "rationale": "portability is about transferring data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.5",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Data privacy in community records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1838",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-I",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An immunization session at a barangay health station has just ended. What should the midwife do with the doses she gave?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Write them on the quarterly form at once"
+    },
+    {
+     "key": "B",
+     "text": "Keep the clients' cards for the monthly count"
+    },
+    {
+     "key": "C",
+     "text": "Wait until month's end to count them"
+    },
+    {
+     "key": "D",
+     "text": "Count each vaccine's doses on the tally sheet"
+    }
+   ],
+   "answer": "D",
+   "rationale": "At the end of each session, doses are counted on the tally sheet, then transferred to the target client list.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the quarterly form comes from monthly summaries"
+    },
+    {
+     "key": "B",
+     "rationale": "cards go home with the family"
+    },
+    {
+     "key": "C",
+     "rationale": "each session is tallied when it ends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.133",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Records at the health centre: individual, family and target lists",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

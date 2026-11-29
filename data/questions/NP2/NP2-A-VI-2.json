@@ -1,0 +1,1032 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-VI-2",
+ "questions": [
+  {
+   "id": "Q-NP2-0050",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A maternity unit has some mothers in active labour with complications and some recovering normally. Which staffing plan best fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give every nurse on the shift the same number of mothers"
+    },
+    {
+     "key": "B",
+     "text": "Assign the newest nurses to the complicated mothers"
+    },
+    {
+     "key": "C",
+     "text": "Assign mothers in bed-number order"
+    },
+    {
+     "key": "D",
+     "text": "Assign nurses by how much care each mother's condition needs"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Acuity-based staffing assigns patients by the level of care needed, based on the severity of illness, rather than fixed ratios.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fixed numbers ignore acuity"
+    },
+    {
+     "key": "B",
+     "rationale": "complex mothers need experienced nurses"
+    },
+    {
+     "key": "C",
+     "rationale": "bed order ignores need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.211",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing people in a maternity unit: staffing, assignment and delegation to midwives and aides",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0141",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which mnemonic reminds the nurse to put airway, breathing and circulation first when setting priorities?",
+   "options": [
+    {
+     "key": "A",
+     "text": "SBAR"
+    },
+    {
+     "key": "B",
+     "text": "ABCs"
+    },
+    {
+     "key": "C",
+     "text": "OLDCARTES"
+    },
+    {
+     "key": "D",
+     "text": "HEEADSSS"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The ABCs (airway, breathing, circulation) and Maslow's hierarchy are frameworks for prioritising care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "SBAR is for handover communication"
+    },
+    {
+     "key": "C",
+     "rationale": "OLDCARTES is a pain history"
+    },
+    {
+     "key": "D",
+     "rationale": "HEEADSSS is an adolescent history"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.28",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing time: setting priorities in a busy labor room",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0142",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When a woman in labour is referred urgently, which item should go with her besides a health worker?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her clinic's appointment book"
+    },
+    {
+     "key": "B",
+     "text": "Her house keys and valuables"
+    },
+    {
+     "key": "C",
+     "text": "Essential emergency drugs and supplies"
+    },
+    {
+     "key": "D",
+     "text": "A spare delivery bed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Referral includes sending a trained health worker, a relative who can donate blood, the baby if possible, essential emergency drugs and supplies, and a referral note.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "appointment books stay at the clinic"
+    },
+    {
+     "key": "B",
+     "rationale": "valuables are not the clinical need"
+    },
+    {
+     "key": "D",
+     "rationale": "beds are not carried"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Managing supplies, equipment and medicines in maternal care",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0143",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the difference between a capital budget and an operating budget?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Capital pays staff; operating buys buildings"
+    },
+    {
+     "key": "B",
+     "text": "Capital is for one month; operating is for ten years"
+    },
+    {
+     "key": "C",
+     "text": "Capital is for supplies; operating is for computers"
+    },
+    {
+     "key": "D",
+     "text": "Capital buys lasting things like equipment; operating covers daily costs"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Capital budgets plan investments in tangible assets such as buildings or computers; operating budgets cover expenses such as personnel and daily costs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that reverses the two"
+    },
+    {
+     "key": "B",
+     "rationale": "budgets usually cover a year"
+    },
+    {
+     "key": "C",
+     "rationale": "computers are capital items"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.211",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing money and avoiding waste",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0144",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are pregnant women at high risk referred to a higher-level facility for birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To lower the risk of mothers' and babies' illness and death"
+    },
+    {
+     "key": "B",
+     "text": "To keep the lower-level clinics in the area from getting too busy"
+    },
+    {
+     "key": "C",
+     "text": "Because high-level facilities are closer to their homes"
+    },
+    {
+     "key": "D",
+     "text": "Because low-risk women are not allowed to use them"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Regionalised care directs high-risk pregnant women to high-acuity facilities to decrease maternal and neonatal morbidity and mortality.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "workload is not the aim"
+    },
+    {
+     "key": "C",
+     "rationale": "distance is not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "the point is matching risk to level"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.41",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Referral and transport as resource decisions",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0244",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse stay accountable after delegating a task to a nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nurse keeps overall accountability for the client"
+    },
+    {
+     "key": "B",
+     "text": "The aide has no responsibility for the task"
+    },
+    {
+     "key": "C",
+     "text": "Delegated tasks cannot go wrong"
+    },
+    {
+     "key": "D",
+     "text": "The aide works only under the doctor"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The delegating nurse maintains overall accountability for the client, while the delegatee is responsible for completing the task.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the aide is responsible for doing the task"
+    },
+    {
+     "key": "C",
+     "rationale": "delegated tasks can still go wrong"
+    },
+    {
+     "key": "D",
+     "rationale": "aides work under the nurse's delegation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.50",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing people in a maternity unit: staffing, assignment and delegation to midwives and aides",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0245",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two mothers call at once in a labour room. One wants a blanket; the other is newly short of breath. The nurse goes to the short-of-breath mother first. Which principle is she applying?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fidelity, by keeping a promise"
+    },
+    {
+     "key": "B",
+     "text": "Veracity, by telling the truth"
+    },
+    {
+     "key": "C",
+     "text": "Justice, by prioritising based on need"
+    },
+    {
+     "key": "D",
+     "text": "Autonomy, by letting the mother choose"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Justice in daily practice includes effective prioritisation based on client needs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no promise is involved"
+    },
+    {
+     "key": "B",
+     "rationale": "truth-telling is not the issue"
+    },
+    {
+     "key": "D",
+     "rationale": "neither mother chose the order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.124",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing time: setting priorities in a busy labor room",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0246",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a transfer, a woman receives several IV fluids and medicines. What must the accompanying nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep a record of each fluid and drug, the time and her condition"
+    },
+    {
+     "key": "B",
+     "text": "Rely on memory and report everything once at the hospital"
+    },
+    {
+     "key": "C",
+     "text": "Stop all treatment until they arrive at the hospital"
+    },
+    {
+     "key": "D",
+     "text": "Let a relative write down whatever was given on the way"
+    }
+   ],
+   "answer": "A",
+   "rationale": "During the journey, the IV is watched, needed treatment is given, and a record of all fluids, medicines, times and the woman's condition is kept.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "memory is unreliable"
+    },
+    {
+     "key": "C",
+     "rationale": "treatment continues on the way"
+    },
+    {
+     "key": "D",
+     "rationale": "recording is the health worker's duty"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Managing supplies, equipment and medicines in maternal care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0247",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The charge nurse of a busy maternity ward in Cebu wants to save the nurses' time. Which task should she give to the nursing aides?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Restocking the supply shelves"
+    },
+    {
+     "key": "B",
+     "text": "Checking mothers' bleeding after birth"
+    },
+    {
+     "key": "C",
+     "text": "Giving the oxytocin injections"
+    },
+    {
+     "key": "D",
+     "text": "Teaching first-time mothers to breastfeed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Time management includes delegating when appropriate; aides may restock supplies, while assessment, medicines and initial teaching stay with nurses.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "assessment needs a nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "medicines need a licensed provider"
+    },
+    {
+     "key": "D",
+     "rationale": "initial teaching is the nurse's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.47, p.34",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing money and avoiding waste",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0248",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman with heavy bleeding has been stabilised at a health station and needs urgent transfer. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until the bleeding stops completely before calling the hospital"
+    },
+    {
+     "key": "B",
+     "text": "Send her alone by tricycle to save staff"
+    },
+    {
+     "key": "C",
+     "text": "Arrange transport and inform the receiving hospital by phone or radio"
+    },
+    {
+     "key": "D",
+     "text": "Ask the family to find a hospital themselves"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After emergency management, discuss with the woman and family, organise transport, inform the referral centre and accompany her or send a trained worker.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting delays needed care"
+    },
+    {
+     "key": "B",
+     "rationale": "she should be accompanied"
+    },
+    {
+     "key": "D",
+     "rationale": "the health worker organises the referral"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Referral and transport as resource decisions",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0479",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rico is in charge of a busy labour room in a district hospital. Which task can he delegate to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessing a mother's contractions and cervix"
+    },
+    {
+     "key": "B",
+     "text": "Teaching a mother about danger signs for the first time"
+    },
+    {
+     "key": "C",
+     "text": "Taking a routine urine specimen to the laboratory"
+    },
+    {
+     "key": "D",
+     "text": "Deciding when to call the obstetrician"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Assistive personnel can collect and transport routine specimens; assessment, first teaching and clinical decisions stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "assessment needs nursing judgment"
+    },
+    {
+     "key": "B",
+     "rationale": "initial teaching is the nurse's role"
+    },
+    {
+     "key": "D",
+     "rationale": "calling the doctor is a decision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.47",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing people in a maternity unit: staffing, assignment and delegation to midwives and aides",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0480",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A labour room has too few nurses for many high-risk mothers tonight. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Say nothing and work as fast as she can"
+    },
+    {
+     "key": "B",
+     "text": "Leave her post to rest when tired"
+    },
+    {
+     "key": "C",
+     "text": "Refuse to care for any of the mothers"
+    },
+    {
+     "key": "D",
+     "text": "Report the unsafe staffing through the proper channel"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nurses should proactively report unsafe working conditions such as too few staff or high patient complexity, which improves quality and safety.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "silence hides the risk"
+    },
+    {
+     "key": "B",
+     "rationale": "leaving her post abandons patients"
+    },
+    {
+     "key": "C",
+     "rationale": "refusing all care abandons patients"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.38",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing time: setting priorities in a busy labor room",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0481",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit is preparing for home deliveries and urgent transfers. Which plan should the nurse make?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy the supplies only when an emergency happens"
+    },
+    {
+     "key": "B",
+     "text": "Keep a ready kit of the listed emergency drugs and supplies"
+    },
+    {
+     "key": "C",
+     "text": "Borrow the supplies from a pharmacy each time"
+    },
+    {
+     "key": "D",
+     "text": "Keep all the emergency supplies at the nurse's own home"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A list of essential emergency drugs and supplies is kept ready for transport and home delivery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "buying during an emergency delays care"
+    },
+    {
+     "key": "C",
+     "rationale": "borrowing each time is unreliable"
+    },
+    {
+     "key": "D",
+     "rationale": "home storage is not the plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Managing supplies, equipment and medicines in maternal care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0482",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a nurse check the five rights of delegation before assigning a task to a midwife or aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To pass full accountability for the task to the other person"
+    },
+    {
+     "key": "B",
+     "text": "To avoid writing any report about the task"
+    },
+    {
+     "key": "C",
+     "text": "To finish her own work faster"
+    },
+    {
+     "key": "D",
+     "text": "To make sure the task, person and supervision suit the client"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The five rights (task, circumstance, person, directions and communication, supervision and evaluation) ensure proper and appropriate delegation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "accountability stays with the nurse"
+    },
+    {
+     "key": "B",
+     "rationale": "records are still kept"
+    },
+    {
+     "key": "C",
+     "rationale": "speed is not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.51",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing people in a maternity unit: staffing, assignment and delegation to midwives and aides",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0483",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse notices that opened supplies are often thrown away unused at the end of each shift. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hide the supplies so fewer are opened"
+    },
+    {
+     "key": "B",
+     "text": "Ignore it, since the ward budget is not her responsibility"
+    },
+    {
+     "key": "C",
+     "text": "Find out why it happens and plan to cut the waste"
+    },
+    {
+     "key": "D",
+     "text": "Buy more supplies to cover the loss"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Good time and resource management includes minimising waste and mobilising resources.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hiding supplies blocks care"
+    },
+    {
+     "key": "B",
+     "rationale": "every nurse shares in using resources well"
+    },
+    {
+     "key": "D",
+     "rationale": "buying more increases waste"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.34",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing money and avoiding waste",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0484",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which document should go with a woman referred urgently to hospital?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her birth certificate"
+    },
+    {
+     "key": "B",
+     "text": "A referral note"
+    },
+    {
+     "key": "C",
+     "text": "Her barangay clearance"
+    },
+    {
+     "key": "D",
+     "text": "A receipt for her last check-up"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The woman is sent with a referral note, together with a trained health worker, emergency drugs and supplies.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a birth certificate is not the clinical record"
+    },
+    {
+     "key": "C",
+     "rationale": "clearances are not needed"
+    },
+    {
+     "key": "D",
+     "rationale": "receipts are not clinical"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Referral and transport as resource decisions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0485",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A hospital can buy only one new piece of equipment for its maternity ward this year. Which basis for the choice is ethically and economically sound?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Choose the newest model whatever it costs"
+    },
+    {
+     "key": "B",
+     "text": "Choose what improves outcomes at lower cost"
+    },
+    {
+     "key": "C",
+     "text": "Choose what the loudest staff member wants"
+    },
+    {
+     "key": "D",
+     "text": "Choose what the nearest supplier offers"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Resource allocation follows cost-effectiveness: technology that improves health outcomes at a lower cost should be adopted.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "newness alone ignores value"
+    },
+    {
+     "key": "C",
+     "rationale": "loudness is not a criterion"
+    },
+    {
+     "key": "D",
+     "rationale": "convenience is not a criterion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.198",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing money and avoiding waste",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0486",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health station in Antique referred a bleeding mother to hospital. Which finding shows the referral was done correctly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She went alone with no note to save time"
+    },
+    {
+     "key": "B",
+     "text": "The family took her by tricycle to the nearest private clinic instead"
+    },
+    {
+     "key": "C",
+     "text": "She waited a day for the next scheduled transport"
+    },
+    {
+     "key": "D",
+     "text": "A trained worker went with her and the hospital was told ahead"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Correct referral includes informing the referral centre, accompanying the woman or sending a trained worker, and sending the referral note.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no note and no escort is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "an unplanned clinic may lack care"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting delays urgent care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Referral and transport as resource decisions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0496",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea asked an aide to help a mother walk after birth. Which shows she delegated the task correctly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She gave clear directions and checked back on the task"
+    },
+    {
+     "key": "B",
+     "text": "She told the aide to do it however she likes"
+    },
+    {
+     "key": "C",
+     "text": "She gave the task and did not follow up"
+    },
+    {
+     "key": "D",
+     "text": "She chose the aide because she was free"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After deciding to delegate, the nurse communicates the right directions and provides supervision and evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "vague directions break the right directions"
+    },
+    {
+     "key": "C",
+     "rationale": "no follow-up breaks supervision"
+    },
+    {
+     "key": "D",
+     "rationale": "being free does not make her the right person"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.52",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Managing people in a maternity unit: staffing, assignment and delegation to midwives and aides",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-5-h",
+ "questions": [
+  {
+   "id": "Q-NP2-0755",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-h",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When a mother has postpartum depression, what is true of her partner?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The partner is never affected"
+    },
+    {
+     "key": "B",
+     "text": "The partner is also at increased risk of depression and anxiety"
+    },
+    {
+     "key": "C",
+     "text": "The partner always recovers in a day"
+    },
+    {
+     "key": "D",
+     "text": "The partner's mood does not matter for the baby's daily care"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Partners are at increased risk of developing depression and anxiety when the postpartum person has PPD; partners' mental health protects the family.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "partners can be affected"
+    },
+    {
+     "key": "C",
+     "rationale": "recovery is not that fast"
+    },
+    {
+     "key": "D",
+     "rationale": "partners' health matters"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.965",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Postpartum depression in fathers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0758",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-h",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit is planning perinatal mental health services. Which plan fits WHO guidance on partners?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Serve only the mother and exclude partners"
+    },
+    {
+     "key": "B",
+     "text": "Tell partners their feelings do not matter"
+    },
+    {
+     "key": "C",
+     "text": "Include partners and caregivers in screening, treatment and support"
+    },
+    {
+     "key": "D",
+     "text": "Screen the partners only if the baby becomes ill"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Partners and other caregivers are also at risk of perinatal anxiety and depression; services should take an inclusive approach with screening, treatment and referral to support groups.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "partners should be included"
+    },
+    {
+     "key": "B",
+     "rationale": "their mental health matters"
+    },
+    {
+     "key": "D",
+     "rationale": "screening is not tied to illness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guide for Integration of Perinatal Mental Health…, 2022",
+     "page": "p.23",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Postpartum depression in fathers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0768",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-5-h",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mario's wife has postpartum depression. He says he feels teary, cannot concentrate and cannot sleep. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him men do not get depressed"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to focus only on his wife for now"
+    },
+    {
+     "key": "C",
+     "text": "Advise him to drink alcohol to relax"
+    },
+    {
+     "key": "D",
+     "text": "Acknowledge his feelings and link him to screening and support"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Partners of women with PPD are at increased risk of depression and anxiety and can feel teary, stressed and unable to concentrate; services should include partners.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "men can be affected"
+    },
+    {
+     "key": "B",
+     "rationale": "his needs matter too"
+    },
+    {
+     "key": "C",
+     "rationale": "alcohol worsens mood"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.965",
+     "origin": "us_open"
+    },
+    {
+     "name": "WHO Guide for Integration of Perinatal Mental Health…, 2022",
+     "page": "p.23",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Postpartum depression in fathers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,870 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-E-5",
+ "questions": [
+  {
+   "id": "Q-NP3-0071",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Diaz, 50, had imaging that showed a mass, and he asks which test will confirm if it is cancer. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain that a biopsy confirms the diagnosis"
+    },
+    {
+     "key": "B",
+     "text": "Explain that an X-ray alone confirms it"
+    },
+    {
+     "key": "C",
+     "text": "Explain that a blood count confirms it"
+    },
+    {
+     "key": "D",
+     "text": "Explain that no test can tell"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A biopsy, the removal of tissue or cells for the pathologist, is the most reliable method to confirm a cancer diagnosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "imaging suggests, biopsy confirms"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not confirmatory"
+    },
+    {
+     "key": "D",
+     "rationale": "a biopsy can"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1277",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diagnosing cancer: biopsy, imaging and tumour markers",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0076",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy finds a small radioactive implant on the bed of a patient receiving brachytherapy. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pick it up with her gloved hand"
+    },
+    {
+     "key": "B",
+     "text": "Use tongs to put it in the lead container"
+    },
+    {
+     "key": "C",
+     "text": "Throw it in the trash bin"
+    },
+    {
+     "key": "D",
+     "text": "Leave it and finish her shift"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A radioactive source is never touched with the hands; if dislodged, tongs are used to move it to a lead container in the room.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "never touch with hands"
+    },
+    {
+     "key": "C",
+     "rationale": "it must be contained"
+    },
+    {
+     "key": "D",
+     "rationale": "it must be contained"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1294",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Radiation therapy from inside the body",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0167",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "On a palliative ward, what does a do-not-intubate (DNI) order in a patient's chart mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No CPR if the heart stops"
+    },
+    {
+     "key": "B",
+     "text": "No ventilator if the patient cannot breathe alone"
+    },
+    {
+     "key": "C",
+     "text": "No pain medicine of any kind"
+    },
+    {
+     "key": "D",
+     "text": "No food or fluids by mouth"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A DNI order means the patient does not want to be placed on a ventilator if unable to breathe; a DNR order means no CPR if the heart stops.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is DNR"
+    },
+    {
+     "key": "C",
+     "rationale": "not its meaning"
+    },
+    {
+     "key": "D",
+     "rationale": "not its meaning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1317",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Palliative and end-of-life care",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0179",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 60, has bone pain, weight loss and repeated infections. His blood shows abnormal plasma cells. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A picture of simple arthritis"
+    },
+    {
+     "key": "B",
+     "text": "A picture of iron deficiency"
+    },
+    {
+     "key": "C",
+     "text": "A picture that fits multiple myeloma"
+    },
+    {
+     "key": "D",
+     "text": "A picture of a bladder infection"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Myeloma is a cancer of plasma cells; bone pain, weight loss, fatigue and infection risk are common.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the pattern"
+    },
+    {
+     "key": "B",
+     "rationale": "not the pattern"
+    },
+    {
+     "key": "D",
+     "rationale": "not the pattern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1276",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lymphomas and multiple myeloma",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0271",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Go, 58, is going home after stomach cancer surgery. He eats salty dried fish and grilled meat often. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat more salty foods for appetite"
+    },
+    {
+     "key": "B",
+     "text": "Cut salted and charcoal-grilled foods"
+    },
+    {
+     "key": "C",
+     "text": "Grilled meat is protective"
+    },
+    {
+     "key": "D",
+     "text": "Diet has no link to stomach cancer"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Risk factors for stomach cancer include H. pylori infection, obesity, a diet high in salted or charcoal-grilled foods, heavy alcohol use and smoking.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "salt is a risk"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a risk"
+    },
+    {
+     "key": "D",
+     "rationale": "it does in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.803",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancers of the stomach and pancreas",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0272",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Simeon, 55, has a mouth sore that has not healed for three weeks. He uses a home herbal rinse. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep using the rinse for a month"
+    },
+    {
+     "key": "B",
+     "text": "Apply alcohol to dry it"
+    },
+    {
+     "key": "C",
+     "text": "Have the sore checked by a provider soon"
+    },
+    {
+     "key": "D",
+     "text": "Ignore it as it is painless"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Oral cancer is suspected when an oral lesion does not heal and has been present for two weeks or longer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delay is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "painless sores can be cancer"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.792",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancers of the mouth, larynx and thyroid",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0273",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Basco, 66, a long-time smoker, notices blood in his urine but no pain. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer him for assessment"
+    },
+    {
+     "key": "B",
+     "text": "Tell him it is from a hard workout"
+    },
+    {
+     "key": "C",
+     "text": "Advise more water and wait"
+    },
+    {
+     "key": "D",
+     "text": "Give him cranberry juice"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bladder cancer, the most common urinary malignancy, typically shows hematuria, so painless blood in urine is assessed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this needs review"
+    },
+    {
+     "key": "C",
+     "rationale": "delay is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "not the action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1086",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancers of the bladder, kidney, skin, bone and brain in brief",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0278",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rina and an aide prepare patients for cancer tests. One needs consent signed for a biopsy, another needs help to the toilet. Which task fits the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain the biopsy risks and get consent"
+    },
+    {
+     "key": "B",
+     "text": "Decide if the biopsy site is bleeding badly"
+    },
+    {
+     "key": "C",
+     "text": "Teach the patient what the results mean"
+    },
+    {
+     "key": "D",
+     "text": "Help the second patient to the toilet"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Assistive personnel cannot complete tasks requiring clinical judgment or provide education; routine assistance with activities can be delegated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching and consent need the nurse"
+    },
+    {
+     "key": "B",
+     "rationale": "this needs judgment"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching is the nurse's task"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Diagnosing cancer: biopsy, imaging and tumour markers",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0624",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rey cares for a patient with non-Hodgkin lymphoma and three others. Who needs him first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A stable patient asking about discharge"
+    },
+    {
+     "key": "B",
+     "text": "A patient asking for reading glasses"
+    },
+    {
+     "key": "C",
+     "text": "The patient with fever and drenching night sweats"
+    },
+    {
+     "key": "D",
+     "text": "A patient asking about visiting hours"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Lymphoma can cause enlarged nodes, night sweats and fever in addition to blood cancer symptoms such as infection risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "routine in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1275",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Lymphomas and multiple myeloma",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0632",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Gina, 60, with diabetes, smokes and has chronic pancreatitis. She asks about her cancer risk. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her pancreatitis lowers risk"
+    },
+    {
+     "key": "B",
+     "text": "Advise more alcohol for appetite"
+    },
+    {
+     "key": "C",
+     "text": "Tell her smoking is not linked"
+    },
+    {
+     "key": "D",
+     "text": "Help her stop smoking"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Risk factors for pancreatic cancer include cigarette smoking, diabetes, obesity, chronic pancreatitis and cirrhosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it raises risk"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.830",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancers of the stomach and pancreas",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0633",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "At the rural health unit, the nurse taught Mang Totoy, a tricycle driver who smokes and drinks, about mouth cancer risk. Which answer shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Only sweets cause mouth cancer.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Smoking and heavy drinking raise risk.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Mouth cancer is caught from food.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Brushing alone removes all risk.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "Risk factors for oral cancer include tobacco use, heavy alcohol use, HPV, excessive sun on the lips and a weak immune system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the listed risks"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not true"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.792",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancers of the mouth, larynx and thyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0635",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can even a benign brain tumour be dangerous?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Benign tumours always spread"
+    },
+    {
+     "key": "B",
+     "text": "It causes only skin rashes"
+    },
+    {
+     "key": "C",
+     "text": "The skull leaves little space"
+    },
+    {
+     "key": "D",
+     "text": "It shrinks the brain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Brain tumours are dangerous whether benign or malignant because of the constricted space in the skull.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they do not"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancers of the bladder, kidney, skin, bone and brain in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0636",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mercy, 48, sells fish outdoors and has a mole that has changed colour and shape. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to scrape it off"
+    },
+    {
+     "key": "B",
+     "text": "Apply a home cream for a month"
+    },
+    {
+     "key": "C",
+     "text": "Ignore it, as moles never change"
+    },
+    {
+     "key": "D",
+     "text": "Refer her for skin assessment"
+    }
+   ],
+   "answer": "D",
+   "rationale": "People should watch for changes in moles, lesions and sores; ultraviolet exposure is the main risk for skin cancer, and melanoma spreads readily.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "B",
+     "rationale": "delay is unsafe"
+    },
+    {
+     "key": "C",
+     "rationale": "changes matter in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1273",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancers of the bladder, kidney, skin, bone and brain in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0637",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ernie, 25, a construction worker, has bone pain and swelling in his leg with no injury. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ignore it, as it is a muscle strain"
+    },
+    {
+     "key": "B",
+     "text": "Massage it hard daily"
+    },
+    {
+     "key": "C",
+     "text": "Report it for a bone check"
+    },
+    {
+     "key": "D",
+     "text": "Keep working through the pain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Primary bone cancer causes localised bone pain, swelling and possible fractures without trauma.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this needs review"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancers of the bladder, kidney, skin, bone and brain in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0638",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a busy oncology floor, Nurse Joy is paired with a new aide for the day shift. Which job can the aide take on?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Measure and record a stable patient's urine output"
+    },
+    {
+     "key": "B",
+     "text": "Assess a new skin lesion"
+    },
+    {
+     "key": "C",
+     "text": "Teach a patient about bladder tumour signs"
+    },
+    {
+     "key": "D",
+     "text": "Decide if a patient's bone pain needs a scan"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Assistive personnel cannot assess, teach or make clinical judgments, but routine tasks for stable clients may be delegated.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "assessment is the nurse's"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching is the nurse's"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cancers of the bladder, kidney, skin, bone and brain in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0783",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson's wife wants to stay all day with him during his internal radiation treatment. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Allow her to stay all day by the bed"
+    },
+    {
+     "key": "B",
+     "text": "Explain that visiting time is limited"
+    },
+    {
+     "key": "C",
+     "text": "Let her take his bed linens home to wash"
+    },
+    {
+     "key": "D",
+     "text": "Let her open the door for fresh air"
+    }
+   ],
+   "answer": "B",
+   "rationale": "With internal radiation, visiting time is limited, the door stays closed, and linens and trash remain in the room until cleared.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "visits are limited"
+    },
+    {
+     "key": "C",
+     "rationale": "linens stay in the room"
+    },
+    {
+     "key": "D",
+     "rationale": "the door stays closed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1294",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Radiation therapy from inside the body",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

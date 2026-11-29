@@ -1,0 +1,335 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-2-2",
+ "questions": [
+  {
+   "id": "Q-NP4-0161",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ocampo, 64, has just taken her alendronate tablet with a full glass of water at 6 a.m. What should the nurse teach her to do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stay upright for one hour"
+    },
+    {
+     "key": "B",
+     "text": "Lie down again to rest for an hour"
+    },
+    {
+     "key": "C",
+     "text": "Eat breakfast right away with the tablet"
+    },
+    {
+     "key": "D",
+     "text": "Take a calcium tablet at the same time"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bisphosphonates such as alendronate are taken with a full glass of water, and the client stays upright for an hour to prevent oesophagitis and stomach upset.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lying down risks oesophageal injury"
+    },
+    {
+     "key": "C",
+     "rationale": "the tablet is taken on its own with water"
+    },
+    {
+     "key": "D",
+     "rationale": "other tablets are not taken with it here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.497",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Osteoporosis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0162",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother in a barangay in Samar brings her 2-year-old with soft, bowed leg bones. The doctor says it is rickets. What should the nurse teach the mother?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rickets is caused by too much milk, so milk should be stopped"
+    },
+    {
+     "key": "B",
+     "text": "Rickets comes from too little vitamin D, so his diet and sun need to supply it"
+    },
+    {
+     "key": "C",
+     "text": "Rickets is passed on in families and cannot be helped by diet"
+    },
+    {
+     "key": "D",
+     "text": "Rickets is an infection treated with an antibiotic"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Vitamin D deficiency in children causes rickets, with soft, weak bones; vitamin D comes from sunlight and food sources such as fortified foods.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "milk provides calcium and vitamin D that bones need"
+    },
+    {
+     "key": "C",
+     "rationale": "nutritional rickets is linked to lack of vitamin D"
+    },
+    {
+     "key": "D",
+     "rationale": "rickets is not an infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Human Nutrition, University of Hawai'i at Manoa, 2020",
+     "page": "p.573",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Soft bones: osteomalacia and rickets",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0377",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 70, has osteoporosis and was taught about diet and home safety. Which finding best shows the teaching met its goal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She plans to stop walking to protect her bones"
+    },
+    {
+     "key": "B",
+     "text": "She says her rugs make her home cosy, so she will keep them"
+    },
+    {
+     "key": "C",
+     "text": "She names dairy, leafy greens and fortified juice as calcium sources"
+    },
+    {
+     "key": "D",
+     "text": "She plans to lower her calcium intake to avoid kidney stones"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Expected outcomes include naming calcium-rich foods and home changes to prevent falls; weight-bearing exercise and removing rugs are taught.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "walking is weight-bearing exercise that helps bones"
+    },
+    {
+     "key": "B",
+     "rationale": "rugs are fall hazards to remove"
+    },
+    {
+     "key": "D",
+     "rationale": "calcium intake is encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1398, p.1400",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Osteoporosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0378",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which statement best explains osteomalacia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is a bone infection that spreads from the blood"
+    },
+    {
+     "key": "B",
+     "text": "It is soft bone in children caused by lack of vitamin D"
+    },
+    {
+     "key": "C",
+     "text": "It is wear of the cartilage in the joints"
+    },
+    {
+     "key": "D",
+     "text": "It is soft bone in adults caused by lack of vitamin D"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Osteomalacia is the adult form of vitamin D deficiency bone disease, with low bone density; the childhood form is rickets.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bone infection is osteomyelitis"
+    },
+    {
+     "key": "B",
+     "rationale": "the childhood form is rickets"
+    },
+    {
+     "key": "C",
+     "rationale": "joint cartilage wear is osteoarthritis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Human Nutrition, University of Hawai'i at Manoa, 2020",
+     "page": "p.573",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Soft bones: osteomalacia and rickets",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0380",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Osteoporosis is often first found when which event happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A bone breaks after a minor fall"
+    },
+    {
+     "key": "B",
+     "text": "A fever develops"
+    },
+    {
+     "key": "C",
+     "text": "A joint becomes red and hot"
+    },
+    {
+     "key": "D",
+     "text": "The skin over the bone bruises"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Osteoporosis is a silent disease that often goes unnoticed until a fracture happens after a minor fall or routine activity.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fever is not a sign of osteoporosis"
+    },
+    {
+     "key": "C",
+     "rationale": "a red, hot joint points to inflammation or infection"
+    },
+    {
+     "key": "D",
+     "rationale": "bruising is not how it is found"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1396",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Osteoporosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0398",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a health centre in Ilocos reviews four clients. Which client should the nurse refer for a vitamin D check?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 25-year-old farmer who works outdoors every day"
+    },
+    {
+     "key": "B",
+     "text": "A 35-year-old who drinks milk daily and walks to work"
+    },
+    {
+     "key": "C",
+     "text": "An 80-year-old who stays indoors and eats little dairy"
+    },
+    {
+     "key": "D",
+     "text": "A 30-year-old athlete who trains outdoors"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Vitamin D deficiency is common in older people and those with little sunlight exposure, and it causes osteomalacia in adults.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "daily sun exposure lowers his risk"
+    },
+    {
+     "key": "B",
+     "rationale": "dairy and outdoor walking lower her risk"
+    },
+    {
+     "key": "D",
+     "rationale": "outdoor training gives sun exposure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Human Nutrition, University of Hawai'i at Manoa, 2020",
+     "page": "p.573",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1400",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Soft bones: osteomalacia and rickets",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

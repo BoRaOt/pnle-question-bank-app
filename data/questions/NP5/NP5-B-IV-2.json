@@ -1,0 +1,816 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-IV-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0099",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lou cares for four ventilated clients in the ICU this morning. Which client should she see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The one due for oral care in an hour"
+    },
+    {
+     "key": "B",
+     "text": "The one sleeping calmly with stable vital signs"
+    },
+    {
+     "key": "C",
+     "text": "The one whose family asks for an update"
+    },
+    {
+     "key": "D",
+     "text": "The one waking from sedation and pulling at his tube"
+    }
+   ],
+   "answer": "D",
+   "rationale": "When sedation is turned off, waking with a tube in the throat can be startling, so the nurse must be present to explain and prevent the person pulling out tubes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is routine"
+    },
+    {
+     "key": "B",
+     "rationale": "this client is stable"
+    },
+    {
+     "key": "C",
+     "rationale": "this can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 3: daily care and coming off the machine",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0100",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Rose Lim, 59, is on a ventilator with positive end-expiratory pressure. Which finding shows that this setting is helping?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her lungs collapse at the end of each breath"
+    },
+    {
+     "key": "B",
+     "text": "Her lungs stay open and her oxygen improves"
+    },
+    {
+     "key": "C",
+     "text": "She needs more oxygen than before"
+    },
+    {
+     "key": "D",
+     "text": "Her breathing becomes more laboured"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Positive end-expiratory pressure keeps the alveoli expanded at the end of each breath, so better oxygenation with open lungs shows it is helping.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the setting prevents this"
+    },
+    {
+     "key": "C",
+     "rationale": "this shows no help"
+    },
+    {
+     "key": "D",
+     "rationale": "this shows worsening"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1533",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 1: what it does and the basic settings",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0199",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Arnold, 55, is on a ventilator. The nurse sees the tube marking at his lips has moved from where it was recorded. What should the nurse report first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His request for a sip of water"
+    },
+    {
+     "key": "B",
+     "text": "His wish to see his wife"
+    },
+    {
+     "key": "C",
+     "text": "His need for a bed bath"
+    },
+    {
+     "key": "D",
+     "text": "The possible tube displacement"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If the tube moves even slightly, ventilatory support may not be efficient, so the nurse checks the markings at the lips and tells the provider at once; an X-ray is likely to confirm placement.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "this is routine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 2: alarms and what to do",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0298",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mia teaches a student how to help prevent pneumonia in a ventilated client. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the bed flat to rest the lungs and the heart"
+    },
+    {
+     "key": "B",
+     "text": "Avoid oral care to stop germs spreading"
+    },
+    {
+     "key": "C",
+     "text": "Keep sedation running with no daily break"
+    },
+    {
+     "key": "D",
+     "text": "Raise the head of the bed and give regular oral care"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A US text's prevention bundle for ventilator-associated pneumonia includes keeping the cuff pressure, raising the head of the bed, regular chlorhexidine oral care, a daily sedation break and ulcer and clot prophylaxis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the head is raised"
+    },
+    {
+     "key": "B",
+     "rationale": "oral care is part of prevention"
+    },
+    {
+     "key": "C",
+     "rationale": "a daily awakening is part of it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1419",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 3: daily care and coming off the machine",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0299",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Nonoy, 60, has just been intubated in the ER, and the ventilator is not yet ready. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait for the ventilator to arrive without giving any breaths"
+    },
+    {
+     "key": "B",
+     "text": "Give breaths with a bag connected to the tube"
+    },
+    {
+     "key": "C",
+     "text": "Remove the tube until the ventilator arrives"
+    },
+    {
+     "key": "D",
+     "text": "Give oxygen by face mask only"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After intubation the tube is connected to a bag, and breaths are given by squeezing the bag until a mechanical ventilator is available and its circuit is attached.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he needs breaths now"
+    },
+    {
+     "key": "C",
+     "rationale": "this loses the airway"
+    },
+    {
+     "key": "D",
+     "rationale": "the tube needs ventilation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.825",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 1: what it does and the basic settings",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0776",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Jay Ramos, 41, on a ventilator, is receiving a sedative and a paralytic. Which nursing point about these medicines is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep them running without a break until the tube is finally removed"
+    },
+    {
+     "key": "B",
+     "text": "Pause them daily to check his neuro status and need for the tube"
+    },
+    {
+     "key": "C",
+     "text": "Give the paralytic without a sedative"
+    },
+    {
+     "key": "D",
+     "text": "Stop them suddenly and leave the room"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Sedatives and paralytics are used to stop movement that could dislodge the tube, and they are paused at least once a day to assess neurological status and the continued need for ventilation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "daily pauses are advised"
+    },
+    {
+     "key": "C",
+     "rationale": "this is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse must stay"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1420",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 1: what it does and the basic settings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0777",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does a mechanical ventilator do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It cleans the blood of waste products and extra fluid"
+    },
+    {
+     "key": "B",
+     "text": "It measures the heart's electrical activity"
+    },
+    {
+     "key": "C",
+     "text": "It takes the place of the person's own breathing"
+    },
+    {
+     "key": "D",
+     "text": "It gives nutrition through the vein"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A ventilator gives machine breaths that stand in for the person's own breathing and drive to breathe.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is dialysis"
+    },
+    {
+     "key": "B",
+     "rationale": "that is a cardiac monitor"
+    },
+    {
+     "key": "D",
+     "rationale": "that is parenteral nutrition"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1418",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Technology at the bedside: the nurse looks at the patient first",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0778",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Jen teaches a student what a ventilator's oxygen percentage setting means. Which statement shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"It is the fraction of oxygen in each breath the person gets.\""
+    },
+    {
+     "key": "B",
+     "text": "\"It is the number of oxygen breaths given each minute.\""
+    },
+    {
+     "key": "C",
+     "text": "\"It is the size of each breath.\""
+    },
+    {
+     "key": "D",
+     "text": "\"It is the pressure left in the lungs at the end of a breath.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "The oxygen percentage, written FiO2, is the fraction of inspired oxygen; oxygen devices list their flow rate and FiO2, and the ventilator lets this percentage be set.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is the rate"
+    },
+    {
+     "key": "C",
+     "rationale": "that is tidal volume"
+    },
+    {
+     "key": "D",
+     "rationale": "that is end pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.816",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 1: what it does and the basic settings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0779",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse check the breathing tube position several times each shift?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The tube is checked only for the record"
+    },
+    {
+     "key": "B",
+     "text": "The tube moves only when the patient is awake"
+    },
+    {
+     "key": "C",
+     "text": "Checking prevents the person from feeling pain"
+    },
+    {
+     "key": "D",
+     "text": "Even a small shift can make ventilation ineffective"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Even a small slip of the endotracheal tube can make the ventilator's support less effective, so placement is checked several times during the shift using the markings at the lips.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it protects the airway"
+    },
+    {
+     "key": "B",
+     "rationale": "it can move any time"
+    },
+    {
+     "key": "C",
+     "rationale": "it protects ventilation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 2: alarms and what to do",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0780",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A ventilated client is ready for a spontaneous breathing trial. Which task should the ICU nurse keep for herself rather than give to an aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Turning off the sedation and watching his response"
+    },
+    {
+     "key": "B",
+     "text": "Bringing clean linen"
+    },
+    {
+     "key": "C",
+     "text": "Fetching a chair for the family to sit near him"
+    },
+    {
+     "key": "D",
+     "text": "Emptying the urine bag"
+    }
+   ],
+   "answer": "A",
+   "rationale": "During a breathing trial the nurse's main role is turning off sedation and paralytics so the person is awake, and being present to explain and watch for agitation or abnormal vital signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this can be delegated"
+    },
+    {
+     "key": "C",
+     "rationale": "this can be delegated"
+    },
+    {
+     "key": "D",
+     "rationale": "this can be delegated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 3: daily care and coming off the machine",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0782",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How can the nurse quickly check the position of an endotracheal tube at the bedside?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Feel the person's neck for the tube"
+    },
+    {
+     "key": "B",
+     "text": "Ask the person to speak"
+    },
+    {
+     "key": "C",
+     "text": "Look at the markings on the tube at the lips"
+    },
+    {
+     "key": "D",
+     "text": "Pull the tube gently to see if it moves in or out"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Printed markings on the endotracheal tube let the nurse see its position at the lips at a glance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "markings are used"
+    },
+    {
+     "key": "B",
+     "rationale": "an intubated person cannot speak"
+    },
+    {
+     "key": "D",
+     "rationale": "this risks displacement"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 2: alarms and what to do",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0792",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is tidal volume?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The amount of air breathed in or out in a normal breath"
+    },
+    {
+     "key": "B",
+     "text": "The number of breaths in one minute"
+    },
+    {
+     "key": "C",
+     "text": "The air left in the lungs after a normal breath out"
+    },
+    {
+     "key": "D",
+     "text": "The total air that can be breathed out after a deep breath"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Tidal volume is the amount of air breathed in or out in a normal breath, while vital capacity is the total volume that can be exhaled after maximum inspiration.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is the rate"
+    },
+    {
+     "key": "C",
+     "rationale": "that is reserve capacity"
+    },
+    {
+     "key": "D",
+     "rationale": "that is vital capacity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.802",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 1: what it does and the basic settings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0793",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse found that the tube marking of Mr. Dom Cruz, 48, had moved and told the provider. Which finding shows the action worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His oxygen level keeps falling"
+    },
+    {
+     "key": "B",
+     "text": "Air is heard on one side only"
+    },
+    {
+     "key": "C",
+     "text": "An X-ray confirms correct placement after it was adjusted"
+    },
+    {
+     "key": "D",
+     "text": "The marking keeps moving at each check during the shift"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When the tube may have migrated, the provider is told and an immediate X-ray is likely to confirm placement; a confirmed correct position with good ventilation shows the action worked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this shows a problem"
+    },
+    {
+     "key": "B",
+     "rationale": "this suggests a poor position"
+    },
+    {
+     "key": "D",
+     "rationale": "this shows a problem"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 2: alarms and what to do",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0794",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What shows that a ventilated person may be ready to come off the machine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Being unable to take any breath when the setting is changed"
+    },
+    {
+     "key": "B",
+     "text": "Becoming agitated with abnormal vital signs during the trial"
+    },
+    {
+     "key": "C",
+     "text": "Needing more sedation to stay calm on the ventilator"
+    },
+    {
+     "key": "D",
+     "text": "Breathing well alone in a trial, with normal vital signs"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In a spontaneous breathing trial the ventilator mode allows the person to breathe on their own; if they breathe well with calm behaviour and normal vital signs, removal may be considered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this shows they are not ready"
+    },
+    {
+     "key": "B",
+     "rationale": "this shows they are not ready"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not a readiness sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1421",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The ventilator 3: daily care and coming off the machine",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0800",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After an endotracheal tube is placed, the nurse sees good end-tidal carbon dioxide readings and hears air in all lobes. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It proves the tube is in the stomach"
+    },
+    {
+     "key": "B",
+     "text": "It means a chest X-ray is never needed"
+    },
+    {
+     "key": "C",
+     "text": "It shows the person is breathing without help"
+    },
+    {
+     "key": "D",
+     "text": "It supports correct tube placement and ventilation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Correct tube placement is shown by air heard in all lobes, an X-ray of the chest, and end-tidal carbon dioxide readings that show appropriate ventilation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it suggests the airway"
+    },
+    {
+     "key": "B",
+     "rationale": "X-ray still confirms"
+    },
+    {
+     "key": "C",
+     "rationale": "the machine is breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1418",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Technology at the bedside: the nurse looks at the patient first",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

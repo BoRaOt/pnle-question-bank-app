@@ -1,0 +1,340 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-I-7",
+ "questions": [
+  {
+   "id": "Q-NP2-0006",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A pregnant woman cannot remember whether she ever had a tetanus vaccine. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Skip the vaccine since she does not know"
+    },
+    {
+     "key": "B",
+     "text": "Wait until after delivery to decide"
+    },
+    {
+     "key": "C",
+     "text": "Give a dose and plan the next one as the programme advises"
+    },
+    {
+     "key": "D",
+     "text": "Refer her to a private clinic for a blood test before any vaccine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO recommends tetanus toxoid for all pregnant women depending on past exposure; the DOH programme says to give a dose when she cannot remember and schedule the next.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "skipping leaves her and the baby unprotected"
+    },
+    {
+     "key": "B",
+     "rationale": "the vaccine protects the newborn at birth"
+    },
+    {
+     "key": "D",
+     "rationale": "testing is not required first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Antenatal Care for a Positive…, 2016",
+     "page": "p.16",
+     "origin": "who"
+    },
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.120",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting the pregnant woman: tetanus vaccine and other preventive care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0103",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman planning pregnancy asks why she should stop smoking now. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Smoking only matters after the baby is born"
+    },
+    {
+     "key": "B",
+     "text": "Smoking harms only the mother's lungs"
+    },
+    {
+     "key": "C",
+     "text": "Nicotine narrows blood vessels and affects the placenta"
+    },
+    {
+     "key": "D",
+     "text": "Light smoking has no effect on the baby"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nicotine is a vasoconstrictor that affects placental function; tobacco is linked with low birth weight, preterm delivery and SIDS.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "harm starts in pregnancy"
+    },
+    {
+     "key": "B",
+     "rationale": "the baby is also harmed"
+    },
+    {
+     "key": "D",
+     "rationale": "tobacco use is contraindicated throughout pregnancy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.525",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What can harm the unborn baby? Medicines, infections, alcohol and tobacco",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0108",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-7",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "During a prenatal visit, a couple in a remote barangay begins a birth and emergency plan. Which plan is most complete?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Buy baby clothes, a crib, diapers and bottles, and choose a name for the baby"
+    },
+    {
+     "key": "B",
+     "text": "Wait until labour starts, then decide with the family where she will go and how"
+    },
+    {
+     "key": "C",
+     "text": "Decide which relative will cook, wash and clean the house for a month after birth"
+    },
+    {
+     "key": "D",
+     "text": "Where to go, how to get there, the cost, who will go with her and who will mind the children"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO's emergency plan covers where to go, transport, costs and saving, a support person and care for home and other children.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clothes and names are not the plan"
+    },
+    {
+     "key": "B",
+     "rationale": "deciding in labour causes delay"
+    },
+    {
+     "key": "C",
+     "rationale": "this covers only one need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.58",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The birth plan and getting ready for labor",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0208",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-7",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit wants to cut newborn deaths from tetanus. Which plan fits WHO and DOH guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vaccinate only women who ask for it"
+    },
+    {
+     "key": "B",
+     "text": "Screen every pregnant woman's tetanus history and vaccinate as needed"
+    },
+    {
+     "key": "C",
+     "text": "Wait to vaccinate the newborns when they reach one year"
+    },
+    {
+     "key": "D",
+     "text": "Stop cord care teaching since vaccines work"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Tetanus toxoid is recommended for all pregnant women by past exposure to prevent neonatal tetanus; tetanus is linked to low maternal protection and poor cord care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "all pregnant women are screened"
+    },
+    {
+     "key": "C",
+     "rationale": "newborn protection starts with the mother"
+    },
+    {
+     "key": "D",
+     "rationale": "clean cord care still matters"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Antenatal Care for a Positive…, 2016",
+     "page": "p.16",
+     "origin": "who"
+    },
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Protecting the pregnant woman: tetanus vaccine and other preventive care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0570",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-7",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When is a developing body part most likely to be harmed by a teratogen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "After it is fully formed"
+    },
+    {
+     "key": "B",
+     "text": "Only in the last month of pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "Only after birth"
+    },
+    {
+     "key": "D",
+     "text": "While that part is forming"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The impact of a teratogen is strongest when a part is developing, such as during organogenesis; formed organs are less vulnerable, except the nervous system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "formed parts are less vulnerable"
+    },
+    {
+     "key": "B",
+     "rationale": "harm can occur early"
+    },
+    {
+     "key": "C",
+     "rationale": "teratogens act before birth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.104",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What can harm the unborn baby? Medicines, infections, alcohol and tobacco",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0572",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman near term asks whether she may use a local herbal medicine to hasten labour. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use it if her mother used it to hasten labour"
+    },
+    {
+     "key": "B",
+     "text": "Not to use local medicines to speed up labour"
+    },
+    {
+     "key": "C",
+     "text": "Use half the usual amount to hasten labour"
+    },
+    {
+     "key": "D",
+     "text": "Use it to hasten labour once the waters break"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO advises against harmful practices such as using local medications to hasten labour.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "family use does not make it safe"
+    },
+    {
+     "key": "C",
+     "rationale": "a smaller amount is still unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "timing does not make it safe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pregnancy, Childbirth, Postpartum and Newborn Care, WHO, 2015",
+     "page": "p.61",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The birth plan and getting ready for labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

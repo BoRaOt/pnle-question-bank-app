@@ -1,0 +1,335 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-a-6",
+ "questions": [
+  {
+   "id": "Q-NP2-0085",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A post-term baby born through meconium-stained fluid is being watched for meconium aspiration. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A barrel-shaped chest with fast breathing and blue lips"
+    },
+    {
+     "key": "B",
+     "text": "Greenish meconium staining on the nails and the cord"
+    },
+    {
+     "key": "C",
+     "text": "Passing a meconium stool in the first day"
+    },
+    {
+     "key": "D",
+     "text": "Peeling skin on the hands and feet"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Respiratory distress with fast breathing, cyanosis and a barrel chest from hyperinflated lungs signals meconium aspiration syndrome.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "staining shows exposure, not distress"
+    },
+    {
+     "key": "C",
+     "rationale": "passing meconium after birth is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "peeling skin is common"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Meconium aspiration syndrome",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0089",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-6",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Rico asks a student what she will do if a newborn is not breathing after thorough drying. Which answer shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clamp the cord and start bag-mask ventilation within the first minute"
+    },
+    {
+     "key": "B",
+     "text": "Keep rubbing the baby's back for two more minutes until he cries"
+    },
+    {
+     "key": "C",
+     "text": "Suction every baby's mouth deeply before anything else"
+    },
+    {
+     "key": "D",
+     "text": "Weigh the baby first, then start ventilation"
+    }
+   ],
+   "answer": "A",
+   "rationale": "If after drying the newborn is gasping or not breathing, call for help, clamp and cut the cord and start bag-mask ventilation within 1 minute of birth.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "longer stimulation delays ventilation"
+    },
+    {
+     "key": "C",
+     "rationale": "suction is only for non-breathing babies born through meconium"
+    },
+    {
+     "key": "D",
+     "rationale": "weighing is postponed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Early Essential Newborn Care, WHO, 2022",
+     "page": "p.40, p.82",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Helping a baby who does not breathe at birth",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0381",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two babies in the nursery need vital signs: a term baby who is stable and a baby with meconium aspiration whose breathing is getting worse. Which plan is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The attendant checks both babies so the nurse can chart"
+    },
+    {
+     "key": "B",
+     "text": "The attendant checks the worsening baby because it takes longer"
+    },
+    {
+     "key": "C",
+     "text": "Both are left until the next routine round"
+    },
+    {
+     "key": "D",
+     "text": "The nurse checks the worsening baby; the attendant may check the other"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Routine vital signs on stable clients may be delegated, but vital signs on an unstable client are not.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "unstable clients are not delegated"
+    },
+    {
+     "key": "B",
+     "rationale": "the unstable baby needs the nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "a worsening baby cannot wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.52",
+     "origin": "us_open"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Meconium aspiration syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0384",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a newborn with meconium aspiration syndrome often develop a barrel-shaped chest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The ribs are fractured during birth"
+    },
+    {
+     "key": "B",
+     "text": "The lungs become over-inflated"
+    },
+    {
+     "key": "C",
+     "text": "Fluid collects around the heart"
+    },
+    {
+     "key": "D",
+     "text": "The baby is born large for dates"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In meconium aspiration the lungs become hyperinflated, increasing the front-to-back diameter of the chest.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fractures are not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "fluid around the heart is not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "MAS babies are often small, not large"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Meconium aspiration syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0388",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A baby born vaginally cries well after being dried and is breathing normally on the mother's chest. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Suction the mouth and nose to clear fluid"
+    },
+    {
+     "key": "B",
+     "text": "Keep the baby skin-to-skin and covered, without routine suction"
+    },
+    {
+     "key": "C",
+     "text": "Weigh and measure the baby on the warmer"
+    },
+    {
+     "key": "D",
+     "text": "Separate the baby for a full examination"
+    }
+   ],
+   "answer": "B",
+   "rationale": "If the baby is breathing or crying, skin-to-skin continues; routine suction is avoided, and weighing and measuring are postponed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "routine suction can cause trauma or infection"
+    },
+    {
+     "key": "C",
+     "rationale": "routine measures are postponed"
+    },
+    {
+     "key": "D",
+     "rationale": "stable babies are not separated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Early Essential Newborn Care, WHO, 2022",
+     "page": "p.44",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Helping a baby who does not breathe at birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0398",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The charge nurse assigns staff for the nursery. A baby with meconium aspiration has unstable breathing. Who should be assigned to this baby?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A registered nurse who can assess and adjust care"
+    },
+    {
+     "key": "B",
+     "text": "A nursing attendant who does routine care"
+    },
+    {
+     "key": "C",
+     "text": "The newest staff member to give her experience"
+    },
+    {
+     "key": "D",
+     "text": "Whoever has the fewest patients"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Assistive staff do routine care with predictable outcomes on stable clients; an unstable baby needs a registered nurse's assessment and judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "routine care staff are for stable clients"
+    },
+    {
+     "key": "C",
+     "rationale": "an unstable baby needs skilled assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "workload alone ignores acuity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.52",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Meconium aspiration syndrome",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

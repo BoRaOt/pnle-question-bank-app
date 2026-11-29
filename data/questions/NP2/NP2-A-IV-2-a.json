@@ -1,0 +1,330 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-2-a",
+ "questions": [
+  {
+   "id": "Q-NP2-0125",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-a",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the WHO manual, which reading on two occasions four hours apart shows hypertension in pregnancy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Systolic 140 or more and/or diastolic 90 or more"
+    },
+    {
+     "key": "B",
+     "text": "Systolic 120 or more and/or diastolic 80 or more"
+    },
+    {
+     "key": "C",
+     "text": "Systolic 130 or more and/or diastolic 85 or more"
+    },
+    {
+     "key": "D",
+     "text": "Systolic 100 or more and/or diastolic 60 or more"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hypertension in pregnancy is diagnosed when two readings four hours or more apart show systolic 140 mmHg or higher and/or diastolic 90 mmHg or higher.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "too low a threshold"
+    },
+    {
+     "key": "C",
+     "rationale": "too low a threshold"
+    },
+    {
+     "key": "D",
+     "rationale": "far too low"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.194, p.195",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "High blood pressure in pregnancy 1: the kinds and the signs",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0667",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-a",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What changes a diagnosis from gestational hypertension to pre-eclampsia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ankle swelling"
+    },
+    {
+     "key": "B",
+     "text": "A headache once"
+    },
+    {
+     "key": "C",
+     "text": "Proteinuria"
+    },
+    {
+     "key": "D",
+     "text": "Weight gain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The presence of proteinuria changes the diagnosis from gestational hypertension to pre-eclampsia; oedema of the feet is not a reliable sign.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "oedema is not reliable"
+    },
+    {
+     "key": "B",
+     "rationale": "a single headache is not the criterion"
+    },
+    {
+     "key": "D",
+     "rationale": "weight gain is not the criterion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.195, p.198",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "High blood pressure in pregnancy 1: the kinds and the signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0668",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rose has severe pre-eclampsia after the birth of her baby. A student nurse prepares an ergot uterotonic to prevent bleeding. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it, since it is routine after every birth"
+    },
+    {
+     "key": "B",
+     "text": "Stop it, because ergometrine raises blood pressure"
+    },
+    {
+     "key": "C",
+     "text": "Give double the usual dose of ergometrine to be safe"
+    },
+    {
+     "key": "D",
+     "text": "Give the ergometrine together with a sedative"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Ergometrine is not given to women with pre-eclampsia, eclampsia or high blood pressure because it can increase BP and the risk of stroke or convulsions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is contraindicated here"
+    },
+    {
+     "key": "C",
+     "rationale": "more raises the risk"
+    },
+    {
+     "key": "D",
+     "rationale": "sedatives are not given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.199",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "High blood pressure in pregnancy 2: severe pre-eclampsia and eclampsia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0669",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-a",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse is caring for a woman on magnesium sulfate for severe pre-eclampsia. Which action shows she is giving it safely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She checks breathing, knee reflexes and urine output before each repeat dose"
+    },
+    {
+     "key": "B",
+     "text": "She gives each dose right on time without doing any checks first"
+    },
+    {
+     "key": "C",
+     "text": "She stops checking reflexes once the BP falls"
+    },
+    {
+     "key": "D",
+     "text": "She keeps no antidote at the bedside"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Before a repeat dose, ensure respiratory rate is at least 16, patellar reflexes are present and urine output is at least 30 mL per hour; keep calcium gluconate ready.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "checks come before each dose"
+    },
+    {
+     "key": "C",
+     "rationale": "reflexes are checked throughout"
+    },
+    {
+     "key": "D",
+     "rationale": "the antidote is kept ready"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.203, p.204",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Magnesium sulfate for eclampsia: giving it and watching for toxicity",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0670",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-a",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A rural health unit plans follow-up for women with gestational hypertension. Which plan fits WHO?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Monthly visits with BP checks but no urine or fetal checks"
+    },
+    {
+     "key": "B",
+     "text": "Bed rest at home with no clinic visits at all until the due date"
+    },
+    {
+     "key": "C",
+     "text": "Sedatives each night to keep her calm and lower her pressure"
+    },
+    {
+     "key": "D",
+     "text": "Weekly checks of BP, urine protein and the baby, with danger signs taught"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Gestational hypertension is managed as outpatients: monitor BP, urine protein and fetal condition weekly and counsel on danger signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "checks are done weekly"
+    },
+    {
+     "key": "B",
+     "rationale": "visits continue as planned"
+    },
+    {
+     "key": "C",
+     "rationale": "sedatives are not given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.199, p.200",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "High blood pressure in pregnancy 1: the kinds and the signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0697",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-a",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a maternity ward, four women with high blood pressure call for the nurse. Who needs her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with mild ankle swelling"
+    },
+    {
+     "key": "B",
+     "text": "A woman asking about her diet"
+    },
+    {
+     "key": "C",
+     "text": "A woman who is convulsing"
+    },
+    {
+     "key": "D",
+     "text": "A woman with a BP of 142/92 and no symptoms"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Convulsions are an emergency: position her on her left side, protect from injury and never leave her alone.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "oedema is not reliable or urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "diet questions can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "mild hypertension is not first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Managing Complications in Pregnancy and Childbirth, WHO, 2017",
+     "page": "p.193, p.194",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "High blood pressure in pregnancy 2: severe pre-eclampsia and eclampsia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

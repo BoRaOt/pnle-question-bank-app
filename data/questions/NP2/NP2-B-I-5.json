@@ -1,0 +1,335 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-I-5",
+ "questions": [
+  {
+   "id": "Q-NP2-0060",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Jaime, 14 months, has a clear bond with his mother and will stay in hospital for five days. Which plan best supports his attachment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask his mother to stay away so he adjusts"
+    },
+    {
+     "key": "B",
+     "text": "Keep his mother with him and assign the same nurse"
+    },
+    {
+     "key": "C",
+     "text": "Rotate many nurses so he meets new people"
+    },
+    {
+     "key": "D",
+     "text": "Move him to a ward far from where his family can visit"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In clear-cut attachment the infant has one primary caregiver; keeping her close and using consistent staff eases separation and stranger anxiety.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "separation worsens distress"
+    },
+    {
+     "key": "C",
+     "rationale": "many new faces add stranger anxiety"
+    },
+    {
+     "key": "D",
+     "rationale": "distance breaks the bond"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.228",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1920",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0155",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The parents of Lito, 18 months, cannot stay overnight on the ward. What should the nurse teach them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave without saying goodbye so he does not cry"
+    },
+    {
+     "key": "B",
+     "text": "Stay away for a few days so he can adjust"
+    },
+    {
+     "key": "C",
+     "text": "Leave his favourite stuffed toy with him for comfort"
+    },
+    {
+     "key": "D",
+     "text": "Take away his comfort toys so he relies on staff"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Positive coping helps separation anxiety, such as letting the child hold a favourite stuffed toy when caregivers cannot be present.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sneaking away breaks trust"
+    },
+    {
+     "key": "B",
+     "rationale": "staying away worsens separation"
+    },
+    {
+     "key": "D",
+     "rationale": "comfort objects help"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1918",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Using theory to guide nursing care of a child",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0251",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Bowlby's theory, what is attachment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A lasting emotional bond between two people"
+    },
+    {
+     "key": "B",
+     "text": "A child's first words to a parent"
+    },
+    {
+     "key": "C",
+     "text": "A reflex that keeps the baby feeding"
+    },
+    {
+     "key": "D",
+     "text": "A rule children learn at school"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bowlby defined attachment as an enduring, emotionally significant bond between two individuals, often in caregiving.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "first words are language"
+    },
+    {
+     "key": "C",
+     "rationale": "reflexes are physical"
+    },
+    {
+     "key": "D",
+     "rationale": "rules are social learning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.36",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0507",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae visits Aling Luz and her 4-month-old at home in Tarlac. Which finding shows a strong attachment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby cries for hours and cannot be consoled"
+    },
+    {
+     "key": "B",
+     "text": "The baby looks away whenever the mother speaks"
+    },
+    {
+     "key": "C",
+     "text": "The mother misses the baby's feeding cues"
+    },
+    {
+     "key": "D",
+     "text": "The baby makes eye contact and is easily comforted"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Strong attachment shows as eye contact and tracking, mutual smiles, crying only when hungry or wet, read feeding cues and easy consoling.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "inconsolable crying is a concern"
+    },
+    {
+     "key": "B",
+     "rationale": "avoiding eye contact is a concern"
+    },
+    {
+     "key": "C",
+     "rationale": "missed cues are a concern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1155",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0521",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Baby Luz, 8 months, needs a heel-prick blood test. Which measure uses her attachment to reduce distress?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take her away from her mother for the test"
+    },
+    {
+     "key": "B",
+     "text": "Ask the mother to wait outside until it is done"
+    },
+    {
+     "key": "C",
+     "text": "Let her mother hold her and breastfeed during the test"
+    },
+    {
+     "key": "D",
+     "text": "Hold her flat on the table alone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Breastfeeding and being held by the parent comfort infants and reduce distress during procedures.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "separation increases distress"
+    },
+    {
+     "key": "B",
+     "rationale": "the parent's presence comforts"
+    },
+    {
+     "key": "D",
+     "rationale": "lying flat alone adds distress"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1907",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0823",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse observes four infants with their mothers on a postnatal visit. Which finding should she report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A baby who smiles back at her mother"
+    },
+    {
+     "key": "B",
+     "text": "A baby who cries for hours and seems inconsolable"
+    },
+    {
+     "key": "C",
+     "text": "A baby who follows her mother with her eyes"
+    },
+    {
+     "key": "D",
+     "text": "A baby who cries only when hungry"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Concerning behaviours include crying for hours and appearing inconsolable; the others are signs of strong attachment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "smiling is a strong-attachment sign"
+    },
+    {
+     "key": "C",
+     "rationale": "eye-tracking is a strong-attachment sign"
+    },
+    {
+     "key": "D",
+     "rationale": "crying only when hungry is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1155",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

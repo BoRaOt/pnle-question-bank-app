@@ -1,0 +1,227 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-I-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0084",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ellen, 34, says \"I'm fine\" but has tears in her eyes and her arms are tightly crossed. What should the nurse address first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her words, since she said she is fine"
+    },
+    {
+     "key": "B",
+     "text": "Her crossed arms, which mean she is angry"
+    },
+    {
+     "key": "C",
+     "text": "Nothing, since she said she is fine"
+    },
+    {
+     "key": "D",
+     "text": "The mismatch between her words and her body language"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nonverbal communication includes body language, facial expression and tone; congruence is the consistency of verbal and nonverbal messages, and a mismatch needs exploring.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nonverbal cues matter"
+    },
+    {
+     "key": "B",
+     "rationale": "meaning must be checked"
+    },
+    {
+     "key": "C",
+     "rationale": "cues suggest distress"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.55",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Modes of communication: words and everything else",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0284",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Kiko, 30, who is paranoid, keeps backing away as Nurse Lito walks closer to talk. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep a larger distance while speaking"
+    },
+    {
+     "key": "B",
+     "text": "Hold his hand to calm him"
+    },
+    {
+     "key": "C",
+     "text": "Walk closer so he hears better"
+    },
+    {
+     "key": "D",
+     "text": "Stop talking and leave"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses should keep a larger interpersonal distance with people experiencing paranoia or psychosis and avoid touch with those who are agitated.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "touch can escalate"
+    },
+    {
+     "key": "C",
+     "rationale": "this raises his fear"
+    },
+    {
+     "key": "D",
+     "rationale": "withdrawal may harm trust"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.41",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Modes of communication: words and everything else",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0503",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Grace, 22, who has a history of trauma, is crying during a painful procedure. Nurse Mae wants to comfort her with touch. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Would it help if I held your hand?\""
+    },
+    {
+     "key": "B",
+     "text": "\"Stop crying so I can finish.\""
+    },
+    {
+     "key": "C",
+     "text": "Holding her hand without asking"
+    },
+    {
+     "key": "D",
+     "text": "\"Be strong, it's almost over.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "People who have lived through trauma may feel touch as threatening, so the nurse asks permission before touching.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is harsh"
+    },
+    {
+     "key": "C",
+     "rationale": "touch may be felt as threatening"
+    },
+    {
+     "key": "D",
+     "rationale": "this dismisses her feelings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.41",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Modes of communication: words and everything else",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0525",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients are on a busy ward. Whose nonverbal cues should the nurse respond to first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mina, yawning after lunch"
+    },
+    {
+     "key": "B",
+     "text": "Ruben, reading quietly"
+    },
+    {
+     "key": "C",
+     "text": "Liza, smiling and humming"
+    },
+    {
+     "key": "D",
+     "text": "Paolo, pacing with clenched fists"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Most violent behaviour is preceded by verbal and nonverbal warning signs, and the more cues present, the greater the risk of violence.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tired but not risky"
+    },
+    {
+     "key": "B",
+     "rationale": "this is calm cues"
+    },
+    {
+     "key": "C",
+     "rationale": "this is positive cues"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.27",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Modes of communication: words and everything else",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

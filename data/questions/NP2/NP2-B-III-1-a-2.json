@@ -1,0 +1,276 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-a-2",
+ "questions": [
+  {
+   "id": "Q-NP2-0080",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A baby born at 42 weeks through thick meconium-stained fluid is not breathing after drying and rubbing. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Suction the mouth and nose, then start bag-mask ventilation"
+    },
+    {
+     "key": "B",
+     "text": "Keep rubbing the back until the baby cries"
+    },
+    {
+     "key": "C",
+     "text": "Bathe the baby to remove the meconium"
+    },
+    {
+     "key": "D",
+     "text": "Wait one more minute to see if the baby breathes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Only non-breathing babies born through meconium have the mouth and nose suctioned; then bag-mask ventilation starts within the first minute.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "extra rubbing delays ventilation"
+    },
+    {
+     "key": "C",
+     "rationale": "bathing does not help breathing"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting loses the first minute"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Early Essential Newborn Care, WHO, 2022",
+     "page": "p.82, p.40",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The post-term baby",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0372",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a baby born at 42 weeks put in a different group from one born at 41 weeks?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Babies at 42 weeks are always smaller than term babies"
+    },
+    {
+     "key": "B",
+     "text": "Post-term begins at 42 weeks, after the term range ends"
+    },
+    {
+     "key": "C",
+     "text": "A 41-week baby is still counted as preterm"
+    },
+    {
+     "key": "D",
+     "text": "The groups depend on weight, not on weeks"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Term ends at 41 weeks and 6 days; a baby born at or after 42 weeks is post-term.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "post-term babies are not always small"
+    },
+    {
+     "key": "C",
+     "rationale": "41 weeks is within the term range"
+    },
+    {
+     "key": "D",
+     "rationale": "these groups are by weeks of gestation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Which newborns are at risk? Classifying by weeks and by weight",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0374",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A baby is called post-term when born when?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At or after 40 weeks"
+    },
+    {
+     "key": "B",
+     "text": "At or after 41 weeks"
+    },
+    {
+     "key": "C",
+     "text": "At or after 42 weeks"
+    },
+    {
+     "key": "D",
+     "text": "At or after 44 weeks"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Post-term means born at or after 42 0/7 weeks of gestation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "40 weeks is still term"
+    },
+    {
+     "key": "B",
+     "rationale": "41 weeks is still term"
+    },
+    {
+     "key": "D",
+     "rationale": "post-term starts earlier than 44 weeks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations for Care of the Preterm…, 2022",
+     "page": "p.8",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The post-term baby",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0393",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza explains to Aling Ruth why her son, born at 42 weeks and small, is being watched closely. Which statement by the mother shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is watched because babies born this late are not able to breastfeed well"
+    },
+    {
+     "key": "B",
+     "text": "Late babies always have jaundice in the first hour"
+    },
+    {
+     "key": "C",
+     "text": "Being born late means his lungs lack surfactant"
+    },
+    {
+     "key": "D",
+     "text": "Babies born this late can breathe in meconium, so his breathing is watched"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Meconium aspiration is frequent in babies who are both post-term and small for gestational age, so breathing is closely observed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "late birth does not stop breastfeeding"
+    },
+    {
+     "key": "B",
+     "rationale": "jaundice is not linked this way"
+    },
+    {
+     "key": "C",
+     "rationale": "surfactant lack is a preterm problem"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1148, p.1147",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The post-term baby",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0836",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A baby born at 40 weeks has a weight that plots below the 10th percentile for her age on the growth chart. How should the nurse classify her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Appropriate for gestational age"
+    },
+    {
+     "key": "B",
+     "text": "Large for gestational age"
+    },
+    {
+     "key": "C",
+     "text": "Small for gestational age"
+    },
+    {
+     "key": "D",
+     "text": "Preterm"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A newborn whose weight or length is below the 10th percentile for gestational age is small for gestational age.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "appropriate is between the 10th and 90th"
+    },
+    {
+     "key": "B",
+     "rationale": "large is above the 90th"
+    },
+    {
+     "key": "D",
+     "rationale": "40 weeks is term"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1036",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Which newborns are at risk? Classifying by weeks and by weight",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-3-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0028",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A pregnant woman in a remote barangay plans to give birth at home with a neighbour. The nurse has explained the DOH maternal program. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Agree to the home birth since it is her choice"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to call the nurse only if problems occur"
+    },
+    {
+     "key": "C",
+     "text": "Help her plan a facility-based birth with a skilled attendant"
+    },
+    {
+     "key": "D",
+     "text": "Advise her to decide when labour starts"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The MNCHN strategy aims for every delivery to be facility-based and managed by skilled birth attendants or health professionals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the program aims for facility birth"
+    },
+    {
+     "key": "B",
+     "rationale": "planning comes before labour"
+    },
+    {
+     "key": "D",
+     "rationale": "deciding in labour delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Government programs for safe pregnancy and birth",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0691",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-b",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which aim is part of the DOH MNCHN strategy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Every birth happens at home"
+    },
+    {
+     "key": "B",
+     "text": "Every pregnancy is wanted, planned and supported"
+    },
+    {
+     "key": "C",
+     "text": "Prenatal care starts only in the third trimester"
+    },
+    {
+     "key": "D",
+     "text": "Postpartum care is optional for mothers"
+    }
+   ],
+   "answer": "B",
+   "rationale": "MNCHN intermediate results: every pregnancy wanted, planned and supported; adequately managed; every delivery facility-based with skilled attendants; proper postpartum and newborn care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "facility birth is the aim"
+    },
+    {
+     "key": "C",
+     "rationale": "pregnancies are managed throughout"
+    },
+    {
+     "key": "D",
+     "rationale": "postpartum care is part of it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Government programs for safe pregnancy and birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0692",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse in a rural health unit has enrolled a new pregnant woman. She has given the first prenatal care. What should she do next under the MNCHN strategy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plan the birth in a facility and arrange postpartum care"
+    },
+    {
+     "key": "B",
+     "text": "Tell her no more visits are needed until labour starts"
+    },
+    {
+     "key": "C",
+     "text": "Refer her to the hospital only if she asks for it"
+    },
+    {
+     "key": "D",
+     "text": "Leave family planning until her next pregnancy"
+    }
+   ],
+   "answer": "A",
+   "rationale": "MNCHN aims for adequately managed pregnancy, facility-based delivery and proper postpartum and newborn care; prenatal care is a venue for birth planning.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the pregnancy is managed throughout"
+    },
+    {
+     "key": "C",
+     "rationale": "planning is part of care"
+    },
+    {
+     "key": "D",
+     "rationale": "FP is part of the package"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.25, p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Government programs for safe pregnancy and birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0693",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-b",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana's province reviews its maternal program after one year of the MNCHN strategy. Which result shows the strategy is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "More births are at home without any skilled help"
+    },
+    {
+     "key": "B",
+     "text": "Fewer women come for prenatal care"
+    },
+    {
+     "key": "C",
+     "text": "Fewer women use family planning"
+    },
+    {
+     "key": "D",
+     "text": "More births are in facilities with skilled attendants"
+    }
+   ],
+   "answer": "D",
+   "rationale": "MNCHN monitors contraceptive prevalence, antenatal care, facility-based deliveries, early breastfeeding, immunization and skilled birth attendance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "home births without help are not the goal"
+    },
+    {
+     "key": "B",
+     "rationale": "prenatal care should rise"
+    },
+    {
+     "key": "C",
+     "rationale": "FP use should rise"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.13",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Government programs for safe pregnancy and birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0694",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-b",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Mila at a municipal health office is drafting the office's Safe Motherhood activities for next year. Which draft best fits the DOH program?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Promote home births attended by untrained helpers to save on costs"
+    },
+    {
+     "key": "B",
+     "text": "Promote FP, prenatal care, skilled facility birth and postpartum care"
+    },
+    {
+     "key": "C",
+     "text": "Focus all activities on newborn vaccines and nothing for the mothers"
+    },
+    {
+     "key": "D",
+     "text": "Stop prenatal care visits to save money for the hospital budget"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The Safe Motherhood Program focuses on the health of women through pregnancy and delivery; MNCHN aims cover planned pregnancy, managed pregnancy, facility birth and postpartum care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "skilled birth is the aim"
+    },
+    {
+     "key": "C",
+     "rationale": "mothers are the focus too"
+    },
+    {
+     "key": "D",
+     "rationale": "prenatal care is core"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH CHD Cordillera Program Briefer, DOH, 2020",
+     "page": "p.47",
+     "origin": "philippine"
+    },
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Government programs for safe pregnancy and birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

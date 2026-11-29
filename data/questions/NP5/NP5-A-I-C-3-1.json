@@ -1,0 +1,114 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-C-3-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0009",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn is teaching student nurses at a Laguna hospital about Sullivan's interpersonal theory. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Personality is set by age five and cannot change"
+    },
+    {
+     "key": "B",
+     "text": "Thoughts drive behaviour and can be reframed"
+    },
+    {
+     "key": "C",
+     "text": "Anxiety arises from the need for human interaction"
+    },
+    {
+     "key": "D",
+     "text": "Needs come in levels up to self-actualisation"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Sullivan held that interpersonal interaction is the basis of behaviour and sense of self, that anxiety was the main mental health problem, and that it was fuelled by the need for human interaction.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is Freud's view"
+    },
+    {
+     "key": "B",
+     "rationale": "this is cognitive theory"
+    },
+    {
+     "key": "D",
+     "rationale": "this is Maslow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.65",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sullivan's interpersonal model",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0440",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rina, 22, grew up with cold, distant parents and now feels anxious in every relationship. Using Sullivan's view, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid discussing relationships to lower anxiety"
+    },
+    {
+     "key": "B",
+     "text": "Explore her stage of psychosexual fixation"
+    },
+    {
+     "key": "C",
+     "text": "Build a steady, warm relationship"
+    },
+    {
+     "key": "D",
+     "text": "Give her a list of logical thinking errors"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Sullivan saw interpersonal interaction as the basis of behaviour and sense of self and the first relationship with a significant other as crucial for emotional health, so care works through relationships.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "relationships are the focus"
+    },
+    {
+     "key": "B",
+     "rationale": "this is Freud's focus"
+    },
+    {
+     "key": "D",
+     "rationale": "this is cognitive therapy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.65",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Sullivan's interpersonal model",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

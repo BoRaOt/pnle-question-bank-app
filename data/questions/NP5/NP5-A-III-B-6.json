@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-B-6",
+ "questions": [
+  {
+   "id": "Q-NP5-0057",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can cardiomyopathy lead to heart failure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It strengthens the heart muscle too much"
+    },
+    {
+     "key": "B",
+     "text": "It affects only the heart valves"
+    },
+    {
+     "key": "C",
+     "text": "It weakens the heart muscle"
+    },
+    {
+     "key": "D",
+     "text": "It is caused by infection in most people"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Cardiomyopathy, acquired or hereditary, weakens the heart muscle tissue and impairs the heart's ability to pump, making it a common cause of heart failure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it weakens the muscle"
+    },
+    {
+     "key": "B",
+     "rationale": "that is valve disease"
+    },
+    {
+     "key": "D",
+     "rationale": "it has many causes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiomyopathy",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0660",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Edna, in charge of a cardiac ward, plans care for Rico, 40, with cardiomyopathy and heart failure. Which task can she assign to the nursing assistant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decide whether his diuretic dose is right"
+    },
+    {
+     "key": "B",
+     "text": "Interpret his new heart sounds"
+    },
+    {
+     "key": "C",
+     "text": "Weigh Rico each morning and record it"
+    },
+    {
+     "key": "D",
+     "text": "Teach him about his illness"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Daily weights and intake and output monitor diuretic response in heart failure; weighing can be assigned, while assessment, teaching and medicine decisions stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this needs the nurse and prescriber"
+    },
+    {
+     "key": "B",
+     "rationale": "this is assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is the nurse's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.451",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiomyopathy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0678",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-6",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which statement about the causes of cardiomyopathy is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is only found in older adults"
+    },
+    {
+     "key": "B",
+     "text": "It is caused by a valve infection only"
+    },
+    {
+     "key": "C",
+     "text": "It can be acquired or hereditary"
+    },
+    {
+     "key": "D",
+     "text": "It is caused mainly by smoking"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Cardiomyopathy may be acquired during life or inherited, and either way it weakens the heart muscle and can lead to heart failure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it can occur at any age"
+    },
+    {
+     "key": "B",
+     "rationale": "it is a muscle disorder"
+    },
+    {
+     "key": "D",
+     "rationale": "it has many causes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiomyopathy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0824",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-6",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does heart failure from cardiomyopathy often bring fatigue and breathlessness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The client sleeps too much"
+    },
+    {
+     "key": "B",
+     "text": "The lungs are infected"
+    },
+    {
+     "key": "C",
+     "text": "The blood pressure is too high only"
+    },
+    {
+     "key": "D",
+     "text": "The weak pump falls short"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A weak heart muscle cannot pump well, and heart failure then brings tiredness, fluid build-up and breathlessness, depending on which side fails.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "the muscle is weak"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cardiomyopathy",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

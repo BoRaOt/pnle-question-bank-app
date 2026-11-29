@@ -1,0 +1,654 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-IV-5",
+ "questions": [
+  {
+   "id": "Q-NP5-0097",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must total parenteral nutrition be given through a central line?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It must be given quickly in one large dose"
+    },
+    {
+     "key": "B",
+     "text": "It contains mostly water and salt"
+    },
+    {
+     "key": "C",
+     "text": "It is very concentrated and irritates smaller veins"
+    },
+    {
+     "key": "D",
+     "text": "Central lines never get infected"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Parenteral nutrition has a high osmolality that irritates veins, so it is given through a central venous catheter into the vena cava.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "it is a full nutrient formula"
+    },
+    {
+     "key": "D",
+     "rationale": "they carry infection risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.749",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 1: what is in the bag and how it is given",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0196",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a complication of total parenteral nutrition?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hair loss from the tubing"
+    },
+    {
+     "key": "B",
+     "text": "Low blood pressure from too little fluid"
+    },
+    {
+     "key": "C",
+     "text": "Central line infection"
+    },
+    {
+     "key": "D",
+     "text": "Constipation from too much fibre"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Problems linked to TPN include infection of the central line, fluid overload, upset sugar and electrolyte levels, and liver and gallbladder problems.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not stated"
+    },
+    {
+     "key": "B",
+     "rationale": "overload is the risk"
+    },
+    {
+     "key": "D",
+     "rationale": "it has no fibre"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.749",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 2: complications and monitoring",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0200",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Faye teaches a student about infusion pumps in the ICU. Which statement by the student shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Smart pumps choose the right drug and dose on their own.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Frequent pump alarms are normal and can be silenced and ignored.\""
+    },
+    {
+     "key": "C",
+     "text": "\"The pump alarms for problems, but I still check the IV site myself.\""
+    },
+    {
+     "key": "D",
+     "text": "\"The pump alarms for everything, so I never need to look at the site.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pumps alarm for problems such as a blocked tube or air in the line, but frequent alarms, leaking or tight skin can signal infiltration, so the nurse still assesses the site.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the nurse verifies"
+    },
+    {
+     "key": "B",
+     "rationale": "they may signal infiltration"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse still assesses"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.535",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Technology at the bedside: the nurse looks at the patient first",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0296",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What are the three major macronutrients in parenteral nutrition?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Iron, calcium and zinc"
+    },
+    {
+     "key": "B",
+     "text": "Water, salt and potassium"
+    },
+    {
+     "key": "C",
+     "text": "Vitamins A, C and D"
+    },
+    {
+     "key": "D",
+     "text": "Dextrose, proteins and fat emulsions"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The three main macronutrients in the formula are dextrose, proteins and fat emulsions, with vitamins, trace minerals and electrolytes added.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are minerals"
+    },
+    {
+     "key": "B",
+     "rationale": "these are not the macronutrients"
+    },
+    {
+     "key": "C",
+     "rationale": "these are micronutrients"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.749",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 1: what is in the bag and how it is given",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0300",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Edwin Cruz, 54, is on TPN. Which finding shows that the plan to prevent complications is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rising weight with swelling of the legs"
+    },
+    {
+     "key": "B",
+     "text": "High sugar readings each day"
+    },
+    {
+     "key": "C",
+     "text": "Stable sugar readings, steady weight and no fever"
+    },
+    {
+     "key": "D",
+     "text": "Redness and pus at the line site"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Prevention includes strict sterile line care, monitoring vital signs and blood sugar, giving insulin per protocol and assessing fluid balance, so stable readings and no fever show success.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this suggests overload"
+    },
+    {
+     "key": "B",
+     "rationale": "this shows poor control"
+    },
+    {
+     "key": "D",
+     "rationale": "this suggests infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.750",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 2: complications and monitoring",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0785",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jo checks the new orders for her four clients on the medical ward. Which order should she clarify first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A saline flush for a client with a working central line"
+    },
+    {
+     "key": "B",
+     "text": "A TPN order for a client who has only a peripheral IV"
+    },
+    {
+     "key": "C",
+     "text": "A blood sugar check for a client on TPN"
+    },
+    {
+     "key": "D",
+     "text": "A daily weight for a client on TPN"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Total parenteral nutrition must be given through a central line, so an order for TPN in a client without central access is clarified with the prescriber.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is routine"
+    },
+    {
+     "key": "C",
+     "rationale": "this is correct care"
+    },
+    {
+     "key": "D",
+     "rationale": "this is correct care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.22",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 1: what is in the bag and how it is given",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0787",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How often should parenteral nutrition tubing be changed, according to a clinical nursing skills text?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Every 7 days"
+    },
+    {
+     "key": "B",
+     "text": "Every 24 hours"
+    },
+    {
+     "key": "C",
+     "text": "Every 4 hours"
+    },
+    {
+     "key": "D",
+     "text": "Only when it looks dirty"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A US clinical skills text states that tubing for total parenteral nutrition must be changed every 24 hours, while blood tubing is changed more often; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is too long"
+    },
+    {
+     "key": "C",
+     "rationale": "that is for blood"
+    },
+    {
+     "key": "D",
+     "rationale": "it is changed on schedule"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.545",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 2: complications and monitoring",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0788",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana teaches a carer about a family member on TPN. Which statement shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Once TPN starts, no more blood tests are needed.\""
+    },
+    {
+     "key": "B",
+     "text": "\"TPN can be given through any small vein in the hand.\""
+    },
+    {
+     "key": "C",
+     "text": "\"His weight, intake and output and blood sugar must be watched closely.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Fluid overload cannot happen with TPN.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Close monitoring is needed whenever a person receives TPN, including weight, intake and output and blood glucose, with blood tests for trends.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is labs continue"
+    },
+    {
+     "key": "B",
+     "rationale": "it needs a central line"
+    },
+    {
+     "key": "D",
+     "rationale": "this is it can"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.749",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 2: complications and monitoring",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0789",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is blood sugar checked often in a person receiving parenteral nutrition?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sugar checks show if the line is blocked"
+    },
+    {
+     "key": "B",
+     "text": "The formula contains no sugar"
+    },
+    {
+     "key": "C",
+     "text": "Sugar always drops very low on TPN"
+    },
+    {
+     "key": "D",
+     "text": "The dextrose in it can upset sugar control"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Carbohydrate in parenteral nutrition is provided as dextrose, and poor blood sugar control is a known complication, so the nurse monitors sugar and gives insulin per protocol.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they show glucose"
+    },
+    {
+     "key": "B",
+     "rationale": "dextrose is a main part"
+    },
+    {
+     "key": "C",
+     "rationale": "poor control can go either way"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.750",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 2: complications and monitoring",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0790",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Ester, 78, on TPN through a central line, develops a fever and chills, and the line site is red. Which finding should the nurse report first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The fever with a red line site"
+    },
+    {
+     "key": "B",
+     "text": "Her dry lips, which may need lip balm today"
+    },
+    {
+     "key": "C",
+     "text": "Her mild thirst, which may mean she wants water"
+    },
+    {
+     "key": "D",
+     "text": "Her request to watch television in the evening"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Complications of parenteral nutrition include central line infections and sepsis, so fever with a red line site is reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is minor"
+    },
+    {
+     "key": "C",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not clinical"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.750",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 2: complications and monitoring",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0798",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben teaches a student about giving parenteral nutrition. Which statement shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I change the tubing only once a week to keep the line closed.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I can give it through any lumen with other medicines at the same time.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I can hang it without checking the label since pharmacy made it.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I give it through its own dedicated lumen and check the label against the order.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Parenteral nutrition is given through a dedicated lumen, the tubing is changed regularly, and the label is verified against the documented order.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tubing is changed often"
+    },
+    {
+     "key": "B",
+     "rationale": "it needs a dedicated lumen"
+    },
+    {
+     "key": "C",
+     "rationale": "the label is verified"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.750",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 1: what is in the bag and how it is given",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0799",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is strict sterile technique used for the central line of a person on TPN?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is needed only when the line is first placed"
+    },
+    {
+     "key": "B",
+     "text": "Sterile technique makes the TPN flow faster"
+    },
+    {
+     "key": "C",
+     "text": "These lines carry a risk of bloodstream infection"
+    },
+    {
+     "key": "D",
+     "text": "The TPN bag is not sterile"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Central venous access devices have a higher risk of bloodstream infection, so strict aseptic technique is needed during insertion and maintenance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is needed during care too"
+    },
+    {
+     "key": "B",
+     "rationale": "it prevents infection"
+    },
+    {
+     "key": "D",
+     "rationale": "the risk is the line"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.26",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Total parenteral nutrition 2: complications and monitoring",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,983 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-II-7",
+ "questions": [
+  {
+   "id": "Q-NP2-0065",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother with HIV brings her newborn for the birth vaccines. The baby's HIV status is not yet known. What should the nurse do first about BCG?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give BCG at once because it is a birth vaccine"
+    },
+    {
+     "key": "B",
+     "text": "Hold BCG until the baby is confirmed HIV-negative"
+    },
+    {
+     "key": "C",
+     "text": "Give half the BCG dose to lower the risk"
+    },
+    {
+     "key": "D",
+     "text": "Skip BCG for good because the mother has HIV"
+    }
+   ],
+   "answer": "B",
+   "rationale": "If the mother has HIV, the infant is observed and BCG is given once the baby is confirmed not HIV-positive.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "BCG is live and risky if the baby has HIV"
+    },
+    {
+     "key": "C",
+     "rationale": "dose-splitting is not a safe practice"
+    },
+    {
+     "key": "D",
+     "rationale": "BCG is given once the baby is confirmed negative"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.119, p.89",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 2: each vaccine and the disease it prevents",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0070",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After an immunization session, the nurse checks on four infants. Which reaction must she report to her supervisor at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Soreness and slight swelling at the site the next day"
+    },
+    {
+     "key": "B",
+     "text": "A mild fever that lasts a day"
+    },
+    {
+     "key": "C",
+     "text": "Rash and difficulty breathing minutes after the injection"
+    },
+    {
+     "key": "D",
+     "text": "Redness at the site that fades in two days"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Allergic reactions such as rash and difficulty breathing are serious and are reported immediately; soreness, swelling and mild fever are expected mild reactions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "local soreness is a mild expected reaction"
+    },
+    {
+     "key": "B",
+     "rationale": "mild fever for a day or two is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "redness that resolves is expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.86, p.91",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 5: when to delay, when not to, and what to tell parents",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0074",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A baby in a remote sitio was delivered at home by a traditional birth attendant. Which finding shows the family followed RA 10152 for the hepatitis B vaccine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby received the vaccine at the health centre 20 hours after birth"
+    },
+    {
+     "key": "B",
+     "text": "The baby received the vaccine at his first six-week check-up at the health centre"
+    },
+    {
+     "key": "C",
+     "text": "The vaccine was skipped because the birth was at home"
+    },
+    {
+     "key": "D",
+     "text": "The family paid a private clinic to give the vaccine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For births assisted by others, RA 10152 requires the infant to be brought to a health facility for hepatitis B vaccine within 24 hours, and basic immunization is free at government centres.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is far past the time set by the law"
+    },
+    {
+     "key": "C",
+     "rationale": "home births are still covered"
+    },
+    {
+     "key": "D",
+     "rationale": "basic immunization is free at government facilities"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10152, Mandatory Infants and Children Health Immunization Act, 2011",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 1: the law and the diseases it names",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0164",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are most vaccines stored between +2 °C and +8 °C?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Heat and freezing can destroy potency that cannot be restored"
+    },
+    {
+     "key": "B",
+     "text": "Cold makes the injection less painful"
+    },
+    {
+     "key": "C",
+     "text": "Warm vaccines cause more fever after injection"
+    },
+    {
+     "key": "D",
+     "text": "Kept cold, vaccines stay potent for as long as they are stored"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Vaccines are sensitive to heat, freezing and light; once potency is lost it cannot be regained, so most are kept at +2 to +8 °C.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "temperature is about potency, not comfort"
+    },
+    {
+     "key": "C",
+     "rationale": "the risk is lost potency, not fever"
+    },
+    {
+     "key": "D",
+     "rationale": "vaccines still expire"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Vaccine Management Handbook, WHO, 2015",
+     "page": "p.12, p.14",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Immunization 4: storing vaccines and running a session",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0173",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A baby is born in a lying-in centre in Leyte. Under RA 10152, which member of the team may give the hepatitis B birth dose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay health worker"
+    },
+    {
+     "key": "B",
+     "text": "The licensed midwife"
+    },
+    {
+     "key": "C",
+     "text": "The nursing aide"
+    },
+    {
+     "key": "D",
+     "text": "The traditional birth attendant"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 10152 says hepatitis B vaccine is given by a duly licensed physician, nurse or midwife.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "health workers are not licensed to give it"
+    },
+    {
+     "key": "C",
+     "rationale": "aides are not named in the law"
+    },
+    {
+     "key": "D",
+     "rationale": "birth attendants are not licensed givers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10152, Mandatory Infants and Children Health Immunization Act, 2011",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 3: giving the vaccine, site by age, and what to watch for",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0267",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newly hired midwife is preparing BCG for an immunization session. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Any sterile water can be used to mix the vaccine"
+    },
+    {
+     "key": "B",
+     "text": "Mixed BCG can be kept for the next week's session"
+    },
+    {
+     "key": "C",
+     "text": "Keep the mixed vaccine at room temperature"
+    },
+    {
+     "key": "D",
+     "text": "Use only the diluent made by the same maker as the vaccine"
+    }
+   ],
+   "answer": "D",
+   "rationale": "BCG is freeze-dried and must be reconstituted only with the same manufacturer's diluent, kept at +2 to +8 °C, and discarded after six hours or at the end of the session.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diluents are not interchangeable"
+    },
+    {
+     "key": "B",
+     "rationale": "mixed BCG is discarded after six hours or at session end"
+    },
+    {
+     "key": "C",
+     "rationale": "reconstituted BCG is kept cold"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.88",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 2: each vaccine and the disease it prevents",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0272",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 4-month-old had anaphylaxis after his last dose of pentavalent vaccine. How should the nurse classify this for future doses?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Absolute contraindication"
+    },
+    {
+     "key": "B",
+     "text": "Temporary contraindication"
+    },
+    {
+     "key": "C",
+     "text": "False contraindication"
+    },
+    {
+     "key": "D",
+     "text": "No effect on future doses"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Anaphylaxis or a severe hypersensitivity reaction after a previous dose is an absolute contraindication to further doses of that vaccine.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "temporary reasons pass, such as an acute illness"
+    },
+    {
+     "key": "C",
+     "rationale": "false contraindications do not stop vaccination"
+    },
+    {
+     "key": "D",
+     "rationale": "a severe reaction does change the plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.86",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 5: when to delay, when not to, and what to tell parents",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0349",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which disease is named in RA 10152 as covered by mandatory basic immunization?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dengue"
+    },
+    {
+     "key": "B",
+     "text": "Typhoid"
+    },
+    {
+     "key": "C",
+     "text": "Rubella"
+    },
+    {
+     "key": "D",
+     "text": "Rabies"
+    }
+   ],
+   "answer": "C",
+   "rationale": "RA 10152 covers tuberculosis, diphtheria, tetanus, pertussis, polio, measles, mumps, rubella, hepatitis B, Hib and others set by the Secretary of Health.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dengue is not in the law's list"
+    },
+    {
+     "key": "B",
+     "rationale": "typhoid is not in the law's list"
+    },
+    {
+     "key": "D",
+     "rationale": "rabies is under a separate law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10152, Mandatory Infants and Children Health Immunization Act, 2011",
+     "page": "p.1",
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 9482, Anti-Rabies Act, 2007",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 1: the law and the diseases it names",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0351",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "At the end of a session, the supervising nurse reviews how the hepatitis B vaccine was handled. Which finding shows it was handled correctly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The vials were never frozen and passed the shake test"
+    },
+    {
+     "key": "B",
+     "text": "The vials were stored in the freezer to keep them cold"
+    },
+    {
+     "key": "C",
+     "text": "The vaccine was used even though it failed the shake test"
+    },
+    {
+     "key": "D",
+     "text": "Sediment was left at the bottom of the vial when drawn up"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hepatitis B vaccine must never be frozen; the shake test checks for freezing damage, and the vial is shaken to mix before use.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "freezing damages the vaccine"
+    },
+    {
+     "key": "C",
+     "rationale": "a failed shake test means discard"
+    },
+    {
+     "key": "D",
+     "rationale": "the vial is shaken to mix before use"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.90",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 2: each vaccine and the disease it prevents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0352",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which thigh muscle is routinely recommended for intramuscular vaccines in infants?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Deltoid"
+    },
+    {
+     "key": "B",
+     "text": "Gluteus maximus"
+    },
+    {
+     "key": "C",
+     "text": "Triceps"
+    },
+    {
+     "key": "D",
+     "text": "Vastus lateralis"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The anterolateral thigh (vastus lateralis) and the upper arm (deltoid) are the two routinely recommended intramuscular sites.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the deltoid is the arm site"
+    },
+    {
+     "key": "B",
+     "rationale": "the buttock is not a recommended site"
+    },
+    {
+     "key": "C",
+     "rationale": "the triceps area is for subcutaneous injections"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.84",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 3: giving the vaccine, site by age, and what to watch for",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0353",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a nurse do a shake test on a vial of pentavalent vaccine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To mix in the diluent before use"
+    },
+    {
+     "key": "B",
+     "text": "To check whether the vial has expired"
+    },
+    {
+     "key": "C",
+     "text": "To check whether it was damaged by freezing"
+    },
+    {
+     "key": "D",
+     "text": "To warm the vaccine before injection"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The shake test is done when a freeze-sensitive vaccine such as PENTA, IPV, Td or hepatitis B may have been frozen.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pentavalent is not reconstituted"
+    },
+    {
+     "key": "B",
+     "rationale": "expiry is read on the label"
+    },
+    {
+     "key": "D",
+     "rationale": "vaccines are not warmed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.17",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 4: storing vaccines and running a session",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0354",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An infant at the health centre is due for both an oral and an injectable vaccine today. After screening the infant, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the injection first so the baby cries less later"
+    },
+    {
+     "key": "B",
+     "text": "Mix both vaccines in one syringe"
+    },
+    {
+     "key": "C",
+     "text": "Give the oral vaccine first, then the injection"
+    },
+    {
+     "key": "D",
+     "text": "Give the oral drops straight into the throat"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Oral vaccines are given before injectables or other uncomfortable procedures, slowly along the inside of the cheek, never sprayed into the throat.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the oral vaccine comes first"
+    },
+    {
+     "key": "B",
+     "rationale": "one syringe per vaccine"
+    },
+    {
+     "key": "D",
+     "rationale": "drops go along the cheek, not into the throat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.84, p.85",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 2: each vaccine and the disease it prevents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0355",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother wants to skip her baby's vaccines today because he has a runny nose and loose stools with a temperature of 37.8 °C. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The vaccines must wait until the baby is fully well and has no fever"
+    },
+    {
+     "key": "B",
+     "text": "Only the oral vaccine can be given today"
+    },
+    {
+     "key": "C",
+     "text": "He should take antibiotics first, then be vaccinated"
+    },
+    {
+     "key": "D",
+     "text": "A mild illness like this is not a reason to delay the vaccines"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Minor illnesses such as a cold or diarrhoea with fever below 38.5 °C are false contraindications; the baby should be vaccinated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild illness is a false contraindication"
+    },
+    {
+     "key": "B",
+     "rationale": "all due vaccines can be given"
+    },
+    {
+     "key": "C",
+     "rationale": "antibiotics are not needed and are not a contraindication"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.120, p.118",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 5: when to delay, when not to, and what to tell parents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0356",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four children come to a vaccination day in Bukidnon. Which child should the nurse decide to postpone?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A child born preterm who is now gaining weight well"
+    },
+    {
+     "key": "B",
+     "text": "A child with a high fever who is on medicine"
+    },
+    {
+     "key": "C",
+     "text": "A malnourished child who has no other illness today"
+    },
+    {
+     "key": "D",
+     "text": "A child whose cousin has had seizures since infancy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Mild fever is no barrier, but a child with high fever who is under medication is better vaccinated after the course is finished. The others are false contraindications.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "prematurity is a false contraindication"
+    },
+    {
+     "key": "C",
+     "rationale": "malnourished children should be vaccinated"
+    },
+    {
+     "key": "D",
+     "rationale": "a family history of convulsions is a false contraindication"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.118, p.120",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 5: when to delay, when not to, and what to tell parents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0357",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Baby Jem was born preterm and small and is now due for vaccines. His grandmother says he is too small for injections. How should the nurse classify his prematurity?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A temporary contraindication: wait until he is bigger"
+    },
+    {
+     "key": "B",
+     "text": "An absolute contraindication: no more vaccines"
+    },
+    {
+     "key": "C",
+     "text": "A precaution needing a doctor's order first"
+    },
+    {
+     "key": "D",
+     "text": "A false contraindication: vaccinate him today"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Prematurity and low birth weight are false contraindications; such infants should be vaccinated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delay is not advised for prematurity"
+    },
+    {
+     "key": "B",
+     "rationale": "only severe reactions are absolute"
+    },
+    {
+     "key": "C",
+     "rationale": "no special order is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.120",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 5: when to delay, when not to, and what to tell parents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0358",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A very ill infant at the health centre is being referred to the provincial hospital, and his vaccines are due. Who decides whether he is immunized before transfer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A senior health worker, for that infant"
+    },
+    {
+     "key": "B",
+     "text": "The barangay health worker"
+    },
+    {
+     "key": "C",
+     "text": "The mother alone"
+    },
+    {
+     "key": "D",
+     "text": "No one; very ill infants are never vaccinated"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Very ill infants who need hospital care are immunized if possible, and a senior health worker decides for each infant.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the decision needs a senior health worker"
+    },
+    {
+     "key": "C",
+     "rationale": "the mother's wishes count, but the decision is clinical"
+    },
+    {
+     "key": "D",
+     "rationale": "they are vaccinated if possible"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.118",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 5: when to delay, when not to, and what to tell parents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0826",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Lorna asks whether she must pay for her 3-year-old's basic vaccines at the barangay health station. The nurse has checked the child's card. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask her to buy the vaccines at a pharmacy"
+    },
+    {
+     "key": "B",
+     "text": "Tell her the vaccines are free only for infants who are under one year"
+    },
+    {
+     "key": "C",
+     "text": "Refer her to a private clinic for the vaccines"
+    },
+    {
+     "key": "D",
+     "text": "Explain that basic immunization is free at government centres up to age five"
+    }
+   ],
+   "answer": "D",
+   "rationale": "RA 10152 makes basic immunization free at any government hospital or health centre for infants and children up to five years of age.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the law provides the vaccines free"
+    },
+    {
+     "key": "B",
+     "rationale": "the free coverage runs to age five"
+    },
+    {
+     "key": "C",
+     "rationale": "the government centre provides them"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 10152, Mandatory Infants and Children Health Immunization Act, 2011",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 1: the law and the diseases it names",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0831",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the close of an immunization session, the nurse has an opened vial of reconstituted BCG with doses left. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Return it to the refrigerator for tomorrow"
+    },
+    {
+     "key": "B",
+     "text": "Discard it"
+    },
+    {
+     "key": "C",
+     "text": "Keep it in the carrier for the next session"
+    },
+    {
+     "key": "D",
+     "text": "Give the leftover doses to older children"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Reconstituted BCG has a short life and is discarded after six hours or at the end of the session, whichever comes first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "reconstituted BCG cannot be saved"
+    },
+    {
+     "key": "C",
+     "rationale": "it cannot be carried over"
+    },
+    {
+     "key": "D",
+     "rationale": "doses are given only to eligible clients"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.88",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Immunization 4: storing vaccines and running a session",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

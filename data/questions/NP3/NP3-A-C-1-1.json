@@ -1,0 +1,605 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-C-1-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0031",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which electrolyte is the most abundant in the fluid inside cells?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sodium"
+    },
+    {
+     "key": "B",
+     "text": "Potassium"
+    },
+    {
+     "key": "C",
+     "text": "Chloride"
+    },
+    {
+     "key": "D",
+     "text": "Calcium"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Potassium is the most abundant electrolyte in intracellular fluid; sodium is the most abundant in extracellular fluid.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sodium leads outside the cells"
+    },
+    {
+     "key": "C",
+     "rationale": "it is mainly extracellular"
+    },
+    {
+     "key": "D",
+     "rationale": "most is stored in bone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.496",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Where the body's water is, and how it moves",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0142",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tessie, 40, has had watery diarrhoea since last night. She is alert, a little thirsty, and her blood pressure and pulse are normal. Under the DOH guideline, what is the first-line treatment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "IV fluids by drip at once"
+    },
+    {
+     "key": "B",
+     "text": "An antibiotic tablet"
+    },
+    {
+     "key": "C",
+     "text": "Plain water only, nothing else"
+    },
+    {
+     "key": "D",
+     "text": "Oral rehydration solution"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH Omnibus guideline gives oral rehydration solution as first-line therapy for adults with mild diarrhoea, and teaches a homemade solution if ORS is not available.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "IV fluids are for severe cases"
+    },
+    {
+     "key": "B",
+     "rationale": "not first-line for mild cases"
+    },
+    {
+     "key": "C",
+     "rationale": "ORS is the first-line fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.326, p.325",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Dehydration and low fluid volume",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0415",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ruth and an aide care for patients with fluid problems. One patient is on 24-hour intake and output; another is newly confused with dry mucous membranes and a falling blood pressure. Which task fits the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess the confused patient's skin and mental status"
+    },
+    {
+     "key": "B",
+     "text": "Decide whether the confused patient needs IV fluid"
+    },
+    {
+     "key": "C",
+     "text": "Record the first patient's drinks and urine"
+    },
+    {
+     "key": "D",
+     "text": "Teach the confused patient about drinking more"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Assistive personnel can carry out routine tasks such as measuring intake and output for stable patients, while assessment, decisions and teaching for an unstable patient stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "assessment needs the nurse"
+    },
+    {
+     "key": "B",
+     "rationale": "this is a clinical decision"
+    },
+    {
+     "key": "D",
+     "rationale": "first teaching is the nurse's task"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.52",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.523",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Where the body's water is, and how it moves",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0416",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When blood pressure falls, what does aldosterone do to restore blood volume?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It makes the kidneys lose more sodium"
+    },
+    {
+     "key": "B",
+     "text": "It makes the heart beat more slowly"
+    },
+    {
+     "key": "C",
+     "text": "It makes the person stop feeling thirsty"
+    },
+    {
+     "key": "D",
+     "text": "It makes the kidneys keep sodium, and water follows"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In the renin-angiotensin-aldosterone system, aldosterone increases sodium reabsorption by the kidneys; water follows the salt, raising blood volume and pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it saves sodium"
+    },
+    {
+     "key": "B",
+     "rationale": "it acts on the kidney"
+    },
+    {
+     "key": "C",
+     "rationale": "thirst is driven by osmoreceptors"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.500",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How the body controls water and salt: thirst, hormones and the kidney",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0417",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gilbert has four patients with diarrhoea in the emergency room. Who should he see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man who is thirsty with normal vital signs"
+    },
+    {
+     "key": "B",
+     "text": "A woman with a BP of 82/50, a faint pulse and stupor"
+    },
+    {
+     "key": "C",
+     "text": "A woman with sunken eyes asking for ORS"
+    },
+    {
+     "key": "D",
+     "text": "A man with loose stools asking for a stool test"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Severe dehydration with hypovolemic shock (BP below 90/60), a faint pulse and stupor or coma needs urgent care first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mild dehydration can wait briefly"
+    },
+    {
+     "key": "C",
+     "rationale": "moderate, not shock"
+    },
+    {
+     "key": "D",
+     "rationale": "testing is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.325",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Dehydration and low fluid volume",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0423",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Student nurse Paolo asks why the 0.9 percent saline running for a dehydrated patient does not move into the cells. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Its concentration matches blood, so water does not shift"
+    },
+    {
+     "key": "B",
+     "text": "It is too thick to pass into cells"
+    },
+    {
+     "key": "C",
+     "text": "It is pulled into the cells by sugar"
+    },
+    {
+     "key": "D",
+     "text": "It is pumped out by the kidneys at once"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Isotonic fluids have about the same solute concentration as blood, so osmosis does not move water between compartments and the fluid stays in the vessels.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "it has no sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.504",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "IV fluids: isotonic, hypotonic and hypertonic",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0435",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Gonzales, 69, gained one kilogram since yesterday's weight. His intake was higher than his output. What does this most likely mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "About one litre of fluid has been retained"
+    },
+    {
+     "key": "B",
+     "text": "He has gained one kilogram of fat"
+    },
+    {
+     "key": "C",
+     "text": "The scale is broken"
+    },
+    {
+     "key": "D",
+     "text": "He has lost fluid overnight"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A one-kilogram change in 24 hours represents about one litre of fluid gain or loss and should be reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a fast change is fluid"
+    },
+    {
+     "key": "C",
+     "rationale": "intake and output agree with it"
+    },
+    {
+     "key": "D",
+     "rationale": "his weight went up"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.523",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Measuring fluid balance: intake, output and daily weight",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0439",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After eating a large amount of salty dried fish, Mang Ely, 45, feels very thirsty and has a dry, sticky mouth. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Salt in the blood draws water out of the cells"
+    },
+    {
+     "key": "B",
+     "text": "Salt makes the cells absorb extra water"
+    },
+    {
+     "key": "C",
+     "text": "Salt blocks the kidneys from making urine"
+    },
+    {
+     "key": "D",
+     "text": "Salt lowers the blood sugar level"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A high blood sodium raises solute concentration, so osmosis pulls water out of the cells; the shrinking cells cause dry, sticky mucous membranes and thirst.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "water leaves the cells"
+    },
+    {
+     "key": "C",
+     "rationale": "not the explanation"
+    },
+    {
+     "key": "D",
+     "rationale": "not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.498",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Where the body's water is, and how it moves",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0440",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Salonga, 70, had a stroke and cannot reach his water glass. He is alert but weak. What should the nurse teach his family?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until he asks for a drink"
+    },
+    {
+     "key": "B",
+     "text": "Offer drinks often through the day"
+    },
+    {
+     "key": "C",
+     "text": "Give water only with his meals"
+    },
+    {
+     "key": "D",
+     "text": "Limit water to avoid toilet accidents"
+    }
+   ],
+   "answer": "B",
+   "rationale": "People must be alert, have fluids within reach and be strong enough to drink in order to respond to thirst; when they cannot, dehydration occurs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he cannot respond to thirst"
+    },
+    {
+     "key": "C",
+     "rationale": "he needs fluids through the day"
+    },
+    {
+     "key": "D",
+     "rationale": "dehydration is the risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.500",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How the body controls water and salt: thirst, hormones and the kidney",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0441",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Danny, 52, takes a diuretic and works outdoors in the heat. He asks how to avoid getting dehydrated. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the diuretic on hot days on his own"
+    },
+    {
+     "key": "B",
+     "text": "Take an extra diuretic dose to cool down"
+    },
+    {
+     "key": "C",
+     "text": "Drink fluids through the day and watch for dark, scanty urine"
+    },
+    {
+     "key": "D",
+     "text": "Drink only when he feels very thirsty"
+    }
+   ],
+   "answer": "C",
+   "rationale": "People taking diuretics and those who work outdoors in hot weather are at higher risk of dehydration; dark concentrated urine and less urination are signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dose changes need the prescriber"
+    },
+    {
+     "key": "B",
+     "rationale": "this worsens fluid loss"
+    },
+    {
+     "key": "D",
+     "rationale": "thirst may lag behind needs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.501, p.502",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Dehydration and low fluid volume",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0445",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Carla and an aide share six patients on IV fluids. One has a new order for 3 percent saline for severe low sodium. Which task can be given to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start the 3 percent saline infusion"
+    },
+    {
+     "key": "B",
+     "text": "Watch the 3 percent saline patient for overload and decide"
+    },
+    {
+     "key": "C",
+     "text": "Report any patient who says the IV site hurts"
+    },
+    {
+     "key": "D",
+     "text": "Adjust the rate of the saline"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Assistive personnel cannot do tasks needing clinical judgment, but they are encouraged to report concerns to a licensed nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "starting IV therapy needs a nurse"
+    },
+    {
+     "key": "B",
+     "rationale": "this needs nursing judgment"
+    },
+    {
+     "key": "D",
+     "rationale": "rate changes need the nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "IV fluids: isotonic, hypotonic and hypertonic",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

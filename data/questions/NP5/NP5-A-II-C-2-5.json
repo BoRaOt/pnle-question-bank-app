@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-C-2-5",
+ "questions": [
+  {
+   "id": "Q-NP5-0140",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ditas taught the parents of Migo, 6, who has a developmental disorder, about his condition. Which statement by the parents shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"It started because we spoiled him.\""
+    },
+    {
+     "key": "B",
+     "text": "\"It comes and goes like a cold.\""
+    },
+    {
+     "key": "C",
+     "text": "\"He will grow out of it by next year.\""
+    },
+    {
+     "key": "D",
+     "text": "\"His condition has a steady course, and support helps him.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Developmental disorders, such as intellectual disability and autism, begin in childhood, involve delay in nervous system maturation and follow a steady course.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this blames parents"
+    },
+    {
+     "key": "B",
+     "rationale": "it does not remit and relapse"
+    },
+    {
+     "key": "C",
+     "rationale": "it has a steady course"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.77",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Intellectual disability under mhGAP",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0537",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does mhGAP ask about a child's chances to play and talk with others at home?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To decide if the parents should be punished"
+    },
+    {
+     "key": "B",
+     "text": "Only to fill in a school form"
+    },
+    {
+     "key": "C",
+     "text": "They shape development"
+    },
+    {
+     "key": "D",
+     "text": "Play has no effect on development"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The guide asks whether the child gets enough play and social interaction at home and gives age-appropriate advice, since carer support affects development.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it supports care"
+    },
+    {
+     "key": "B",
+     "rationale": "it guides advice"
+    },
+    {
+     "key": "D",
+     "rationale": "this is play matters"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.91",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Intellectual disability under mhGAP",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0551",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Rina taught the mother of Lito, 8, with intellectual disability, about her own well-being. Which statement shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"My feelings do not matter in his care.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Only his teachers need support.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I should never ask for help.\""
+    },
+    {
+     "key": "D",
+     "text": "\"My own depression can affect Lito.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "The guide notes that depressive disorder in carers can worsen children's developmental or emotional problems, so carers' own conditions are assessed and supported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "carer health matters"
+    },
+    {
+     "key": "B",
+     "rationale": "carers need support too"
+    },
+    {
+     "key": "C",
+     "rationale": "carer support is advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.91",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Intellectual disability under mhGAP",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

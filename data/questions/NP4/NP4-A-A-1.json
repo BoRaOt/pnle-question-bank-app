@@ -1,0 +1,2417 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-A-1",
+ "questions": [
+  {
+   "id": "Q-NP4-0001",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which measure can show risky deep belly fat even when body mass index is normal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Waist circumference"
+    },
+    {
+     "key": "B",
+     "text": "Body weight alone"
+    },
+    {
+     "key": "C",
+     "text": "Height alone"
+    },
+    {
+     "key": "D",
+     "text": "Skinfold thickness"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A large waist circumference shows deep belly fat linked with heart disease, diabetes and stroke, even in a person whose body mass index is normal.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "weight alone does not show where fat is stored"
+    },
+    {
+     "key": "C",
+     "rationale": "height alone does not measure fat"
+    },
+    {
+     "key": "D",
+     "rationale": "skinfolds measure fat under the skin, not deep belly fat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.781",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing nutritional status in a sick adult",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0002",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the most serious complication of tube feeding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A clogged feeding tube"
+    },
+    {
+     "key": "B",
+     "text": "Aspiration into the lungs"
+    },
+    {
+     "key": "C",
+     "text": "Pressure redness at the nose"
+    },
+    {
+     "key": "D",
+     "text": "Mild diarrhoea"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The most serious complication of enteral feeding is aspiration of stomach contents, which can cause life-threatening pneumonia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clogging is common but not the most serious"
+    },
+    {
+     "key": "C",
+     "rationale": "nose pressure is checked but less dangerous"
+    },
+    {
+     "key": "D",
+     "rationale": "diarrhoea is a sign of intolerance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.798",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tube feeding in practice",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0007",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Villanueva, 45, has obesity and starts orlistat. What should the nurse teach him about how it works?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It burns fat while he sleeps"
+    },
+    {
+     "key": "B",
+     "text": "It replaces the need for diet changes"
+    },
+    {
+     "key": "C",
+     "text": "It blocks some fat from being absorbed from food"
+    },
+    {
+     "key": "D",
+     "text": "It makes him feel full by shrinking the stomach"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Orlistat blocks the absorption of fat during digestion and is used with diet and lifestyle changes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it works in the gut, not by burning fat"
+    },
+    {
+     "key": "B",
+     "rationale": "diet changes stay part of the plan"
+    },
+    {
+     "key": "D",
+     "rationale": "stomach size is changed by surgery, not this medicine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.784, p.783",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obesity 2: diet, activity, medicines and surgery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0012",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 55, takes several high-dose vitamin pills. She asks whether she can add another vitamin A product for her eyes. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Add it freely, since vitamins cannot harm the body"
+    },
+    {
+     "key": "B",
+     "text": "Double her vitamin D as well for stronger bones"
+    },
+    {
+     "key": "C",
+     "text": "Stop all fruits and vegetables while taking pills"
+    },
+    {
+     "key": "D",
+     "text": "Check the total dose first, since vitamin A can become toxic"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fat-soluble vitamins such as A and D are stored and can reach toxic levels with supplement overuse, so the total dose is checked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vitamin overuse can cause toxicity"
+    },
+    {
+     "key": "B",
+     "rationale": "vitamin D is also fat-soluble and toxic in excess"
+    },
+    {
+     "key": "C",
+     "rationale": "food sources remain important"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.928",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0017",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 66, has lost weight over three months. Her albumin and prealbumin are low and her transferrin is changed. She has no liver or kidney disease. How should the nurse read these results?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They support protein malnutrition"
+    },
+    {
+     "key": "B",
+     "text": "They show normal ageing changes"
+    },
+    {
+     "key": "C",
+     "text": "They show she is dehydrated"
+    },
+    {
+     "key": "D",
+     "text": "They show an infection is present"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Albumin and prealbumin are markers of malnutrition, reflecting protein status over weeks; with weight loss and no liver or kidney disease they support protein malnutrition.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "low protein markers are not normal ageing"
+    },
+    {
+     "key": "C",
+     "rationale": "dehydration tends to raise albumin"
+    },
+    {
+     "key": "D",
+     "rationale": "infection is shown by white cell changes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.942, p.943",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Under-nutrition in adults",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0018",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 55, receives TPN through a central line. The nurse is working with a nursing aide. Which task may go to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Changing the TPN tubing every 24 hours"
+    },
+    {
+     "key": "B",
+     "text": "Helping her bathe, keeping the line dry"
+    },
+    {
+     "key": "C",
+     "text": "Checking her blood sugar trend and deciding on insulin"
+    },
+    {
+     "key": "D",
+     "text": "Changing the central line dressing"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Help with hygiene may go to an aide; tubing changes, sterile line care and judging blood sugar need a nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tubing changes are a nursing task"
+    },
+    {
+     "key": "C",
+     "rationale": "judging insulin needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "dressing changes need sterile nursing technique"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.940",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Feeding by vein in practice",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0023",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught a family member to help Lola Pilar, 85, who has poor vision, at meals. Which statement shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will feed her every spoonful so she eats faster"
+    },
+    {
+     "key": "B",
+     "text": "I will let her eat lying flat to save her energy"
+    },
+    {
+     "key": "C",
+     "text": "I will tell her where each food is, like a clock"
+    },
+    {
+     "key": "D",
+     "text": "I will bring her meal right after her dressing change"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For a client with poor vision, the clock method tells where the food is; she sits upright, feeds herself as able, and procedures are not done just before meals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "self-feeding is encouraged for independence"
+    },
+    {
+     "key": "B",
+     "rationale": "she sits up in a chair or high Fowler's"
+    },
+    {
+     "key": "D",
+     "rationale": "procedures before meals spoil appetite"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.486",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0103",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which statement best explains why obesity develops?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fatty foods contain fewer calories than other foods"
+    },
+    {
+     "key": "B",
+     "text": "Sleeping more than usual burns extra fat"
+    },
+    {
+     "key": "C",
+     "text": "Protein has more calories per gram than fat"
+    },
+    {
+     "key": "D",
+     "text": "More calories are taken in than are used"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Obesity results from a long-term positive energy balance, taking in more calories than are used; fat has nine calories per gram, more than protein or carbohydrate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fat has more calories per gram"
+    },
+    {
+     "key": "B",
+     "rationale": "too little sleep, not more sleep, is a risk"
+    },
+    {
+     "key": "C",
+     "rationale": "fat has more calories per gram than protein"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.780",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obesity 1: causes and health effects",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0108",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 2-year-old with severe acute malnutrition is admitted to a district hospital in Abra. His temperature is low and he is listless. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Feed him and rewarm him skin to skin"
+    },
+    {
+     "key": "B",
+     "text": "Give him a cool sponge bath to check his skin"
+    },
+    {
+     "key": "C",
+     "text": "Wait until his temperature rises before feeding"
+    },
+    {
+     "key": "D",
+     "text": "Place a heater pointed straight at him"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hypothermia is common in malnourished children and often means low blood sugar or infection; the child is fed at once and rewarmed with clothing, warm blankets or skin-to-skin contact.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cooling worsens hypothermia"
+    },
+    {
+     "key": "C",
+     "rationale": "feeding starts at once"
+    },
+    {
+     "key": "D",
+     "rationale": "the heater is placed nearby, not pointed at the child"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.227, p.226",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Severe malnutrition in children: wasting and nutritional oedema",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0113",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 70, is admitted to a ward in Tarlac. Her daughter says she has eaten little for a month and her clothes are loose. After weighing her, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start a high-calorie supplement three times a day"
+    },
+    {
+     "key": "B",
+     "text": "Ask about weight loss, appetite and swallowing"
+    },
+    {
+     "key": "C",
+     "text": "Order a feeding tube to be placed today"
+    },
+    {
+     "key": "D",
+     "text": "Wait a week and weigh her again before acting"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A nutrition assessment includes a history of unintentional weight loss, appetite change and chewing or swallowing problems, then weight trends and lab work.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "supplements are planned after assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "tube feeding is not the next step before assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays care for a client already losing weight"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.941, p.940",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing nutritional status in a sick adult",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0114",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Herrera, 60, has a nasogastric tube feeding. The nurse finds the mark at his nose has moved 5 cm out and he is coughing. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "This is a normal change during feeding"
+    },
+    {
+     "key": "B",
+     "text": "The tube is clogged and needs flushing"
+    },
+    {
+     "key": "C",
+     "text": "The tube may have moved, raising aspiration risk"
+    },
+    {
+     "key": "D",
+     "text": "He is hungry and needs a faster rate"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A change in the external length of the tube at the nose suggests the tube has moved, which raises aspiration risk, so placement is checked before feeding continues.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the mark should not change"
+    },
+    {
+     "key": "B",
+     "rationale": "a clog does not change the mark"
+    },
+    {
+     "key": "D",
+     "rationale": "a faster rate raises aspiration risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.799, p.798",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tube feeding in practice",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0119",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Navarro, 38, had weight-loss surgery that bypassed part of her intestine a year ago. She now has tiredness, pale skin and numb feet. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal recovery after her bypass surgery"
+    },
+    {
+     "key": "B",
+     "text": "Signs that she is regaining weight"
+    },
+    {
+     "key": "C",
+     "text": "Side effects of eating too much protein"
+    },
+    {
+     "key": "D",
+     "text": "Possible vitamin and mineral deficiencies"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Gastric bypass causes malabsorption of vitamins and minerals; anaemia and nerve signs can follow, so deficiency is suspected.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are warning signs, not normal recovery"
+    },
+    {
+     "key": "B",
+     "rationale": "weight regain does not cause these signs"
+    },
+    {
+     "key": "C",
+     "rationale": "protein excess does not cause these signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.785, p.788",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obesity 2: diet, activity, medicines and surgery",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0124",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught a client about vitamin deficiency signs. Which statement shows the client understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lack of vitamin A can cause night blindness"
+    },
+    {
+     "key": "B",
+     "text": "Lack of vitamin K causes night blindness"
+    },
+    {
+     "key": "C",
+     "text": "Lack of vitamin C causes soft bones in children"
+    },
+    {
+     "key": "D",
+     "text": "Lack of thiamine causes bleeding gums"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Vitamin A deficiency causes night blindness; vitamin K deficiency causes bleeding; vitamin C deficiency causes scurvy with bleeding gums; thiamine deficiency causes nerve damage.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "vitamin K deficiency causes bleeding"
+    },
+    {
+     "key": "C",
+     "rationale": "soft bones come from lack of vitamin D"
+    },
+    {
+     "key": "D",
+     "rationale": "bleeding gums come from lack of vitamin C"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.788",
+     "origin": "us_open"
+    },
+    {
+     "name": "Human Nutrition, University of Hawai'i at Manoa, 2020",
+     "page": "p.594",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0204",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is prealbumin useful for following a client's nutrition therapy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It reflects protein intake over many months"
+    },
+    {
+     "key": "B",
+     "text": "It measures body fat directly"
+    },
+    {
+     "key": "C",
+     "text": "It shows protein intake over recent weeks"
+    },
+    {
+     "key": "D",
+     "text": "It is not affected by any illness"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Prealbumin reflects protein intake over the previous few weeks, so it is used to follow the effect of nutrition therapy such as parenteral nutrition.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "albumin reflects a longer period"
+    },
+    {
+     "key": "B",
+     "rationale": "body fat is measured by skinfolds or scans"
+    },
+    {
+     "key": "D",
+     "rationale": "inflammation and organ failure also lower it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.942",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Under-nutrition in adults",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0205",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 50, is going home on TPN. What should the nurse teach about the infusion rate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Speed it up to catch up if a bag runs late"
+    },
+    {
+     "key": "B",
+     "text": "Stop it suddenly when he feels well"
+    },
+    {
+     "key": "C",
+     "text": "Slow it down whenever he feels full"
+    },
+    {
+     "key": "D",
+     "text": "Keep it at the set rate to avoid sugar swings"
+    }
+   ],
+   "answer": "D",
+   "rationale": "TPN rates are followed strictly: too fast causes fluid overload and high blood sugar, and too slow causes low blood sugar.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "catching up risks overload and high sugar"
+    },
+    {
+     "key": "B",
+     "rationale": "stopping suddenly risks low blood sugar"
+    },
+    {
+     "key": "C",
+     "rationale": "slowing risks low blood sugar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.796",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Feeding by vein in practice",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0210",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 70, has nausea every morning and eats little breakfast. An antiemetic is ordered as needed. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the ordered antiemetic before breakfast"
+    },
+    {
+     "key": "B",
+     "text": "Give the antiemetic after breakfast if he vomits"
+    },
+    {
+     "key": "C",
+     "text": "Hold breakfast until lunch"
+    },
+    {
+     "key": "D",
+     "text": "Give the antiemetic only at bedtime"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When pain or nausea affects intake, medicines to manage them are given before mealtime to promote appetite.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "after the meal is too late to help him eat"
+    },
+    {
+     "key": "C",
+     "rationale": "holding meals worsens poor intake"
+    },
+    {
+     "key": "D",
+     "rationale": "bedtime dosing misses the morning meal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.486",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0215",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Pascual, 48, a jeepney driver in Manila, is obese. He sleeps four hours a night, eats fast food and sits most of the day. Which risk factor should the nurse address first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His family history of being overweight"
+    },
+    {
+     "key": "B",
+     "text": "His food, sleep and activity habits"
+    },
+    {
+     "key": "C",
+     "text": "His age of nearly fifty years"
+    },
+    {
+     "key": "D",
+     "text": "His height and body frame"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Poor food choices, too little sleep and too little activity are behavioural risks for obesity that can be changed, so they are the focus of care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "family history cannot be changed"
+    },
+    {
+     "key": "C",
+     "rationale": "age cannot be changed"
+    },
+    {
+     "key": "D",
+     "rationale": "height is not a risk factor to change"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.780",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obesity 1: causes and health effects",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0220",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 3-year-old with swollen feet that pit when pressed and very thin arms is brought to a rural health unit in Masbate. What is the priority problem?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mild undernutrition managed at home"
+    },
+    {
+     "key": "B",
+     "text": "Normal toddler weight with a sprain"
+    },
+    {
+     "key": "C",
+     "text": "Severe acute malnutrition needing urgent care"
+    },
+    {
+     "key": "D",
+     "text": "Short stature with no wasting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pitting oedema of both feet is a sure sign of severe acute malnutrition, which needs urgent care whether or not wasting is also present.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pitting oedema means severe, not mild, malnutrition"
+    },
+    {
+     "key": "B",
+     "rationale": "pitting oedema of both feet is not a sprain"
+    },
+    {
+     "key": "D",
+     "rationale": "stunting without oedema or wasting is different"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guideline on the Prevention and Management of Wasting…, 2023",
+     "page": "p.32",
+     "origin": "who"
+    },
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.222",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Severe malnutrition in children: wasting and nutritional oedema",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0225",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Gonzales, 68, lost weight after a long illness and is starting nutrition support on a medical ward in Iloilo. Which plan best tracks whether his nutrition is improving?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A single weight on admission and none after"
+    },
+    {
+     "key": "B",
+     "text": "Daily blood sugar checks alone"
+    },
+    {
+     "key": "C",
+     "text": "Asking him once a week if he feels stronger"
+    },
+    {
+     "key": "D",
+     "text": "Weekly weights, food intake records and prealbumin checks"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Weight trends, intake records and prealbumin, which reflects protein status over recent weeks, show whether nutrition support is working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one weight cannot show a trend"
+    },
+    {
+     "key": "B",
+     "rationale": "blood sugar alone does not show protein status"
+    },
+    {
+     "key": "C",
+     "rationale": "feeling stronger is not a measurable sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.940, p.942",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing nutritional status in a sick adult",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0441",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 60, has a low albumin level. He also has liver cirrhosis. What should the nurse keep in mind before calling this a sign of poor protein intake?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Liver failure can also lower albumin"
+    },
+    {
+     "key": "B",
+     "text": "Low albumin always means he is eating too little protein"
+    },
+    {
+     "key": "C",
+     "text": "Albumin shows only how much he ate yesterday"
+    },
+    {
+     "key": "D",
+     "text": "Albumin rises when the liver is damaged"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Albumin and prealbumin are markers of malnutrition, but liver failure, kidney failure, inflammation and zinc deficiency can also lower them, so they are read with other findings.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "low albumin has other causes"
+    },
+    {
+     "key": "C",
+     "rationale": "albumin reflects several weeks, not one day"
+    },
+    {
+     "key": "D",
+     "rationale": "liver damage lowers albumin, since the liver makes it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.942",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing nutritional status in a sick adult",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0442",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Celso, 80, lives alone in Samar and has lost weight. The home-care nurse sees that he eats only rice and dried fish. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start him on vitamin injections right away"
+    },
+    {
+     "key": "B",
+     "text": "Assess his food access and ability to cook"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to eat three large meals a day"
+    },
+    {
+     "key": "D",
+     "text": "Arrange a feeding tube for home use"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A nutrition history includes food access, support systems and the ability to shop or cook, which guide the plan for an older adult losing weight.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "injections are not the first step"
+    },
+    {
+     "key": "C",
+     "rationale": "advice without assessment may not fit his barriers"
+    },
+    {
+     "key": "D",
+     "rationale": "tube feeding is not indicated before assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.941",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Under-nutrition in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0443",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Baby Jun, 20 months, is admitted to a provincial hospital in Sulu with severe acute malnutrition. His mother stays with him. Which first-day care plan does WHO guidance support?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Feed only three times a day so his stomach can rest"
+    },
+    {
+     "key": "B",
+     "text": "Wait until tomorrow to start any feeding"
+    },
+    {
+     "key": "C",
+     "text": "Feed every 2 hours day and night and keep him warm"
+    },
+    {
+     "key": "D",
+     "text": "Give a large meal at once to catch up on calories"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO guidance feeds the malnourished child every 2 hours from the start and through the night, keeps the child warm, and watches for hypoglycaemia and hypothermia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "three feeds a day risk low blood sugar"
+    },
+    {
+     "key": "B",
+     "rationale": "delaying feeding risks low blood sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "small, frequent feeds are used, not one large meal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.226, p.227",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Severe malnutrition in children: wasting and nutritional oedema",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0444",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Reyes, 45, has lost weight and the nurse finds a BMI in the normal range. Her waist is large. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the assessment, since her BMI is normal"
+    },
+    {
+     "key": "B",
+     "text": "Tell her she has no weight-related risks"
+    },
+    {
+     "key": "C",
+     "text": "Measure her height again to change the BMI"
+    },
+    {
+     "key": "D",
+     "text": "Record the waist size as well"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A person can have a normal BMI with a large waist, which reflects deep belly fat linked with heart disease, diabetes and stroke, so waist size is recorded.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "BMI is used with other measures"
+    },
+    {
+     "key": "B",
+     "rationale": "a large waist carries risk even with a normal BMI"
+    },
+    {
+     "key": "C",
+     "rationale": "remeasuring height does not change the risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.781",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing nutritional status in a sick adult",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0445",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 65, is a stable client on a ward with a low-iron diet history. Which task related to his nutrition may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Recording how much of each meal he eats"
+    },
+    {
+     "key": "B",
+     "text": "Assessing him for signs of vitamin deficiency"
+    },
+    {
+     "key": "C",
+     "text": "Teaching him which foods are rich in iron"
+    },
+    {
+     "key": "D",
+     "text": "Deciding whether he needs a supplement"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Recording meal intake for a stable client may go to an aide; assessing deficiency signs, teaching and deciding on supplements need nursing judgment or an order.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "assessing signs is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching is a nursing role"
+    },
+    {
+     "key": "D",
+     "rationale": "supplement decisions need clinical reasoning and an order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.942",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0446",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a weight clinic in Quezon City sees four clients with obesity. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client asking for a list of low-calorie snacks"
+    },
+    {
+     "key": "B",
+     "text": "A client who reports new chest discomfort when walking"
+    },
+    {
+     "key": "C",
+     "text": "A client who lost one kilogram this month"
+    },
+    {
+     "key": "D",
+     "text": "A client who wants to start swimming"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Obesity raises the risk of heart disease, so new chest discomfort with exertion needs prompt assessment before routine counselling.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "snack advice is not urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "small steady weight loss is progress"
+    },
+    {
+     "key": "D",
+     "rationale": "exercise plans can wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.781, p.782",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obesity 1: causes and health effects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0447",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Tan, 50, joins a weight programme at his barangay health station. After a teaching session, which of his statements tells the nurse he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will stop eating for a few days to lose weight fast"
+    },
+    {
+     "key": "B",
+     "text": "Once I reach my weight, I can go back to my old habits"
+    },
+    {
+     "key": "C",
+     "text": "I will aim for steady loss and lasting habits"
+    },
+    {
+     "key": "D",
+     "text": "Medicine alone will take care of my weight"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Obesity care aims for a lasting lifestyle change with realistic weight-loss goals, a low-calorie diet and behaviour change.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fasting is not the plan described"
+    },
+    {
+     "key": "B",
+     "rationale": "the change is meant to be permanent"
+    },
+    {
+     "key": "D",
+     "rationale": "medicines are added to lifestyle change, not used alone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.783",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obesity 2: diet, activity, medicines and surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0448",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A farmer, 50, from a village where white rice is the main food, has leg pain, swelling, tiredness and confusion. He drinks little alcohol. Which deficiency should the nurse report as a possible cause?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vitamin C"
+    },
+    {
+     "key": "B",
+     "text": "Vitamin A"
+    },
+    {
+     "key": "C",
+     "text": "Vitamin K"
+    },
+    {
+     "key": "D",
+     "text": "Thiamine (vitamin B1)"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Thiamine deficiency, or beriberi, causes fatigue, confusion, leg pain, swelling and heart failure and is common where white rice is the staple.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vitamin C lack causes bleeding gums and joint pain"
+    },
+    {
+     "key": "B",
+     "rationale": "vitamin A lack causes night blindness"
+    },
+    {
+     "key": "C",
+     "rationale": "vitamin K lack causes bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Human Nutrition, University of Hawai'i at Manoa, 2020",
+     "page": "p.600",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.788",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0449",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 75, is weak and eats little. Her tray arrives while she is lying flat, the trash can is full of used dressings, and she says she has pain. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat her pain, clear the trash, sit her up"
+    },
+    {
+     "key": "B",
+     "text": "Feed her quickly while she lies flat"
+    },
+    {
+     "key": "C",
+     "text": "Leave the tray for her to eat when ready"
+    },
+    {
+     "key": "D",
+     "text": "Take the tray back and offer a supplement drink"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Before meals, pain is treated, unpleasant sights and smells are removed, and the client is seated upright, which promotes appetite and safe eating.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lying flat is unsafe for eating"
+    },
+    {
+     "key": "C",
+     "rationale": "she needs help to eat"
+    },
+    {
+     "key": "D",
+     "rationale": "a meal is preferred over skipping it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.486",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0450",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 72, has had tube feedings for a week. Which finding best shows the feeding plan is working safely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Coughing after each feeding and a fever"
+    },
+    {
+     "key": "B",
+     "text": "Clear lungs, steady weight and no bloating"
+    },
+    {
+     "key": "C",
+     "text": "A swollen belly and nausea after feedings"
+    },
+    {
+     "key": "D",
+     "text": "Frequent clogged tubes that need unclogging"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Safe tube feeding shows no signs of aspiration, good tolerance without distension or nausea, and steady nutrition.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "coughing and fever suggest aspiration"
+    },
+    {
+     "key": "C",
+     "rationale": "bloating and nausea show intolerance"
+    },
+    {
+     "key": "D",
+     "rationale": "clogs show poor flushing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.798",
+     "origin": "us_open"
+    },
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.939",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tube feeding in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0451",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 60, receives peripheral parenteral nutrition, and the IV site has infiltrated. What should the nurse teach the family about why the line is restarted promptly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Delay is fine, since she can skip a day"
+    },
+    {
+     "key": "B",
+     "text": "The line is restarted only to give medicines"
+    },
+    {
+     "key": "C",
+     "text": "Delay in restarting risks low blood sugar"
+    },
+    {
+     "key": "D",
+     "text": "Delay only matters if she is hungry"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If a peripheral nutrition line infiltrates, it is restarted promptly, because delay puts the client at risk of hypoglycaemia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "skipping nutrition risks low blood sugar"
+    },
+    {
+     "key": "B",
+     "rationale": "the line delivers nutrition, not only medicines"
+    },
+    {
+     "key": "D",
+     "rationale": "low blood sugar can occur without hunger"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.796",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Feeding by vein in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0452",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse avoid doing a dressing change just before mealtime?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It makes the food go cold"
+    },
+    {
+     "key": "B",
+     "text": "It infects the meal tray"
+    },
+    {
+     "key": "C",
+     "text": "It is against dietary rules"
+    },
+    {
+     "key": "D",
+     "text": "It can spoil the client's appetite"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Procedures that affect appetite, such as wound dressing changes, are not done just before mealtime, to promote good intake.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the concern is appetite, not food temperature"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not about infecting the tray"
+    },
+    {
+     "key": "C",
+     "rationale": "it is about appetite, not a diet rule"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.486",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0465",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 50, takes several vitamin supplements daily, including high doses of vitamins A and D, to 'boost her health.' What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too much vitamin A or D can be toxic"
+    },
+    {
+     "key": "B",
+     "text": "Vitamins are always safe, since extra amounts are passed in urine"
+    },
+    {
+     "key": "C",
+     "text": "She should double the doses when she feels tired"
+    },
+    {
+     "key": "D",
+     "text": "Supplements are checked for safety before they are sold"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Overuse of supplements can cause toxicity, especially of the fat-soluble vitamins A and D, and supplements are poorly regulated.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fat-soluble vitamins are stored, not passed out"
+    },
+    {
+     "key": "C",
+     "rationale": "higher doses add to toxicity risk"
+    },
+    {
+     "key": "D",
+     "rationale": "supplement makers need not prove safety"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.928",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing nutritional status in a sick adult",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0466",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tolentino, 72, is admitted to a ward in Batangas with poor intake after a fall. Her lunch tray arrives just after the nurse planned to change her wound dressing. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Change the dressing now and then serve the tray"
+    },
+    {
+     "key": "B",
+     "text": "Help her eat first and change the dressing later"
+    },
+    {
+     "key": "C",
+     "text": "Take the tray away until the dressing is done"
+    },
+    {
+     "key": "D",
+     "text": "Leave the tray and come back in an hour"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Procedures that spoil appetite, such as dressing changes, are not done just before meals, and the client is helped to eat while the food is warm.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dressing changes before meals spoil appetite"
+    },
+    {
+     "key": "C",
+     "rationale": "removing the tray delays her meal"
+    },
+    {
+     "key": "D",
+     "rationale": "food left for an hour gets cold"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.486",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Under-nutrition in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0467",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 2-year-old with severe acute malnutrition has been fed and rewarmed on the ward. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Send him home since his temperature is now normal"
+    },
+    {
+     "key": "B",
+     "text": "Stop the 2-hourly feeds overnight so he can sleep"
+    },
+    {
+     "key": "C",
+     "text": "Teach his mother to help feed him and keep him warm"
+    },
+    {
+     "key": "D",
+     "text": "Bathe him in cool water to clean his skin"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Prevention of low blood sugar includes feeding every 2 hours through the night and encouraging mothers to watch for deterioration, help feed and keep the child warm.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one normal temperature does not end treatment"
+    },
+    {
+     "key": "B",
+     "rationale": "feeds continue through the night"
+    },
+    {
+     "key": "D",
+     "rationale": "cool baths risk hypothermia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.226",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Severe malnutrition in children: wasting and nutritional oedema",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0468",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A barangay nurse in Antique finds many older adults with bleeding gums and poor wound healing who rarely eat produce. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give every older adult high-dose vitamin A capsules"
+    },
+    {
+     "key": "B",
+     "text": "Advise more white rice to add calories"
+    },
+    {
+     "key": "C",
+     "text": "Teach daily gum massage without any change in diet"
+    },
+    {
+     "key": "D",
+     "text": "Promote local fruits and vegetables with vitamin C"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Bleeding gums and weakness point to scurvy, which is prevented by eating enough produce rich in vitamin C.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vitamin A does not treat scurvy"
+    },
+    {
+     "key": "B",
+     "rationale": "white rice lacks vitamin C"
+    },
+    {
+     "key": "C",
+     "rationale": "massage does not fix a vitamin lack"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Human Nutrition, University of Hawai'i at Manoa, 2020",
+     "page": "p.594",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0469",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Diaz, 40, wants to lose weight and asks how sleep matters. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too little sleep upsets the hunger hormones"
+    },
+    {
+     "key": "B",
+     "text": "Sleeping less burns more calories, so sleep less"
+    },
+    {
+     "key": "C",
+     "text": "Sleep has no effect on weight"
+    },
+    {
+     "key": "D",
+     "text": "Eating late at night improves sleep and weight"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Insufficient sleep upsets the balance of leptin, which signals fullness, and ghrelin, which signals hunger, leading to overeating.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "less sleep is a risk, not a help"
+    },
+    {
+     "key": "C",
+     "rationale": "sleep is a behavioural risk factor"
+    },
+    {
+     "key": "D",
+     "rationale": "eating schedules and sleep habits are both taught"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.780",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obesity 1: causes and health effects",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0470",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Robles, 33, had a sleeve gastrectomy last week. She tries to eat a full plate and vomits. What is the priority teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat faster to finish before feeling full"
+    },
+    {
+     "key": "B",
+     "text": "Eat small amounts, since the smaller stomach fills quickly"
+    },
+    {
+     "key": "C",
+     "text": "Drink a large glass of water with each meal"
+    },
+    {
+     "key": "D",
+     "text": "Skip meals until the nausea passes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A sleeve gastrectomy leaves a small stomach and less hunger hormone, so the client feels full after a small amount and eats small portions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "eating fast overfills the small stomach"
+    },
+    {
+     "key": "C",
+     "rationale": "large drinks add volume to a small stomach"
+    },
+    {
+     "key": "D",
+     "rationale": "skipping meals risks poor nutrition"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.784",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obesity 2: diet, activity, medicines and surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0471",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 68, eats 25 percent of her meals. Her weight has fallen 2 kg in a month and her prealbumin is low. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She is eating well for her age"
+    },
+    {
+     "key": "B",
+     "text": "She is dehydrated but well nourished"
+    },
+    {
+     "key": "C",
+     "text": "Her intake is not meeting her needs"
+    },
+    {
+     "key": "D",
+     "text": "Her results show normal ageing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Falling weight, low meal intake and low prealbumin, which reflects recent weeks of protein intake, show that intake is not meeting her needs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a quarter of meals is low intake"
+    },
+    {
+     "key": "B",
+     "rationale": "dehydration does not explain weight loss with low prealbumin"
+    },
+    {
+     "key": "D",
+     "rationale": "these are not normal ageing changes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.942, p.940",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0472",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 64, gets continuous tube feeding. The nurse changed his care: head of bed at 30 to 45 degrees and placement checks every 4 hours. Which finding shows this change is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is lying flat comfortably during feeding"
+    },
+    {
+     "key": "B",
+     "text": "The tube was clogged twice today"
+    },
+    {
+     "key": "C",
+     "text": "He had a fever and new crackles in the lungs"
+    },
+    {
+     "key": "D",
+     "text": "No signs of aspiration over the next three days"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Keeping the head of bed at 30 to 45 degrees and checking placement and tolerance every 4 hours reduce aspiration risk; no aspiration shows success.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat raises aspiration risk"
+    },
+    {
+     "key": "B",
+     "rationale": "clogs point to flushing problems"
+    },
+    {
+     "key": "C",
+     "rationale": "fever and crackles suggest aspiration pneumonia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.799, p.798",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tube feeding in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0473",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a surgical ward in Davao, the charge nurse assigns staff for a client on TPN. Which task must stay with the registered nurse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Checking the TPN label against the order"
+    },
+    {
+     "key": "B",
+     "text": "Recording intake and output on the chart"
+    },
+    {
+     "key": "C",
+     "text": "Helping the client walk to the bathroom"
+    },
+    {
+     "key": "D",
+     "text": "Changing the bed linen around the line"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Verifying the TPN label against the order and monitoring blood sugar and complications are nursing responsibilities; simple tasks may go to an aide.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "recording intake and output may be delegated"
+    },
+    {
+     "key": "C",
+     "rationale": "helping with walking may be delegated"
+    },
+    {
+     "key": "D",
+     "rationale": "linen changes may be delegated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.940",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Feeding by vein in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0675",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the head of the bed kept at 30 to 45 degrees during tube feeding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To lower the risk of aspiration"
+    },
+    {
+     "key": "B",
+     "text": "To speed up digestion of the feeding"
+    },
+    {
+     "key": "C",
+     "text": "To keep the tube from clogging"
+    },
+    {
+     "key": "D",
+     "text": "To help the client sleep"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Keeping the head of the bed at 30 to 45 degrees reduces the risk of aspiration during enteral feeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "position is not used to speed digestion"
+    },
+    {
+     "key": "C",
+     "rationale": "flushing prevents clogging"
+    },
+    {
+     "key": "D",
+     "rationale": "sleep is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.799",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tube feeding in practice",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0680",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse at a health centre in Cebu plans a weight programme for adults with obesity. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Promise everyone a fast loss of 10 kilograms in a month"
+    },
+    {
+     "key": "B",
+     "text": "Set clear, realistic goals with timelines"
+    },
+    {
+     "key": "C",
+     "text": "Give the same strict diet to every adult without assessment"
+    },
+    {
+     "key": "D",
+     "text": "Teach diet only, leaving out activity and sleep"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Goals for obesity care should be realistic and have timelines, such as regular weekly activity, together with diet, sleep and behaviour changes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fast-loss promises are not realistic goals"
+    },
+    {
+     "key": "C",
+     "rationale": "care is individualised after assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "activity and sleep are part of the plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.783",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Obesity 2: diet, activity, medicines and surgery",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0715",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why is a high-calorie, high-protein diet ordered for a client with extensive burns?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To lower the client's body weight quickly"
+    },
+    {
+     "key": "B",
+     "text": "To rest the bowel after surgery"
+    },
+    {
+     "key": "C",
+     "text": "To give extra energy and protein for healing"
+    },
+    {
+     "key": "D",
+     "text": "To reduce the workload of the kidneys"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A high-calorie, high-protein diet gives energy and nutrients to speed healing and tissue repair in burns and poorly healing wounds; kidney labs are watched.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the aim is healing, not weight loss"
+    },
+    {
+     "key": "B",
+     "rationale": "bowel rest uses clear liquids"
+    },
+    {
+     "key": "D",
+     "rationale": "high protein can stress the kidneys"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.936",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Therapeutic diets: high-protein, low-sodium and other changes to the meal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0716",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 50, is on a clear liquid diet before a procedure. His family brings him milk and a fruit shake. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let him drink them since they are liquids"
+    },
+    {
+     "key": "B",
+     "text": "Give them later in the day instead"
+    },
+    {
+     "key": "C",
+     "text": "Mix them with water to thin them"
+    },
+    {
+     "key": "D",
+     "text": "Explain that milk and shakes are not clear liquids"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A clear liquid diet includes transparent liquids with no pulp, such as broth, tea, clear juice and gelatin; milk and shakes are full liquids.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "milk and shakes are full liquids"
+    },
+    {
+     "key": "B",
+     "rationale": "timing does not make them clear liquids"
+    },
+    {
+     "key": "C",
+     "rationale": "thinning does not make them clear"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.936",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Therapeutic diets: high-protein, low-sodium and other changes to the meal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

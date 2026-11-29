@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-D-2",
+ "questions": [
+  {
+   "id": "Q-NP5-0067",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ising, 70, is brought to the ER with sudden weakness on one side. What should the nurse ask the family first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "What did he eat for breakfast this morning?"
+    },
+    {
+     "key": "B",
+     "text": "When was he last seen acting normally?"
+    },
+    {
+     "key": "C",
+     "text": "Does he have health insurance?"
+    },
+    {
+     "key": "D",
+     "text": "Has he had his flu vaccine?"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Stroke onset is taken as the time the person was last known well, and treatments to save brain tissue are time-sensitive, so this question comes first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not time-critical"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not a clinical priority"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.591",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic stroke: the first hours",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0167",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Luz Garcia, 66, admitted with an ischaemic stroke, asks for water. Nurse Ana teaches her daughter about drinks. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Small sips of water are always safe after a stroke"
+    },
+    {
+     "key": "B",
+     "text": "Thick soup can be given before any check"
+    },
+    {
+     "key": "C",
+     "text": "She stays nothing by mouth until her swallow is screened"
+    },
+    {
+     "key": "D",
+     "text": "Her tablets can be crushed in juice right away"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A person suspected of stroke is made nothing by mouth because dysphagia is common, and stays so until a trained nurse or a speech therapist has screened the swallow.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "swallowing may be impaired"
+    },
+    {
+     "key": "B",
+     "rationale": "no food until screened"
+    },
+    {
+     "key": "D",
+     "rationale": "no oral medicines until screened"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic stroke: the first hours",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0267",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Nestor, 62, arrives with slurred speech and arm weakness. His family thinks he has diabetes. What should the nurse check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His cholesterol level, since high cholesterol causes strokes"
+    },
+    {
+     "key": "B",
+     "text": "His blood sugar, since low sugar can mimic stroke"
+    },
+    {
+     "key": "C",
+     "text": "His urine for protein, since diabetes harms kidneys"
+    },
+    {
+     "key": "D",
+     "text": "His thyroid level, since it affects heart rhythm"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Blood glucose is checked because hypoglycaemia can mimic stroke symptoms, and hypoglycaemia must be ruled out before clot-dissolving treatment is considered.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the first check"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not urgent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the first check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.592",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic stroke: the first hours",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0695",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A head scan of Mrs. Elsa Ramos, 64, with sudden stroke signs, shows a bleed in the brain. How should the nurse interpret this for clot-dissolving treatment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The treatment is given faster than usual to stop the bleed"
+    },
+    {
+     "key": "B",
+     "text": "The treatment is given by mouth instead of IV"
+    },
+    {
+     "key": "C",
+     "text": "The bleed makes no difference to treatment"
+    },
+    {
+     "key": "D",
+     "text": "The treatment is not given, since it could worsen the bleed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clot-dissolving medicine is given IV only after a head scan rules out haemorrhage, because a thrombolytic could make a bleed worse; a US source gives a window of 3 to 4.5 hours from last known well.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it would worsen bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "route is not the issue"
+    },
+    {
+     "key": "C",
+     "rationale": "it rules out the drug"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.594",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic stroke: the first hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0828",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the time a person was last known well matter so much in ischaemic stroke?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It decides which ward the person is sent to"
+    },
+    {
+     "key": "B",
+     "text": "Clot-dissolving treatment works only within a short window"
+    },
+    {
+     "key": "C",
+     "text": "It tells the nurse which arm is weak"
+    },
+    {
+     "key": "D",
+     "text": "It shows how long the person has been dehydrated"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A US source states that clot-dissolving treatment must be given within 3 to 4.5 hours of onset or last known well to reverse brain ischaemia; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it guides treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "time does not show this"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.594",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute ischemic stroke: the first hours",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,1224 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-1-2",
+ "questions": [
+  {
+   "id": "Q-NP4-0052",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does normal cerebrospinal fluid look like when it is collected by lumbar puncture?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pale yellow and slightly cloudy"
+    },
+    {
+     "key": "B",
+     "text": "Clear and colorless"
+    },
+    {
+     "key": "C",
+     "text": "Faintly pink"
+    },
+    {
+     "key": "D",
+     "text": "Milky white"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Normal cerebrospinal fluid is clear and colorless; pink or blood-tinged fluid may mean bleeding, and cloudy fluid may mean many white cells.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cloudiness points to increased white blood cells"
+    },
+    {
+     "key": "C",
+     "rationale": "pink fluid may be a sign of subarachnoid bleeding"
+    },
+    {
+     "key": "D",
+     "rationale": "milky, cloudy fluid suggests infection, not health"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1138",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tests of the brain and nerves: scans, lumbar puncture, brain-wave and nerve tests",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0053",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the head of the bed raised to 30 degrees for a client with raised pressure inside the skull?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It increases blood flow into the brain tissue"
+    },
+    {
+     "key": "B",
+     "text": "It keeps secretions from pooling in the throat"
+    },
+    {
+     "key": "C",
+     "text": "It helps venous blood drain out of the head"
+    },
+    {
+     "key": "D",
+     "text": "It lets the client see the room and stay oriented"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Raising the head of the bed to 30 degrees helps venous blood drain from the head, which lowers intracranial pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more blood flowing in would raise, not lower, the pressure"
+    },
+    {
+     "key": "B",
+     "rationale": "airway care is real but is not the reason for this angle"
+    },
+    {
+     "key": "D",
+     "rationale": "orientation is not why the head is raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.664",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pressure inside the skull: why it rises and how it shows",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0061",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a barangay health station in Bohol, the nurse teaches a family about the warning signs of stroke. Which teaching is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs that fade within an hour mean it is safe to wait until morning"
+    },
+    {
+     "key": "B",
+     "text": "A headache that slowly builds over several weeks is the main sign"
+    },
+    {
+     "key": "C",
+     "text": "Sudden uneven face, a weak arm or slurred speech means calling for help at once"
+    },
+    {
+     "key": "D",
+     "text": "Give an aspirin tablet at home first, then take the person to the hospital"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The BEFAST signs (balance, eyes, face, arm, speech) mean it is time to call for help immediately; even brief signs can warn of a full stroke.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "brief signs may be a warning attack before a full stroke"
+    },
+    {
+     "key": "B",
+     "rationale": "stroke signs are sudden, not slow over weeks"
+    },
+    {
+     "key": "D",
+     "rationale": "aspirin is timed by the care team after the stroke type is known"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1219, p.1225",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.591",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 1: the two kinds and the warning signs",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0062",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Agustin, 63, received intravenous alteplase for an ischemic stroke six hours ago. An order for oral aspirin is due this morning. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it now to prevent another clot from forming"
+    },
+    {
+     "key": "B",
+     "text": "Give the aspirin with food to protect her stomach"
+    },
+    {
+     "key": "C",
+     "text": "Crush it in water since swallowing has not been screened"
+    },
+    {
+     "key": "D",
+     "text": "Hold the aspirin dose and check with the provider"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Aspirin is not given within 24 hours after alteplase, because of bleeding risk; bleeding precautions apply after the clot-dissolving medicine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "timing matters more than preventing a clot right now"
+    },
+    {
+     "key": "B",
+     "rationale": "food does not remove the bleeding risk"
+    },
+    {
+     "key": "C",
+     "rationale": "nothing goes by mouth before a swallow screen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1225, p.1230",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 2: what the damage looks like, left side and right side",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0063",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Teresa, 78, was admitted to a ward in Vigan last night with an ischemic stroke. She is alert this morning and asks for her coffee. Her swallowing has not yet been checked. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Arrange the swallow screen before giving anything by mouth"
+    },
+    {
+     "key": "B",
+     "text": "Give small sips of coffee while she sits upright"
+    },
+    {
+     "key": "C",
+     "text": "Give the coffee thickened so it is easier to swallow"
+    },
+    {
+     "key": "D",
+     "text": "Ask her daughter to feed her slowly with a spoon"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Swallowing is checked with a screening tool before any food, fluid or medicine by mouth, because dysphagia is a major stroke problem that leads to aspiration.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sips before screening still risk aspiration"
+    },
+    {
+     "key": "C",
+     "rationale": "thickening is chosen after swallowing is assessed"
+    },
+    {
+     "key": "D",
+     "rationale": "family feeding does not replace the screen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 3: nursing care in the first days",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0064",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Javier, 64, lost the left half of the visual field in both eyes after a stroke. The nurse has placed his call light on his right side. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put his meal tray on his left side to train the eyes"
+    },
+    {
+     "key": "B",
+     "text": "Teach him to turn his head toward the side he cannot see"
+    },
+    {
+     "key": "C",
+     "text": "Approach him from the left so he learns to notice"
+    },
+    {
+     "key": "D",
+     "text": "Cover both eyes with patches to rest them"
+    }
+   ],
+   "answer": "B",
+   "rationale": "With a field loss, the nurse places things on the side where vision is intact, approaches from that side, and teaches the client to turn toward the lost field to make up for it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "items are placed where he can see them"
+    },
+    {
+     "key": "C",
+     "rationale": "he is approached from the side where he can see"
+    },
+    {
+     "key": "D",
+     "rationale": "patching is not used for this field loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1230",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 4: rehabilitation, communication and preventing another",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0261",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ramon, 58, was admitted to a district hospital after a fall. At 2 p.m. his coma scale score was 14; at 3 p.m. he is hard to wake and the score is 10. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Recheck his score at the next scheduled check in four hours"
+    },
+    {
+     "key": "B",
+     "text": "Record the new score and continue the routine checks"
+    },
+    {
+     "key": "C",
+     "text": "Report the drop to the health care provider at once"
+    },
+    {
+     "key": "D",
+     "text": "Give the ordered pain medicine for his headache"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A sudden fall in the level of consciousness is acute deterioration; the nurse reports it to the provider or seeks emergency help at once, as agency policy states.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting four hours delays care for a worsening brain"
+    },
+    {
+     "key": "B",
+     "rationale": "recording alone does not get help for the deterioration"
+    },
+    {
+     "key": "D",
+     "rationale": "pain medicine may hide changes and does not address the drop"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1130, p.1131",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the nervous system at the bedside",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0263",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 47, has raised pressure inside the skull after a brain bleed and asks why he gets a stool softener every night. What should the nurse teach him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Straining at stool raises the pressure, so the softener helps him avoid it"
+    },
+    {
+     "key": "B",
+     "text": "The softener lowers the pressure by drawing fluid out of the brain"
+    },
+    {
+     "key": "C",
+     "text": "Coughing hard each hour clears his lungs, and the softener makes that coughing easier"
+    },
+    {
+     "key": "D",
+     "text": "The softener lets him drink less water while on bed rest"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bearing down, straining at stool and coughing can raise intracranial pressure, so stool softeners or laxatives are given to avoid straining.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "drawing fluid from the brain is what diuretics are used for"
+    },
+    {
+     "key": "C",
+     "rationale": "hard coughing raises the pressure and is avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "fluid and electrolyte balance is kept, not cut down"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.664, p.665",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pressure inside the skull: why it rises and how it shows",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0271",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ernesto, 66, had 20 minutes of right arm weakness and slurred speech at a health centre in Roxas City. The signs have fully cleared and he wants to go home. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Urge prompt medical checking, because a full stroke may follow"
+    },
+    {
+     "key": "B",
+     "text": "Reassure him that no lasting damage was done to the brain"
+    },
+    {
+     "key": "C",
+     "text": "Advise rest at home and a return visit if it happens again"
+    },
+    {
+     "key": "D",
+     "text": "Explain that he has had a mild bleeding stroke that has stopped"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A transient ischemic attack leaves no lasting loss but usually warns that a full stroke will follow, so finding its cause promptly lowers the risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "no damage is true, but the stroke risk still needs action"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting for a second episode loses the chance to prevent it"
+    },
+    {
+     "key": "D",
+     "rationale": "a warning attack comes from a blocked vessel, not bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.591",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 1: the two kinds and the warning signs",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0272",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 59, had a stroke two days ago. He keeps trying to climb out of bed alone, ignores food on the left side of his tray and says nothing is wrong with him. Which part of the brain was most likely affected?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The left side of the brain"
+    },
+    {
+     "key": "B",
+     "text": "The right side of the brain"
+    },
+    {
+     "key": "C",
+     "text": "The brainstem"
+    },
+    {
+     "key": "D",
+     "text": "The cerebellum"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A stroke on the right side of the brain affects visual and spatial awareness and may cause impulsivity and poor judgment, as seen here.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "left-side strokes mainly affect speech and language"
+    },
+    {
+     "key": "C",
+     "rationale": "brainstem strokes cause dizziness, swallowing and speech-muscle problems"
+    },
+    {
+     "key": "D",
+     "rationale": "cerebellar damage mainly affects balance and coordination"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1220",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.588",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 2: what the damage looks like, left side and right side",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0273",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Esguerra, 67, has right-sided weakness after a stroke and is stable. The nurse works with a nursing aide. Which task may the nurse give the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Checking whether his swallowing is safe before lunch"
+    },
+    {
+     "key": "B",
+     "text": "Comparing the strength of both his arms and legs"
+    },
+    {
+     "key": "C",
+     "text": "Repositioning him on schedule without pulling on his weak arm"
+    },
+    {
+     "key": "D",
+     "text": "Deciding whether his new headache needs a report to the provider"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Repositioning a stable client, without lifting by the weak arm, may be given to an aide; swallowing checks, strength checks and judging new symptoms stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a swallowing check is an assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "comparing strength is a focused neuro assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "judging a new symptom needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1229",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 3: nursing care in the first days",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0274",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a stroke unit in Cebu City receives four reports. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client one week after a stroke who is upset about slow speech"
+    },
+    {
+     "key": "B",
+     "text": "A client in rehabilitation whose weak arm is mildly swollen"
+    },
+    {
+     "key": "C",
+     "text": "A client ready for discharge who asks about stopping smoking"
+    },
+    {
+     "key": "D",
+     "text": "A client one day after a bleeding stroke who has become more drowsy"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After a bleeding stroke the risk of raised skull pressure is highest in the first 72 hours, and the earliest sign is a falling level of consciousness, so this client is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "distress needs support but is not a danger sign"
+    },
+    {
+     "key": "B",
+     "rationale": "mild swelling of a weak arm is managed by raising it"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching can wait until urgent needs are met"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1225, p.1226",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 4: rehabilitation, communication and preventing another",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0279",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ms. Abad, 24, was started on an anti-seizure medicine for epilepsy and taught about it. Three months later, which finding best shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She has had no seizures while taking her doses as directed"
+    },
+    {
+     "key": "B",
+     "text": "She stopped the medicine after a month without seizures"
+    },
+    {
+     "key": "C",
+     "text": "She takes extra doses on stressful days without asking"
+    },
+    {
+     "key": "D",
+     "text": "Her seizures are shorter than before but now happen every week"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When anti-seizure medicine is taken as directed, seizure activity can often be controlled; no seizures with correct use shows the plan works.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stopping without the provider can bring back seizures"
+    },
+    {
+     "key": "C",
+     "rationale": "dose changes are made by the provider, not by herself"
+    },
+    {
+     "key": "D",
+     "rationale": "weekly seizures mean control is not achieved"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1198",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the nervous system: nursing points",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0303",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a neurosurgery ward in Manila receives these reports at the start of the shift. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with a head injury whose pupils have just become unequal"
+    },
+    {
+     "key": "B",
+     "text": "A client with multiple sclerosis who reports more tiredness today"
+    },
+    {
+     "key": "C",
+     "text": "A client three days after a stroke who is asking for water"
+    },
+    {
+     "key": "D",
+     "text": "A client with a mild headache two hours after a lumbar puncture"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A new change in pupils after a head injury is a sudden neurological change that may mean herniation and needs immediate intervention; the other clients are stable or expected.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fatigue is a common, expected multiple sclerosis complaint"
+    },
+    {
+     "key": "C",
+     "rationale": "a stable client's request can wait a little"
+    },
+    {
+     "key": "D",
+     "rationale": "a mild headache is a known effect to watch after the test"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.664",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pressure inside the skull: why it rises and how it shows",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0304",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, 45, is to have a lumbar puncture. The written consent is signed and she has just emptied her bladder. What is the nurse's next action?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Help her lie face down on the bed with a pillow under the abdomen"
+    },
+    {
+     "key": "B",
+     "text": "Help her lie on her side, back toward the provider, legs flexed"
+    },
+    {
+     "key": "C",
+     "text": "Help her lie flat on her back with her legs straight"
+    },
+    {
+     "key": "D",
+     "text": "Give her two glasses of water to drink before the test"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Before a lumbar puncture the client voids, then lies on her side with her back toward the provider and her legs flexed as far as possible so the lower spine opens.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "face down is not the position described for this test"
+    },
+    {
+     "key": "C",
+     "rationale": "lying on the back is the rest position after the test"
+    },
+    {
+     "key": "D",
+     "rationale": "extra fluids are encouraged after the test, not before"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1138",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the nervous system at the bedside",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0314",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a medical ward in Ormoc, the nurse finds Mrs. Pineda, 70, with a drooping face and a drifting left arm. The nurse has called the emergency stroke response. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her a glass of water with her morning tablets"
+    },
+    {
+     "key": "B",
+     "text": "Walk her a few steps to check her balance"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the stroke team before taking any vital signs"
+    },
+    {
+     "key": "D",
+     "text": "Align her head, neck and body and start oxygen as protocol states"
+    }
+   ],
+   "answer": "D",
+   "rationale": "While the stroke response comes, the nurse keeps the head, neck and body aligned for perfusion and airway, gives oxygen per protocol, keeps the client nothing by mouth and takes vital signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nothing is given by mouth until swallowing is screened"
+    },
+    {
+     "key": "B",
+     "rationale": "walking a client with new weakness risks a fall"
+    },
+    {
+     "key": "C",
+     "rationale": "vital signs are taken by the nurse right away"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 1: the two kinds and the warning signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0315",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which term names the loss of ability to understand or express speech after a stroke?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Aphasia"
+    },
+    {
+     "key": "B",
+     "text": "Dysarthria"
+    },
+    {
+     "key": "C",
+     "text": "Dysphagia"
+    },
+    {
+     "key": "D",
+     "text": "Apraxia"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Aphasia is the loss of the ability to understand or express speech; dysarthria is weak speech muscles and dysphagia is difficulty swallowing.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dysarthria is difficulty speaking from weak muscles"
+    },
+    {
+     "key": "C",
+     "rationale": "dysphagia is difficulty swallowing"
+    },
+    {
+     "key": "D",
+     "rationale": "apraxia is being unable to perform asked movements"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1220",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 2: what the damage looks like, left side and right side",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0317",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 72, has dysphagia after a stroke, and aspiration precautions were started three days ago. Which finding best shows the care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He eats his meals faster now than on the first day"
+    },
+    {
+     "key": "B",
+     "text": "He drinks thin water through a straw while lying flat"
+    },
+    {
+     "key": "C",
+     "text": "No coughing or choking at supervised meals and clear breath sounds"
+    },
+    {
+     "key": "D",
+     "text": "He now eats alone in his room without supervision"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Aspiration precautions aim to prevent aspiration; meals without coughing or choking and clear lungs show they are working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "eating faster raises the risk of aspiration"
+    },
+    {
+     "key": "B",
+     "rationale": "lying flat with thin fluids is unsafe for dysphagia"
+    },
+    {
+     "key": "D",
+     "rationale": "supervision is part of the precautions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1229",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.593",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 3: nursing care in the first days",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0318",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse raise the weak arm of a client after a stroke?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To prevent shortening of the muscles and stiffening of the joints"
+    },
+    {
+     "key": "B",
+     "text": "To help the client's speech come back sooner"
+    },
+    {
+     "key": "C",
+     "text": "To lower the client's blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "To prevent swelling from fluid pooling in the arm"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Raising the affected arm or limb prevents dependent edema; range-of-motion exercises are the measure used to keep joints moving.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "range-of-motion exercise is the measure for joint stiffness"
+    },
+    {
+     "key": "B",
+     "rationale": "arm position does not restore speech"
+    },
+    {
+     "key": "C",
+     "rationale": "arm position does not treat blood pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1230",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 4: rehabilitation, communication and preventing another",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0320",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "During meals, what is the lowest head-of-bed angle used for aspiration precautions in a client with dysphagia after stroke?",
+   "options": [
+    {
+     "key": "A",
+     "text": "10 degrees"
+    },
+    {
+     "key": "B",
+     "text": "20 degrees"
+    },
+    {
+     "key": "C",
+     "text": "30 degrees"
+    },
+    {
+     "key": "D",
+     "text": "45 degrees"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Aspiration precautions for dysphagia after stroke raise the head of the bed to 45 degrees or higher, supervise eating and reduce distractions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "10 degrees is almost flat and unsafe for eating"
+    },
+    {
+     "key": "B",
+     "rationale": "20 degrees is too low for safe swallowing"
+    },
+    {
+     "key": "C",
+     "rationale": "30 degrees is the resting angle, not the meal angle"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1229",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Stroke 3: nursing care in the first days",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0326",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 42, is having a tonic-clonic seizure on a medical ward in Butuan. It has now gone on for six minutes. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait beside her, since most seizures stop on their own"
+    },
+    {
+     "key": "B",
+     "text": "Put a spoon between her teeth to protect her tongue"
+    },
+    {
+     "key": "C",
+     "text": "Hold her arms and legs down firmly so the jerking stops sooner"
+    },
+    {
+     "key": "D",
+     "text": "Call for emergency help now, since it has lasted past five minutes"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A seizure lasting more than five minutes is status epilepticus; it damages neurons, is unlikely to stop by itself and needs immediate emergency care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "seizures over five minutes rarely stop on their own"
+    },
+    {
+     "key": "B",
+     "rationale": "putting objects in the mouth is a popular but wrong practice"
+    },
+    {
+     "key": "C",
+     "rationale": "holding limbs down is a popular but unsafe belief"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1189, p.1192",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medicines for the nervous system: nursing points",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0331",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A client with raised pressure inside the skull is on a ward in Baguio. The nurse is working with a nursing aide. Which task may the nurse hand to the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keeping the body in line when turning, head of bed at 30 degrees"
+    },
+    {
+     "key": "B",
+     "text": "Checking the pupils and level of consciousness every hour"
+    },
+    {
+     "key": "C",
+     "text": "Reading the pressure monitor and judging if the value is safe"
+    },
+    {
+     "key": "D",
+     "text": "Deciding whether new vomiting means the pressure is rising"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Helping a client with positioning and turning may be handed to an aide; neuro checks, reading the monitor and judging changes need nursing judgment and stay with the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "neuro checks are an assessment for the nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "judging a monitor value needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "interpreting a new sign is a nursing judgment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.664",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Pressure inside the skull: why it rises and how it shows",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

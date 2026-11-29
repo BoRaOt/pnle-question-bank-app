@@ -1,0 +1,438 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-b-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0187",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a well-child visit, the mother of 2-year-old Jun says he makes little eye contact, does not share in back-and-forth play and lines up his toys for hours. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her boys often talk late, so wait a year"
+    },
+    {
+     "key": "B",
+     "text": "Advise more screen time to build his words"
+    },
+    {
+     "key": "C",
+     "text": "Tell her lining up toys shows he is gifted"
+    },
+    {
+     "key": "D",
+     "text": "Refer him for a full developmental evaluation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Little eye contact, no back-and-forth interaction and repetitive play are signs linked with autism; concerns at well-child visits lead to a comprehensive evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting delays help"
+    },
+    {
+     "key": "B",
+     "rationale": "screen time is not advised"
+    },
+    {
+     "key": "C",
+     "rationale": "these signs need evaluation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.694, p.693",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Autism spectrum disorder 1: early signs",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0188",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Diego, 8, has autism and was having frequent meltdowns. The plan used a steady daily routine and picture cards. Which finding shows it worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He refuses the picture cards and screams more each day"
+    },
+    {
+     "key": "B",
+     "text": "He has stopped eating most of his usual meals"
+    },
+    {
+     "key": "C",
+     "text": "He has fewer meltdowns and uses the picture cards to ask for things"
+    },
+    {
+     "key": "D",
+     "text": "He has started banging his head against the wall again"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A consistent routine, sensory-friendly care and picture communication aim to lower anxiety and meltdowns and help him communicate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more screaming means it is not working"
+    },
+    {
+     "key": "B",
+     "rationale": "a feeding decline is a concern"
+    },
+    {
+     "key": "D",
+     "rationale": "self-injury means it is not working"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.705",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Autism spectrum disorder 2: supporting the child and family",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0399",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can finding a congenital anomaly at birth make bonding harder for parents?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The unexpected news and hospital stay can interrupt attachment"
+    },
+    {
+     "key": "B",
+     "text": "Babies with anomalies cannot recognise their parents"
+    },
+    {
+     "key": "C",
+     "text": "Parents are not allowed to hold babies with anomalies"
+    },
+    {
+     "key": "D",
+     "text": "Bonding happens only during the first hour of life"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Unexpected genetic or congenital findings, with the newborn's hospitalisation, can interrupt and hinder attachment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "babies with anomalies respond to parents"
+    },
+    {
+     "key": "C",
+     "rationale": "holding is encouraged when stable"
+    },
+    {
+     "key": "D",
+     "rationale": "bonding builds over time"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1156",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is a congenital anomaly, and how do families react?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0415",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A father refuses his daughter's measles vaccine because he heard it causes autism. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain that many studies found no link and the claim was false"
+    },
+    {
+     "key": "B",
+     "text": "Agree to skip the vaccine for now so he keeps trusting the clinic"
+    },
+    {
+     "key": "C",
+     "text": "Tell him autism is caused by poor parenting"
+    },
+    {
+     "key": "D",
+     "text": "Give the vaccine without his consent"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The claimed MMR-autism link came from falsified research that was retracted; many studies refute it, so this is addressed in vaccine teaching.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "skipping leaves her unprotected"
+    },
+    {
+     "key": "C",
+     "rationale": "parenting does not cause autism"
+    },
+    {
+     "key": "D",
+     "rationale": "consent is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.692, p.691",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Autism spectrum disorder 1: early signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0416",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mia, 6, has autism and is admitted for surgery. Changes in her day upset her. Which plan should the nurse make?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Change her nurse each shift so she meets many people"
+    },
+    {
+     "key": "B",
+     "text": "Explain the surgery only in long spoken talks"
+    },
+    {
+     "key": "C",
+     "text": "Keep the room bright and busy to distract her"
+    },
+    {
+     "key": "D",
+     "text": "Keep her usual routine, a quiet room and picture cards"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Care for a child with autism uses a consistent routine, sensory-friendly surroundings and visual communication such as picture cards.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "many new people raise anxiety"
+    },
+    {
+     "key": "B",
+     "rationale": "visual supports work better than long talks"
+    },
+    {
+     "key": "C",
+     "rationale": "busy, bright rooms overwhelm"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.705, p.696",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Autism spectrum disorder 2: supporting the child and family",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0417",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is autism called a spectrum disorder?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It affects just one part of development"
+    },
+    {
+     "key": "B",
+     "text": "Symptoms and their severity vary widely between children"
+    },
+    {
+     "key": "C",
+     "text": "It appears mainly in older children"
+    },
+    {
+     "key": "D",
+     "text": "Children with it share the same signs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Autism is a spectrum because the type and severity of symptoms vary widely; support needs range from some to very substantial.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it affects communication and behaviour"
+    },
+    {
+     "key": "C",
+     "rationale": "symptoms appear in early childhood"
+    },
+    {
+     "key": "D",
+     "rationale": "signs vary from child to child"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.689",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Autism spectrum disorder 1: early signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0418",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The mother of a 5-year-old with autism says she is exhausted and snaps at her other children. The nurse has listened to her concerns. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her that tiredness is part of being a mother"
+    },
+    {
+     "key": "B",
+     "text": "Teach coping and stress-management strategies for her"
+    },
+    {
+     "key": "C",
+     "text": "Advise her to stop his therapy sessions to rest"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to hide her feelings from the family"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Caregivers of children with autism often have caregiver role strain; nurses teach stress management and healthy coping.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "her strain needs support, not dismissal"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping therapy harms his progress"
+    },
+    {
+     "key": "D",
+     "rationale": "hiding feelings does not relieve strain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.697",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Autism spectrum disorder 2: supporting the child and family",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0419",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is a teratogen?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A gene passed from both parents to the child"
+    },
+    {
+     "key": "B",
+     "text": "An agent that can harm the embryo or fetus"
+    },
+    {
+     "key": "C",
+     "text": "A test that finds anomalies before birth"
+    },
+    {
+     "key": "D",
+     "text": "A birth injury from a difficult delivery"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A teratogen is any disease, drug or environmental agent that can harm the embryo or fetus or affect health after birth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "genes are inherited, not teratogens"
+    },
+    {
+     "key": "C",
+     "rationale": "prenatal tests detect, not cause"
+    },
+    {
+     "key": "D",
+     "rationale": "birth injuries are separate from defects"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.104",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is a congenital anomaly, and how do families react?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

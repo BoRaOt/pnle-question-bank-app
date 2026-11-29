@@ -1,0 +1,6079 @@
+{
+ "subject": "NP1",
+ "tos_line": "NP1-A-IV-D",
+ "questions": [
+  {
+   "id": "Q-NP1-0065",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mark of Cebu begins a community assessment. The health station already has last year's report on the barangay. What kind of data is this report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Secondary data"
+    },
+    {
+     "key": "B",
+     "text": "Primary data"
+    },
+    {
+     "key": "C",
+     "text": "Experimental data"
+    },
+    {
+     "key": "D",
+     "text": "Qualitative data only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Secondary data come from an existing report collected by another person or agency.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "primary data are collected directly by the assessor"
+    },
+    {
+     "key": "C",
+     "rationale": "no experiment was done"
+    },
+    {
+     "key": "D",
+     "rationale": "reports may hold numbers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0076",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay in Rizal is starting a clean-water project. Residents ask to help choose the water points. How should Nurse Vina respond, and why?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Involve them; participation builds capacity"
+    },
+    {
+     "key": "B",
+     "text": "Decide alone to save time for everyone"
+    },
+    {
+     "key": "C",
+     "text": "Let the mayor decide for the whole barangay"
+    },
+    {
+     "key": "D",
+     "text": "Wait until the project is finished"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A participatory approach enables community members to take part actively in decisions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "deciding alone shuts out the community"
+    },
+    {
+     "key": "C",
+     "rationale": "one official does not replace participation"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting defeats participation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.497",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0166",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Carlo of Pangasinan has gathered all his community data. What should he do before naming the community's problems?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check completeness and compare with benchmarks"
+    },
+    {
+     "key": "B",
+     "text": "Name the problems from his own memory of the place"
+    },
+    {
+     "key": "C",
+     "text": "Start the interventions at once"
+    },
+    {
+     "key": "D",
+     "text": "Discard the data that seem odd"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Data are gathered in one place, checked for completeness, and compared with past assessments and nearby areas.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "memory is not analysis"
+    },
+    {
+     "key": "C",
+     "rationale": "interventions follow diagnosis"
+    },
+    {
+     "key": "D",
+     "rationale": "odd data are checked, not discarded"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.476",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0176",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rhea of Cavite sees many residents near a factory with the same skin rash. She treats the town as her client. Which step of the nursing process should she complete before planning?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Evaluation of the outcomes"
+    },
+    {
+     "key": "B",
+     "text": "Assessment and diagnosis of the community"
+    },
+    {
+     "key": "C",
+     "text": "Implementation of a cleanup"
+    },
+    {
+     "key": "D",
+     "text": "Closing the community's case"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The nursing process runs assessment, diagnosis, planning, implementation and evaluation at community level too.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "evaluation comes last"
+    },
+    {
+     "key": "C",
+     "rationale": "implementation follows planning"
+    },
+    {
+     "key": "D",
+     "rationale": "closing comes after evaluation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.449",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0177",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Four nurses in a Rizal health office plan how to evaluate a new nutrition program. Whose plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decide how to evaluate after the program ends"
+    },
+    {
+     "key": "B",
+     "text": "Skip evaluation if staff feel it went well"
+    },
+    {
+     "key": "C",
+     "text": "Plan the evaluation before activities begin"
+    },
+    {
+     "key": "D",
+     "text": "Evaluate only the program's cost"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The program team plans the evaluation during planning, before intervention activities begin.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "planning after the end is too late"
+    },
+    {
+     "key": "B",
+     "rationale": "feelings are not evidence"
+    },
+    {
+     "key": "D",
+     "rationale": "cost is one part only"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.540",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0267",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay in Iloilo has three problems: a few cases of head lice, a mosquito-borne fever spreading to many households, and noisy karaoke. What should rank first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The head lice in a few households"
+    },
+    {
+     "key": "B",
+     "text": "The fever in many households"
+    },
+    {
+     "key": "C",
+     "text": "The karaoke noise at night"
+    },
+    {
+     "key": "D",
+     "text": "All three equally"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Community problems are prioritized by severity and magnitude, the capacity to act, and the risk if ignored.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lice are less severe and fewer"
+    },
+    {
+     "key": "C",
+     "rationale": "noise is less severe"
+    },
+    {
+     "key": "D",
+     "rationale": "problems must be ranked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0277",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Four nurses plan a community assessment for a coastal town in Quezon. They compare their plans at a meeting. Whose plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Data on people, place and systems"
+    },
+    {
+     "key": "B",
+     "text": "The number of hospitals and clinics in the town and nothing else"
+    },
+    {
+     "key": "C",
+     "text": "Ask the mayor alone"
+    },
+    {
+     "key": "D",
+     "text": "Go by impressions"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Community assessment defines people, place and community systems and gathers data on them.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "hospitals are only one system"
+    },
+    {
+     "key": "C",
+     "rationale": "one person is not enough"
+    },
+    {
+     "key": "D",
+     "rationale": "impressions are not data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.481",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0417",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Six months after a barangay starts a weekly blood pressure club, the nurse counts how many members attend and compares their readings with those taken at the start. Which step of the nursing process is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessment"
+    },
+    {
+     "key": "B",
+     "text": "Evaluation"
+    },
+    {
+     "key": "C",
+     "text": "Planning"
+    },
+    {
+     "key": "D",
+     "text": "Implementation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Collecting new data after a program to see whether it met its goals is evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "assessment comes before any program"
+    },
+    {
+     "key": "C",
+     "rationale": "planning sets the goals"
+    },
+    {
+     "key": "D",
+     "rationale": "running the club is implementation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.450",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0418",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A new nurse is drafting the outline of a barangay profile with the barangay health workers. Which outline is the most complete?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leading illnesses and causes of death only"
+    },
+    {
+     "key": "B",
+     "text": "Problems the barangay captain reports to her"
+    },
+    {
+     "key": "C",
+     "text": "Number of households and their monthly income"
+    },
+    {
+     "key": "D",
+     "text": "People, place, systems, health and strengths"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A community assessment describes the people, place and community systems, the health status and the resources, strengths included.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "health status alone misses people, place and resources"
+    },
+    {
+     "key": "B",
+     "rationale": "one leader's view is a single source"
+    },
+    {
+     "key": "C",
+     "rationale": "demographics are only one part"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.481, p.456",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0419",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A nurse interviews a respected elder and a church worker, who hold no official post, about the sitio's health concerns. What is this method called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Key informant interview"
+    },
+    {
+     "key": "B",
+     "text": "Focus group discussion"
+    },
+    {
+     "key": "C",
+     "text": "Participant observation"
+    },
+    {
+     "key": "D",
+     "text": "Public forum"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Interviewing people seen as local leaders, with or without a formal title, is a key informant interview.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a focus group is a small group at once"
+    },
+    {
+     "key": "C",
+     "rationale": "observation is sharing daily life"
+    },
+    {
+     "key": "D",
+     "rationale": "a forum is a large public gathering"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0420",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse orients barangay health workers who will help with a community assessment. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Involve residents only once the plan is final"
+    },
+    {
+     "key": "B",
+     "text": "Let the health centre decide the problems first"
+    },
+    {
+     "key": "C",
+     "text": "Bring residents in from the very first stage"
+    },
+    {
+     "key": "D",
+     "text": "Ask residents only about their own families"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Including community members should start from the earliest stages of a community initiative.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too late to shape the plan"
+    },
+    {
+     "key": "B",
+     "rationale": "deciding for them leaves people powerless"
+    },
+    {
+     "key": "D",
+     "rationale": "the client is the whole community"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.442",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0421",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must the problem in a community nursing diagnosis be observable and measurable for the whole group?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So the nurse can treat each person in turn"
+    },
+    {
+     "key": "B",
+     "text": "So the written diagnosis stays short and simple"
+    },
+    {
+     "key": "C",
+     "text": "So the barangay captain can approve and sign it"
+    },
+    {
+     "key": "D",
+     "text": "So the plan can measure change in that group"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The plan's interventions must carry measures for evaluation tied to the diagnosis, so the problem must be measurable.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the client is the group, not each person"
+    },
+    {
+     "key": "B",
+     "rationale": "length is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "approval is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.478, p.480",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0422",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A barangay can fund one project. Data show: unsafe water in half of all homes; a broken streetlight on one corner; a request for a new basketball court. Residents rate water their top worry. Which choice best fits the ranking criteria?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The streetlight, because it costs the least"
+    },
+    {
+     "key": "B",
+     "text": "Safe water, for its reach, risk and need"
+    },
+    {
+     "key": "C",
+     "text": "The court, because the youth asked first"
+    },
+    {
+     "key": "D",
+     "text": "All three, with the budget split evenly"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Safe water has the largest reach, the highest risk if ignored and the highest perceived need.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cost alone ignores magnitude and risk"
+    },
+    {
+     "key": "C",
+     "rationale": "being first is not a criterion"
+    },
+    {
+     "key": "D",
+     "rationale": "splitting ignores ranking"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0423",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The objective read: by December, nine in ten Purok 3 homes will have safe water. In December, six in ten have it. What should the nurse conclude?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The objective was not yet met"
+    },
+    {
+     "key": "B",
+     "text": "The objective was met"
+    },
+    {
+     "key": "C",
+     "text": "The objective cannot be judged yet"
+    },
+    {
+     "key": "D",
+     "text": "The goal should be dropped now"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Six in ten falls short of the measurable target of nine in ten by December.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "six in ten is below the target"
+    },
+    {
+     "key": "C",
+     "rationale": "a SMART objective can be judged"
+    },
+    {
+     "key": "D",
+     "rationale": "missing a target calls for review, not dropping the goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0424",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Diagnosis: risk of drinking unsafe water among Purok 3 households, linked to one uncovered water source. Which part of the three-part statement is 'one uncovered water source'?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The risk-of part"
+    },
+    {
+     "key": "B",
+     "text": "The among part"
+    },
+    {
+     "key": "C",
+     "text": "The related-to part"
+    },
+    {
+     "key": "D",
+     "text": "The evidence part"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The related-to part describes characteristics of the community behind the risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that part names the risk"
+    },
+    {
+     "key": "B",
+     "rationale": "that part names the group"
+    },
+    {
+     "key": "D",
+     "rationale": "evidence gives the indicators"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.478",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0425",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay's approved anti-dengue clean-up will start next month. What should the nurse do first to carry it out with the community?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hire workers to clear the canals"
+    },
+    {
+     "key": "B",
+     "text": "Meet purok leaders to assign roles"
+    },
+    {
+     "key": "C",
+     "text": "Post a schedule at the health centre"
+    },
+    {
+     "key": "D",
+     "text": "Spray the barangay herself"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Leaders' support and residents involved in carrying out the plan are the facilitators of implementation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "outsiders bypass the community"
+    },
+    {
+     "key": "C",
+     "rationale": "a notice informs but does not involve"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse doing it alone is for, not with"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.535",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0426",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A process evaluation midway through a feeding program shows only half the planned sessions were held. What should the team do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Find the cause and revise the plan"
+    },
+    {
+     "key": "B",
+     "text": "Stop the program at once"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the year-end results"
+    },
+    {
+     "key": "D",
+     "text": "Report the program as a success"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Process evaluation during implementation allows mid-program revisions when the program is off plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stopping is for programs that fail their goals"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting loses the chance to fix it"
+    },
+    {
+     "key": "D",
+     "rationale": "half the sessions is not a success"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.541",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0428",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit holds a mother-and-child outreach in a far purok. Under the DOH MNCHN manual, who heads the support team that prepares the venue and invites the families?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The municipal health officer"
+    },
+    {
+     "key": "B",
+     "text": "The public health nurse"
+    },
+    {
+     "key": "C",
+     "text": "The barangay captain"
+    },
+    {
+     "key": "D",
+     "text": "The provincial health officer"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The support team headed by the barangay captain prepares the venue and conducts promotional activities.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the MHO heads the planning and medical team"
+    },
+    {
+     "key": "B",
+     "rationale": "the nurse is on the medical team"
+    },
+    {
+     "key": "D",
+     "rationale": "the province is not at the venue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.60",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0437",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse is newly assigned to a fishing barangay. Several families say their children often get sick. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Collect data about the whole community"
+    },
+    {
+     "key": "B",
+     "text": "Start a deworming drive for every child"
+    },
+    {
+     "key": "C",
+     "text": "Refer each sick child to the hospital"
+    },
+    {
+     "key": "D",
+     "text": "Write the year's health program at once"
+    }
+   ],
+   "answer": "A",
+   "rationale": "With the community as client, assessment, collecting data about the community, is the first step.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "acting before assessing"
+    },
+    {
+     "key": "C",
+     "rationale": "individual referral is not community assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "planning comes after diagnosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.449",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0438",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse plans a barangay assessment with the health workers. Which plan of what to collect is most complete?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The leading causes of illness and death in the barangay"
+    },
+    {
+     "key": "B",
+     "text": "The opinions of all the barangay council members"
+    },
+    {
+     "key": "C",
+     "text": "People, place, systems, health and resources"
+    },
+    {
+     "key": "D",
+     "text": "The household incomes and jobs of every family"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A community assessment defines people, place and community systems, with health status and resources.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "health status alone is partial"
+    },
+    {
+     "key": "B",
+     "rationale": "one group's views are one source"
+    },
+    {
+     "key": "D",
+     "rationale": "income is one part of people"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.481",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0439",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which data-gathering method is described as simple observation while walking or driving through a community?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Focus group"
+    },
+    {
+     "key": "B",
+     "text": "Key informant interview"
+    },
+    {
+     "key": "C",
+     "text": "Participant observation"
+    },
+    {
+     "key": "D",
+     "text": "Windshield survey"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A windshield survey is simple observation while driving or walking through a community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a focus group is a small-group discussion"
+    },
+    {
+     "key": "B",
+     "rationale": "that interviews local leaders"
+    },
+    {
+     "key": "C",
+     "rationale": "that means sharing community life"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0440",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Survey data are in, but the team notices that no fishermen answered because they were at sea. What should the team do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Write the diagnosis with the data they already have"
+    },
+    {
+     "key": "B",
+     "text": "Hold a group talk with the fishermen"
+    },
+    {
+     "key": "C",
+     "text": "Drop the fishermen from the community count"
+    },
+    {
+     "key": "D",
+     "text": "Ask the barangay captain to answer for them"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Data are checked for completeness and missing input is gathered, for example by a focus group, before synthesis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "incomplete data mislead the diagnosis"
+    },
+    {
+     "key": "C",
+     "rationale": "they are part of the community"
+    },
+    {
+     "key": "D",
+     "rationale": "one leader may not represent them"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.476",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0441",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the magnitude of a community health problem refer to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "How much of the population it affects"
+    },
+    {
+     "key": "B",
+     "text": "How expensive it is to solve"
+    },
+    {
+     "key": "C",
+     "text": "How long it has existed"
+    },
+    {
+     "key": "D",
+     "text": "How the people feel about it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Magnitude is the extent of the problem: the percent of the population affected.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cost relates to resources"
+    },
+    {
+     "key": "C",
+     "rationale": "duration is not magnitude"
+    },
+    {
+     "key": "D",
+     "rationale": "that is the perceived need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0442",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After teaching about objectives, the nurse asks a barangay councilor to give an example. Which answer shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "We will improve nutrition in the barangay"
+    },
+    {
+     "key": "B",
+     "text": "By June, 80 of 100 children will be weighed"
+    },
+    {
+     "key": "C",
+     "text": "We will hold more meetings this year"
+    },
+    {
+     "key": "D",
+     "text": "We will make families more health-aware"
+    }
+   ],
+   "answer": "B",
+   "rationale": "It names the group, a measure and a deadline: a SMART objective.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a broad goal, not an objective"
+    },
+    {
+     "key": "C",
+     "rationale": "no measure of how many or when"
+    },
+    {
+     "key": "D",
+     "rationale": "awareness is not measured"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0443",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A barangay's anti-dengue program has stalled. Residents say they were never consulted and do not see it as theirs. Which change is most likely to revive it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hire more workers to finish the clean-up"
+    },
+    {
+     "key": "B",
+     "text": "Issue fines to households that do not join"
+    },
+    {
+     "key": "C",
+     "text": "Bring them into replanning and lead roles"
+    },
+    {
+     "key": "D",
+     "text": "Run more lectures at the health centre"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Little involvement in planning and lack of buy-in are barriers; involving residents and champions are facilitators.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "outsiders do not build ownership"
+    },
+    {
+     "key": "B",
+     "rationale": "penalties do not create buy-in"
+    },
+    {
+     "key": "D",
+     "rationale": "lectures alone do not involve them"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.535",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0444",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A year-end evaluation shows the barangay's water program met two of its three objectives. With whom should the nurse share the results first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The health centre staff who ran it"
+    },
+    {
+     "key": "B",
+     "text": "The provincial health office"
+    },
+    {
+     "key": "C",
+     "text": "The donors who funded the program"
+    },
+    {
+     "key": "D",
+     "text": "The program partners and the community"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The last evaluation step is to share results and lessons learned with program partners and the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "staff are only part of the team"
+    },
+    {
+     "key": "B",
+     "rationale": "the community comes first"
+    },
+    {
+     "key": "C",
+     "rationale": "donors are one partner among many"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.544",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0764",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ruby of Capiz reviews four objectives written for a breastfeeding program. Which objective is best written?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mothers will love breastfeeding their babies very much"
+    },
+    {
+     "key": "B",
+     "text": "The program will be good for all mothers"
+    },
+    {
+     "key": "C",
+     "text": "By June, 80% of Purok 2 mothers breastfeed"
+    },
+    {
+     "key": "D",
+     "text": "Breastfeeding will improve in the town"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A well-written objective says who will do what, when, and to what extent.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "love cannot be measured"
+    },
+    {
+     "key": "B",
+     "rationale": "good is not measurable"
+    },
+    {
+     "key": "D",
+     "rationale": "it has no who, when or extent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0817",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jem of Romblon starts a community assessment. Which set of data should she gather?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The names of the barangay officials and their terms"
+    },
+    {
+     "key": "B",
+     "text": "The town's festival dates"
+    },
+    {
+     "key": "C",
+     "text": "Demographics, health status, illness and death"
+    },
+    {
+     "key": "D",
+     "text": "Her own clinic schedule"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Required data include the community's demographics, health status, and morbidity and mortality rates.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "leaders are only part"
+    },
+    {
+     "key": "B",
+     "rationale": "festivals are not core data"
+    },
+    {
+     "key": "D",
+     "rationale": "her schedule is not community data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.462",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1395",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse sorts a barangay's records and finds that most of the families who asked for help this year draw water from one shared source. Which step of the nursing process is the nurse doing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessment"
+    },
+    {
+     "key": "B",
+     "text": "Diagnosis"
+    },
+    {
+     "key": "C",
+     "text": "Planning"
+    },
+    {
+     "key": "D",
+     "text": "Evaluation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Finding a pattern or key problem in the collected data that needs action is the diagnosis step.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "assessment is collecting the data"
+    },
+    {
+     "key": "C",
+     "rationale": "planning sets goals after the problem is named"
+    },
+    {
+     "key": "D",
+     "rationale": "evaluation checks a program already run"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.449",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1396",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In a community health assessment, who is the client?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay captain"
+    },
+    {
+     "key": "B",
+     "text": "The family that asked for help"
+    },
+    {
+     "key": "C",
+     "text": "The defined population or community"
+    },
+    {
+     "key": "D",
+     "text": "The health centre staff"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In community health assessment the client is the defined population or community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a leader is a source of data"
+    },
+    {
+     "key": "B",
+     "rationale": "one family is not the community"
+    },
+    {
+     "key": "D",
+     "rationale": "staff are the providers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.456",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1397",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "While building a barangay profile, a nurse records the water sources, the drainage canals and how garbage is collected. Under which functional health pattern do these findings belong?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nutritional-metabolic"
+    },
+    {
+     "key": "B",
+     "text": "Elimination"
+    },
+    {
+     "key": "C",
+     "text": "Activity-exercise"
+    },
+    {
+     "key": "D",
+     "text": "Health perception-health management"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The elimination pattern covers how the community handles waste, including water supply, sewage and garbage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "covers food, markets and food programs"
+    },
+    {
+     "key": "C",
+     "rationale": "covers transport and recreation"
+    },
+    {
+     "key": "D",
+     "rationale": "covers safety services and death rates"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1399",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On her first day in an upland sitio, a nurse walks its trails with a barangay health worker, noting the houses, the water sources and where people gather. Which data-gathering method is she using?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Key informant interview"
+    },
+    {
+     "key": "B",
+     "text": "Focus group discussion"
+    },
+    {
+     "key": "C",
+     "text": "Windshield survey"
+    },
+    {
+     "key": "D",
+     "text": "Review of records"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Observing a community while walking or driving through it, noting housing, services and boundaries, is a windshield survey.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no leader is being interviewed"
+    },
+    {
+     "key": "B",
+     "rationale": "no group is being asked questions"
+    },
+    {
+     "key": "D",
+     "rationale": "records are secondary data at the station"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1400",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse reads last year's FHSIS report on the barangay's births and deaths. What kind of data is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Primary data"
+    },
+    {
+     "key": "B",
+     "text": "Participant observation"
+    },
+    {
+     "key": "C",
+     "text": "Key informant data"
+    },
+    {
+     "key": "D",
+     "text": "Secondary data"
+    }
+   ],
+   "answer": "D",
+   "rationale": "An existing report collected by another system for another purpose is secondary data.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "primary data are collected by the nurse"
+    },
+    {
+     "key": "B",
+     "rationale": "observation means sharing community life"
+    },
+    {
+     "key": "C",
+     "rationale": "no leader was interviewed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1401",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which community nursing diagnosis is written correctly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The families of Purok 3 have poor hygiene and dirty homes"
+    },
+    {
+     "key": "B",
+     "text": "Risk of unsafe water among Purok 3 households, related to one uncovered source"
+    },
+    {
+     "key": "C",
+     "text": "Purok 3 needs a new covered water tank this year"
+    },
+    {
+     "key": "D",
+     "text": "Unsafe drinking water related to the garbage beside the tank"
+    }
+   ],
+   "answer": "B",
+   "rationale": "It names the risk, the group affected and the related community characteristic.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a judgement, with no risk or cause"
+    },
+    {
+     "key": "C",
+     "rationale": "that is an intervention, not a diagnosis"
+    },
+    {
+     "key": "D",
+     "rationale": "no group is named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.478",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1402",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In a community nursing diagnosis, what does the Among part name?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The cause of the problem"
+    },
+    {
+     "key": "B",
+     "text": "The planned intervention"
+    },
+    {
+     "key": "C",
+     "text": "The specific group affected"
+    },
+    {
+     "key": "D",
+     "text": "The data source used"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Among names the specific community aggregate the nurse will work with.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "causes go in the related-to part"
+    },
+    {
+     "key": "B",
+     "rationale": "interventions come in the plan"
+    },
+    {
+     "key": "D",
+     "rationale": "sources belong in the assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.478",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1403",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse notes that four of every ten households in a barangay draw unsafe water. Which ranking criterion does this figure describe?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Severity of the problem"
+    },
+    {
+     "key": "B",
+     "text": "Magnitude of the problem"
+    },
+    {
+     "key": "C",
+     "text": "Resources available"
+    },
+    {
+     "key": "D",
+     "text": "Capacity of the community"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The share of the population affected by a problem is its extent, or magnitude.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "severity is how serious the harm is"
+    },
+    {
+     "key": "C",
+     "rationale": "resources are money, people and partners"
+    },
+    {
+     "key": "D",
+     "rationale": "capacity is the ability to act"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1404",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A health centre ranks the barangay's problems by itself to save time. What is wrong with this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ranking should wait until after the program"
+    },
+    {
+     "key": "B",
+     "text": "Only the mayor may rank problems"
+    },
+    {
+     "key": "C",
+     "text": "The community should help define and choose"
+    },
+    {
+     "key": "D",
+     "text": "Ranking is not part of diagnosis"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Problems and solutions should be defined by the community, which must own the issues.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ranking comes before planning"
+    },
+    {
+     "key": "B",
+     "rationale": "no single official owns the choice"
+    },
+    {
+     "key": "D",
+     "rationale": "ranking the problem list follows diagnosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1405",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which objective for a barangay safe-water program is written in SMART form?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Improve the barangay's water supply as soon as possible"
+    },
+    {
+     "key": "B",
+     "text": "Teach the residents of the barangay about safe water"
+    },
+    {
+     "key": "C",
+     "text": "By December, nine in ten Purok 3 homes will have safe water"
+    },
+    {
+     "key": "D",
+     "text": "Make the people of Purok 3 more aware of safe water"
+    }
+   ],
+   "answer": "C",
+   "rationale": "It names the group, a measurable target and a deadline, linked to the safe-water goal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no target and no real deadline"
+    },
+    {
+     "key": "B",
+     "rationale": "an activity with no measure or date"
+    },
+    {
+     "key": "D",
+     "rationale": "awareness is not measured, no deadline"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1406",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "'By March, hold four purok meetings on safe water.' What kind of statement is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A program goal"
+    },
+    {
+     "key": "B",
+     "text": "An outcome objective"
+    },
+    {
+     "key": "C",
+     "text": "A community diagnosis"
+    },
+    {
+     "key": "D",
+     "text": "A process objective"
+    }
+   ],
+   "answer": "D",
+   "rationale": "It directs activities to be completed in a set time frame, which makes it a process objective.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a goal states the broad purpose"
+    },
+    {
+     "key": "B",
+     "rationale": "an outcome objective measures change"
+    },
+    {
+     "key": "C",
+     "rationale": "a diagnosis names a risk and a group"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1407",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay starts a safe-water drive. Which action of the nurse best carries it out with the community?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Training purok volunteers to lead the house visits"
+    },
+    {
+     "key": "B",
+     "text": "Hiring outside workers to finish faster"
+    },
+    {
+     "key": "C",
+     "text": "Giving the talks herself in every purok"
+    },
+    {
+     "key": "D",
+     "text": "Waiting for residents to ask for help first"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Training community members to lead the work involves them actively in implementation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "outsiders bypass the community"
+    },
+    {
+     "key": "C",
+     "rationale": "the nurse does it for them"
+    },
+    {
+     "key": "D",
+     "rationale": "passive waiting is not partnership"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.450",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1408",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A feeding program is failing. Residents say no one asked them when it was planned. Which barrier does this show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too many champions"
+    },
+    {
+     "key": "B",
+     "text": "Too much leader support"
+    },
+    {
+     "key": "C",
+     "text": "Little involvement in planning"
+    },
+    {
+     "key": "D",
+     "text": "Use of existing resources"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Little to no involvement of the community in planning is a listed barrier to implementation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "champions help a program"
+    },
+    {
+     "key": "B",
+     "rationale": "leader support helps"
+    },
+    {
+     "key": "D",
+     "rationale": "using existing resources helps"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.535",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1409",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Midway through a safe-water drive, the nurse checks how many house visits the volunteers made against the number planned. What kind of evaluation is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Formative evaluation"
+    },
+    {
+     "key": "B",
+     "text": "Impact evaluation"
+    },
+    {
+     "key": "C",
+     "text": "Process evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Outcome evaluation"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Checking whether the program is being carried out as planned, during implementation, is process evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "formative comes during program development"
+    },
+    {
+     "key": "B",
+     "rationale": "impact looks at the main goal over the long term"
+    },
+    {
+     "key": "D",
+     "rationale": "outcome checks the objectives' effect on the population"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.90",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1410",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Five years after a water program began, the nurse compares the barangay's water-related illness and death data before and after it. What kind of evaluation is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Impact evaluation"
+    },
+    {
+     "key": "B",
+     "text": "Process evaluation"
+    },
+    {
+     "key": "C",
+     "text": "Formative evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Structure evaluation"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Long-term before-and-after illness and death data show whether the program reached its primary goal: impact evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "process checks delivery as planned"
+    },
+    {
+     "key": "C",
+     "rationale": "formative comes during development"
+    },
+    {
+     "key": "D",
+     "rationale": "structure checks the setup"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.542",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1411",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In a sitio of 60 households, unsafe water affects 30 households and smoking affects 12. Which criterion most clearly puts unsafe water first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Its magnitude in the sitio"
+    },
+    {
+     "key": "B",
+     "text": "Its lower cost to fix"
+    },
+    {
+     "key": "C",
+     "text": "Its link to the rainy season"
+    },
+    {
+     "key": "D",
+     "text": "Its approval by the mayor"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Magnitude, the share of the population affected, is larger for water: half the sitio against one in five.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cost was not given"
+    },
+    {
+     "key": "C",
+     "rationale": "the season is a separate problem"
+    },
+    {
+     "key": "D",
+     "rationale": "approval is not a ranking criterion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Worked case: from a barangay survey to a health plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1412",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the sitio's plan, which statement is the SMART objective?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Safe water for the whole sitio"
+    },
+    {
+     "key": "B",
+     "text": "By December, 54 of 60 households use safe water"
+    },
+    {
+     "key": "C",
+     "text": "Residents will care more about water"
+    },
+    {
+     "key": "D",
+     "text": "The nurse will visit the sitio often"
+    }
+   ],
+   "answer": "B",
+   "rationale": "It names the group, a measurable target and a deadline.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the goal, the broad purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "caring more cannot be measured"
+    },
+    {
+     "key": "D",
+     "rationale": "no measure or date"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": null,
+     "origin": "who"
+    },
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": null,
+     "origin": "philippine"
+    },
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": null,
+     "origin": "us_open"
+    },
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": null,
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: from a barangay survey to a health plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1413",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A nurse joins a barangay's fiesta committee and weekly market days, quietly noting how residents live, eat and gather. Which method is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Windshield survey"
+    },
+    {
+     "key": "B",
+     "text": "Key informant interview"
+    },
+    {
+     "key": "C",
+     "text": "Participant observation"
+    },
+    {
+     "key": "D",
+     "text": "Public forum"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Purposely sharing community life, including its events, and noting details is participant observation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a windshield survey is a walk or drive through"
+    },
+    {
+     "key": "B",
+     "rationale": "no single leader is interviewed"
+    },
+    {
+     "key": "D",
+     "rationale": "a forum is a public meeting on one issue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1414",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "understanding",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Why does the textbook rank a problem higher when it affects a larger share of the population?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Acting on it reaches and helps the most people"
+    },
+    {
+     "key": "B",
+     "text": "Larger problems are always cheaper to fix"
+    },
+    {
+     "key": "C",
+     "text": "Small groups do not need nursing care"
+    },
+    {
+     "key": "D",
+     "text": "The mayor prefers large problems"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Priorities are the problems where action makes the most impact; a larger extent means a wider reach.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cost is a separate question"
+    },
+    {
+     "key": "C",
+     "rationale": "vulnerable groups are a criterion too"
+    },
+    {
+     "key": "D",
+     "rationale": "officials' preference is not a criterion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1415",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before a nutrition program starts, the nurse checks that the weighing scales, trained volunteers and the meeting place are ready. Which level is she checking?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Outcome"
+    },
+    {
+     "key": "B",
+     "text": "Structure"
+    },
+    {
+     "key": "C",
+     "text": "Impact"
+    },
+    {
+     "key": "D",
+     "text": "Process"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Structure measures the setup and infrastructure that care depends on.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "outcome is the result in the population"
+    },
+    {
+     "key": "C",
+     "rationale": "impact is the long-term goal"
+    },
+    {
+     "key": "D",
+     "rationale": "process is how well the work is carried out"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.90",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1416",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "'Reduce underweight among the barangay's children' is written at the top of a plan. What is it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A process objective"
+    },
+    {
+     "key": "B",
+     "text": "An outcome objective"
+    },
+    {
+     "key": "C",
+     "text": "A community diagnosis"
+    },
+    {
+     "key": "D",
+     "text": "A goal"
+    }
+   ],
+   "answer": "D",
+   "rationale": "It states the program's broad purpose with no target number or date, which makes it a goal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no activity or deadline is named"
+    },
+    {
+     "key": "B",
+     "rationale": "no measure or deadline is given"
+    },
+    {
+     "key": "C",
+     "rationale": "no risk-among-related-to parts"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1427",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a purok meeting, the barangay captain says the purok's biggest problem is stray dogs and asks the nurse to start there. Most of the others at the meeting have not spoken. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start a stray-dog program as the captain asks"
+    },
+    {
+     "key": "B",
+     "text": "Invite the quiet ones to name their problems"
+    },
+    {
+     "key": "C",
+     "text": "Choose the problem the health centre data show"
+    },
+    {
+     "key": "D",
+     "text": "Postpone the meeting until the captain agrees"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The community defines its problems, and one leader may not represent everyone, so the nurse draws out the others.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one leader may not represent all"
+    },
+    {
+     "key": "C",
+     "rationale": "the nurse would be deciding for them"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting gives control to one person"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.61",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traps: who decides? Questions on participation and the nurse's role",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1428",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A purok has organized a clean-up committee. The nurse wants to respect their leadership. Which action fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until the committee asks for help"
+    },
+    {
+     "key": "B",
+     "text": "Run the clean-up herself to show how"
+    },
+    {
+     "key": "C",
+     "text": "Give them tools and training they ask for"
+    },
+    {
+     "key": "D",
+     "text": "Report the committee to the health office"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The nurse facilitates actively by offering tools and resources so the community can act for itself.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting passively is not facilitating"
+    },
+    {
+     "key": "B",
+     "rationale": "doing it for them takes control"
+    },
+    {
+     "key": "D",
+     "rationale": "reporting is not support"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.30",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Traps: who decides? Questions on participation and the nurse's role",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1433",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which nationwide DOH and LGU recording and reporting tool gives a barangay its demographic, illness and death, and program coverage data?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Field Health Services Information System"
+    },
+    {
+     "key": "B",
+     "text": "The census of population and housing"
+    },
+    {
+     "key": "C",
+     "text": "The barangay development plan"
+    },
+    {
+     "key": "D",
+     "text": "The local health board minutes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "FHSIS is the nationwide facility-based recording and reporting system with demographic, morbidity and mortality, and coverage data.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the census counts the population only"
+    },
+    {
+     "key": "C",
+     "rationale": "a plan is not a data system"
+    },
+    {
+     "key": "D",
+     "rationale": "minutes record meetings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "FHSIS Annual 2021 Technical Report (Cordillera), DOH, 2022",
+     "page": "p.3",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1434",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse writes: risk of dengue among Purok 5 families related to stagnant water in uncovered drums. Which part names the aggregate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Risk of dengue"
+    },
+    {
+     "key": "B",
+     "text": "Among Purok 5 families"
+    },
+    {
+     "key": "C",
+     "text": "Related to stagnant water"
+    },
+    {
+     "key": "D",
+     "text": "Uncovered drums"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The among part identifies the specific community aggregate the nurse will work with.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that names the risk"
+    },
+    {
+     "key": "C",
+     "rationale": "that names the community characteristic"
+    },
+    {
+     "key": "D",
+     "rationale": "part of the related-to clause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.478",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1438",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How many stages does the nursing process have when the client is a community?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Five"
+    },
+    {
+     "key": "B",
+     "text": "Three"
+    },
+    {
+     "key": "C",
+     "text": "Four"
+    },
+    {
+     "key": "D",
+     "text": "Six"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Assessment, diagnosis, planning, implementation and evaluation: five stages, as for one client.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "leaves out two stages"
+    },
+    {
+     "key": "C",
+     "rationale": "leaves out one stage"
+    },
+    {
+     "key": "D",
+     "rationale": "adds a stage that is not there"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.449",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1440",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What makes a group of people a community in the nursing sense?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They live together under one roof"
+    },
+    {
+     "key": "B",
+     "text": "They are patients of the same clinic"
+    },
+    {
+     "key": "C",
+     "text": "They have one illness in common"
+    },
+    {
+     "key": "D",
+     "text": "They share at least one characteristic"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A community is a group with at least one characteristic in common: a place, a trait or a goal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a household"
+    },
+    {
+     "key": "B",
+     "rationale": "a clinic's patients are one example only"
+    },
+    {
+     "key": "C",
+     "rationale": "a shared illness is one possible trait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.438",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1441",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse leads a barangay meeting that must rank its health problems. The members ask how to decide fairly. Which approach does the textbook support?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The midwife picks the problem herself"
+    },
+    {
+     "key": "B",
+     "text": "The first person to speak decides"
+    },
+    {
+     "key": "C",
+     "text": "A majority vote after agreeing on the criteria"
+    },
+    {
+     "key": "D",
+     "text": "The problem with the cheapest fix wins"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Fair approaches include a majority vote, averaged rankings or a weighted matrix, after agreeing criteria.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one person decides for all"
+    },
+    {
+     "key": "B",
+     "rationale": "speaking first is not a method"
+    },
+    {
+     "key": "D",
+     "rationale": "cost alone is not a method"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.478",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1442",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse works in a lakeside barangay. She counts how many households use the lake for drinking water. Which step of the nursing process is she doing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Diagnosis"
+    },
+    {
+     "key": "B",
+     "text": "Implementation"
+    },
+    {
+     "key": "C",
+     "text": "Evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Assessment"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Collecting data about the community is the assessment step.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diagnosis interprets the data"
+    },
+    {
+     "key": "B",
+     "rationale": "no program is being run"
+    },
+    {
+     "key": "C",
+     "rationale": "no program is being judged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.449",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1443",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse is assigned to a new sitio with the health workers. She plans the order of her work. Which order is right?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plan, assess, implement and then diagnose"
+    },
+    {
+     "key": "B",
+     "text": "Implement first, then evaluate and assess"
+    },
+    {
+     "key": "C",
+     "text": "Assess, diagnose, rank, plan, implement, evaluate"
+    },
+    {
+     "key": "D",
+     "text": "Diagnose, plan, assess and then evaluate"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The nursing process runs assessment, diagnosis, planning, implementation, evaluation, with priorities set before planning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "planning before data"
+    },
+    {
+     "key": "B",
+     "rationale": "acting before assessing"
+    },
+    {
+     "key": "D",
+     "rationale": "diagnosis needs data first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.449",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Worked case: from a barangay survey to a health plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1444",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse notices that young mothers in a sitio rarely speak at barangay meetings. She wants to hear their views on the health station. Which method fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A focus group of young mothers"
+    },
+    {
+     "key": "B",
+     "text": "A public forum at the barangay hall"
+    },
+    {
+     "key": "C",
+     "text": "A review of records at the station"
+    },
+    {
+     "key": "D",
+     "text": "A windshield survey of the sitio"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Focus groups are most often used to reach community members not heard from in other ways.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they are silent in large meetings"
+    },
+    {
+     "key": "C",
+     "rationale": "records do not hold their views"
+    },
+    {
+     "key": "D",
+     "rationale": "observation does not ask them"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1447",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse's notes on one barangay read: one well, used by 80 households; latrines uphill from the well; several families say the water tastes bad. What do these notes most point to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A problem for that one family only"
+    },
+    {
+     "key": "B",
+     "text": "A shared risk for the whole community"
+    },
+    {
+     "key": "C",
+     "text": "A purely individual hygiene habit"
+    },
+    {
+     "key": "D",
+     "text": "A staffing problem at the hospital"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A risk that many households share makes the community, not one family, the client.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "80 households share the well"
+    },
+    {
+     "key": "C",
+     "rationale": "a shared water source is not one person's habit"
+    },
+    {
+     "key": "D",
+     "rationale": "nothing points to the hospital"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.438",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1448",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which kind of evaluation happens during program development and includes the community needs assessment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Impact evaluation"
+    },
+    {
+     "key": "B",
+     "text": "Outcome evaluation"
+    },
+    {
+     "key": "C",
+     "text": "Formative evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Process evaluation"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Formative evaluation occurs during program development and includes the needs assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "impact comes at the end"
+    },
+    {
+     "key": "B",
+     "rationale": "outcome checks objectives"
+    },
+    {
+     "key": "D",
+     "rationale": "process checks delivery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.541",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1449",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the evaluation planned before the program starts?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So the program can skip the evaluation later"
+    },
+    {
+     "key": "B",
+     "text": "So the budget can be spent much faster"
+    },
+    {
+     "key": "C",
+     "text": "So the community does not need to be involved"
+    },
+    {
+     "key": "D",
+     "text": "So the right data are collected from the start"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The evaluation methods are set before activities begin, during planning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "evaluation still happens"
+    },
+    {
+     "key": "B",
+     "rationale": "speed is not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "the community should be involved"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.540",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1450",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Midway through a program, the nurse finds only half of the planned home visits were done. Which evaluation is this and what follows?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Process evaluation; revise the program midway"
+    },
+    {
+     "key": "B",
+     "text": "Impact evaluation; end the whole program now"
+    },
+    {
+     "key": "C",
+     "text": "Outcome evaluation; publish the results now"
+    },
+    {
+     "key": "D",
+     "text": "Formative evaluation; start over again"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Process evaluation during implementation lets the team revise the program midway.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "impact needs long-term data"
+    },
+    {
+     "key": "C",
+     "rationale": "outcomes are judged later"
+    },
+    {
+     "key": "D",
+     "rationale": "formative comes before the program"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.541",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1451",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse continues the barangay profile. She lists the barangay council, the purok leaders and the schools. Which functional health pattern covers these?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Elimination: water and waste"
+    },
+    {
+     "key": "B",
+     "text": "Role-relationship: ties with others"
+    },
+    {
+     "key": "C",
+     "text": "Health perception: safety services"
+    },
+    {
+     "key": "D",
+     "text": "Cognitive-perceptual: decision-making"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Government structure, key leaders and schools fall under community decision-making, the cognitive-perceptual pattern.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "elimination is waste and water"
+    },
+    {
+     "key": "B",
+     "rationale": "role-relationship is ties with other communities"
+    },
+    {
+     "key": "C",
+     "rationale": "that pattern covers safety and death rates"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1452",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse's team finds good structure and a well-followed process. Yet the outcome was poor. According to WHO's framework, what should the team examine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only the staff's attendance records"
+    },
+    {
+     "key": "B",
+     "text": "The links from structure to process to outcome"
+    },
+    {
+     "key": "C",
+     "text": "Nothing, since good structure guarantees results"
+    },
+    {
+     "key": "D",
+     "text": "Only the total cost of the program"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Structure influences process, and process influences outcome; the links between them explain results.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one detail misses the links"
+    },
+    {
+     "key": "C",
+     "rationale": "structure alone does not guarantee results"
+    },
+    {
+     "key": "D",
+     "rationale": "cost is one input only"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.90",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1453",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse supervises students writing diagnoses for Purok 4, where dengue cases are rising. She must pick the best one to present. Which community diagnosis is best written?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Risk of dengue among Purok 4 households related to open drums"
+    },
+    {
+     "key": "B",
+     "text": "Dengue is a serious problem in the whole barangay this year"
+    },
+    {
+     "key": "C",
+     "text": "Purok 4 needs fogging and a clean-up drive every month"
+    },
+    {
+     "key": "D",
+     "text": "The households of Purok 4 are dirty and do not care"
+    }
+   ],
+   "answer": "A",
+   "rationale": "It has the risk, the group, the related cause and measurable evidence.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "no group, cause or evidence"
+    },
+    {
+     "key": "C",
+     "rationale": "an intervention, not a diagnosis"
+    },
+    {
+     "key": "D",
+     "rationale": "a judgement, not measurable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.478",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.425",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1454",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Five years after a barangay water program began, the nurse compares illness and death data. They have not changed. What is the best judgement?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The program succeeded because all activities ran"
+    },
+    {
+     "key": "B",
+     "text": "The goal's impact is not shown; review the program"
+    },
+    {
+     "key": "C",
+     "text": "The illness and death data are simply useless"
+    },
+    {
+     "key": "D",
+     "text": "All water programs in the town should stop"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Impact evaluation checks whether the primary goal was reached using long-term data; results guide revision.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "running is not success"
+    },
+    {
+     "key": "C",
+     "rationale": "the data are the evidence"
+    },
+    {
+     "key": "D",
+     "rationale": "one result does not end all programs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.542, p.540",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1456",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A new nurse and the health workers plan a one-page barangay profile form. They want the headings that cover a full community assessment. Which set of headings is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "People, place, systems, health, resources"
+    },
+    {
+     "key": "B",
+     "text": "Diseases, deaths and hospital referrals"
+    },
+    {
+     "key": "C",
+     "text": "Households, incomes, jobs and debts"
+    },
+    {
+     "key": "D",
+     "text": "Complaints, requests and the budget"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A community assessment describes people, place and community systems, health status and resources.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "health status only"
+    },
+    {
+     "key": "C",
+     "rationale": "people's economics only"
+    },
+    {
+     "key": "D",
+     "rationale": "not an assessment frame"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.481, p.462",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1459",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse plans a breastfeeding drive in a barangay. The barangay already has an active mothers' club. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start a new, separate mothers' group"
+    },
+    {
+     "key": "B",
+     "text": "Run the whole drive by herself"
+    },
+    {
+     "key": "C",
+     "text": "Work through the existing club"
+    },
+    {
+     "key": "D",
+     "text": "Ask the mayor to form a committee"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Using existing resources and avoiding duplication helps implementation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "duplicates an existing group"
+    },
+    {
+     "key": "B",
+     "rationale": "loses community support"
+    },
+    {
+     "key": "D",
+     "rationale": "skips the group already there"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.535",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1460",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A sitio's objective was 54 of 60 households with safe water by December. In December, the nurse counts 57. Which conclusion fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The objective was not met"
+    },
+    {
+     "key": "B",
+     "text": "The impact goal is proven"
+    },
+    {
+     "key": "C",
+     "text": "The process failed"
+    },
+    {
+     "key": "D",
+     "text": "The outcome objective was met"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Outcome evaluation checks whether objectives were met in the target population; 57 is at least 54.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "57 is above the target"
+    },
+    {
+     "key": "B",
+     "rationale": "impact needs long-term data"
+    },
+    {
+     "key": "C",
+     "rationale": "the result was reached"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.541",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Worked case: from a barangay survey to a health plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1461",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay's residents rank unsafe water first. The health centre's data favour diabetes. How should the nurse proceed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Overrule the residents with the centre's data"
+    },
+    {
+     "key": "B",
+     "text": "Run both programs without asking the residents"
+    },
+    {
+     "key": "C",
+     "text": "Respect the community's choice and plan with it"
+    },
+    {
+     "key": "D",
+     "text": "Drop the ranking and wait for new data"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Problems and solutions should be defined by the community, which must own the issues.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the community defines its problems"
+    },
+    {
+     "key": "B",
+     "rationale": "residents must take part"
+    },
+    {
+     "key": "D",
+     "rationale": "ranking guides the plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1463",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay planned a weekly clinic for farm workers last month. This week the rural health unit opens it as planned. Which step of the nursing process is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessment"
+    },
+    {
+     "key": "B",
+     "text": "Planning"
+    },
+    {
+     "key": "C",
+     "text": "Evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Implementation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Carrying out a health program is the implementation step.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no data are being collected"
+    },
+    {
+     "key": "B",
+     "rationale": "the plan is already made"
+    },
+    {
+     "key": "C",
+     "rationale": "nothing is being judged yet"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.450",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1464",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A barangay council chose to repaint the health centre first. Unsafe water affects half its homes. How should the nurse judge this choice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is best because it can be done quickly"
+    },
+    {
+     "key": "B",
+     "text": "It misses reach and the risk if ignored"
+    },
+    {
+     "key": "C",
+     "text": "It is best because the staff will be happier"
+    },
+    {
+     "key": "D",
+     "text": "It cannot be judged by any criteria at all"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Priorities should have the largest reach and highest risk if unaddressed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "speed is not a ranking criterion"
+    },
+    {
+     "key": "C",
+     "rationale": "staff comfort is not a criterion"
+    },
+    {
+     "key": "D",
+     "rationale": "the criteria can judge it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1469",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Population data about births, deaths, marriages and divorces are called what?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Spatial data"
+    },
+    {
+     "key": "B",
+     "text": "Health indicators"
+    },
+    {
+     "key": "C",
+     "text": "Vital statistics"
+    },
+    {
+     "key": "D",
+     "text": "Census profiles"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Vital statistics are the population data on births, deaths, marriages and divorces.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "spatial data are maps"
+    },
+    {
+     "key": "B",
+     "rationale": "indicators are measures for comparing outcomes"
+    },
+    {
+     "key": "D",
+     "rationale": "a census counts the population"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1470",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse's data show low vaccine coverage among the children of one purok. Its vaccination days fall on market day. Which statement is a correctly written community nursing diagnosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Purok 2 needs a vaccination drive with home visits this coming quarter"
+    },
+    {
+     "key": "B",
+     "text": "Risk of missed doses among Purok 2 children related to market-day schedules"
+    },
+    {
+     "key": "C",
+     "text": "Mothers of Purok 2 are careless about their children's vaccines"
+    },
+    {
+     "key": "D",
+     "text": "Missed vaccine doses in the barangay related to poverty and distance"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A diagnosis states the risk, the group affected and the related community characteristic.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is an intervention"
+    },
+    {
+     "key": "C",
+     "rationale": "a judgement, not a measurable problem"
+    },
+    {
+     "key": "D",
+     "rationale": "no group is named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.478",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1471",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should a community assessment list the community's strengths as well as its problems?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Strengths are easier to count"
+    },
+    {
+     "key": "B",
+     "text": "Problems are never worth listing"
+    },
+    {
+     "key": "C",
+     "text": "Judging by problems alone disempowers the community"
+    },
+    {
+     "key": "D",
+     "text": "Funders ask only for strengths"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Assessing only problems demeans and disempowers a community; its assets are resources for action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ease of counting is not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "problems must also be listed"
+    },
+    {
+     "key": "D",
+     "rationale": "funding is not the reason given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.30",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1473",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A year-end review shows the water program met its objectives. What should the nurse do with the results?",
+   "options": [
+    {
+     "key": "A",
+     "text": "File them at the health centre"
+    },
+    {
+     "key": "B",
+     "text": "Send them only to the province"
+    },
+    {
+     "key": "C",
+     "text": "Keep them until the next program"
+    },
+    {
+     "key": "D",
+     "text": "Share them with the partners and the community"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The final evaluation step is to share results and lessons learned with partners and the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "filing hides them"
+    },
+    {
+     "key": "B",
+     "rationale": "the community comes first"
+    },
+    {
+     "key": "C",
+     "rationale": "results should be used now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.544",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1474",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay finished a full assessment last year. Now its nurse sees dengue cases rising in two puroks. What kind of assessment fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A full new assessment of everything"
+    },
+    {
+     "key": "B",
+     "text": "No assessment, only immediate action"
+    },
+    {
+     "key": "C",
+     "text": "A partial assessment focused on dengue"
+    },
+    {
+     "key": "D",
+     "text": "An assessment of one household only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Communities may do a partial or full assessment as needed; one rising concern calls for a focused one.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a full one was done recently"
+    },
+    {
+     "key": "B",
+     "rationale": "action without data is guesswork"
+    },
+    {
+     "key": "D",
+     "rationale": "the concern is community-wide"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.456",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1475",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse reviews a barangay profile with the health workers. It lists the population, the water sources, the leading causes of death and the health centre. What is still missing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The name of the barangay captain's family"
+    },
+    {
+     "key": "B",
+     "text": "Its systems and resources, such as leaders"
+    },
+    {
+     "key": "C",
+     "text": "The weather forecast for the coming season"
+    },
+    {
+     "key": "D",
+     "text": "Nothing, since the profile is complete"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An assessment covers people, place and community systems; leaders and active groups are still missing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one name is not the systems"
+    },
+    {
+     "key": "C",
+     "rationale": "weather is not a required item"
+    },
+    {
+     "key": "D",
+     "rationale": "systems and resources are missing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.481, p.462",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1476",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse meets mothers in a barangay who already breastfeed well. They ask how to do even better. Which diagnosis fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A need for increased wellness in infant feeding"
+    },
+    {
+     "key": "B",
+     "text": "Risk of malnutrition among all of the barangay's infants"
+    },
+    {
+     "key": "C",
+     "text": "No diagnosis is needed for these mothers at all"
+    },
+    {
+     "key": "D",
+     "text": "Risk of poor hygiene among the barangay's mothers"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A community diagnosis may address a need for increased wellness, not only a deficit.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the data show no risk"
+    },
+    {
+     "key": "C",
+     "rationale": "wellness needs can be diagnosed"
+    },
+    {
+     "key": "D",
+     "rationale": "nothing points to hygiene"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.425",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1478",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which data-gathering method uses small groups of about eight to ten people and mostly open questions?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Focus group"
+    },
+    {
+     "key": "B",
+     "text": "Public forum"
+    },
+    {
+     "key": "C",
+     "text": "Survey"
+    },
+    {
+     "key": "D",
+     "text": "Windshield survey"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A focus group interviews a small group with mostly open-ended questions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a forum is a large public meeting"
+    },
+    {
+     "key": "C",
+     "rationale": "a survey uses standard questions"
+    },
+    {
+     "key": "D",
+     "rationale": "a windshield survey is observation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1481",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse in a big barangay wants data quickly and cheaply. She has not collected anything herself yet. What should she use first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A household survey of every single family"
+    },
+    {
+     "key": "B",
+     "text": "A series of focus groups in each purok"
+    },
+    {
+     "key": "C",
+     "text": "Existing reports such as FHSIS and census data"
+    },
+    {
+     "key": "D",
+     "text": "Participant observation for a whole month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Secondary data are already available and inexpensive; nurses usually start by checking what exists.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "surveys take time and resources"
+    },
+    {
+     "key": "B",
+     "rationale": "focus groups take time to organize"
+    },
+    {
+     "key": "D",
+     "rationale": "observation takes weeks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.424",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1482",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit team finishes an outreach day in a far purok. They want the next outreach to go better. What should the team gather?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only the count of patients seen that day"
+    },
+    {
+     "key": "B",
+     "text": "The names of the families who were absent"
+    },
+    {
+     "key": "C",
+     "text": "Nothing until next year's outreach"
+    },
+    {
+     "key": "D",
+     "text": "Feedback from patients and providers"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The MNCHN manual says patient and provider feedback should be gathered to improve later outreach.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "counts alone miss the experience"
+    },
+    {
+     "key": "B",
+     "rationale": "names alone do not improve it"
+    },
+    {
+     "key": "C",
+     "rationale": "learning should be prompt"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.60",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1484",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Teachers who live in the town but teach in a barangay school ask to join its health meeting. How should the nurse respond?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refuse them, since only residents may ever join"
+    },
+    {
+     "key": "B",
+     "text": "Let them watch the meeting but not speak"
+    },
+    {
+     "key": "C",
+     "text": "Welcome them, since people who work there have a stake"
+    },
+    {
+     "key": "D",
+     "text": "Ask the mayor's office to decide first"
+    }
+   ],
+   "answer": "C",
+   "rationale": "People who work, worship or play in a place can care about its health too.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the boundary is not only where people live"
+    },
+    {
+     "key": "B",
+     "rationale": "stakeholders should take part"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse can welcome them"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.438",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1485",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse reviews the priorities a barangay team chose. She checks them against the textbook's guidance. Which set of priorities follows it best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Three priorities, each with an outcome to measure"
+    },
+    {
+     "key": "B",
+     "text": "One priority with no outcome measure at all"
+    },
+    {
+     "key": "C",
+     "text": "Fifteen priorities to be tackled at once"
+    },
+    {
+     "key": "D",
+     "text": "Priorities picked with no link to the data"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Most plans have at least three priorities, each with at least one outcome indicator.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "too few and unmeasured"
+    },
+    {
+     "key": "C",
+     "rationale": "too many to manage"
+    },
+    {
+     "key": "D",
+     "rationale": "priorities rest on the assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.478",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1486",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse prepares a ranking sheet for a barangay meeting. The residents will score each problem in columns. Which columns should it have?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cost, popularity and how fast it can be done"
+    },
+    {
+     "key": "B",
+     "text": "Magnitude, severity, capacity, resources, vulnerability"
+    },
+    {
+     "key": "C",
+     "text": "Name of the person who raised the problem"
+    },
+    {
+     "key": "D",
+     "text": "Date the problem first started in the barangay"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The toolkit ranks needs by severity and magnitude, capacity, resources and vulnerable populations.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "popularity and speed are not the criteria"
+    },
+    {
+     "key": "C",
+     "rationale": "who raised it is not a criterion"
+    },
+    {
+     "key": "D",
+     "rationale": "start date is not a criterion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1488",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse runs her own survey of a barangay's households. She also reads last year's FHSIS report for the same barangay. Which pair matches each with its type of data?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her survey: primary; the FHSIS report: secondary"
+    },
+    {
+     "key": "B",
+     "text": "Her survey: secondary; the FHSIS report: primary"
+    },
+    {
+     "key": "C",
+     "text": "Each one counts as primary data"
+    },
+    {
+     "key": "D",
+     "text": "Each one counts as secondary data"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Primary data are collected directly by the assessor; secondary data come from existing reports.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the pair is reversed"
+    },
+    {
+     "key": "C",
+     "rationale": "the report was collected by others"
+    },
+    {
+     "key": "D",
+     "rationale": "the survey is collected by the nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.462, p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1489",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the team compare its data with benchmarks?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To copy another town's whole plan"
+    },
+    {
+     "key": "B",
+     "text": "To avoid collecting any new data"
+    },
+    {
+     "key": "C",
+     "text": "To see whether targets were met"
+    },
+    {
+     "key": "D",
+     "text": "To rank the nurses' own performance"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Comparing with past, nearby and national data shows whether benchmarks were met.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "benchmarks are for comparison, not copying"
+    },
+    {
+     "key": "B",
+     "rationale": "comparison does not replace data"
+    },
+    {
+     "key": "D",
+     "rationale": "it compares the community, not staff"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.476",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1491",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A councilor shows the nurse her draft plan. It says only: better health for Barangay San Roque. What should the nurse help her add?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A much bigger budget for the whole barangay"
+    },
+    {
+     "key": "B",
+     "text": "A longer and more detailed goal statement"
+    },
+    {
+     "key": "C",
+     "text": "A list of all the council members' names"
+    },
+    {
+     "key": "D",
+     "text": "Objectives naming who, what, when and how much"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A goal states purpose; objectives must say who will do what, when and to what extent.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "money does not make it measurable"
+    },
+    {
+     "key": "B",
+     "rationale": "the goal is not the gap"
+    },
+    {
+     "key": "C",
+     "rationale": "members are not objectives"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.506, p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1493",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A team finishes its barangay survey. It sees that no out-of-school youth answered. What should the team do before writing the diagnosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Write the diagnosis now with the answers it already has"
+    },
+    {
+     "key": "B",
+     "text": "Ask the parents of the youth to answer for them"
+    },
+    {
+     "key": "C",
+     "text": "Drop the youth from the community count"
+    },
+    {
+     "key": "D",
+     "text": "Gather the missing youth input, such as by a focus group"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Incomplete data are completed first; a focus group can gather a missing group's input.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the data are incomplete"
+    },
+    {
+     "key": "B",
+     "rationale": "parents cannot speak for them"
+    },
+    {
+     "key": "C",
+     "rationale": "they are part of the community"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.476",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1497",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A sitio has 50 households. A survey shows 25 lack a toilet and 5 have a smoker. Which problem has the larger magnitude?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Smoking, at one in ten households"
+    },
+    {
+     "key": "B",
+     "text": "Both are equal"
+    },
+    {
+     "key": "C",
+     "text": "Lack of toilets, at half the households"
+    },
+    {
+     "key": "D",
+     "text": "It cannot be told from the data"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Magnitude is the share affected: 25 of 50 is larger than 5 of 50.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one in ten is smaller"
+    },
+    {
+     "key": "B",
+     "rationale": "the shares differ"
+    },
+    {
+     "key": "D",
+     "rationale": "the data give the shares"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Worked case: from a barangay survey to a health plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1498",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In ranking community problems, what does relevance of the problem refer to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The degree of risk and the economic loss"
+    },
+    {
+     "key": "B",
+     "text": "The percent of people affected"
+    },
+    {
+     "key": "C",
+     "text": "The cost of the intervention"
+    },
+    {
+     "key": "D",
+     "text": "How recent the data are"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The textbook defines relevance as the degree of risk and economic loss.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is extent, or magnitude"
+    },
+    {
+     "key": "C",
+     "rationale": "cost belongs to resources"
+    },
+    {
+     "key": "D",
+     "rationale": "data age is not a criterion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1499",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse and the sitio's health worker finish their survey. The data are now sorted and complete. What is the next step before planning?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start the program at once"
+    },
+    {
+     "key": "B",
+     "text": "Evaluate the program"
+    },
+    {
+     "key": "C",
+     "text": "Write the community diagnosis"
+    },
+    {
+     "key": "D",
+     "text": "Hand the project over"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After assessment comes diagnosis: naming the problem from the data.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "planning comes before action"
+    },
+    {
+     "key": "B",
+     "rationale": "nothing to evaluate yet"
+    },
+    {
+     "key": "D",
+     "rationale": "handover comes last"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.449",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Worked case: from a barangay survey to a health plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1502",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse wants to know her new barangay before any survey. She attends its fiesta and the weekly market, noting how residents live and gather. Which method is this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Key informant interview"
+    },
+    {
+     "key": "B",
+     "text": "Windshield survey"
+    },
+    {
+     "key": "C",
+     "text": "Participant observation"
+    },
+    {
+     "key": "D",
+     "text": "Focus group discussion"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Purposely sharing community life, including its events, is participant observation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no leader is interviewed"
+    },
+    {
+     "key": "B",
+     "rationale": "she joins events, not just drives by"
+    },
+    {
+     "key": "D",
+     "rationale": "no group is questioned"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1503",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Purok volunteers now run a monthly clean-up well. The nurse wonders what her role should be. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take back control to protect the quality"
+    },
+    {
+     "key": "B",
+     "text": "Support them and be ready to hand over"
+    },
+    {
+     "key": "C",
+     "text": "Leave the purok with no follow-up at all"
+    },
+    {
+     "key": "D",
+     "text": "Replace the volunteers with paid workers"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Organizations must be prepared to release control of actions to the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "takes ownership from them"
+    },
+    {
+     "key": "C",
+     "rationale": "support should continue"
+    },
+    {
+     "key": "D",
+     "rationale": "outsiders undo the gains"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.64",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1507",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse is preparing a barangay assessment. Before collecting any data, she asks the purok leaders to help plan it. Which principle is she following?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Collect data before involving anyone"
+    },
+    {
+     "key": "B",
+     "text": "Let the health centre decide alone"
+    },
+    {
+     "key": "C",
+     "text": "Involve community members from the earliest stage"
+    },
+    {
+     "key": "D",
+     "text": "Wait until the plan is final"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Including community members should start from the earliest stages of a community initiative.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "involvement should come first"
+    },
+    {
+     "key": "B",
+     "rationale": "the community should take part"
+    },
+    {
+     "key": "D",
+     "rationale": "too late to shape the work"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.442",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The community as client: the nursing process at community level",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1509",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse reviews four objectives for a barangay nutrition program. She must mark the process objective. Which one is it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "By December, halve the number of underweight children"
+    },
+    {
+     "key": "B",
+     "text": "By March, hold six cooking demonstrations"
+    },
+    {
+     "key": "C",
+     "text": "Mothers will value good nutrition much more"
+    },
+    {
+     "key": "D",
+     "text": "Better nutrition for all children in the barangay"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A process objective directs activities to be completed in a set time frame.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is an outcome objective"
+    },
+    {
+     "key": "C",
+     "rationale": "not measurable, no deadline"
+    },
+    {
+     "key": "D",
+     "rationale": "that is a goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1513",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse's team writes its first problem list after the assessment. The list has 20 community problems. What should the team do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Act on all 20 problems at the same time"
+    },
+    {
+     "key": "B",
+     "text": "Drop the community's own concerns from the list"
+    },
+    {
+     "key": "C",
+     "text": "Merge similar topics into no more than twelve"
+    },
+    {
+     "key": "D",
+     "text": "Keep only the problems the staff prefer"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The problem list holds no more than twelve issues, merging similar topics.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too many to act on well"
+    },
+    {
+     "key": "B",
+     "rationale": "community concerns belong on the list"
+    },
+    {
+     "key": "D",
+     "rationale": "staff preference is not a criterion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1515",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse writes a diagnosis for a riverside sitio. It reads: risk of drowning among Sitio Ilog children, linked to an unfenced river path. Which part of the statement names the community characteristic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The related-to part"
+    },
+    {
+     "key": "B",
+     "text": "The risk-of part"
+    },
+    {
+     "key": "C",
+     "text": "The among part"
+    },
+    {
+     "key": "D",
+     "text": "The place name alone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The related-to part describes the characteristics of the community.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that names the risk"
+    },
+    {
+     "key": "C",
+     "rationale": "that names the aggregate"
+    },
+    {
+     "key": "D",
+     "rationale": "a place name is part of the aggregate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.478",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Turning data into a community diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1516",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse checks four objectives before a program starts. She wants the one that will best direct the later evaluation. Which objective is it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Children in the barangay will grow up healthier"
+    },
+    {
+     "key": "B",
+     "text": "Weighing of children will improve this year"
+    },
+    {
+     "key": "C",
+     "text": "More mothers will attend the weighing days"
+    },
+    {
+     "key": "D",
+     "text": "By December, 80 of 100 children weighed monthly"
+    }
+   ],
+   "answer": "D",
+   "rationale": "SMART objectives direct evaluation because they state a measure and a deadline.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no measure or date"
+    },
+    {
+     "key": "B",
+     "rationale": "vague: improve how?"
+    },
+    {
+     "key": "C",
+     "rationale": "no number or date"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1517",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse drafts an action plan for a safe-water drive with the council. She wants it complete. Which contents should it have?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A list of the problems found in the survey"
+    },
+    {
+     "key": "B",
+     "text": "The names of every household in the purok"
+    },
+    {
+     "key": "C",
+     "text": "Strategies, resources, timeline, budget, roles"
+    },
+    {
+     "key": "D",
+     "text": "The goal statement of the program only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An action plan sets strategies, resources, timeline and budget, work groups and evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that belongs to the assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "a list is not a plan"
+    },
+    {
+     "key": "D",
+     "rationale": "a goal alone is not a plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.499",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1520",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should residents take part in carrying out a community program, not only receive it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It lowers the nurse's daily workload"
+    },
+    {
+     "key": "B",
+     "text": "It removes the need for any plan"
+    },
+    {
+     "key": "C",
+     "text": "Residents can be asked to work for free"
+    },
+    {
+     "key": "D",
+     "text": "Active partners keep engagement going"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Sustained engagement and effective programs are more likely when community participants are active partners.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "workload is not the reason given"
+    },
+    {
+     "key": "B",
+     "rationale": "a plan is still needed"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011",
+     "page": "p.65",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1521",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Problem A affects 40 percent of households; problem B affects 5 percent, with similar severity. Which comes first by magnitude?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Problem B"
+    },
+    {
+     "key": "B",
+     "text": "Problem A"
+    },
+    {
+     "key": "C",
+     "text": "Both equally"
+    },
+    {
+     "key": "D",
+     "text": "Neither; ask the mayor"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Magnitude is the share of the population affected; 40 percent is larger.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it affects fewer households"
+    },
+    {
+     "key": "C",
+     "rationale": "the shares differ"
+    },
+    {
+     "key": "D",
+     "rationale": "the criteria can decide"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Setting priorities among community health problems",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1522",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A sitio's health plan is now written with the residents. It must be folded into local planning. Which body should receive it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Department of Health central office"
+    },
+    {
+     "key": "B",
+     "text": "The regional hospital"
+    },
+    {
+     "key": "C",
+     "text": "The barangay development council"
+    },
+    {
+     "key": "D",
+     "text": "A private clinic"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The barangay development council prepares the barangay's development plans.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the DOH does not prepare barangay plans"
+    },
+    {
+     "key": "B",
+     "rationale": "hospitals are not planning bodies"
+    },
+    {
+     "key": "D",
+     "rationale": "a clinic is not a planning body"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": "p.25",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Worked case: from a barangay survey to a health plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1523",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two nurses plan a windshield survey of a large barangay. They will travel by car through every purok. How should they do it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "One nurse drives and takes notes alone"
+    },
+    {
+     "key": "B",
+     "text": "They skip notes and rely on their memory"
+    },
+    {
+     "key": "C",
+     "text": "One drives while the other observes and notes"
+    },
+    {
+     "key": "D",
+     "text": "They send a driver alone with a camera"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Windshield surveys are done in pairs or groups; driving and noting at once is unsafe.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "driving and noting at once is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "notes are needed for the data"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurses must observe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.441",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 2: how to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1524",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse reviews a feeding program that failed in one barangay. She looks for the main reason. Which finding best explains the failure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Residents were never involved in planning"
+    },
+    {
+     "key": "B",
+     "text": "The food was delivered on time each week"
+    },
+    {
+     "key": "C",
+     "text": "Leaders supported the program in public"
+    },
+    {
+     "key": "D",
+     "text": "Champions from the purok promoted it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Little to no involvement in planning is a barrier; the others are facilitators.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "timely delivery helps a program"
+    },
+    {
+     "key": "C",
+     "rationale": "leader support helps a program"
+    },
+    {
+     "key": "D",
+     "rationale": "champions help a program"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.535",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1526",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse plans a barangay deworming campaign with the health workers. She wants a participatory approach. Which plan fits best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Purok volunteers and parents lead, with her support"
+    },
+    {
+     "key": "B",
+     "text": "Hire outside staff so it finishes quickly"
+    },
+    {
+     "key": "C",
+     "text": "Let the school run it without the parents"
+    },
+    {
+     "key": "D",
+     "text": "Run it from the health centre only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A participatory approach involves community members in decisions and action throughout.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "outsiders bypass the community"
+    },
+    {
+     "key": "C",
+     "rationale": "parents are left out"
+    },
+    {
+     "key": "D",
+     "rationale": "the community is not involved"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.497",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Implementing with the community, not for it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1527",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In SMART objectives, what does the T stand for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Targeted"
+    },
+    {
+     "key": "B",
+     "text": "Tested"
+    },
+    {
+     "key": "C",
+     "text": "Time-bound"
+    },
+    {
+     "key": "D",
+     "text": "Teachable"
+    }
+   ],
+   "answer": "C",
+   "rationale": "SMART means specific, measurable, achievable, relevant and time-bound.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "targeting is part of specific"
+    },
+    {
+     "key": "B",
+     "rationale": "testing is not one of the letters"
+    },
+    {
+     "key": "D",
+     "rationale": "not one of the letters"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1529",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before a vaccination program starts, the nurse checks the cold chain equipment, staff training and the venue. Which level is she checking?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Process"
+    },
+    {
+     "key": "B",
+     "text": "Outcome"
+    },
+    {
+     "key": "C",
+     "text": "Impact"
+    },
+    {
+     "key": "D",
+     "text": "Structure"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Structure measures the infrastructure and setup of the health system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "process is how well care is given"
+    },
+    {
+     "key": "B",
+     "rationale": "outcome is results in the population"
+    },
+    {
+     "key": "C",
+     "rationale": "impact is the long-term goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.90",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Evaluating a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1531",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse builds a barangay profile with the health workers. She records the grocery stores, the market days and the feeding program. Which functional health pattern does this belong to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Elimination"
+    },
+    {
+     "key": "B",
+     "text": "Nutritional-metabolic"
+    },
+    {
+     "key": "C",
+     "text": "Activity-exercise"
+    },
+    {
+     "key": "D",
+     "text": "Sleep-rest"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Markets, stores and food programs show how the community provides for nutrition.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "elimination is waste and water"
+    },
+    {
+     "key": "C",
+     "rationale": "activity is transport and recreation"
+    },
+    {
+     "key": "D",
+     "rationale": "sleep-rest is the rhythm of business hours"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Community assessment 1: what to find out",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1532",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse finishes a barangay health plan with the council. It must become part of local planning. Under the Local Government Code, which body prepares the barangay's plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The provincial health board"
+    },
+    {
+     "key": "B",
+     "text": "The barangay development council"
+    },
+    {
+     "key": "C",
+     "text": "The DOH regional office"
+    },
+    {
+     "key": "D",
+     "text": "The municipal tourism council"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The barangay development council prepares barangay development plans based on local requirements.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that body is provincial"
+    },
+    {
+     "key": "C",
+     "rationale": "the DOH does not prepare barangay plans"
+    },
+    {
+     "key": "D",
+     "rationale": "tourism is not the planning body"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 7160, Local Government Code of 1991",
+     "page": "p.25",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1533",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse reviews a plan that reads: by June 2027, 90 of 100 Purok 3 homes will use safe water. She checks it letter by letter. Which SMART letter does the date mainly satisfy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Specific"
+    },
+    {
+     "key": "B",
+     "text": "Achievable"
+    },
+    {
+     "key": "C",
+     "text": "Relevant"
+    },
+    {
+     "key": "D",
+     "text": "Time-bound"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A reasonable time frame for accomplishment is the time-bound part.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "specific names the group and action"
+    },
+    {
+     "key": "B",
+     "rationale": "achievable is feasibility"
+    },
+    {
+     "key": "C",
+     "rationale": "relevant is the link to the goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Planning a community health program: goals, objectives, activities",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

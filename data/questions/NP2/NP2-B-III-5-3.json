@@ -1,0 +1,330 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-5-3",
+ "questions": [
+  {
+   "id": "Q-NP2-0289",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Rey teaches the family of a child with dengue in Iloilo to watch for warning signs at home. Which statement shows they understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "We will bring him back at once if he has belly pain or keeps vomiting"
+    },
+    {
+     "key": "B",
+     "text": "We will wait until the fever lasts a week"
+    },
+    {
+     "key": "C",
+     "text": "We will bring him back only if he gets a rash"
+    },
+    {
+     "key": "D",
+     "text": "We will bring him back once he feels better and wants to go out and play"
+    }
+   ],
+   "answer": "A",
+   "rationale": "WHO warning signs include abdominal pain or tenderness, persistent vomiting, mucosal bleeding and lethargy or restlessness; these need prompt care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "warning signs need care, not waiting"
+    },
+    {
+     "key": "C",
+     "rationale": "a rash is not the key warning sign"
+    },
+    {
+     "key": "D",
+     "rationale": "feeling better is not a warning sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Dengue: Guidelines for Diagnosis, Treatment, Prevention…, WHO, 2009",
+     "page": "p.58",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dengue in children 1: phases and warning signs",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0290",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-3",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A 6-year-old with dengue and no warning signs is sent home from the health centre. Which home-care plan should the nurse make with the mother?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ibuprofen for fever and a check in one week"
+    },
+    {
+     "key": "B",
+     "text": "Plenty of oral fluids, paracetamol for high fever and a daily check"
+    },
+    {
+     "key": "C",
+     "text": "Aspirin for pain and no fluid limits"
+    },
+    {
+     "key": "D",
+     "text": "Antibiotics for fever and a return only if a rash appears"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Home care: encourage oral fluids or ORS, paracetamol for high fever, no aspirin or NSAIDs, daily follow-up and watching for severe signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "NSAIDs aggravate bleeding and review is daily"
+    },
+    {
+     "key": "C",
+     "rationale": "aspirin aggravates bleeding"
+    },
+    {
+     "key": "D",
+     "rationale": "antibiotics do not treat dengue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.212",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dengue in children 2: fluids, monitoring and what not to give",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0449",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which laboratory finding does WHO list as a warning sign in dengue?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A low white cell count at the start of the fever"
+    },
+    {
+     "key": "B",
+     "text": "A positive tourniquet test in the first days"
+    },
+    {
+     "key": "C",
+     "text": "A rising haematocrit with a fast-falling platelet count"
+    },
+    {
+     "key": "D",
+     "text": "A normal haematocrit with a normal platelet count"
+    }
+   ],
+   "answer": "C",
+   "rationale": "WHO lists an increase in haematocrit together with a rapid decrease in platelet count as a laboratory warning sign.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "low white cells are a probable-dengue criterion"
+    },
+    {
+     "key": "B",
+     "rationale": "a positive tourniquet test raises the chance of dengue"
+    },
+    {
+     "key": "D",
+     "rationale": "normal counts are not a warning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Dengue: Guidelines for Diagnosis, Treatment, Prevention…, WHO, 2009",
+     "page": "p.58",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dengue in children 1: phases and warning signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0450",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which medicine must not be given for fever to a child with dengue?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Paracetamol"
+    },
+    {
+     "key": "B",
+     "text": "Oral rehydration salts"
+    },
+    {
+     "key": "C",
+     "text": "Clean drinking water"
+    },
+    {
+     "key": "D",
+     "text": "Ibuprofen"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Aspirin and NSAIDs such as ibuprofen are not given in dengue because they may aggravate bleeding; paracetamol is used for high fever.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "paracetamol is the fever medicine used"
+    },
+    {
+     "key": "B",
+     "rationale": "ORS replaces fluid losses"
+    },
+    {
+     "key": "C",
+     "rationale": "water is encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.212",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dengue in children 2: fluids, monitoring and what not to give",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0452",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A child with dengue with warning signs was started on early IV fluids. Which finding shows the treatment is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is now restless and confused"
+    },
+    {
+     "key": "B",
+     "text": "His belly pain is worse and he keeps vomiting everything"
+    },
+    {
+     "key": "C",
+     "text": "His nose has started to bleed"
+    },
+    {
+     "key": "D",
+     "text": "He is alert, his pulse is steadier and he passes urine"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Most cases with warning signs recover with early IV rehydration; lethargy or restlessness, vomiting, abdominal pain and bleeding are warning signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "restlessness is a warning sign"
+    },
+    {
+     "key": "B",
+     "rationale": "pain and vomiting are warning signs"
+    },
+    {
+     "key": "C",
+     "rationale": "mucosal bleeding is a warning sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Dengue: Guidelines for Diagnosis, Treatment, Prevention…, WHO, 2009",
+     "page": "p.39",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dengue in children 1: phases and warning signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0465",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to WHO, how long does the critical phase of dengue usually last?",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 to 6 hours"
+    },
+    {
+     "key": "B",
+     "text": "24 to 48 hours"
+    },
+    {
+     "key": "C",
+     "text": "5 to 7 days"
+    },
+    {
+     "key": "D",
+     "text": "2 to 3 weeks"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The critical phase lasts about 24 to 48 hours; recovery with reabsorption of leaked fluid follows over the next 48 to 72 hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "far too short"
+    },
+    {
+     "key": "C",
+     "rationale": "that is closer to the whole febrile illness"
+    },
+    {
+     "key": "D",
+     "rationale": "far too long"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Dengue: Guidelines for Diagnosis, Treatment, Prevention…, WHO, 2009",
+     "page": "p.39",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Dengue in children 2: fluids, monitoring and what not to give",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

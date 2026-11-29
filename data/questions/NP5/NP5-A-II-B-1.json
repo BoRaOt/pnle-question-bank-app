@@ -1,0 +1,443 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-B-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0029",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lou is helping a student nurse choose diagnoses for a client in a Davao hospital. Which teaching point about the taxonomy is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Diagnoses are listed only in alphabetical order"
+    },
+    {
+     "key": "B",
+     "text": "The taxonomy is the same as the DSM"
+    },
+    {
+     "key": "C",
+     "text": "They are grouped into domains"
+    },
+    {
+     "key": "D",
+     "text": "Each domain names a psychiatric disorder"
+    }
+   ],
+   "answer": "C",
+   "rationale": "NANDA-I nursing diagnoses are grouped into domains, similar to functional health patterns, that help the nurse choose diagnoses based on patterns of clustered data.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are grouped into domains"
+    },
+    {
+     "key": "B",
+     "rationale": "the DSM classifies mental disorders"
+    },
+    {
+     "key": "D",
+     "rationale": "domains are areas of response"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.132",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the nursing taxonomy is and how it is organised",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0126",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can two clients with the same depression diagnosis have different nursing diagnoses?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nursing diagnoses are chosen at random"
+    },
+    {
+     "key": "B",
+     "text": "Each client responds differently"
+    },
+    {
+     "key": "C",
+     "text": "Only one of them is truly depressed"
+    },
+    {
+     "key": "D",
+     "text": "One nurse made an error"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clients with the same mental health diagnosis often respond differently; one may be at high risk for suicide and another may have impaired nutrition from lack of appetite.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are based on assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "both have the diagnosis"
+    },
+    {
+     "key": "D",
+     "rationale": "differences are expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.95",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Writing nursing diagnoses in mental health",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0129",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rio finds that Lia, 34, has no current self-harm but several risk factors for suicide. The nurse has reviewed her data. Which type of diagnosis should he write next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A syndrome diagnosis"
+    },
+    {
+     "key": "B",
+     "text": "A problem-focused diagnosis"
+    },
+    {
+     "key": "C",
+     "text": "A health promotion diagnosis"
+    },
+    {
+     "key": "D",
+     "text": "A risk diagnosis"
+    }
+   ],
+   "answer": "D",
+   "rationale": "NANDA-I has four types of diagnoses: problem-focused, health promotion-wellness, risk and syndrome; risk diagnoses fit vulnerability without current signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is a cluster of diagnoses"
+    },
+    {
+     "key": "B",
+     "rationale": "there are no current signs"
+    },
+    {
+     "key": "C",
+     "rationale": "this is about wellness readiness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.134",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the nursing taxonomy is and how it is organised",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0229",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ely has listed four nursing diagnoses for Mang Ronie, 50, who is manic, not eating and not sleeping. Which should she address first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Impaired family relationships"
+    },
+    {
+     "key": "B",
+     "text": "Readiness to learn about the illness"
+    },
+    {
+     "key": "C",
+     "text": "Imbalanced nutrition and sleep needs"
+    },
+    {
+     "key": "D",
+     "text": "Low self-esteem"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Maslow's hierarchy guides priorities; for a client with mania, needs for food, fluid and sleep and control of agitation for safety come before relationships and self-esteem.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "belonging comes after physiological needs"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching comes later"
+    },
+    {
+     "key": "D",
+     "rationale": "higher needs come later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.95",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the nursing taxonomy is and how it is organised",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0475",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does NANDA-I sort nursing diagnoses into domains?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To show which doctor treats each problem"
+    },
+    {
+     "key": "B",
+     "text": "To help match diagnoses to data"
+    },
+    {
+     "key": "C",
+     "text": "To make nursing diagnoses the same as medical ones"
+    },
+    {
+     "key": "D",
+     "text": "To list psychiatric disorders by severity"
+    }
+   ],
+   "answer": "B",
+   "rationale": "NANDA-I diagnoses are grouped into domains similar to functional health patterns, which helps the nurse select diagnoses from patterns of clustered assessment data.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "domains are not by doctor"
+    },
+    {
+     "key": "C",
+     "rationale": "they stay separate"
+    },
+    {
+     "key": "D",
+     "rationale": "that is not their purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.132",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the nursing taxonomy is and how it is organised",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0478",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lando, 66, started an antipsychotic and now feels dizzy when he stands and had a near fall. The nurse is writing a diagnosis. Which type and priority fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A high-priority safety risk"
+    },
+    {
+     "key": "B",
+     "text": "A health promotion diagnosis for later"
+    },
+    {
+     "key": "C",
+     "text": "No diagnosis, since dizziness is expected"
+    },
+    {
+     "key": "D",
+     "text": "A low-priority esteem diagnosis"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Antipsychotics can cause hypotension, and a risk for falls diagnosis ranks high because of the safety threat of injury; nurses prioritise safety with physiological needs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a safety risk now"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a risk to address"
+    },
+    {
+     "key": "D",
+     "rationale": "safety comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.469",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.139",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the nursing taxonomy is and how it is organised",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0492",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Joy, 51, takes lithium and drinks little water in the heat. The nurse is choosing nursing diagnoses. Which should be listed first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Disturbed body image"
+    },
+    {
+     "key": "B",
+     "text": "Readiness for enhanced spiritual well-being"
+    },
+    {
+     "key": "C",
+     "text": "Social isolation"
+    },
+    {
+     "key": "D",
+     "text": "A fluid and medicine-level risk"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Physiological and safety needs come first; lithium has a narrow margin between therapeutic and toxic levels, and poor hydration may require nursing intervention.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "this is less urgent"
+    },
+    {
+     "key": "C",
+     "rationale": "this is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.204, p.95",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What the nursing taxonomy is and how it is organised",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0811",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a problem-focused nursing diagnosis need related factors and defining characteristics?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They replace the need for outcomes"
+    },
+    {
+     "key": "B",
+     "text": "They make the diagnosis longer and more formal for the chart"
+    },
+    {
+     "key": "C",
+     "text": "They show the cause and the signs"
+    },
+    {
+     "key": "D",
+     "text": "They are needed only for risk diagnoses"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An accurate problem-focused diagnosis needs both related factors, the causes behind the problem, and defining characteristics, the signs that show it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "outcomes are still needed"
+    },
+    {
+     "key": "B",
+     "rationale": "length is not the purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "risk diagnoses lack defining signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.134",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Writing nursing diagnoses in mental health",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

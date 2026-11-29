@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-C-9",
+ "questions": [
+  {
+   "id": "Q-NP5-0161",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-9",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does an international kidney guideline describe acute kidney injury in plain terms?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A quick rise in creatinine or a fall in urine output"
+    },
+    {
+     "key": "B",
+     "text": "A kidney stone blocking one ureter"
+    },
+    {
+     "key": "C",
+     "text": "A low blood sugar caused by kidney failure"
+    },
+    {
+     "key": "D",
+     "text": "Any kidney problem that has lasted for more than one year"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The KDIGO guideline defines acute kidney injury by a rise in serum creatinine within a short time or a low urine volume for several hours, and stages it by severity; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is one possible cause"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the definition"
+    },
+    {
+     "key": "D",
+     "rationale": "that is chronic disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "KDIGO Acute Kidney Injury Guideline, KDIGO",
+     "page": "p.22",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute kidney failure in critical care",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0265",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-9",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Rico Lim, 59, in the ICU with acute kidney injury, has a high potassium level. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage foods high in potassium"
+    },
+    {
+     "key": "B",
+     "text": "Place him on continuous heart monitoring"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the next routine blood test"
+    },
+    {
+     "key": "D",
+     "text": "Give extra potassium by vein"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When failing kidneys cannot excrete potassium, hyperkalaemia can cause life-threatening heart rhythm problems, so these people need continuous telemetry while treatment lowers the level.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this worsens the problem"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a heart risk now"
+    },
+    {
+     "key": "D",
+     "rationale": "potassium is already high"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1429",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute kidney failure in critical care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0691",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-9",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tess, 66, with acute kidney injury and high potassium, is ordered insulin with dextrose by vein. What is the purpose of this order?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It treats a low blood sugar"
+    },
+    {
+     "key": "B",
+     "text": "It moves potassium into the cells for a time"
+    },
+    {
+     "key": "C",
+     "text": "It cures the kidney injury"
+    },
+    {
+     "key": "D",
+     "text": "It removes all extra potassium through the urine at once"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Giving dextrose with insulin moves excess potassium into the cells, while sodium polystyrene helps the body excrete potassium; both treat hyperkalaemia in kidney injury.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "her sugar is not the target"
+    },
+    {
+     "key": "C",
+     "rationale": "it treats one complication"
+    },
+    {
+     "key": "D",
+     "rationale": "it shifts potassium, not removes it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1429",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute kidney failure in critical care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0709",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-9",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 70, in the ICU for sepsis, now has a rising creatinine and less urine. He is receiving a medicine known to harm the kidneys. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop recording urine output until the next day"
+    },
+    {
+     "key": "B",
+     "text": "Give the next dose as scheduled and say nothing"
+    },
+    {
+     "key": "C",
+     "text": "Push extra oral fluids without checking his fluid status"
+    },
+    {
+     "key": "D",
+     "text": "Report the change and ask if the drug needs review"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Many critical care medicines are nephrotoxic, so renal function is monitored closely, and stopping a possibly nephrotoxic drug is a key step in managing kidney injury.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "output is a key marker"
+    },
+    {
+     "key": "B",
+     "rationale": "the drug may be harming him"
+    },
+    {
+     "key": "C",
+     "rationale": "fluid status must be assessed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1428",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Acute kidney failure in critical care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

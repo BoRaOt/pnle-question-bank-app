@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-5-2",
+ "questions": [
+  {
+   "id": "Q-NP2-0288",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ana, 10, had rheumatic fever last year. Which finding shows her follow-up plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She stopped her antibiotic once the joint pain went away"
+    },
+    {
+     "key": "B",
+     "text": "She gets her prophylactic antibiotic on schedule and is reviewed regularly"
+    },
+    {
+     "key": "C",
+     "text": "She has missed her reviews because she feels well"
+    },
+    {
+     "key": "D",
+     "text": "She takes antibiotics only when she has a sore throat"
+    }
+   ],
+   "answer": "B",
+   "rationale": "All children after rheumatic fever need long-term antibiotic prophylaxis, up-to-date vaccines and regular review.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "prophylaxis continues after joints heal"
+    },
+    {
+     "key": "C",
+     "rationale": "reviews continue when well"
+    },
+    {
+     "key": "D",
+     "rationale": "prophylaxis is continuous, not as needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.219",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Rheumatic fever and the heart",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0447",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a sore throat that is not treated sometimes lead to heart damage in a child?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The throat germs travel straight from the throat into the heart"
+    },
+    {
+     "key": "B",
+     "text": "Hard coughing strains and tears the valves of the heart"
+    },
+    {
+     "key": "C",
+     "text": "Rheumatic fever can follow a streptococcal throat infection and damage the valves"
+    },
+    {
+     "key": "D",
+     "text": "Fever from the throat infection weakens the heart for good"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Rheumatic fever commonly follows S. pyogenes infection of the throat or skin and can damage the heart valves, especially the mitral and aortic valves.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the damage follows an immune illness, not direct spread"
+    },
+    {
+     "key": "B",
+     "rationale": "coughing does not damage valves"
+    },
+    {
+     "key": "D",
+     "rationale": "fever itself does not damage valves"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.217",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Rheumatic fever and the heart",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0464",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-5-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which joint pain pattern is typical of rheumatic fever?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pain in one small finger joint that stays in that joint"
+    },
+    {
+     "key": "B",
+     "text": "Morning stiffness that affects the spine and back only"
+    },
+    {
+     "key": "C",
+     "text": "Painless swelling of both knees without any fever"
+    },
+    {
+     "key": "D",
+     "text": "Pain in large joints that moves from one joint to another"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Some children present with fever and pain in the large joints that may move from one joint to another.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the pain moves and involves large joints"
+    },
+    {
+     "key": "B",
+     "rationale": "the spine is not the typical site"
+    },
+    {
+     "key": "C",
+     "rationale": "the joints are painful"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.217",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Rheumatic fever and the heart",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

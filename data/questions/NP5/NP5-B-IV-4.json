@@ -1,0 +1,222 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-IV-4",
+ "questions": [
+  {
+   "id": "Q-NP5-0197",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are arterial blood samples taken in critical care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To check acid-base balance, oxygen and carbon dioxide"
+    },
+    {
+     "key": "B",
+     "text": "To grow bacteria from the blood"
+    },
+    {
+     "key": "C",
+     "text": "To give medicines directly into the artery"
+    },
+    {
+     "key": "D",
+     "text": "To measure blood sugar only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Arterial blood is most often collected to assess acid-base balance in a blood gas test, which shows oxygen, carbon dioxide, pH and bicarbonate levels.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a culture"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not sampling"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.18",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The blood gas analyser: from sample to result",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0784",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can a blood gas result be misleading when the puncture accidentally draws venous blood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Venous blood has less oxygen, so the machine rejects it"
+    },
+    {
+     "key": "B",
+     "text": "Venous blood is always more accurate"
+    },
+    {
+     "key": "C",
+     "text": "A venous or mixed sample does not reflect arterial values"
+    },
+    {
+     "key": "D",
+     "text": "The machine cannot read any venous sample"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Arterial puncture is done by feel, and a venous or mixed sample may be drawn by mistake, in which case the results may give inadequate information.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it has less oxygen"
+    },
+    {
+     "key": "B",
+     "rationale": "arterial is needed here"
+    },
+    {
+     "key": "D",
+     "rationale": "it reads but values differ"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.797",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The blood gas analyser: from sample to result",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0797",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which site is most commonly used for arterial blood sampling?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The radial artery"
+    },
+    {
+     "key": "B",
+     "text": "The basilic vein"
+    },
+    {
+     "key": "C",
+     "text": "The femoral vein"
+    },
+    {
+     "key": "D",
+     "text": "The jugular vein"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Arterial samples are most often taken from the radial artery, and the sample is taken by specially trained staff.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a vein"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a vein"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a vein"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.18",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The blood gas analyser: from sample to result",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0839",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rudy, 72, had an arterial blood sample taken from his wrist. A few minutes later his hand on that side is pale and cool. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Warm the hand and recheck tomorrow"
+    },
+    {
+     "key": "B",
+     "text": "Ask him to make a fist many times"
+    },
+    {
+     "key": "C",
+     "text": "Record it as a normal effect"
+    },
+    {
+     "key": "D",
+     "text": "Report it now as a possible blocked artery"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Arterial sampling is more likely than venipuncture to cause bleeding or blockage of the artery with ischaemia below the puncture, so a pale, cool hand is reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this needs urgent action"
+    },
+    {
+     "key": "B",
+     "rationale": "this does not treat it"
+    },
+    {
+     "key": "C",
+     "rationale": "it may be a complication"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.18",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The blood gas analyser: from sample to result",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

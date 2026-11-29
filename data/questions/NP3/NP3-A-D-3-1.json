@@ -1,0 +1,492 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-3-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0055",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does anaphylaxis cause the blood pressure to fall?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The heart stops pumping at once"
+    },
+    {
+     "key": "B",
+     "text": "The kidneys lose large amounts of urine"
+    },
+    {
+     "key": "C",
+     "text": "Histamine widens and leaks the vessels"
+    },
+    {
+     "key": "D",
+     "text": "The blood becomes too thick"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In anaphylaxis, histamine increases vasodilation and vascular permeability, reducing blood flow to tissues and causing hypotension.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it speeds up at first"
+    },
+    {
+     "key": "B",
+     "rationale": "not the mechanism"
+    },
+    {
+     "key": "D",
+     "rationale": "not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1058",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anaphylactic shock 1: recognising it",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0066",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ms. Torres, 29, had hives and itching after a new soap. The soap was stopped and she took an antihistamine. Which finding shows the care worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "New swelling of her lips appears"
+    },
+    {
+     "key": "B",
+     "text": "The wheals and itch have faded"
+    },
+    {
+     "key": "C",
+     "text": "She keeps using the same soap"
+    },
+    {
+     "key": "D",
+     "text": "She has wheezing at night"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Care for allergic skin reactions includes removing irritants and giving antihistamines; fading wheals and itch show improvement.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this suggests angioedema"
+    },
+    {
+     "key": "C",
+     "rationale": "the irritant should be removed"
+    },
+    {
+     "key": "D",
+     "rationale": "this suggests a worse reaction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1047",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Allergy: from hay fever to hives",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0251",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOH Omnibus guideline, which finding with sudden skin hives fits the criteria for anaphylaxis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A mild headache after lunch"
+    },
+    {
+     "key": "B",
+     "text": "A small bruise on the arm"
+    },
+    {
+     "key": "C",
+     "text": "A runny nose for a week"
+    },
+    {
+     "key": "D",
+     "text": "Wheezing or stridor"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DOH defines anaphylaxis as an acute illness with skin or mucosal involvement plus respiratory compromise, circulatory compromise or severe GI symptoms.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a criterion"
+    },
+    {
+     "key": "B",
+     "rationale": "not a criterion"
+    },
+    {
+     "key": "C",
+     "rationale": "not a criterion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adults 20-59, 3rd ed., DOH, 2025",
+     "page": "p.54",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Anaphylactic shock 2: the emergency response",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0262",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ocampo, 50, is allergic to penicillin and is going home. He asks what to do if he is accidentally given it again. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait a day to see if it passes"
+    },
+    {
+     "key": "B",
+     "text": "Seek emergency help at the first signs"
+    },
+    {
+     "key": "C",
+     "text": "Take a sleeping pill and rest at home"
+    },
+    {
+     "key": "D",
+     "text": "Drink a lot of water to flush it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Anaphylaxis occurs within minutes to hours and can progress to respiratory arrest, so emergency treatment is sought immediately.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "anaphylaxis can kill quickly"
+    },
+    {
+     "key": "C",
+     "rationale": "not a treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "not a treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1058, p.1059",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anaphylactic shock 1: recognising it",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0551",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Jerry, 44, gets hives every time he eats shrimp at family parties. What should the nurse teach him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat small amounts to get used to it"
+    },
+    {
+     "key": "B",
+     "text": "Avoid shrimp; know severe reaction signs"
+    },
+    {
+     "key": "C",
+     "text": "Take an antibiotic before seafood"
+    },
+    {
+     "key": "D",
+     "text": "Only fried shrimp is safe"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Allergy care includes allergen avoidance, and patients learn the signs of anaphylaxis, angioedema, difficulty swallowing, wheezing and hives.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this risks a severe reaction"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not useful"
+    },
+    {
+     "key": "D",
+     "rationale": "cooking does not remove the allergen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1040",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Allergy: from hay fever to hives",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0552",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nora, 38, is having a severe allergic reaction with wheezing and a falling blood pressure. The physician orders medicines. Which medicine is given for the anaphylaxis itself?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Paracetamol"
+    },
+    {
+     "key": "B",
+     "text": "An antibiotic"
+    },
+    {
+     "key": "C",
+     "text": "A sleeping pill"
+    },
+    {
+     "key": "D",
+     "text": "Epinephrine (adrenaline)"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For type 1 reactions, antihistamines, bronchodilators and steroids may be given, and epinephrine is given for anaphylactic reactions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it treats fever and pain"
+    },
+    {
+     "key": "B",
+     "rationale": "allergy is not an infection"
+    },
+    {
+     "key": "C",
+     "rationale": "it does not treat anaphylaxis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.458",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anaphylactic shock 1: recognising it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0553",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is speed so important when caring for anaphylaxis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It can progress fast to airway swelling"
+    },
+    {
+     "key": "B",
+     "text": "It clears by itself within an hour"
+    },
+    {
+     "key": "C",
+     "text": "It affects the skin and nothing else"
+    },
+    {
+     "key": "D",
+     "text": "It is rarely a danger to life"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Anaphylaxis is life-threatening and occurs immediately after exposure; nursing care begins rapidly with medicines, airway management and circulation support.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it can be fatal"
+    },
+    {
+     "key": "C",
+     "rationale": "it affects many systems"
+    },
+    {
+     "key": "D",
+     "rationale": "it is life-threatening"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1059",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anaphylactic shock 2: the emergency response",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0554",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Gina, 37, came in with itchy hives. Now her tongue and lips are swelling. What is the nurse's priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Apply cool compresses to the hives"
+    },
+    {
+     "key": "B",
+     "text": "Give an antihistamine cream"
+    },
+    {
+     "key": "C",
+     "text": "Manage her airway"
+    },
+    {
+     "key": "D",
+     "text": "Ask about her soap brand"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Airway management is the top priority with angioedema because airway obstruction can lead to hypoxia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the airway comes first"
+    },
+    {
+     "key": "B",
+     "rationale": "not the priority"
+    },
+    {
+     "key": "D",
+     "rationale": "history comes later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1050",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Allergy: from hay fever to hives",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0572",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which finding marks an allergic reaction as anaphylactic shock?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Laryngeal swelling with low blood pressure"
+    },
+    {
+     "key": "B",
+     "text": "A few itchy hives on the arm"
+    },
+    {
+     "key": "C",
+     "text": "A runny nose in the morning"
+    },
+    {
+     "key": "D",
+     "text": "Mild redness at a needle site"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Severe reactions, or anaphylactic shock, progress quickly to bronchospasm, severe dyspnoea, edema of the larynx, cyanosis and hypotension.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is mild"
+    },
+    {
+     "key": "C",
+     "rationale": "that is rhinitis"
+    },
+    {
+     "key": "D",
+     "rationale": "that is local"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1059",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Anaphylactic shock 1: recognising it",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-C-5",
+ "questions": [
+  {
+   "id": "Q-NP5-0064",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Paolo Cruz, 40, is admitted with acute pancreatitis. He has severe abdominal pain, vomiting and a fast pulse. After the first assessment, what should the nurse plan next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a full meal to settle his stomach"
+    },
+    {
+     "key": "B",
+     "text": "Start the ordered IV fluids and track intake and output closely"
+    },
+    {
+     "key": "C",
+     "text": "Hold all pain relief until the cause of the pain is fully known"
+    },
+    {
+     "key": "D",
+     "text": "Limit fluids to avoid swelling of the pancreas"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A person with acute pancreatitis needs large IV fluid volumes, pain control and close tracking of intake and output, with blood sugar checks and frequent breathing assessments.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "feeding is not the priority"
+    },
+    {
+     "key": "C",
+     "rationale": "pain management is part of care"
+    },
+    {
+     "key": "D",
+     "rationale": "aggressive fluids are needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.830",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0263",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy teaches a student about watching a person with acute pancreatitis during the first day of fluids. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check breathing only once a day"
+    },
+    {
+     "key": "B",
+     "text": "Fluids are safe in any amount, so no checks of vital signs are needed"
+    },
+    {
+     "key": "C",
+     "text": "Measure only output and ignore intake"
+    },
+    {
+     "key": "D",
+     "text": "Watch vital signs for signs of too much fluid, such as hypertension"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fluid resuscitation is a priority in the first 24 hours of acute pancreatitis, so the nurse watches the vital signs for signs of overhydration such as hypertension and keeps strict intake and output.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "breathing is assessed often"
+    },
+    {
+     "key": "B",
+     "rationale": "overhydration must be watched"
+    },
+    {
+     "key": "C",
+     "rationale": "strict intake and output are both needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.830",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0685",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which sign is bruising around the navel that suggests bleeding in acute pancreatitis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Grey-Turner's sign"
+    },
+    {
+     "key": "B",
+     "text": "Murphy's sign"
+    },
+    {
+     "key": "C",
+     "text": "Fox's sign"
+    },
+    {
+     "key": "D",
+     "text": "Cullen's sign"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Cullen's sign is ecchymosis around the umbilicus and indicates peritoneal haemorrhage, while Grey-Turner's sign is flank bruising and Fox's sign is bruising over the inguinal ligament.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is bruising of the flank"
+    },
+    {
+     "key": "B",
+     "rationale": "this is linked to the gallbladder"
+    },
+    {
+     "key": "C",
+     "rationale": "that is bruising over the inguinal ligament"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0688",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Merly, 52, with acute pancreatitis, develops new shortness of breath on her second day. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her it is from pain and recheck tomorrow"
+    },
+    {
+     "key": "B",
+     "text": "Give her a fatty meal for energy"
+    },
+    {
+     "key": "C",
+     "text": "Raise her IV fluid rate to make up for losses"
+    },
+    {
+     "key": "D",
+     "text": "Assess her breathing closely and report it to the doctor"
+    }
+   ],
+   "answer": "D",
+   "rationale": "People with acute pancreatitis need frequent assessment of breathing and fluid status, and blood gases may be taken when there is shortness of breath, so the change is assessed and reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "breathing needs frequent assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "fatty food worsens pain"
+    },
+    {
+     "key": "C",
+     "rationale": "overhydration could worsen breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0704",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ramon, 45, is recovering from acute pancreatitis and asks what might bring the pain back. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pain may get worse after eating fatty foods"
+    },
+    {
+     "key": "B",
+     "text": "Alcohol use has no link to the condition"
+    },
+    {
+     "key": "C",
+     "text": "Fatty foods help the pancreas heal"
+    },
+    {
+     "key": "D",
+     "text": "The pain always stays in the right shoulder only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The pain of pancreatitis is severe, may spread to the chest or back and may get worse after fatty foods, and alcohol use disorder is a known risk factor.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "alcohol use disorder is a risk"
+    },
+    {
+     "key": "C",
+     "rationale": "they may worsen pain"
+    },
+    {
+     "key": "D",
+     "rationale": "pain may spread to chest or back"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

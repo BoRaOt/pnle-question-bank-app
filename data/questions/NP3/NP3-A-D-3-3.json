@@ -1,0 +1,168 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-A-D-3-3",
+ "questions": [
+  {
+   "id": "Q-NP3-0257",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bautista, 30, has relapsing-remitting MS. After an attack, her symptoms improved. She asks what this pattern means. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She is cured and will have no more attacks"
+    },
+    {
+     "key": "B",
+     "text": "It means steady worsening without breaks"
+    },
+    {
+     "key": "C",
+     "text": "Attacks are followed by recovery periods"
+    },
+    {
+     "key": "D",
+     "text": "It means the MS was only an infection"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Relapsing-remitting MS, the most common type, has attacks of new or worse symptoms followed by partial or complete recovery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "relapses can recur"
+    },
+    {
+     "key": "B",
+     "rationale": "that is primary progressive"
+    },
+    {
+     "key": "D",
+     "rationale": "it is immune-mediated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis as an immune disease",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0557",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 35, with MS, has numb legs and lives alone. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise very hot baths to relax his muscles"
+    },
+    {
+     "key": "B",
+     "text": "Advise him to limit fluids to avoid toileting"
+    },
+    {
+     "key": "C",
+     "text": "Advise him to keep loose rugs for comfort"
+    },
+    {
+     "key": "D",
+     "text": "Check bath water and heating pad heat"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For MS, nurses teach clients to check bath and heating pad temperatures to prevent burns, keep fluids up and remove rugs to prevent falls.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "burns are a risk"
+    },
+    {
+     "key": "B",
+     "rationale": "fluids are encouraged"
+    },
+    {
+     "key": "C",
+     "rationale": "rugs raise fall risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1243",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis as an immune disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0574",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Ramos, 28, newly diagnosed with MS, asks what the disease does. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A virus destroys the muscles"
+    },
+    {
+     "key": "B",
+     "text": "Blocked arteries starve the brain"
+    },
+    {
+     "key": "C",
+     "text": "The immune system strips the nerve coverings"
+    },
+    {
+     "key": "D",
+     "text": "It is caused by low blood sugar"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Multiple sclerosis is an immune-mediated disease that causes progressive demyelination in the central nervous system.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is an immune attack on nerves"
+    },
+    {
+     "key": "B",
+     "rationale": "that is a stroke"
+    },
+    {
+     "key": "D",
+     "rationale": "not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1233",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Multiple sclerosis as an immune disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

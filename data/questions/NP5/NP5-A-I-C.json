@@ -1,0 +1,276 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-I-C",
+ "questions": [
+  {
+   "id": "Q-NP5-0006",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do nurses study theories of mental health?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Theories guide assessment and care"
+    },
+    {
+     "key": "B",
+     "text": "Theories are used only by psychiatrists"
+    },
+    {
+     "key": "C",
+     "text": "A theory replaces the need to assess each client"
+    },
+    {
+     "key": "D",
+     "text": "Only one theory is correct for every client"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Each theory shapes care; for example, Freud's theory leads the nurse to assess where distress begins, and interpersonal theory helps the nurse understand responses and avoid judgement.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "nurses apply theories in care"
+    },
+    {
+     "key": "C",
+     "rationale": "theories guide but do not replace assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "different theories fit different needs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.62, p.65",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why models matter: how a theory shapes the care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0210",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Marites, 24, keeps thinking \"I always fail\" and avoids her exams, though her grades are good. Which approach should the nurse suggest first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A biological approach with brain imaging first"
+    },
+    {
+     "key": "B",
+     "text": "A behavioural reward chart without discussing thoughts"
+    },
+    {
+     "key": "C",
+     "text": "A psychoanalytic approach to explore early sexual stages"
+    },
+    {
+     "key": "D",
+     "text": "A cognitive approach to reframe the thought"
+    }
+   ],
+   "answer": "D",
+   "rationale": "CBT works on present thought patterns and helps a person notice distorted, negative thinking so that thoughts and behaviour can change; it helps depression and anxiety disorders.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no physical cause is suggested"
+    },
+    {
+     "key": "B",
+     "rationale": "the problem is the thought pattern"
+    },
+    {
+     "key": "C",
+     "rationale": "this does not target the present thought"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.70",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why models matter: how a theory shapes the care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0433",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Dennis cares for Jolina, 30, whose schizophrenia team uses a biological model. Jolina asks why she was told her illness has a physical cause. What should the nurse explain next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It means talk therapy is useless"
+    },
+    {
+     "key": "B",
+     "text": "It means her family caused the illness"
+    },
+    {
+     "key": "C",
+     "text": "It means she caused it by weak will"
+    },
+    {
+     "key": "D",
+     "text": "It can lower blame and stigma"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Biological theory looks for a bodily cause of psychiatric problems, which has eased the old stigma of mental illness by moving blame away from the person.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "therapy still helps"
+    },
+    {
+     "key": "B",
+     "rationale": "the model displaces blame"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a stigma belief"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why models matter: how a theory shapes the care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0436",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Using the biological model, a psychiatrist explains to Mang Tomas, 49, that his treatment will target a brain problem. Which treatment fits this model?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Exploring his dreams and childhood"
+    },
+    {
+     "key": "B",
+     "text": "Medicines aimed at the brain area involved"
+    },
+    {
+     "key": "C",
+     "text": "Building trust through phases of a relationship"
+    },
+    {
+     "key": "D",
+     "text": "Reframing his negative thoughts"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The biological model locates the brain problem and aims treatment at it, with medicines, diet, surgery or treatments like brain stimulation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is psychoanalytic"
+    },
+    {
+     "key": "C",
+     "rationale": "this is interpersonal"
+    },
+    {
+     "key": "D",
+     "rationale": "this is cognitive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why models matter: how a theory shapes the care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0453",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Minda uses a humanistic approach with Ramon, 45, who feels he has lost his purpose after retiring. The nurse has listened to his story. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Help him find new goals for growth"
+    },
+    {
+     "key": "B",
+     "text": "Tell him retirement means his growth has ended"
+    },
+    {
+     "key": "C",
+     "text": "Explore his toilet training in childhood"
+    },
+    {
+     "key": "D",
+     "text": "Focus only on his medicines"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In humanistic therapy, the therapist and client work together to see the client's accomplishments and where help is needed for growth toward their best self.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "humanistic theory stresses growth"
+    },
+    {
+     "key": "C",
+     "rationale": "this is psychoanalytic"
+    },
+    {
+     "key": "D",
+     "rationale": "the approach is holistic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.73",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why models matter: how a theory shapes the care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

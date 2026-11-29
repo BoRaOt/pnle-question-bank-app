@@ -1,0 +1,281 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-1-b-7",
+ "questions": [
+  {
+   "id": "Q-NP2-0090",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-7",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Baby Ella was born with a congenital anomaly. She is in the NICU, and her parents hold back from touching her. Which plan best supports their attachment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Limit visits so the parents can rest at home"
+    },
+    {
+     "key": "B",
+     "text": "Let the staff do all her care until she goes home"
+    },
+    {
+     "key": "C",
+     "text": "Encourage skin-to-skin when she is stable and frequent visits"
+    },
+    {
+     "key": "D",
+     "text": "Delay talking about her care until she is discharged"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Unexpected anomalies and NICU stays can hinder attachment; nurses encourage skin-to-skin when able, frequent visits and the parents' role in care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fewer visits weaken bonding"
+    },
+    {
+     "key": "B",
+     "rationale": "parents should fulfil their role as much as possible"
+    },
+    {
+     "key": "D",
+     "rationale": "delay adds to their fear"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1156",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is a congenital anomaly, and how do families react?",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0184",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 3-day-old baby boy with suspected Hirschsprung disease has bile-stained vomit and a swollen belly. Who should be assigned to care for him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A nursing attendant who does routine baby care"
+    },
+    {
+     "key": "B",
+     "text": "A registered nurse who can assess and act on changes"
+    },
+    {
+     "key": "C",
+     "text": "A student nurse working without supervision"
+    },
+    {
+     "key": "D",
+     "text": "Whoever has the fewest babies this shift"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Bile-stained vomiting is a surgical emergency; an unstable baby needs a registered nurse's assessment, not delegation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "routine care staff are for stable babies"
+    },
+    {
+     "key": "C",
+     "rationale": "students need supervision"
+    },
+    {
+     "key": "D",
+     "rationale": "workload alone ignores acuity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.289",
+     "origin": "who"
+    },
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.52",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Hirschsprung disease",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0411",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 2-day-old baby in the nursery vomits green fluid during the night shift. What is the nurse's priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Change him to a different milk"
+    },
+    {
+     "key": "B",
+     "text": "Offer smaller, more frequent feeds"
+    },
+    {
+     "key": "C",
+     "text": "Arrange urgent review by a surgeon"
+    },
+    {
+     "key": "D",
+     "text": "Watch until the next feed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Bile-stained (green) vomit in an infant means bowel obstruction until proven otherwise and is a surgical emergency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "milk type is not the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "smaller feeds do not treat obstruction"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays an emergency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.289",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hirschsprung disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0414",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-7",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Hirschsprung disease causes a low (distal) bowel obstruction. Why does the belly swell before vomiting starts?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The stomach outlet is the part that is blocked first"
+    },
+    {
+     "key": "B",
+     "text": "The baby swallows a lot of air while crying"
+    },
+    {
+     "key": "C",
+     "text": "The liver enlarges because of the blocked bowel"
+    },
+    {
+     "key": "D",
+     "text": "Contents pile up in the long bowel far from the stomach"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The level of obstruction sets the signs: proximal blocks cause early vomiting with little distension, distal blocks cause distension with late vomiting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a stomach block causes early vomiting"
+    },
+    {
+     "key": "B",
+     "rationale": "air swallowing is not the main cause"
+    },
+    {
+     "key": "C",
+     "rationale": "the liver is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.289",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hirschsprung disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0428",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A newborn awaiting surgery for Hirschsprung disease has a swollen belly and keeps vomiting. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep him nil by mouth and pass a nasogastric tube as ordered"
+    },
+    {
+     "key": "B",
+     "text": "Give him a short breastfeed to calm and settle him"
+    },
+    {
+     "key": "C",
+     "text": "Lay him flat and give him water by mouth"
+    },
+    {
+     "key": "D",
+     "text": "Massage his belly gently to move the stool along"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For bowel obstruction, nothing is given orally and a nasogastric tube is passed if there is vomiting or distension, with IV fluids.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "feeds worsen distension"
+    },
+    {
+     "key": "C",
+     "rationale": "water by mouth adds to vomiting"
+    },
+    {
+     "key": "D",
+     "rationale": "massage does not relieve obstruction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.289",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Hirschsprung disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

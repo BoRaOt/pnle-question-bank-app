@@ -1,0 +1,448 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-2-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0189",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza teaches a group of mothers in Bulacan what to do if a toddler swallows kerosene. Which statement shows a mother understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will give him salt water so he vomits it out"
+    },
+    {
+     "key": "B",
+     "text": "I will not make him vomit and will bring him straight to the hospital"
+    },
+    {
+     "key": "C",
+     "text": "I will put my finger in his throat to make him throw it all up"
+    },
+    {
+     "key": "D",
+     "text": "I will wait at home to see if he starts coughing"
+    }
+   ],
+   "answer": "B",
+   "rationale": "With petroleum products, vomiting is never induced because inhaled kerosene injures the lungs; the child is taken for care at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "salt as an emetic can be fatal"
+    },
+    {
+     "key": "C",
+     "rationale": "inducing vomiting risks lung injury"
+    },
+    {
+     "key": "D",
+     "rationale": "lung injury can take hours to show"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.54, p.51",
+     "origin": "who"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.66",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Poisoning in toddlers 1: prevention and first response",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0190",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A family in Leyte keeps pesticide, kerosene and the grandmother's medicines in the kitchen within a toddler's reach. Which plan best prevents poisoning?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lock all poisons and medicines away in closed, labelled containers"
+    },
+    {
+     "key": "B",
+     "text": "Pour the pesticide into a soft-drink bottle for easy use"
+    },
+    {
+     "key": "C",
+     "text": "Keep the medicines on the table where adults can see them"
+    },
+    {
+     "key": "D",
+     "text": "Teach the toddler not to touch the bottles"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Medicines, vitamins and chemicals are kept out of reach with childproof or locked storage; toddlers cannot be relied on to obey.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "drink bottles invite a child to drink"
+    },
+    {
+     "key": "C",
+     "rationale": "a table is within reach"
+    },
+    {
+     "key": "D",
+     "rationale": "toddler judgment is not developed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1855, p.1854",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Poisoning in toddlers 2: common household poisons",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0429",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is vomiting not induced after a child swallows kerosene?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kerosene is absorbed far too fast for vomiting to help"
+    },
+    {
+     "key": "B",
+     "text": "Vomiting makes the kerosene more poisonous"
+    },
+    {
+     "key": "C",
+     "text": "Kerosene cannot be brought up by vomiting"
+    },
+    {
+     "key": "D",
+     "text": "Vomited kerosene can be breathed in and injure the lungs"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Petroleum products, if aspirated, cause respiratory distress from pulmonary oedema and lipoid pneumonia, so vomiting is not induced.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "speed of absorption is not the reason"
+    },
+    {
+     "key": "B",
+     "rationale": "vomiting does not change its toxicity"
+    },
+    {
+     "key": "C",
+     "rationale": "it can be vomited, which is the danger"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.54",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning in toddlers 1: prevention and first response",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0430",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 2-year-old is brought to the health centre after being found beside an open bottle of an unknown liquid. He is drowsy. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the mother to go home for the bottle"
+    },
+    {
+     "key": "B",
+     "text": "Make him vomit before anything else"
+    },
+    {
+     "key": "C",
+     "text": "Check his airway, breathing, circulation and level of consciousness"
+    },
+    {
+     "key": "D",
+     "text": "Give him a glass of milk to drink"
+    }
+   ],
+   "answer": "C",
+   "rationale": "All suspected poisoning is first checked for emergency signs: airway, breathing, circulation and consciousness, since some poisons depress breathing or cause coma.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "identifying the agent comes after emergency signs"
+    },
+    {
+     "key": "B",
+     "rationale": "vomiting is not induced as a rule"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids by mouth are not safe if drowsy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.51",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning in toddlers 2: common household poisons",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0432",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a child who swallowed bleach given milk or water but not made to vomit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Milk or water dilutes it, and vomiting burns the throat again"
+    },
+    {
+     "key": "B",
+     "text": "Milk fully neutralises the bleach so that it does no harm"
+    },
+    {
+     "key": "C",
+     "text": "Vomiting would make the child too weak to recover"
+    },
+    {
+     "key": "D",
+     "text": "Water speeds the bleach out quickly through the bowel"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For corrosives, milk or water is given to dilute the agent; vomiting and charcoal are avoided because they cause further damage to the mouth, throat and gut.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dilution is the aim, not neutralising"
+    },
+    {
+     "key": "C",
+     "rationale": "weakness is not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "the aim is dilution, not speeding passage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.53",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning in toddlers 1: prevention and first response",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0455",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 14-kg child is ordered paracetamol. Using the range of 10 to 15 mg/kg per dose, which ordered dose is within the range?",
+   "options": [
+    {
+     "key": "A",
+     "text": "100 mg"
+    },
+    {
+     "key": "B",
+     "text": "180 mg"
+    },
+    {
+     "key": "C",
+     "text": "250 mg"
+    },
+    {
+     "key": "D",
+     "text": "300 mg"
+    }
+   ],
+   "answer": "B",
+   "rationale": "14 kg x 10 mg = 140 mg and 14 kg x 15 mg = 210 mg, so 180 mg falls within the 140 to 210 mg range.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "below the 140 mg minimum"
+    },
+    {
+     "key": "C",
+     "rationale": "above the 210 mg maximum"
+    },
+    {
+     "key": "D",
+     "rationale": "far above the maximum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.60",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Children's medicines: weight-based dosing and giving medicine to a child",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0457",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A grandmother says she gave her grandson salt water to make him vomit after he swallowed some tablets. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Salt water is safe if the child is over two"
+    },
+    {
+     "key": "B",
+     "text": "Salt water works best within the first hour"
+    },
+    {
+     "key": "C",
+     "text": "Salt should never be used to make a child vomit"
+    },
+    {
+     "key": "D",
+     "text": "Salt water should follow a dose of charcoal"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Salt must never be used as an emetic because it can be fatal; the child is brought for assessment and treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "salt is dangerous at any age"
+    },
+    {
+     "key": "B",
+     "rationale": "timing does not make salt safe"
+    },
+    {
+     "key": "D",
+     "rationale": "salt is not given with charcoal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.51",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning in toddlers 1: prevention and first response",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0835",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse is about to give an ordered weight-based medicine to a toddler on the ward. Which action is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the dose quickly before the child cries"
+    },
+    {
+     "key": "B",
+     "text": "Use the same dose as the child in the next bed"
+    },
+    {
+     "key": "C",
+     "text": "Mix the medicine into the child's full bottle of milk"
+    },
+    {
+     "key": "D",
+     "text": "Check the dose against the child's current weight"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Dose errors are common in children, so doses are set and checked by body weight; a full-bottle mix risks an incomplete dose.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "speed does not prevent dose errors"
+    },
+    {
+     "key": "B",
+     "rationale": "doses differ by weight"
+    },
+    {
+     "key": "C",
+     "rationale": "the full dose may not be taken"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.377",
+     "origin": "who"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Children's medicines: weight-based dosing and giving medicine to a child",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

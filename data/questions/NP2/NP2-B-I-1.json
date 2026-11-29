@@ -1,0 +1,929 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-I-1",
+ "questions": [
+  {
+   "id": "Q-NP2-0051",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which theorist described psychosexual stages of development?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sigmund Freud"
+    },
+    {
+     "key": "B",
+     "text": "Erik Erikson"
+    },
+    {
+     "key": "C",
+     "text": "Jean Piaget"
+    },
+    {
+     "key": "D",
+     "text": "Albert Bandura"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Freud's theory of psychosexual development explains how early childhood experiences shape adult personality.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "Erikson described psychosocial stages"
+    },
+    {
+     "key": "C",
+     "rationale": "Piaget described cognitive stages"
+    },
+    {
+     "key": "D",
+     "rationale": "Bandura described social learning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1715",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why learn development theories? What each one explains",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0056",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a health centre play area, 2-year-old Ben grabs a cookie just served to another child. The nurse has gently taken it back. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Help him wait for his own turn to get one"
+    },
+    {
+     "key": "B",
+     "text": "Give him two cookies so he stops crying"
+    },
+    {
+     "key": "C",
+     "text": "Scold him loudly in front of the other children"
+    },
+    {
+     "key": "D",
+     "text": "Send him out of the play area"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The ego develops through interaction with others and learns to delay gratification, such as waiting one's turn.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "rewarding grabbing skips learning to wait"
+    },
+    {
+     "key": "C",
+     "rationale": "public scolding does not teach waiting"
+    },
+    {
+     "key": "D",
+     "rationale": "removal skips the learning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1716",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Freud 2: id, ego, superego and what fixation means",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0059",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Jojo is 2 years old. His parents were taught how Freud's anal stage relates to toilet training. Which finding shows their approach worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is punished for each accident until he stops"
+    },
+    {
+     "key": "B",
+     "text": "He is forced to sit on the potty for an hour"
+    },
+    {
+     "key": "C",
+     "text": "He has stopped trying and is back in diapers"
+    },
+    {
+     "key": "D",
+     "text": "He is learning to use the potty without being scolded or shamed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In the anal stage, conflict and feelings of inadequacy arise when adults reprimand toilet failures; learning without shame shows the approach worked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "reprimand causes inadequacy"
+    },
+    {
+     "key": "B",
+     "rationale": "force adds conflict"
+    },
+    {
+     "key": "C",
+     "rationale": "giving up is not success"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Freud 1: the stages of psychosexual development",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0157",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 3-day-old cries hard when hungry. According to Freud, what drives this behaviour, and what should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The superego; let the baby learn to wait"
+    },
+    {
+     "key": "B",
+     "text": "The id; feed the baby promptly"
+    },
+    {
+     "key": "C",
+     "text": "The ego; teach the baby a schedule"
+    },
+    {
+     "key": "D",
+     "text": "The superego; ignore the crying"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A newborn's behaviour is pure id, driven by instincts such as hunger; meeting the need promptly builds trust.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the superego develops at three to five"
+    },
+    {
+     "key": "C",
+     "rationale": "the ego develops later through interaction"
+    },
+    {
+     "key": "D",
+     "rationale": "ignoring needs breeds mistrust"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1716, p.1721",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Freud 2: id, ego, superego and what fixation means",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0160",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A 6-month-old must stay in hospital for a week. Using Freud's oral stage, which plan should the nurse include?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take away his pacifier now so he does not form a habit"
+    },
+    {
+     "key": "B",
+     "text": "Let him suck on a pacifier and keep his feeds on schedule"
+    },
+    {
+     "key": "C",
+     "text": "Feed him only when the ward is quiet"
+    },
+    {
+     "key": "D",
+     "text": "Delay feeds so he learns to wait"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In the oral stage, pleasure comes from eating and sucking; nurses meet the infant's needs for sucking, eating, affection and comfort.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "removing sucking removes comfort"
+    },
+    {
+     "key": "C",
+     "rationale": "feeds follow his needs"
+    },
+    {
+     "key": "D",
+     "rationale": "delay frustrates his oral needs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1717, p.1721",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Freud 1: the stages of psychosexual development",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0256",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 2-week-old in the nursery has just finished a full feed but keeps putting his fist to his mouth. The nurse has checked he is dry. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Feed him again right away"
+    },
+    {
+     "key": "B",
+     "text": "Wrap his hands so he cannot suck"
+    },
+    {
+     "key": "C",
+     "text": "Leave him to cry it out"
+    },
+    {
+     "key": "D",
+     "text": "Offer a pacifier for comfort sucking"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Infants gain comfort from sucking; a pacifier gives non-nutritive sucking and comfort when he is not hungry.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he has just fed fully"
+    },
+    {
+     "key": "B",
+     "rationale": "blocking sucking removes comfort"
+    },
+    {
+     "key": "C",
+     "rationale": "needs should be met"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1057",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Using theory to guide nursing care of a child",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0258",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a paediatric ward, Nurse Ivy has four children waiting. Which child needs her support first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 2-year-old who keeps saying no to his bath"
+    },
+    {
+     "key": "B",
+     "text": "A 9-year-old chatting loudly with his roommate"
+    },
+    {
+     "key": "C",
+     "text": "A 4-year-old pretending to be a doctor with a toy kit"
+    },
+    {
+     "key": "D",
+     "text": "A 5-year-old crying because he thinks he made his sister ill"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Preschoolers may believe they caused a family illness; this guilt and distress need reassurance first. The others show expected behaviour.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "saying no is normal autonomy"
+    },
+    {
+     "key": "B",
+     "rationale": "peer chat is normal school-age behaviour"
+    },
+    {
+     "key": "C",
+     "rationale": "pretend play is normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1729, p.1716",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Freud 2: id, ego, superego and what fixation means",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0497",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After a lecture, a student nurse explains why development theories matter in paediatric care. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They let nurses predict each child's exact behaviour"
+    },
+    {
+     "key": "B",
+     "text": "They help nurses fit care to each child's stage"
+    },
+    {
+     "key": "C",
+     "text": "They replace the need to assess each child"
+    },
+    {
+     "key": "D",
+     "text": "They apply only to children with illness"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Developmental theories explain stages of development, and nurses use them to work with children at each stage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "children vary within stages"
+    },
+    {
+     "key": "C",
+     "rationale": "each child is still assessed"
+    },
+    {
+     "key": "D",
+     "rationale": "theories describe all children"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1714, p.1724",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why learn development theories? What each one explains",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0498",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a school check, the nurse notes four children's behaviour. Which child should she refer for a closer look?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 7-year-old who still mostly repeats other people's words"
+    },
+    {
+     "key": "B",
+     "text": "An 8-year-old who spends time with friends at sports"
+    },
+    {
+     "key": "C",
+     "text": "A 4-year-old who asks why boys and girls are different"
+    },
+    {
+     "key": "D",
+     "text": "A 10-year-old who is busy with a hobby club"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Peer focus in school age and curiosity about body differences in preschool are expected; echolalia continuing past three may signal a delay.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "peer focus is expected at this age"
+    },
+    {
+     "key": "C",
+     "rationale": "body curiosity is expected in preschoolers"
+    },
+    {
+     "key": "D",
+     "rationale": "hobbies are expected in school age"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1717, p.1749",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Freud 1: the stages of psychosexual development",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0499",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Freud's theory, which part of the self develops at about three to five years and acts as the conscience?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Id"
+    },
+    {
+     "key": "B",
+     "text": "Ego"
+    },
+    {
+     "key": "C",
+     "text": "Superego"
+    },
+    {
+     "key": "D",
+     "text": "Libido"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The superego develops at around three to five years, incorporates society's morals and creates feelings of guilt.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the id is the pleasure drive present at birth"
+    },
+    {
+     "key": "B",
+     "rationale": "the ego balances the id practically"
+    },
+    {
+     "key": "D",
+     "rationale": "libido is not one of the three parts"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1716",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Freud 2: id, ego, superego and what fixation means",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0509",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Freud's theory, which stage comes just before puberty?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oral"
+    },
+    {
+     "key": "B",
+     "text": "Anal"
+    },
+    {
+     "key": "C",
+     "text": "Latency"
+    },
+    {
+     "key": "D",
+     "text": "Genital"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Freud's latency stage runs from about six years to puberty, when sexual drives are dormant and the focus is on peers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the oral stage is infancy"
+    },
+    {
+     "key": "B",
+     "rationale": "the anal stage is the toddler years"
+    },
+    {
+     "key": "D",
+     "rationale": "the genital stage begins at puberty"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The five theories side by side, age by age",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0510",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ben, 9, will be in hospital for two weeks and misses his classmates. What should the nurse arrange first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Extra rest each day with no visitors allowed"
+    },
+    {
+     "key": "B",
+     "text": "Ways for him to keep in touch with his friends"
+    },
+    {
+     "key": "C",
+     "text": "A room with toddlers to keep him busy and amused"
+    },
+    {
+     "key": "D",
+     "text": "More time alone each day to study his lessons"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In the latency years the child focuses on relationships with peers in school, sports and hobbies.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no visitors cuts off peers"
+    },
+    {
+     "key": "C",
+     "rationale": "toddlers are not his peers"
+    },
+    {
+     "key": "D",
+     "rationale": "studying alone skips friendship"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Using theory to guide nursing care of a child",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0513",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why did Freud believe the first five years of life matter so much?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He held that adult personality is formed in those years"
+    },
+    {
+     "key": "B",
+     "text": "He held that the body stops growing by five"
+    },
+    {
+     "key": "C",
+     "text": "He held that children cannot learn after five"
+    },
+    {
+     "key": "D",
+     "text": "He held that the id disappears by five"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Freud stressed that the first five years are crucial to forming adult personality.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "growth continues after five"
+    },
+    {
+     "key": "C",
+     "rationale": "learning continues after five"
+    },
+    {
+     "key": "D",
+     "rationale": "the id remains and is controlled"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1716",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Why learn development theories? What each one explains",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0514",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The ward has one bed left in a room with another 9-year-old and one in a room with two infants. Where should the nurse assign a 10-year-old boy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "With the two infants, since that room is quieter for him"
+    },
+    {
+     "key": "B",
+     "text": "In any free bed at all, since age does not matter here"
+    },
+    {
+     "key": "C",
+     "text": "In the room with the other school-age boy, since peers matter now"
+    },
+    {
+     "key": "D",
+     "text": "Alone in a side room, away from all the other children"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In the latency years the child focuses on relationships with peers; placing him with another school-age child supports this.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "infants do not meet his social needs"
+    },
+    {
+     "key": "B",
+     "rationale": "his stage makes peers important"
+    },
+    {
+     "key": "D",
+     "rationale": "isolation removes peer contact"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Freud 1: the stages of psychosexual development",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0515",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana leads a parenting group in a barangay hall. The parents ask how Freud thought adult problems begin. Which plan reflects his idea of fixation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give proper nurturing at each childhood stage"
+    },
+    {
+     "key": "B",
+     "text": "Push the child to skip ahead to later stages"
+    },
+    {
+     "key": "C",
+     "text": "Leave the child alone to work through each stage"
+    },
+    {
+     "key": "D",
+     "text": "Focus care only on the teenage years"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Freud held that without proper nurturing during a stage, a person becomes stuck, or fixated, in that stage even as an adult.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stages are passed in order"
+    },
+    {
+     "key": "C",
+     "rationale": "lack of nurturing causes fixation"
+    },
+    {
+     "key": "D",
+     "rationale": "early stages matter most to Freud"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychology 2e, OpenStax, 2020",
+     "page": "p.378",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Freud 2: id, ego, superego and what fixation means",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0522",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the first stage in Freud's psychosexual theory?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oral"
+    },
+    {
+     "key": "B",
+     "text": "Anal"
+    },
+    {
+     "key": "C",
+     "text": "Latency"
+    },
+    {
+     "key": "D",
+     "text": "Genital"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Freud's stages begin with the oral stage in the first year, when pleasure comes from eating and sucking.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the anal stage follows the oral stage"
+    },
+    {
+     "key": "C",
+     "rationale": "latency comes in school age"
+    },
+    {
+     "key": "D",
+     "rationale": "the genital stage comes at puberty"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The five theories side by side, age by age",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0822",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Freud's anal stage, why might a toddler feel inadequate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He cannot yet feed himself with a spoon"
+    },
+    {
+     "key": "B",
+     "text": "He has no friends at school yet"
+    },
+    {
+     "key": "C",
+     "text": "He cannot read like older children"
+    },
+    {
+     "key": "D",
+     "text": "He is reprimanded when he fails at toilet training"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Toilet training is the key task; reprimands for failing to meet parents' expectations can make the child feel inadequate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "feeding is not this stage's focus"
+    },
+    {
+     "key": "B",
+     "rationale": "school friends come later"
+    },
+    {
+     "key": "C",
+     "rationale": "reading comes later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Freud 1: the stages of psychosexual development",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-F-3-3",
+ "questions": [
+  {
+   "id": "Q-NP5-0078",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mila, 5, swallowed bleach a few minutes ago. She is awake and has no breathing problems. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give activated charcoal by mouth"
+    },
+    {
+     "key": "B",
+     "text": "Make her vomit at once to empty the stomach of the bleach"
+    },
+    {
+     "key": "C",
+     "text": "Dilute it with milk or water; do not induce vomiting"
+    },
+    {
+     "key": "D",
+     "text": "Send her home since she looks well"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The WHO pocket book says not to induce vomiting or give activated charcoal after corrosive ingestion, to give milk or water to dilute it, then nothing by mouth with surgical review if severe; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is avoided for corrosives"
+    },
+    {
+     "key": "B",
+     "rationale": "vomiting causes more damage"
+    },
+    {
+     "key": "D",
+     "rationale": "corrosive damage may be delayed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.53",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning 2: pesticides, medicines, corrosives and fuels",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0277",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the airway, breathing and circulation checked first in a child brought in for poisoning?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Some poisons can slow breathing or cause shock or coma"
+    },
+    {
+     "key": "B",
+     "text": "Checking these finds the exact poison"
+    },
+    {
+     "key": "C",
+     "text": "It is done only for children over 12 years old"
+    },
+    {
+     "key": "D",
+     "text": "Poisons never affect breathing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The WHO pocket book says all children who present with poisoning should quickly be assessed for emergency signs, since some poisons slow breathing or bring on shock or coma; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it finds danger signs"
+    },
+    {
+     "key": "C",
+     "rationale": "it is done for all"
+    },
+    {
+     "key": "D",
+     "rationale": "this is some do"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.51",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning 1: the general approach",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0755",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Carla teaches the parents of a child who swallowed an unknown liquid what to bring to the hospital. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait at home to see whether symptoms appear first"
+    },
+    {
+     "key": "B",
+     "text": "Throw the container away to avoid more danger"
+    },
+    {
+     "key": "C",
+     "text": "Make the child vomit on the way to the hospital"
+    },
+    {
+     "key": "D",
+     "text": "Bring the container so the exact poison can be identified"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The WHO pocket book says to obtain full details of the agent, amount and time of ingestion, try to identify the exact agent and ask to see the container; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "seek care now"
+    },
+    {
+     "key": "B",
+     "rationale": "it helps identify the poison"
+    },
+    {
+     "key": "C",
+     "rationale": "this can cause harm"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.50",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning 1: the general approach",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0757",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How long does the WHO pocket book say a child who swallowed a corrosive or petroleum product should be observed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "At least 6 hours"
+    },
+    {
+     "key": "B",
+     "text": "At least 15 minutes"
+    },
+    {
+     "key": "C",
+     "text": "At least 1 hour"
+    },
+    {
+     "key": "D",
+     "text": "No observation if the child looks well"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The WHO pocket book says a child who swallowed a corrosive or a petroleum product is kept for at least 6 hours of observation before going home, because damage may develop later; this is not a Philippine source.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is too short"
+    },
+    {
+     "key": "C",
+     "rationale": "this is too short"
+    },
+    {
+     "key": "D",
+     "rationale": "observation is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.50",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning 2: pesticides, medicines, corrosives and fuels",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0758",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A farmer is brought in after spraying pesticide and his clothes are soaked. Which task should the nurse give a trained aide wearing gloves and an apron?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessing his breathing for secretions"
+    },
+    {
+     "key": "B",
+     "text": "Removing his wet garments and washing his skin"
+    },
+    {
+     "key": "C",
+     "text": "Giving him the IV medicines that were ordered"
+    },
+    {
+     "key": "D",
+     "text": "Deciding which antidote he needs from the cabinet"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For skin contamination, all clothing is removed and exposed areas cleaned with plenty of tepid water, with staff wearing gloves and aprons to avoid contamination, while the nurse monitors the airway.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this needs nurse assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "this needs a nurse"
+    },
+    {
+     "key": "D",
+     "rationale": "this needs a prescriber"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.53",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning 2: pesticides, medicines, corrosives and fuels",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0759",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse watch the airway closely in a person with pesticide poisoning?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Secretions from the poisoning can block the airway"
+    },
+    {
+     "key": "B",
+     "text": "The person always stops breathing at once after exposure"
+    },
+    {
+     "key": "C",
+     "text": "Pesticides make the airway dry"
+    },
+    {
+     "key": "D",
+     "text": "The skin swells and covers the mouth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The WHO guide says that in pesticide poisoning the nurse makes sure the person is decontaminated and watches the airway, since secretions may block it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not stated"
+    },
+    {
+     "key": "C",
+     "rationale": "this is secretions increase"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO-ICRC Basic Emergency Care, 2018",
+     "page": "p.141",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning 2: pesticides, medicines, corrosives and fuels",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0760",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A child who swallowed a medicine overdose 30 minutes ago is awake with a protected airway. The doctor orders activated charcoal. Which statement about this order is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It removes all of the poison so no watching is needed"
+    },
+    {
+     "key": "B",
+     "text": "It is safe to give for every swallowed corrosive"
+    },
+    {
+     "key": "C",
+     "text": "It works best soon after the poison was swallowed"
+    },
+    {
+     "key": "D",
+     "text": "It works best a full day after swallowing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Gastric decontamination is most effective within 1 hour of ingestion and may leave some of the poison behind, so the child can still be at risk; this is a WHO source, not a Philippine one.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the child may still be in danger"
+    },
+    {
+     "key": "B",
+     "rationale": "it is avoided for corrosives"
+    },
+    {
+     "key": "D",
+     "rationale": "it is most useful early"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.51",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Poisoning 2: pesticides, medicines, corrosives and fuels",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

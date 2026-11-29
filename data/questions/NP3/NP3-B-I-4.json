@@ -1,0 +1,438 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-B-I-4",
+ "questions": [
+  {
+   "id": "Q-NP3-0088",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Fajardo, 60, after heart surgery, asks how he should return to exercise. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start heavy lifting next week"
+    },
+    {
+     "key": "B",
+     "text": "Avoid all exercise for life"
+    },
+    {
+     "key": "C",
+     "text": "Exercise only when he has chest pain"
+    },
+    {
+     "key": "D",
+     "text": "Join supervised cardiac rehabilitation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Cardiac rehabilitation, a supervised program of activity, education and counselling, is prescribed after cardiac surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not advised"
+    },
+    {
+     "key": "B",
+     "rationale": "activity is encouraged"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.588",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching exercise and activity after illness or surgery",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0089",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben plans teaching for four patients on a medical ward. Who needs breathing exercise teaching first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man with COPD who is breathless on exertion"
+    },
+    {
+     "key": "B",
+     "text": "A woman with a sprained ankle that is swollen"
+    },
+    {
+     "key": "C",
+     "text": "A man recovering well after cataract surgery"
+    },
+    {
+     "key": "D",
+     "text": "A woman with an itchy skin rash on her arms"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pursed-lip and other breathing techniques decrease dyspnoea and help people with COPD control their breathing.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lower need in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "lower need in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "lower need in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.715",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breathing exercises and energy saving",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0282",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is walking encouraged for a person with peripheral arterial disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It removes plaque from arteries"
+    },
+    {
+     "key": "B",
+     "text": "It cures the disease in a week"
+    },
+    {
+     "key": "C",
+     "text": "It lowers fluid in the legs only"
+    },
+    {
+     "key": "D",
+     "text": "It builds collateral circulation and eases claudication"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Prescribed walking therapy can promote collateral circulation that reduces or resolves intermittent claudication.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the effect"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "C",
+     "rationale": "not the main reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.609",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching exercise and activity after illness or surgery",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0283",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How is pursed-lip breathing done?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breathe in and out quickly through a wide open mouth"
+    },
+    {
+     "key": "B",
+     "text": "In through the nose, out slowly through pursed lips"
+    },
+    {
+     "key": "C",
+     "text": "Hold each breath in for as long as possible"
+    },
+    {
+     "key": "D",
+     "text": "Breathe in and out by the nose, slowly and deeply"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Pursed-lip breathing teaches the person to inhale through the nose and exhale through the mouth at a slow, controlled flow.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the technique"
+    },
+    {
+     "key": "C",
+     "rationale": "not the technique"
+    },
+    {
+     "key": "D",
+     "rationale": "not the technique"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.715",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breathing exercises and energy saving",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0700",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, 70, after hip surgery, becomes dizzy when she stands up quickly. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal tiredness from walking after the surgery"
+    },
+    {
+     "key": "B",
+     "text": "A sign she should stay in bed and never walk"
+    },
+    {
+     "key": "C",
+     "text": "Orthostatic hypotension, so rise slowly with help"
+    },
+    {
+     "key": "D",
+     "text": "Low blood sugar only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After surgery, clients request help when getting out of bed because of orthostatic hypotension and fall risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is a fall risk"
+    },
+    {
+     "key": "B",
+     "rationale": "walking is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "not the likely cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching exercise and activity after illness or surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0701",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Garcia, 40, after abdominal surgery, avoids her incentive spirometer because it hurts. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Relieve her pain, then coach her to use it"
+    },
+    {
+     "key": "B",
+     "text": "Let her skip it until she is home and well"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to just hold her breath instead of it"
+    },
+    {
+     "key": "D",
+     "text": "Take it out of her room so it stops upsetting her"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The client is taught to cough and deep breathe or use the incentive spirometer hourly, if prescribed, and to splint the incision.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lung risk in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "not the technique"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.235",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breathing exercises and energy saving",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0718",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Romy, 64, with venous insufficiency, sits all day selling at the market. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Exercise the calves and avoid long sitting"
+    },
+    {
+     "key": "B",
+     "text": "Sit still to rest the legs"
+    },
+    {
+     "key": "C",
+     "text": "Cross the legs while sitting"
+    },
+    {
+     "key": "D",
+     "text": "Wear tight rubber bands at the ankles"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses teach regular exercise engaging the calf muscles and avoiding prolonged sitting or standing in venous insufficiency.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "worsens pooling in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "slows flow in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.617",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Teaching exercise and activity after illness or surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0719",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Weng, 66, with anemia, is short of breath after bathing and dressing. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do all tasks quickly in one go"
+    },
+    {
+     "key": "B",
+     "text": "Stay in bed all day"
+    },
+    {
+     "key": "C",
+     "text": "Cluster tasks with planned rest periods"
+    },
+    {
+     "key": "D",
+     "text": "Skip meals to save energy"
+    }
+   ],
+   "answer": "C",
+   "rationale": "To avoid fatigue in anemia, daily activities are performed in clusters with planned rest.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "causes fatigue in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "rest is balanced"
+    },
+    {
+     "key": "D",
+     "rationale": "nutrition is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.616",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Breathing exercises and energy saving",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

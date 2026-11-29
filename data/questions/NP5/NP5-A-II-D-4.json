@@ -1,0 +1,168 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-II-D-4",
+ "questions": [
+  {
+   "id": "Q-NP5-0243",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mina, 39, is in CBT for depression. She says she cannot do her homework because nothing she does matters. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Excuse her from all homework"
+    },
+    {
+     "key": "B",
+     "text": "Focus only on her childhood"
+    },
+    {
+     "key": "C",
+     "text": "Tell her that her thought is foolish"
+    },
+    {
+     "key": "D",
+     "text": "Explore the thought with her"
+    }
+   ],
+   "answer": "D",
+   "rationale": "CBT uses in-session exercises and homework to build coping skills and focuses on current thoughts and behaviour, changing thinking to change feelings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "homework builds coping skills"
+    },
+    {
+     "key": "B",
+     "rationale": "CBT focuses on the present"
+    },
+    {
+     "key": "C",
+     "rationale": "this belittles her"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.70",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cognitive and cognitive-behavioural therapies",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0558",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bert, 27, in CBT for social anxiety, avoids eating in the canteen. The nurse has reviewed his fear list with him. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask why he is so shy"
+    },
+    {
+     "key": "B",
+     "text": "Plan a first, small step toward eating in the canteen"
+    },
+    {
+     "key": "C",
+     "text": "Arrange a full canteen meal at peak hour today"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to keep eating alone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "CBT strategies include facing fears instead of avoiding them, role-play and relaxation; exposure starts gradually with support.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "why questions feel accusing"
+    },
+    {
+     "key": "C",
+     "rationale": "too big a first step"
+    },
+    {
+     "key": "D",
+     "rationale": "avoidance keeps the fear"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.70",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cognitive and cognitive-behavioural therapies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0583",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana teaches Ramil, 33, how CBT will help his anger at work. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It focuses mainly on what happened in his childhood"
+    },
+    {
+     "key": "B",
+     "text": "It helps him change the thoughts behind it"
+    },
+    {
+     "key": "C",
+     "text": "It requires him to stop all his medicines"
+    },
+    {
+     "key": "D",
+     "text": "It works without any effort between sessions"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Behavioural techniques aim to change negative emotions or anger-based behaviour linked to set situations, and CBT helps people manage negative emotions more effectively.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it focuses on the present"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not required"
+    },
+    {
+     "key": "D",
+     "rationale": "homework is part of it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.70",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cognitive and cognitive-behavioural therapies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

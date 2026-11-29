@@ -1,0 +1,330 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-III-2-c",
+ "questions": [
+  {
+   "id": "Q-NP2-0122",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lisa, at a barangay health station, recorded her cycles for six months. Her shortest was 25 days and her longest was 31 days. By the calendar rhythm method, which days are fertile?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Day 7 through day 20"
+    },
+    {
+     "key": "B",
+     "text": "Day 1 through day 7"
+    },
+    {
+     "key": "C",
+     "text": "Day 14 through day 31"
+    },
+    {
+     "key": "D",
+     "text": "Day 10 through day 14"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Start of fertile time = shortest cycle minus 18 (25 - 18 = 7); end = longest cycle minus 11 (31 - 11 = 20).",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "these are early days"
+    },
+    {
+     "key": "C",
+     "rationale": "the end is miscounted"
+    },
+    {
+     "key": "D",
+     "rationale": "the range is too narrow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.239, p.240",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Natural methods 1: calendar, standard days and temperature",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0217",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-c",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What three conditions must all be met for the Lactational Amenorrhea Method to work?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bottle feeding, regular menses and baby under 1 year"
+    },
+    {
+     "key": "B",
+     "text": "Exclusive breastfeeding, no return of menses, and baby under 6 months"
+    },
+    {
+     "key": "C",
+     "text": "Breastfeeding sometimes, any bleeding, and baby under 2 years"
+    },
+    {
+     "key": "D",
+     "text": "Breastfeeding at night only, and baby under 9 months"
+    }
+   ],
+   "answer": "B",
+   "rationale": "LAM needs exclusive breastfeeding, amenorrhoea and an infant less than 6 months old.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bottle feeding does not work"
+    },
+    {
+     "key": "C",
+     "rationale": "menses must not have returned"
+    },
+    {
+     "key": "D",
+     "rationale": "night feeding only is not enough"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.224",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Natural methods 2: cervical mucus, symptothermal and breastfeeding as a method",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0639",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-c",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A couple using the Standard Days Method with CycleBeads was taught at a barangay health station. Which finding shows correct use?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They avoid unprotected sex when the ring is on the white beads"
+    },
+    {
+     "key": "B",
+     "text": "They avoid sex on the brown beads only"
+    },
+    {
+     "key": "C",
+     "text": "She uses the method even with cycles of 20 to 40 days"
+    },
+    {
+     "key": "D",
+     "text": "She moves the ring only on days she remembers"
+    }
+   ],
+   "answer": "A",
+   "rationale": "SDM is for cycles of 26 to 32 days; white beads (days 8 to 19) are fertile; the ring is moved every morning.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "brown beads are infertile days"
+    },
+    {
+     "key": "C",
+     "rationale": "cycles must be 26 to 32 days"
+    },
+    {
+     "key": "D",
+     "rationale": "the ring is moved daily"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.237",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Natural methods 1: calendar, standard days and temperature",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0641",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-c",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rosa, 4 months after birth, uses LAM. She says she started giving her baby other foods and her period has returned. The nurse has praised her honesty. What should she teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start another family planning method now"
+    },
+    {
+     "key": "B",
+     "text": "Keep using LAM since the baby is under 6 months"
+    },
+    {
+     "key": "C",
+     "text": "Stop all family planning until the baby is 1"
+    },
+    {
+     "key": "D",
+     "text": "Use LAM until her period stops again"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When any LAM criterion is not met, the client should begin another FP method.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "LAM no longer works"
+    },
+    {
+     "key": "C",
+     "rationale": "protection is still needed"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting risks pregnancy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.225",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Natural methods 2: cervical mucus, symptothermal and breastfeeding as a method",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0644",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-c",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health centre is planning a class on the symptothermal method. Which content plan is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use a calendar count of past cycles and nothing else"
+    },
+    {
+     "key": "B",
+     "text": "Use how she feels on the day and nothing else"
+    },
+    {
+     "key": "C",
+     "text": "Combine daily temperature and mucus signs to find fertile days"
+    },
+    {
+     "key": "D",
+     "text": "Take her temperature at bedtime each night to find fertile days"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The symptothermal method combines basal body temperature, cervical mucus and other signs; BBT is taken each morning before getting out of bed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it uses more than a calendar"
+    },
+    {
+     "key": "B",
+     "rationale": "it uses measured signs"
+    },
+    {
+     "key": "D",
+     "rationale": "BBT is taken in the morning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.245, p.243",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Natural methods 2: cervical mucus, symptothermal and breastfeeding as a method",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0659",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-c",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the Billings ovulation method, which mucus sign shows the fertile time?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dry, sticky feeling"
+    },
+    {
+     "key": "B",
+     "text": "No discharge at all"
+    },
+    {
+     "key": "C",
+     "text": "Thick, white, crumbly mucus"
+    },
+    {
+     "key": "D",
+     "text": "Wet, clear, slippery mucus"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fertile time is shown by wetness and slippery, clear mucus; dryness and non-stretchy mucus show infertile time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dryness shows infertile time"
+    },
+    {
+     "key": "B",
+     "rationale": "no discharge shows infertile time"
+    },
+    {
+     "key": "C",
+     "rationale": "thick mucus is not the fertile sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.243",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Natural methods 2: cervical mucus, symptothermal and breastfeeding as a method",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

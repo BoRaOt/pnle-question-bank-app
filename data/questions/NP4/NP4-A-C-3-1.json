@@ -1,0 +1,1082 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-3-1",
+ "questions": [
+  {
+   "id": "Q-NP4-0172",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a provincial eye screening in Isabela, the nurse sees four adults. Which client is the priority for referral to an eye doctor?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 30-year-old who wants new reading glasses"
+    },
+    {
+     "key": "B",
+     "text": "A 25-year-old with tired eyes after long screen use"
+    },
+    {
+     "key": "C",
+     "text": "A 65-year-old with diabetes whose vision has slowly blurred"
+    },
+    {
+     "key": "D",
+     "text": "A 40-year-old whose last eye check was normal"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Diabetes can damage the retina, and early referral prevents loss of sight, so the older client with diabetes and blurred vision is referred first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a glasses request is not urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "eye strain is not a danger sign"
+    },
+    {
+     "key": "D",
+     "rationale": "a recent normal check needs routine follow-up only"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.744, p.759",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the eyes and testing vision",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0173",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Lourdes, 70, says her vision has slowly become cloudy over two years, headlights glare at night and colours look faded. She has no eye pain. Which condition do these findings suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Angle-closure glaucoma"
+    },
+    {
+     "key": "B",
+     "text": "Conjunctivitis"
+    },
+    {
+     "key": "C",
+     "text": "Corneal ulcer"
+    },
+    {
+     "key": "D",
+     "text": "Cataract"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A cataract is a clouding of the lens that brings blurred vision, more glare, faded colours and poor night vision, usually without pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "angle-closure glaucoma is sudden and painful"
+    },
+    {
+     "key": "B",
+     "rationale": "conjunctivitis causes a red, itchy eye with discharge"
+    },
+    {
+     "key": "C",
+     "rationale": "a corneal ulcer causes severe pain and redness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.751, p.752, p.748",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cataract 1: the clouded lens",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0174",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tolentino, 74, is on the ward after cataract surgery and sees poorly. The nurse is planning tasks with a nursing aide. Which task is suitable for the aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Helping her with dressing and grooming"
+    },
+    {
+     "key": "B",
+     "text": "Putting in her prescribed eye drops"
+    },
+    {
+     "key": "C",
+     "text": "Checking her vision and eye for problems"
+    },
+    {
+     "key": "D",
+     "text": "Teaching her the drops she will use at home"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Help with dressing and grooming may go to an aide; giving eye medicines, assessing the eye and teaching are nursing roles.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "giving eye medicine is a nursing task"
+    },
+    {
+     "key": "C",
+     "rationale": "assessing the eye is a nursing role"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.756",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cataract 2: care after surgery",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0175",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at an eye clinic in Pampanga receives four calls. Which client should be told to go to the emergency room now?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with glaucoma who needs a refill of her eye drops"
+    },
+    {
+     "key": "B",
+     "text": "A client with sudden severe eye pain, a red eye and vomiting"
+    },
+    {
+     "key": "C",
+     "text": "A client with a cataract who has more glare when driving"
+    },
+    {
+     "key": "D",
+     "text": "A client who wants an eye check because his father had glaucoma"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Sudden intense eye pain, nausea, a red eye and blurry vision point to angle-closure glaucoma, which needs a doctor or emergency room now.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a refill is not an emergency"
+    },
+    {
+     "key": "C",
+     "rationale": "glare from a cataract is not an emergency"
+    },
+    {
+     "key": "D",
+     "rationale": "a family history needs a routine check"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.2",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.748",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Glaucoma 1: open-angle and angle-closure",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0176",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 70, uses beta-blocker eye drops for glaucoma. At his clinic visit, which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He takes his drops every day as ordered"
+    },
+    {
+     "key": "B",
+     "text": "His eye pressure is within the normal range"
+    },
+    {
+     "key": "C",
+     "text": "His blood pressure and pulse are below his usual"
+    },
+    {
+     "key": "D",
+     "text": "He asks whether his son should be checked"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Beta-blocker drops absorbed into the body can lower blood pressure and heart rate, so these are monitored and reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "daily use is the goal"
+    },
+    {
+     "key": "B",
+     "rationale": "normal pressure shows the drops work"
+    },
+    {
+     "key": "D",
+     "rationale": "family screening is encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.749",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.1120",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Glaucoma 2: lifelong drops and what to avoid",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0177",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 50, has an eye infection treated with antiviral medicine. The nurse taught him the warning signs of retinal detachment. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Floaters are a normal effect of my medicine, so I will ignore them"
+    },
+    {
+     "key": "B",
+     "text": "Flashes of light just mean my eyes are tired"
+    },
+    {
+     "key": "C",
+     "text": "I will wait until my next check-up to mention any new spots"
+    },
+    {
+     "key": "D",
+     "text": "New floaters or flashes of light mean I get help at once"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Retinal detachment is a serious side effect of eye antiviral medicines, shown by floaters and flashes of light, and is a common cause of blindness, so these signs need prompt care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "floaters are a warning, not a normal effect"
+    },
+    {
+     "key": "B",
+     "rationale": "flashes are a warning sign"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting risks loss of sight"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.1120",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.746",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Retinal detachment",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0252",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Into which part of the eye are eye drops placed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The centre of the cornea"
+    },
+    {
+     "key": "B",
+     "text": "The lower conjunctival sac"
+    },
+    {
+     "key": "C",
+     "text": "The inner corner of the eye"
+    },
+    {
+     "key": "D",
+     "text": "The upper eyelid"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Eye drops are placed into the lower conjunctival sac while the client looks up, without touching the dropper to the eye.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dropping on the cornea is uncomfortable and not the technique"
+    },
+    {
+     "key": "C",
+     "rationale": "the inner corner is pressed after the drop"
+    },
+    {
+     "key": "D",
+     "rationale": "the lower lid is pulled down, not the upper"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.453",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Giving eye medicines and caring for a person with low vision",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0404",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 72, has a cataract and is waiting for surgery in Leyte. What should the nurse teach him for now?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use eye drops that will dissolve the cataract"
+    },
+    {
+     "key": "B",
+     "text": "Rub his eyes often to clear the cloudiness"
+    },
+    {
+     "key": "C",
+     "text": "Avoid all reading until the surgery is done"
+    },
+    {
+     "key": "D",
+     "text": "Use his glasses, good lighting, and less night driving"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Until surgery, cataracts are managed with visual aids such as glasses and magnifiers; glare and poor night vision make night driving risky.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no drop dissolves a cataract; surgery is the treatment"
+    },
+    {
+     "key": "B",
+     "rationale": "rubbing does not clear a clouded lens"
+    },
+    {
+     "key": "C",
+     "rationale": "reading need not stop"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.753, p.752",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cataract 1: the clouded lens",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0405",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In cataract surgery, what is the clouded lens replaced with?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An artificial intraocular lens"
+    },
+    {
+     "key": "B",
+     "text": "A donor cornea"
+    },
+    {
+     "key": "C",
+     "text": "A contact lens"
+    },
+    {
+     "key": "D",
+     "text": "A layer of amniotic membrane"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In cataract surgery the clouded natural lens is taken out and an artificial intraocular lens is put in its place to restore clear vision.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a donor cornea is used in corneal transplant"
+    },
+    {
+     "key": "C",
+     "rationale": "contact lenses sit on the eye surface"
+    },
+    {
+     "key": "D",
+     "rationale": "amniotic membrane is used for corneal healing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.752, p.754",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cataract 2: care after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0406",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a tonometer used during an eye assessment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To measure how well the client sees at a distance"
+    },
+    {
+     "key": "B",
+     "text": "To measure the pressure inside the eye"
+    },
+    {
+     "key": "C",
+     "text": "To look at the retina after dilating the pupil"
+    },
+    {
+     "key": "D",
+     "text": "To check how the pupils react to light"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A tonometer measures intraocular pressure; a raised pressure may need further checks by an eye doctor, as in glaucoma.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "distance vision uses a Snellen chart"
+    },
+    {
+     "key": "C",
+     "rationale": "the retina is seen with an ophthalmoscope"
+    },
+    {
+     "key": "D",
+     "rationale": "pupils are checked with a penlight"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.746",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Assessing the eyes and testing vision",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0407",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught Mr. Aquino, 66, about open-angle glaucoma. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Glaucoma always causes severe pain, so I will know at once"
+    },
+    {
+     "key": "B",
+     "text": "The vision I lose will come back with the drops"
+    },
+    {
+     "key": "C",
+     "text": "I may not notice any change until my side vision is lost"
+    },
+    {
+     "key": "D",
+     "text": "Once my eye pressure is normal I can stop the drops"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Open-angle glaucoma often has no early symptoms and slowly takes side vision; lost vision cannot be regained, and treatment is lifelong.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "early glaucoma usually has no symptoms"
+    },
+    {
+     "key": "B",
+     "rationale": "treatment stops damage but does not undo it"
+    },
+    {
+     "key": "D",
+     "rationale": "treatment is lifelong"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.1, p.3",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.748",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Glaucoma 1: open-angle and angle-closure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0408",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "After putting in a glaucoma eye drop, why does the nurse press gently on the inner corner of the eye?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To push the drop deeper into the eye"
+    },
+    {
+     "key": "B",
+     "text": "To stop the eye from blinking it out"
+    },
+    {
+     "key": "C",
+     "text": "To lower the pressure in the eye directly"
+    },
+    {
+     "key": "D",
+     "text": "To keep the medicine from draining into the body"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Gentle pressure on the inner canthus keeps the drop from entering the tear duct, which lowers absorption into the body and side effects such as a slow heart rate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pressure does not push the drop deeper"
+    },
+    {
+     "key": "B",
+     "rationale": "the client closes the eye after the drop"
+    },
+    {
+     "key": "C",
+     "rationale": "the medicine, not the finger, lowers eye pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.453",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.1120",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Glaucoma 2: lifelong drops and what to avoid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0409",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Sison, 45, has HIV and cytomegalovirus retinitis and is being treated with an antiviral medicine. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "New floaters and flashes of light"
+    },
+    {
+     "key": "B",
+     "text": "Mild tiredness after her clinic visit"
+    },
+    {
+     "key": "C",
+     "text": "A good appetite since starting treatment"
+    },
+    {
+     "key": "D",
+     "text": "Clear vision in her other eye"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Cytomegalovirus retinitis can progress to retinal detachment, and floaters and flashes of light are its warning signs, so they are reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "mild tiredness is not an eye warning"
+    },
+    {
+     "key": "C",
+     "rationale": "a good appetite is not a concern"
+    },
+    {
+     "key": "D",
+     "rationale": "clear vision in the other eye is reassuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.1120",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.759",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Retinal detachment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0410",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the normal range of pressure inside the eye?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5 to 9 mm Hg"
+    },
+    {
+     "key": "B",
+     "text": "11 to 21 mm Hg"
+    },
+    {
+     "key": "C",
+     "text": "25 to 30 mm Hg"
+    },
+    {
+     "key": "D",
+     "text": "35 to 40 mm Hg"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Normal intraocular pressure is between 11 and 21 mm Hg; it changes through the day and should not be above 21 mm Hg.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is below the normal range"
+    },
+    {
+     "key": "C",
+     "rationale": "this is above the normal range"
+    },
+    {
+     "key": "D",
+     "rationale": "this is well above the normal range"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.748",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Glaucoma 1: open-angle and angle-closure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0432",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Dizon, 68, will have cataract surgery next month. Which of her remarks to the clinic nurse shows correct understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "My cataract is a film growing over the white of my eye"
+    },
+    {
+     "key": "B",
+     "text": "Cataracts are caused by an infection that spreads to others"
+    },
+    {
+     "key": "C",
+     "text": "Once I have a cataract, I will lose my sight no matter what"
+    },
+    {
+     "key": "D",
+     "text": "The operation will replace my cloudy lens with an artificial one"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A cataract is a clouding of the lens; surgery removes it and puts in an artificial intraocular lens.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the film over the white of the eye is a pterygium"
+    },
+    {
+     "key": "B",
+     "rationale": "cataracts are not infections"
+    },
+    {
+     "key": "C",
+     "rationale": "surgery can restore vision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.751, p.752, p.745",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cataract 1: the clouded lens",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0433",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ignacio, 80, is admitted after cataract surgery and still sees poorly. He is new to the ward in Cavite. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Orient him to the room and clear his path"
+    },
+    {
+     "key": "B",
+     "text": "Leave him to explore the room on his own"
+    },
+    {
+     "key": "C",
+     "text": "Keep the room dark so his eye can rest"
+    },
+    {
+     "key": "D",
+     "text": "Move his things to new places each day"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For clients with eye disorders, nurses look for hazards that could cause falls; orienting the client and clearing paths comes first for safety.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "exploring alone risks a fall"
+    },
+    {
+     "key": "C",
+     "rationale": "a dark room raises fall risk"
+    },
+    {
+     "key": "D",
+     "rationale": "moving things confuses a client with low vision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.750",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Cataract 2: care after surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0434",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 60, has open-angle glaucoma and has just been started on eye drops. After teaching her how to put them in, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach her to stop the drops once her vision is clear"
+    },
+    {
+     "key": "B",
+     "text": "Teach her to avoid straining and exercising with her head down"
+    },
+    {
+     "key": "C",
+     "text": "Teach her to bend forward often to drain the eye"
+    },
+    {
+     "key": "D",
+     "text": "Teach her that an eye check every five years is enough"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Glaucoma care includes avoiding activities that raise eye pressure, such as straining or exercising with the head lowered, along with daily drops and regular checks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "drops are taken every day for life"
+    },
+    {
+     "key": "C",
+     "rationale": "bending forward raises eye pressure"
+    },
+    {
+     "key": "D",
+     "rationale": "regular check-ups are needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.749",
+     "origin": "us_open"
+    },
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.4",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Glaucoma 1: open-angle and angle-closure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0435",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How long does the treatment for glaucoma usually last?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Until the eye pressure is normal"
+    },
+    {
+     "key": "B",
+     "text": "For six weeks"
+    },
+    {
+     "key": "C",
+     "text": "For life"
+    },
+    {
+     "key": "D",
+     "text": "Until the vision has returned"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Glaucoma has no cure and needs lifelong management; daily medicine stops further damage but does not restore lost vision.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "normal pressure means the treatment is working, not done"
+    },
+    {
+     "key": "B",
+     "rationale": "a short course does not control glaucoma"
+    },
+    {
+     "key": "D",
+     "rationale": "lost vision does not return"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.748",
+     "origin": "us_open"
+    },
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.1",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Glaucoma 2: lifelong drops and what to avoid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0436",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is retinal detachment treated as urgent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It spreads easily to other people"
+    },
+    {
+     "key": "B",
+     "text": "It causes severe eye pain"
+    },
+    {
+     "key": "C",
+     "text": "It raises the blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "It can lead to blindness"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Retinal detachment is one of the common causes of blindness, so its warning signs, floaters and flashes of light, need urgent care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not an infection that spreads"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not described as painful"
+    },
+    {
+     "key": "C",
+     "rationale": "it does not raise blood pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.746",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.1120",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Retinal detachment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

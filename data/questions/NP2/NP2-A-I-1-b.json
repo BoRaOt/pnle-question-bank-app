@@ -1,0 +1,168 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-I-1-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0106",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a barangay health station, Lani recalls that her LMP started 10 March. By Naegele's rule, which EDD should the midwife record?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3 December"
+    },
+    {
+     "key": "B",
+     "text": "10 December"
+    },
+    {
+     "key": "C",
+     "text": "17 December"
+    },
+    {
+     "key": "D",
+     "text": "17 January"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Subtract 3 months from the first day of the LMP (10 December), add 7 days (17 December), and adjust the year if needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "subtracting 7 days is the wrong step"
+    },
+    {
+     "key": "B",
+     "rationale": "the 7 days were not added"
+    },
+    {
+     "key": "D",
+     "rationale": "the month is counted wrongly"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.508, p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How long is pregnancy, and how do you compute the due date?",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0550",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ella computes the due date of four women by Naegele's rule. For which woman should she report that the rule may not fit well?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with regular 28-day cycles"
+    },
+    {
+     "key": "B",
+     "text": "A woman who clearly remembers her last period began on 2 May"
+    },
+    {
+     "key": "C",
+     "text": "A woman unsure of the first day of her last period"
+    },
+    {
+     "key": "D",
+     "text": "A woman whose dates match her early ultrasound"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Naegele's rule is used when the woman is sure of the first day of her LMP and assumes a 28-day cycle; uncertain dates call for other dating.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the rule fits regular 28-day cycles"
+    },
+    {
+     "key": "B",
+     "rationale": "a known date fits the rule"
+    },
+    {
+     "key": "D",
+     "rationale": "matching dates support the rule"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How long is pregnancy, and how do you compute the due date?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0574",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A woman whose due date was computed by Naegele's rule asks if the baby will come on that exact day. What should the nurse tell her first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby will come on that exact date"
+    },
+    {
+     "key": "B",
+     "text": "Birth is expected within about two weeks either side of it"
+    },
+    {
+     "key": "C",
+     "text": "The baby will surely come early"
+    },
+    {
+     "key": "D",
+     "text": "The date is only a rough guess with no real value"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The EDD is the expected birth date plus or minus 2 weeks, allowing for normal variations in cycles.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "exact-day birth is not expected"
+    },
+    {
+     "key": "C",
+     "rationale": "early birth is not certain"
+    },
+    {
+     "key": "D",
+     "rationale": "the date guides care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.507",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "How long is pregnancy, and how do you compute the due date?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

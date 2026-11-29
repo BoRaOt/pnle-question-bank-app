@@ -1,0 +1,875 @@
+{
+ "subject": "NP3",
+ "tos_line": "NP3-B-II-1",
+ "questions": [
+  {
+   "id": "Q-NP3-0091",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the Philippine Nursing Act, which body monitors and enforces quality standards of nursing practice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Department of Budget and Management"
+    },
+    {
+     "key": "B",
+     "text": "The chief nurse of each hospital's nursing service"
+    },
+    {
+     "key": "C",
+     "text": "The Department of Trade and Industry"
+    },
+    {
+     "key": "D",
+     "text": "The Board of Nursing"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Under RA 9173, the Board of Nursing monitors and enforces quality standards of nursing practice in the Philippines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not its role"
+    },
+    {
+     "key": "B",
+     "rationale": "not its role"
+    },
+    {
+     "key": "C",
+     "rationale": "not its role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 9173, Philippine Nursing Act of 2002",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "What is quality in health care, and how is it measured?",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0094",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mila realises she gave Mr. Ong, 58, a double dose of his blood pressure medicine. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fill in an incident report at once"
+    },
+    {
+     "key": "B",
+     "text": "Call his family to apologise"
+    },
+    {
+     "key": "C",
+     "text": "Assess Mr. Ong and watch for side effects"
+    },
+    {
+     "key": "D",
+     "text": "Hide the error from the manager"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When a medication error occurs, the nurse first monitors the patient for side effects, then notifies the manager and prescriber, then files a report.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the patient comes first"
+    },
+    {
+     "key": "B",
+     "rationale": "the patient comes first"
+    },
+    {
+     "key": "D",
+     "rationale": "dishonest in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.435",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "When a medication error happens: what the nurse does",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0096",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Edna is about to give an antibiotic to Mr. Lopez, 50. What should she check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The colour of the tablet only"
+    },
+    {
+     "key": "B",
+     "text": "His room number"
+    },
+    {
+     "key": "C",
+     "text": "His allergies and the five rights"
+    },
+    {
+     "key": "D",
+     "text": "The time the pharmacy opened"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Anyone giving a medicine checks for allergies and confirms the right dose of the right drug to the right patient by the right route at the right time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not enough"
+    },
+    {
+     "key": "B",
+     "rationale": "not an identifier check"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not relevant"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.245",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Medication safety 1: where errors happen",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0193",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are some medicines called high-alert medicines?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An error with them can cause serious harm"
+    },
+    {
+     "key": "B",
+     "text": "They are the most often prescribed drugs"
+    },
+    {
+     "key": "C",
+     "text": "They are the most costly drugs"
+    },
+    {
+     "key": "D",
+     "text": "They are given only by doctors"
+    }
+   ],
+   "answer": "A",
+   "rationale": "High-alert medicines carry a heightened risk of significant patient harm when used in error; the consequences of an error are more devastating.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medication safety 2: high-alert medicines, double checks and look-alike names",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0200",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After a medication error, Nurse Dan checked the patient, told the prescriber and filed an incident report. Which action shows the report served its purpose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nurse is named in the staff meeting"
+    },
+    {
+     "key": "B",
+     "text": "The unit finds a pattern and changes the process"
+    },
+    {
+     "key": "C",
+     "text": "The report is kept in the nurse's file"
+    },
+    {
+     "key": "D",
+     "text": "The patient's bill is reduced"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Incident reports help identify patterns of errors due to system processes that can be changed to prevent future errors.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "blame is not the aim"
+    },
+    {
+     "key": "C",
+     "rationale": "not the purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "not the purpose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.435",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "When a medication error happens: what the nurse does",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0292",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can a medication error happen at any step of the medication process?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Doctors make the errors, so nurses need not check"
+    },
+    {
+     "key": "B",
+     "text": "Each step has its own chances for error"
+    },
+    {
+     "key": "C",
+     "text": "Nurses make the errors when they give the drugs"
+    },
+    {
+     "key": "D",
+     "text": "Pharmacists make the errors when they fill orders"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The four main steps are prescribing, dispensing, administering and monitoring, and there is potential for error at every step.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "errors occur at every step"
+    },
+    {
+     "key": "C",
+     "rationale": "errors occur at every step"
+    },
+    {
+     "key": "D",
+     "rationale": "errors occur at every step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.245",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Medication safety 1: where errors happen",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0299",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Tess is in charge. She must assign the task of preparing an insulin dose for a client with diabetes. To whom should she assign it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nursing aide, who is free right now"
+    },
+    {
+     "key": "B",
+     "text": "The family member, who gives it at home"
+    },
+    {
+     "key": "C",
+     "text": "The clerk, who reads labels well"
+    },
+    {
+     "key": "D",
+     "text": "A registered nurse, with an independent double check"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Insulin is a high-alert medicine; safe strategies include independent double checks, and tasks are delegated only within the delegatee's job description.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "outside the aide's role"
+    },
+    {
+     "key": "B",
+     "rationale": "not in hospital"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not trained"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.441",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.66",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medication safety 2: high-alert medicines, double checks and look-alike names",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0721",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ramon's ward wants to improve its pressure injury rate. The team agrees there is a problem. What should the team do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gather data that shows how big the problem is"
+    },
+    {
+     "key": "B",
+     "text": "Buy new mattresses for every bed at once"
+    },
+    {
+     "key": "C",
+     "text": "Blame the night shift for the injuries"
+    },
+    {
+     "key": "D",
+     "text": "Write a new policy before looking at data"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Before trying to fix a problem, the team needs supporting evidence, qualitative or quantitative, showing the extent of the problem.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "acting before measuring"
+    },
+    {
+     "key": "C",
+     "rationale": "not a system approach"
+    },
+    {
+     "key": "D",
+     "rationale": "acting before measuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.181",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "What is quality in health care, and how is it measured?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0725",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Leo cannot read a handwritten dose on a medicine order for Lola Iska, 81. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the usual dose for that drug"
+    },
+    {
+     "key": "B",
+     "text": "Ask another patient what they take"
+    },
+    {
+     "key": "C",
+     "text": "Clarify the order with the prescriber before giving it"
+    },
+    {
+     "key": "D",
+     "text": "Skip the medicine without telling anyone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Illegible writing and ambiguous communication cause prescribing errors, so unclear orders are clarified with the prescriber.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not prescribed"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not appropriate"
+    },
+    {
+     "key": "D",
+     "rationale": "omission is an error"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.245",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Medication safety 1: where errors happen",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0726",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group of medicines is most often named as high-alert?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vitamins, antacids, laxatives and lotions"
+    },
+    {
+     "key": "B",
+     "text": "Anticoagulants, opiates, insulins and sedatives"
+    },
+    {
+     "key": "C",
+     "text": "Eye drops, nose sprays, creams and soaps"
+    },
+    {
+     "key": "D",
+     "text": "Oral rehydration salts, zinc and iron"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The most common high-alert medicines are anticoagulants, opiates, insulins and sedatives.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lower risk in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "lower risk in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "lower risk in this case"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.441",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medication safety 2: high-alert medicines, double checks and look-alike names",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0727",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy finds that Aling Pura, 70, was given her neighbour's tablets. Ivy has checked Aling Pura and she is stable. What should Ivy do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Notify the nurse manager and the prescriber"
+    },
+    {
+     "key": "B",
+     "text": "Wait until the next shift to tell anyone"
+    },
+    {
+     "key": "C",
+     "text": "Tell Aling Pura to keep it a secret"
+    },
+    {
+     "key": "D",
+     "text": "Give a second dose to balance it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After monitoring the patient, the nurse notifies the nurse manager and prescribing provider, who may give orders to counter the drug's effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "delays care in this case"
+    },
+    {
+     "key": "C",
+     "rationale": "dishonest in this case"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not ordered"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.435",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "When a medication error happens: what the nurse does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0728",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is medication reconciliation done on admission and at discharge?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It replaces the need for an allergy history"
+    },
+    {
+     "key": "B",
+     "text": "It is done only to bill the patient"
+    },
+    {
+     "key": "C",
+     "text": "These are high-risk times for errors"
+    },
+    {
+     "key": "D",
+     "text": "It is needed only for children"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Medication reconciliation is practised on admission and discharge because these are high-risk times for errors from misunderstanding and poor communication.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.248",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Medication safety 1: where errors happen",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0745",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben is asked what quality nursing care means. He says care is safe, timely and person-centred. What should he add first to his answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Care that follows current evidence"
+    },
+    {
+     "key": "B",
+     "text": "Care that costs the least money"
+    },
+    {
+     "key": "C",
+     "text": "Care that the doctor approves"
+    },
+    {
+     "key": "D",
+     "text": "Care that is fastest for the nurse"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Quality nursing care aligns nursing interventions with current evidence-based practice; the standard expects practice to be safe, effective, efficient, equitable, timely and person-centred.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cost is not the definition"
+    },
+    {
+     "key": "C",
+     "rationale": "not the definition"
+    },
+    {
+     "key": "D",
+     "rationale": "not the definition"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.222",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "What is quality in health care, and how is it measured?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0748",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are look-alike and sound-alike drug names a safety concern?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Similar names are easily confused and cause errors"
+    },
+    {
+     "key": "B",
+     "text": "They cost more than other drugs"
+    },
+    {
+     "key": "C",
+     "text": "They are always stronger drugs"
+    },
+    {
+     "key": "D",
+     "text": "They are never used in hospitals"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Similar drug names account for about one-third of medication errors, so dispensers are warned to beware of them.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not true"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not true"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient Safety Curriculum Guide, WHO",
+     "page": "p.246",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Medication safety 1: where errors happen",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0749",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is tall man lettering used on some drug labels?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It makes the label look attractive"
+    },
+    {
+     "key": "B",
+     "text": "It helps tell apart drugs with similar names"
+    },
+    {
+     "key": "C",
+     "text": "It shows the drug is costly"
+    },
+    {
+     "key": "D",
+     "text": "It marks drugs that are expired"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Tall man (uppercase) lettering is used to distinguish between look-alike and sound-alike drug names.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "C",
+     "rationale": "not the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "not the reason"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.459",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Medication safety 2: high-alert medicines, double checks and look-alike names",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0750",
+   "subject": "NP3",
+   "tos_line": "NP3-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rico scans a client's medicine, and the scanner shows an error message. He thinks it is a computer glitch. What should he do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the medicine and fix the scan later"
+    },
+    {
+     "key": "B",
+     "text": "Turn off the scanner for the shift"
+    },
+    {
+     "key": "C",
+     "text": "Ask the client to sign for the medicine"
+    },
+    {
+     "key": "D",
+     "text": "Stop and look into the message before giving it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Ignoring a scanner error and giving the drug is at-risk behaviour; the nurse stops and investigates the message.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "at-risk behaviour in this case"
+    },
+    {
+     "key": "B",
+     "rationale": "removes a safeguard"
+    },
+    {
+     "key": "C",
+     "rationale": "not the fix"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "When a medication error happens: what the nurse does",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

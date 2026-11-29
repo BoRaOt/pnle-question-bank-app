@@ -1,0 +1,1332 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-C-1-4",
+ "questions": [
+  {
+   "id": "Q-NP4-0070",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Joel, 19, is admitted to a ward in Iligan with a concussion after a basketball fall. He is awake and stable. Which part of his care may the nurse give to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Scoring his coma scale at each neuro check"
+    },
+    {
+     "key": "B",
+     "text": "Checking his pupils for any change in size"
+    },
+    {
+     "key": "C",
+     "text": "Judging whether his vomiting needs a report to the doctor"
+    },
+    {
+     "key": "D",
+     "text": "Helping him wash and change into a clean gown"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Help with hygiene for a stable client may be given to an aide; coma scale scoring, pupil checks and judging new symptoms need the nurse's judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "coma scale scoring is a nursing assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "pupil checks are part of the nurse's neuro exam"
+    },
+    {
+     "key": "C",
+     "rationale": "deciding to report needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Head injury 1: concussion, bruising and bleeding inside the skull",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0071",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse on a surgical ward in Bacolod has four clients with head injuries. Which client should be seen first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with clear, watery fluid dripping from the nose"
+    },
+    {
+     "key": "B",
+     "text": "A client with a bruise on the forehead from a fall"
+    },
+    {
+     "key": "C",
+     "text": "A client with a headache eased by the pain reliever"
+    },
+    {
+     "key": "D",
+     "text": "A client who is sleepy but wakes easily and talks clearly"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Clear fluid draining from the nose or ears is a sign of serious head injury and needs prompt action; the others are stable.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a bruise alone is not a warning sign"
+    },
+    {
+     "key": "C",
+     "rationale": "a headache eased by medicine is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "waking easily with clear talk is a normal level of consciousness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Head injury 2: observation, nursing care and what to report",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0072",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tiu, 45, has a skull fracture after a fall from a roof in Lucena. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A headache that eased after the ordered pain reliever"
+    },
+    {
+     "key": "B",
+     "text": "Clear, watery fluid draining from his right ear"
+    },
+    {
+     "key": "C",
+     "text": "A request for food after his long fast"
+    },
+    {
+     "key": "D",
+     "text": "Sleepiness from which he wakes easily and talks"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clear fluid draining from the nose or ears after head injury is a warning sign; skull fractures can damage the membranes and vessels beneath.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an eased headache is expected"
+    },
+    {
+     "key": "C",
+     "rationale": "hunger is not a warning sign"
+    },
+    {
+     "key": "D",
+     "rationale": "easy waking with clear talk is normal consciousness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1272, p.1273",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Skull fracture and brain surgery care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0073",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ronnie, 24, was thrown from his motorcycle in Cavite and has a spinal cord injury at C3 to C4. His chest barely moves and he looks tired. Which problem is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Risk of pressure injury from lying still"
+    },
+    {
+     "key": "B",
+     "text": "Urinary retention from loss of bladder control"
+    },
+    {
+     "key": "C",
+     "text": "Ineffective breathing from loss of nerve control of the diaphragm"
+    },
+    {
+     "key": "D",
+     "text": "Pain at the site of the neck injury"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Injury between C1 and C4 can stop breathing because these nerves move the diaphragm, so breathing comes before the other problems.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pressure injury is a later risk"
+    },
+    {
+     "key": "B",
+     "rationale": "bladder care matters but breathing comes first"
+    },
+    {
+     "key": "D",
+     "rationale": "pain matters but breathing comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Spinal cord injury 1: the first hours",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0151",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "After a tonic-clonic seizure, in which position is the client kept to prevent aspiration?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Flat on the back"
+    },
+    {
+     "key": "B",
+     "text": "Sitting up in a chair"
+    },
+    {
+     "key": "C",
+     "text": "On the side"
+    },
+    {
+     "key": "D",
+     "text": "Face down"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After a seizure the client is kept on the side to prevent aspiration, the airway is checked, and neuro checks are done.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying on the back lets secretions block the airway"
+    },
+    {
+     "key": "B",
+     "rationale": "a confused client may fall from a chair"
+    },
+    {
+     "key": "D",
+     "rationale": "face down is not the position described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1201",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0262",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 61, returns to the ward after a cerebral angiogram done through a catheter in the femoral artery. No closure device was used. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Help him walk to the toilet to void"
+    },
+    {
+     "key": "B",
+     "text": "Keep him off food and drink for the next day"
+    },
+    {
+     "key": "C",
+     "text": "Turn him on his side with his knees drawn up"
+    },
+    {
+     "key": "D",
+     "text": "Check the groin site and the pulses below it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After cerebral angiography the nurse checks the insertion site and the pulses distal to it, does neuro checks and keeps the client on bed rest for the first six hours.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bed rest is needed for the first six hours"
+    },
+    {
+     "key": "B",
+     "rationale": "fasting is ordered before the test, not after"
+    },
+    {
+     "key": "C",
+     "rationale": "this is the lumbar puncture position, a different test"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1140",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Tests of the brain and nerves: scans, lumbar puncture, brain-wave and nerve tests",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0280",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Kevin, 22, was seen at an emergency room in Iloilo with a mild concussion and is going home with his mother. Which discharge plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Return to games the next day once the headache is gone, since a concussion heals in a day"
+    },
+    {
+     "key": "B",
+     "text": "Rest, take the pain reliever as directed, and return at once for drowsiness, vomiting or unequal pupils"
+    },
+    {
+     "key": "C",
+     "text": "Let him sleep through the night with no one checking on him at all"
+    },
+    {
+     "key": "D",
+     "text": "Avoid any pain reliever, since medicine hides every sign of injury"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Mild concussion is treated with rest and pain relievers; it may take months to heal, and warning signs such as drowsiness, vomiting or unequal pupils need prompt return.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a concussion may take months to heal"
+    },
+    {
+     "key": "C",
+     "rationale": "families are taught to watch for warning signs"
+    },
+    {
+     "key": "D",
+     "rationale": "pain relievers are part of the usual treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1273, p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Head injury 1: concussion, bruising and bleeding inside the skull",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0339",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients wait in the emergency room of a Tacloban hospital after falls and minor injuries. Who needs the nurse's attention first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An 80-year-old who fell yesterday and is now newly confused"
+    },
+    {
+     "key": "B",
+     "text": "A 20-year-old with a concussion and a mild headache"
+    },
+    {
+     "key": "C",
+     "text": "A 35-year-old with a scalp cut that has stopped bleeding"
+    },
+    {
+     "key": "D",
+     "text": "A 15-year-old who wants to know when he may play again"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Subdural bleeding is common in older adults after a fall, and new confusion is a falling level of consciousness, so this client is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a mild headache is expected after a concussion"
+    },
+    {
+     "key": "C",
+     "rationale": "a scalp cut that has stopped bleeding is stable"
+    },
+    {
+     "key": "D",
+     "rationale": "a question can wait until urgent care is given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1272, p.1226",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Head injury 1: concussion, bruising and bleeding inside the skull",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0340",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Paolo, 17, is going home after a mild head injury, and his father will watch him tonight in Antique. What should the nurse teach the father?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him a strong sleeping pill so he rests well tonight"
+    },
+    {
+     "key": "B",
+     "text": "Bring him back at once if clear fluid drips from his nose or ears"
+    },
+    {
+     "key": "C",
+     "text": "Let him play basketball tomorrow if his head feels fine"
+    },
+    {
+     "key": "D",
+     "text": "There is no need to look at his eyes or check if he wakes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Warning signs after head injury, such as clear fluid from the nose or ears, unequal pupils or drowsiness, mean prompt return; sedatives can hide neurological changes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sedatives can hide changes in neurological signs"
+    },
+    {
+     "key": "C",
+     "rationale": "a concussion may take months to heal"
+    },
+    {
+     "key": "D",
+     "rationale": "pupil and waking checks find worsening early"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1272, p.1231",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Head injury 2: observation, nursing care and what to report",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0341",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Yap, 52, had a craniotomy to remove a brain tumour yesterday. Which finding should the nurse report to the surgeon?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pain at the incision eased by the ordered analgesic"
+    },
+    {
+     "key": "B",
+     "text": "A dry, intact dressing over the wound"
+    },
+    {
+     "key": "C",
+     "text": "New weakness of one arm and more drowsiness than this morning"
+    },
+    {
+     "key": "D",
+     "text": "A coma scale score of 15, the same as before surgery"
+    }
+   ],
+   "answer": "C",
+   "rationale": "After brain surgery, nurses assess with the coma scale and watch for rising skull pressure; new weakness and falling alertness are warning signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "eased incision pain is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "a dry, intact dressing is a good sign"
+    },
+    {
+     "key": "D",
+     "rationale": "an unchanged top score is reassuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.723",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1226",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Skull fracture and brain surgery care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0342",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Bacani, 40, has a head injury from a motorcycle crash. His coma scale score was 11 on admission. Which finding two days later best shows his care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His score has gone from 11 down to 12 and back to 11"
+    },
+    {
+     "key": "B",
+     "text": "One pupil is now larger than the other but he is calm"
+    },
+    {
+     "key": "C",
+     "text": "He sleeps more and is harder to wake than on admission"
+    },
+    {
+     "key": "D",
+     "text": "His score is now 15 and he answers questions correctly"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Higher coma scale scores mean less severe injury, with 15 the highest, so a rise to 15 with correct answers shows recovery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a score that goes back to 11 shows no gain"
+    },
+    {
+     "key": "B",
+     "rationale": "a new unequal pupil is a warning sign"
+    },
+    {
+     "key": "C",
+     "rationale": "harder to wake means a falling level of consciousness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.723",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Head injury 1: concussion, bruising and bleeding inside the skull",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0343",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dayrit, 30, has a cervical spinal cord injury and is on a ventilator. His blood pressure is low and his pulse is 48. The nurse is about to suction his airway. Which precaution is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Have atropine ready, as suctioning may slow his heart further"
+    },
+    {
+     "key": "B",
+     "text": "Give large fluid boluses until his blood pressure is normal"
+    },
+    {
+     "key": "C",
+     "text": "Give a sedative before every suctioning"
+    },
+    {
+     "key": "D",
+     "text": "Stop his vasopressor during the suctioning"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In neurogenic shock, suctioning can stimulate the vagus nerve and drop the heart rate further, so atropine is kept ready; the low blood pressure is from lost vessel tone, not lost volume.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fluids do not fix the low pressure and risk overload"
+    },
+    {
+     "key": "C",
+     "rationale": "sedation is not the precaution described"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping the vasopressor worsens his low pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1017, p.1014",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Spinal cord injury 1: the first hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0344",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santiago, 41, has tetraplegia and lives at home in Rizal. His wife calls the home-care nurse because he has a fever, a wet cough and fast breathing. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise a fever medicine and a call back in two days"
+    },
+    {
+     "key": "B",
+     "text": "Assess his breathing and oxygen level, then arrange urgent care"
+    },
+    {
+     "key": "C",
+     "text": "Tell his wife to give him more fluids by mouth"
+    },
+    {
+     "key": "D",
+     "text": "Turn him more often to protect his skin"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Breathing complications, mostly pneumonia, are the leading cause of death after spinal cord injury, so breathing is assessed and urgent care arranged first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting risks a life-threatening pneumonia"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids alone do not address the breathing problem"
+    },
+    {
+     "key": "D",
+     "rationale": "skin care matters but breathing comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Spinal cord injury 2: long-term care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0346",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the blood pressure low in neurogenic shock after a spinal cord injury?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The injury causes heavy blood loss from torn vessels"
+    },
+    {
+     "key": "B",
+     "text": "The heart beats too fast to fill"
+    },
+    {
+     "key": "C",
+     "text": "The body holds too much fluid"
+    },
+    {
+     "key": "D",
+     "text": "The blood vessels lose their tone and widen"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In neurogenic shock the sympathetic nerves can no longer keep vessel tone, so vessels widen and pressure drops even though blood volume is normal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "volume is normal; tone is lost"
+    },
+    {
+     "key": "B",
+     "rationale": "the heart rate is slow in this shock"
+    },
+    {
+     "key": "C",
+     "rationale": "fluid overload is a risk of treatment, not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1014",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Spinal cord injury 1: the first hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0353",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ventura, 37, suddenly stiffens, loses consciousness and then jerks all four limbs rhythmically. He bites his tongue and wets himself. It ends after three minutes. How should the nurse classify this seizure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An atonic seizure"
+    },
+    {
+     "key": "B",
+     "text": "A focal seizure"
+    },
+    {
+     "key": "C",
+     "text": "A tonic-clonic seizure"
+    },
+    {
+     "key": "D",
+     "text": "Status epilepticus"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A tonic-clonic seizure lasts about two to five minutes, starting with stiffening and then loss of consciousness with rhythmic jerking; tongue biting and incontinence may occur.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "atonic seizures are a sudden loss of tone for seconds"
+    },
+    {
+     "key": "B",
+     "rationale": "focal seizures stay in one area and may keep awareness"
+    },
+    {
+     "key": "D",
+     "rationale": "status epilepticus lasts more than five minutes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1192, p.1189",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0355",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A barangay nurse in Pangasinan wants to lower head injuries among young people in the town. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Promote helmets for motorcycle riders and seat belts in cars"
+    },
+    {
+     "key": "B",
+     "text": "Teach tricycle drivers how to give first aid for head wounds"
+    },
+    {
+     "key": "C",
+     "text": "Ask all adults to have a yearly head scan at the hospital"
+    },
+    {
+     "key": "D",
+     "text": "Teach families to give a pain reliever after any fall"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Helmets and seat belts greatly help prevent skull fractures and brain injury, so promoting them is the best prevention plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "first aid helps after injury but does not prevent it"
+    },
+    {
+     "key": "C",
+     "rationale": "routine head scans do not prevent injury"
+    },
+    {
+     "key": "D",
+     "rationale": "pain relief treats symptoms, not the injury's cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1273",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Head injury 1: concussion, bruising and bleeding inside the skull",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0356",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Abella, 36, has a head injury and is restless at night. His wife asks for something to make him sleep, and a sedative is ordered as needed. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the sedative at once so he does not pull at his lines"
+    },
+    {
+     "key": "B",
+     "text": "Check with the provider first, as sedatives can mask neuro changes"
+    },
+    {
+     "key": "C",
+     "text": "Give a double dose so he sleeps through the neuro checks"
+    },
+    {
+     "key": "D",
+     "text": "Give the sedative and skip the neuro checks while he sleeps"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Sedatives are used with caution after brain injury because they can mask neurological symptoms, and neuro checks must continue.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "giving it at once ignores the masking risk"
+    },
+    {
+     "key": "C",
+     "rationale": "a double dose deepens the masking risk"
+    },
+    {
+     "key": "D",
+     "rationale": "neuro checks continue whatever the sleep"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1231, p.1226",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Head injury 2: observation, nursing care and what to report",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0357",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 60, is stable on the second day after brain surgery. The nurse is planning which tasks to hand to the nursing aide. Which task is suitable?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Checking her coma scale score every two hours"
+    },
+    {
+     "key": "B",
+     "text": "Reading her pressure monitor and judging the value"
+    },
+    {
+     "key": "C",
+     "text": "Helping her brush her teeth and comb her hair"
+    },
+    {
+     "key": "D",
+     "text": "Changing and assessing the dressing on her head wound today"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hygiene help for a stable client may go to an aide; coma scale checks, pressure monitoring and wound assessment need nursing judgment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "coma scale checks are a nursing assessment"
+    },
+    {
+     "key": "B",
+     "rationale": "judging a monitor value needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "assessing a surgical wound is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.723",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Skull fracture and brain surgery care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0358",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Arman, 28, is brought to a district hospital in Quezon after falling from a tree. He says his neck hurts and his legs feel numb. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Help him sit up so that he can breathe more easily and rest"
+    },
+    {
+     "key": "B",
+     "text": "Ask him to turn his head to show where it hurts"
+    },
+    {
+     "key": "C",
+     "text": "Give him water since his lips are dry"
+    },
+    {
+     "key": "D",
+     "text": "Keep his head and neck still in line while checking his airway"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With a suspected spinal injury, the neck is kept still, as with a cervical collar, while the airway and breathing are assessed first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sitting up moves the injured spine"
+    },
+    {
+     "key": "B",
+     "rationale": "turning the head moves the injured spine"
+    },
+    {
+     "key": "C",
+     "rationale": "nothing is given until airway and injury are assessed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1017",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Spinal cord injury 1: the first hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0359",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Velasco, 29, has paraplegia and starts rehabilitation in Iloilo. His skin is intact on admission. What should the nurse plan next to protect his skin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Turn him every one to two hours"
+    },
+    {
+     "key": "B",
+     "text": "Turn him every four hours to let him sleep"
+    },
+    {
+     "key": "C",
+     "text": "Turn him only when he asks to be moved"
+    },
+    {
+     "key": "D",
+     "text": "Rub any red areas firmly after each turn"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Turning every one to two hours prevents pressure injuries in clients with paraplegia and tetraplegia, whose skin bears continuous pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "four hours is longer than the advised interval"
+    },
+    {
+     "key": "C",
+     "rationale": "he may not feel pressure to ask"
+    },
+    {
+     "key": "D",
+     "rationale": "firm rubbing is a popular but harmful habit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1271",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Spinal cord injury 2: long-term care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0695",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients arrive at a provincial emergency room in Samar after a jeepney crash. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with a cut lip and a sore jaw"
+    },
+    {
+     "key": "B",
+     "text": "A teenager with a mild headache who is talking clearly"
+    },
+    {
+     "key": "C",
+     "text": "A man with a swollen ankle who cannot bear weight"
+    },
+    {
+     "key": "D",
+     "text": "A man whose coma scale score has fallen from 14 to 9"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A falling coma scale score is a falling level of consciousness, the earliest sign of rising skull pressure, so this client is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a cut lip is not a danger to the brain"
+    },
+    {
+     "key": "B",
+     "rationale": "a mild headache with clear talk is stable"
+    },
+    {
+     "key": "C",
+     "rationale": "a swollen ankle is not life-threatening"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1226",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.723",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Head injury 2: observation, nursing care and what to report",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0696",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has taught Mr. Bello, 33, who has a skull fracture, about warning signs. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "If clear fluid runs from my nose, I will tell the nurse at once"
+    },
+    {
+     "key": "B",
+     "text": "I will blow my nose hard to clear out any fluid"
+    },
+    {
+     "key": "C",
+     "text": "Clear fluid from the ear is normal after a fracture"
+    },
+    {
+     "key": "D",
+     "text": "Helmets do not really protect against skull fractures"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Clear fluid from the nose or ears after a head injury is a warning sign to report, and helmets help prevent skull fractures.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the fluid is reported, not cleared away"
+    },
+    {
+     "key": "C",
+     "rationale": "clear fluid from the ear is a warning sign"
+    },
+    {
+     "key": "D",
+     "rationale": "helmets greatly help prevent skull fractures"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1272, p.1273",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Skull fracture and brain surgery care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0697",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lozada, 26, was admitted after a neck injury. His legs are limp with no reflexes, his blood pressure is 80/50, his pulse is 46, and his skin is warm and flushed. Which finding should the nurse report urgently?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Limp legs with no reflexes"
+    },
+    {
+     "key": "B",
+     "text": "Low blood pressure with a slow pulse"
+    },
+    {
+     "key": "C",
+     "text": "Pain and pressure in the back of his neck"
+    },
+    {
+     "key": "D",
+     "text": "Worry about whether he will walk again"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Low blood pressure with a slow pulse after spinal injury suggests neurogenic shock and needs urgent treatment; limp legs without reflexes fit spinal shock, which may pass.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "limp, reflex-free legs fit spinal shock"
+    },
+    {
+     "key": "C",
+     "rationale": "neck pain is expected with the injury"
+    },
+    {
+     "key": "D",
+     "rationale": "worry needs support but is not urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1014",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Spinal cord injury 1: the first hours",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0705",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 10-year-old at a school clinic in Iloilo suddenly goes limp for a few seconds, falls and scrapes her knee, then is confused for a short while. How should the nurse classify this seizure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A tonic-clonic seizure"
+    },
+    {
+     "key": "B",
+     "text": "An atonic seizure"
+    },
+    {
+     "key": "C",
+     "text": "A myoclonic seizure"
+    },
+    {
+     "key": "D",
+     "text": "Status epilepticus"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An atonic seizure is a sudden loss of muscle tone for a few seconds, often causing a fall, followed by confusion after the seizure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tonic-clonic seizures have stiffening and jerking"
+    },
+    {
+     "key": "C",
+     "rationale": "myoclonic seizures are brief jerks or stiffening"
+    },
+    {
+     "key": "D",
+     "rationale": "status epilepticus lasts more than five minutes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1192",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

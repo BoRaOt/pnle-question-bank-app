@@ -1,0 +1,1774 @@
+{
+ "subject": "NP4",
+ "tos_line": "NP4-A-B-2-2",
+ "questions": [
+  {
+   "id": "Q-NP4-0031",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 58, has high calcium from an overactive parathyroid. After checking her calcium level, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her calcium supplements with each meal"
+    },
+    {
+     "key": "B",
+     "text": "Track intake, output and bone pain"
+    },
+    {
+     "key": "C",
+     "text": "Restrict her to bed rest for several weeks"
+    },
+    {
+     "key": "D",
+     "text": "Stop all her fluids until calcium falls"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hyperparathyroid care includes monitoring calcium, intake and output, and watching for bone pain, fractures and GI symptoms.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "extra calcium worsens high calcium"
+    },
+    {
+     "key": "C",
+     "rationale": "long bed rest is not the care described"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids are not stopped"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.926",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Overactive parathyroid",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0037",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Diaz, 35, takes methimazole for Graves' disease and now has a sore throat and fever. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her a cold is unrelated to her medicine"
+    },
+    {
+     "key": "B",
+     "text": "Double her methimazole for two days"
+    },
+    {
+     "key": "C",
+     "text": "Stop all fluids until the fever ends"
+    },
+    {
+     "key": "D",
+     "text": "Report it as a possible low white count"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Antithyroid medicines can cause agranulocytosis, a dangerously low white cell count, so signs of infection are reported and blood tests checked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "infection signs may be a medicine effect"
+    },
+    {
+     "key": "B",
+     "rationale": "doubling does not treat infection"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids are not the issue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.925",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Overactive thyroid",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0039",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at an endocrine clinic in Davao reviews four clients. Which client most likely has too much growth hormone?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A child with short stature and slow growth"
+    },
+    {
+     "key": "B",
+     "text": "An adult whose hands, feet and facial bones have enlarged"
+    },
+    {
+     "key": "C",
+     "text": "An adult with weight loss and heat intolerance"
+    },
+    {
+     "key": "D",
+     "text": "An adult with a round face and thin limbs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Too much growth hormone in adults causes acromegaly, with overgrowth of the bones of the face, hands and feet.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "short stature suggests too little"
+    },
+    {
+     "key": "C",
+     "rationale": "weight loss and heat suggest overactive thyroid"
+    },
+    {
+     "key": "D",
+     "rationale": "round face and thin limbs suggest Cushing's"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.177",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.741",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much growth hormone",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0045",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 48, has primary hyperaldosteronism and takes spironolactone. Which result should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A blood pressure closer to target"
+    },
+    {
+     "key": "B",
+     "text": "A normal sodium level"
+    },
+    {
+     "key": "C",
+     "text": "Less leg cramping than before"
+    },
+    {
+     "key": "D",
+     "text": "A rising potassium level"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Because spironolactone keeps potassium in the body while it blocks aldosterone receptors, potassium is checked and a rise is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "better blood pressure is the aim"
+    },
+    {
+     "key": "B",
+     "rationale": "normal sodium is reassuring"
+    },
+    {
+     "key": "C",
+     "rationale": "fewer cramps show improvement"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much aldosterone, and the adrenaline-secreting tumour",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0134",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lopez, 62, has lung cancer and SIADH with low sodium. After checking his sodium level, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Encourage him to drink extra water"
+    },
+    {
+     "key": "B",
+     "text": "Restrict fluids as ordered and start seizure precautions"
+    },
+    {
+     "key": "C",
+     "text": "Give him a large salty meal"
+    },
+    {
+     "key": "D",
+     "text": "Stop monitoring his weight"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In SIADH, water is retained and sodium diluted; fluids are restricted, and seizure precautions are used because low sodium risks cerebral oedema and seizures.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "extra water worsens low sodium"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the treatment described"
+    },
+    {
+     "key": "D",
+     "rationale": "daily weights track fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.931, p.932",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much water-holding hormone",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0139",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 38, with Graves' disease, stopped his antithyroid medicine suddenly. He now has a high fever, a pulse of 150, agitation and confusion. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A simple viral infection"
+    },
+    {
+     "key": "B",
+     "text": "An anxiety attack"
+    },
+    {
+     "key": "C",
+     "text": "Possible thyroid storm, a medical emergency"
+    },
+    {
+     "key": "D",
+     "text": "Normal effects of stopping the medicine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Abruptly stopping antithyroid medicine can trigger thyroid storm, with fever, fast pulse, agitation and confusion; it is a medical emergency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the pattern fits thyroid storm"
+    },
+    {
+     "key": "B",
+     "rationale": "anxiety does not cause high fever and confusion"
+    },
+    {
+     "key": "D",
+     "rationale": "these are dangerous, not expected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.922",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Thyroid storm",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0140",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lopez, 60, has Cushing's syndrome with thin, fragile skin and weakness. Which task may the nurse hand to the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessing her skin for new injury"
+    },
+    {
+     "key": "B",
+     "text": "Teaching her about her steroid taper"
+    },
+    {
+     "key": "C",
+     "text": "Deciding whether her bruising needs a report"
+    },
+    {
+     "key": "D",
+     "text": "Helping her change position often in bed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Frequent position changes may go to an aide; skin assessment, teaching and judging findings need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "skin assessment is a nursing role"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching is a nursing role"
+    },
+    {
+     "key": "C",
+     "rationale": "judging needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.46, p.56",
+     "origin": "us_open"
+    },
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.937",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much cortisol",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0146",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a busy morning at a thyroid clinic in Benguet, several clients wait. Which one needs the nurse's attention before the others?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A client with a large goitre who now has trouble breathing"
+    },
+    {
+     "key": "B",
+     "text": "A client with a small goitre who uses iodised salt"
+    },
+    {
+     "key": "C",
+     "text": "A client asking about a biopsy result date"
+    },
+    {
+     "key": "D",
+     "text": "A client whose nodule was benign last year"
+    }
+   ],
+   "answer": "A",
+   "rationale": "An enlarging thyroid can press on the neck; new breathing difficulty is an airway concern and is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a small goitre with iodised salt is stable"
+    },
+    {
+     "key": "C",
+     "rationale": "a result question can wait"
+    },
+    {
+     "key": "D",
+     "rationale": "a known benign nodule is stable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.921",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.923",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Goitre and thyroid nodules",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0228",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can an overactive parathyroid cause kidney stones?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low calcium hardens the kidney tissue"
+    },
+    {
+     "key": "B",
+     "text": "Too little parathyroid hormone is made"
+    },
+    {
+     "key": "C",
+     "text": "Too much iodine is lost in the urine"
+    },
+    {
+     "key": "D",
+     "text": "Excess blood calcium settles in the kidneys"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Overactive parathyroid releases excess hormone, raising blood calcium, which causes kidney stones, bone pain and weakness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the problem is high calcium"
+    },
+    {
+     "key": "B",
+     "rationale": "hormone is in excess"
+    },
+    {
+     "key": "C",
+     "rationale": "iodine is a thyroid matter"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.948",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Overactive parathyroid",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0234",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Reyes, 40, attends a clinic in Batangas for Graves' disease. He has bulging, dry eyes. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rub his eyes when they feel dry"
+    },
+    {
+     "key": "B",
+     "text": "Use eye lubricant to protect the surface of the eyes"
+    },
+    {
+     "key": "C",
+     "text": "Sleep with a fan blowing on his face"
+    },
+    {
+     "key": "D",
+     "text": "Eye care is not needed"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hyperthyroid nursing care includes using an eye lubricant to keep the mucous membranes of the eyes intact.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rubbing can injure the eyes"
+    },
+    {
+     "key": "C",
+     "rationale": "air flow dries the eyes"
+    },
+    {
+     "key": "D",
+     "rationale": "eye protection is part of care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.925, p.922",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Overactive thyroid",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0236",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Garcia, 45, with acromegaly, notices his shoes and rings no longer fit. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him weight gain causes the change"
+    },
+    {
+     "key": "B",
+     "text": "Advise bigger shoes and no follow-up"
+    },
+    {
+     "key": "C",
+     "text": "Tell him it is normal ageing"
+    },
+    {
+     "key": "D",
+     "text": "Assess and record the bone changes"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Acromegaly enlarges the bones of the face, hands and feet; changes are assessed and recorded for the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bone overgrowth, not weight, is the cause"
+    },
+    {
+     "key": "B",
+     "rationale": "follow-up is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not normal ageing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.177",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much growth hormone",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0241",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 48, had a thyroidectomy yesterday. She reports tingling around her lips and her hand spasms when her blood pressure is taken. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low calcium from parathyroid injury"
+    },
+    {
+     "key": "B",
+     "text": "High calcium from overactive parathyroid"
+    },
+    {
+     "key": "C",
+     "text": "A normal effect of anaesthesia"
+    },
+    {
+     "key": "D",
+     "text": "Anxiety about the surgery"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Tingling and a positive Trousseau's sign after thyroidectomy suggest low calcium from injury to or removal of the parathyroid glands.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "high calcium causes weakness, not spasms"
+    },
+    {
+     "key": "C",
+     "rationale": "these are not anaesthesia effects"
+    },
+    {
+     "key": "D",
+     "rationale": "anxiety does not cause Trousseau's sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.926",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.923",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Thyroid surgery: the four dangers afterwards",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0242",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 50, awaits surgery for a pheochromocytoma. Her nurse is busy with an admission. What part of her care is right for the nursing aide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Deciding whether to give metoclopramide for nausea"
+    },
+    {
+     "key": "B",
+     "text": "Taking her vital signs and reporting them"
+    },
+    {
+     "key": "C",
+     "text": "Judging whether her blood pressure needs treatment"
+    },
+    {
+     "key": "D",
+     "text": "Teaching her about her medicines"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Taking and reporting vital signs may go to a trained aide; medicine and treatment decisions and teaching need the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "medicine decisions need judgment"
+    },
+    {
+     "key": "C",
+     "rationale": "judging pressure needs clinical reasoning"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is a nursing role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.56, p.46",
+     "origin": "us_open"
+    },
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.293",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much aldosterone, and the adrenaline-secreting tumour",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0243",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on an endocrine ward has four results to review. Which should be acted on first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A slightly high TSH in a stable client on levothyroxine"
+    },
+    {
+     "key": "B",
+     "text": "A normal calcium after parathyroid surgery"
+    },
+    {
+     "key": "C",
+     "text": "A high potassium in a client with Addison's disease"
+    },
+    {
+     "key": "D",
+     "text": "A normal glucose in a client on hydrocortisone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "High potassium in adrenal insufficiency needs urgent treatment and cardiac monitoring; the other results are stable.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a mild TSH change is adjusted routinely"
+    },
+    {
+     "key": "B",
+     "rationale": "normal calcium is reassuring"
+    },
+    {
+     "key": "D",
+     "rationale": "normal glucose is reassuring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.935",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading hormone and related laboratory results",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0247",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 45, had hyperthyroidism and finished treatment. Which finding best shows the treatment worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She still sweats and has a racing heart"
+    },
+    {
+     "key": "B",
+     "text": "She is losing more weight each week"
+    },
+    {
+     "key": "C",
+     "text": "Her heart rate, weight and heat tolerance are back to normal"
+    },
+    {
+     "key": "D",
+     "text": "Her eyes bulge more than before"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The primary outcome in thyroid disorders is symptom resolution and normal hormone levels; a normal heart rate, weight and heat tolerance show success.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ongoing sweating and racing heart show persistence"
+    },
+    {
+     "key": "B",
+     "rationale": "ongoing weight loss shows overactivity"
+    },
+    {
+     "key": "D",
+     "rationale": "worse eye signs show disease activity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.922, p.925",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too little or too much: how to think about any gland",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0576",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does an overactive thyroid cause weight loss and heat intolerance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The thyroid blocks food absorption"
+    },
+    {
+     "key": "B",
+     "text": "Too much hormone speeds up metabolism and heat production"
+    },
+    {
+     "key": "C",
+     "text": "The kidneys lose sugar in urine"
+    },
+    {
+     "key": "D",
+     "text": "The body makes too little cortisol"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hyperthyroidism increases the metabolic rate, causing weight loss, excess heat production, sweating and a faster heart rate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "absorption is not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "this describes diabetes"
+    },
+    {
+     "key": "D",
+     "rationale": "low cortisol is adrenal insufficiency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.922, p.920",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too little or too much: how to think about any gland",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0577",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Tan, 30, with hyperthyroidism, has a pulse of 118 and tremor. After checking vital signs, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her coffee to calm her"
+    },
+    {
+     "key": "B",
+     "text": "Wrap her in warm blankets"
+    },
+    {
+     "key": "C",
+     "text": "Give the ordered beta blocker and teach relaxation"
+    },
+    {
+     "key": "D",
+     "text": "Encourage heavy exercise to burn energy"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Beta blockers ease palpitations, fast heart rate and tremor, and hyperthyroid care includes relaxation techniques and monitoring.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "caffeine adds to fast heart rate"
+    },
+    {
+     "key": "B",
+     "rationale": "she already has excess heat"
+    },
+    {
+     "key": "D",
+     "rationale": "heavy exercise strains the heart"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.925",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Overactive thyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0578",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ramos, 42, recovering from thyroid storm, asks how to prevent another. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the medicine when she feels well"
+    },
+    {
+     "key": "B",
+     "text": "Avoid all blood tests"
+    },
+    {
+     "key": "C",
+     "text": "Take extra iodine supplements daily"
+    },
+    {
+     "key": "D",
+     "text": "Never stop her antithyroid medicine suddenly"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Thyroid storm can be triggered by abruptly stopping antithyroid medicine, infection or trauma; medicines are taken as prescribed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping suddenly can trigger a storm"
+    },
+    {
+     "key": "B",
+     "rationale": "blood tests guide treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "extra iodine is not the teaching"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.922",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Thyroid storm",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0580",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 45, is seen at a hospital in Cavite before radioiodine therapy for hyperthyroidism. Which medicine teaching is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She will never need any thyroid medicine again"
+    },
+    {
+     "key": "B",
+     "text": "Her thyroid may slow and need lifelong replacement"
+    },
+    {
+     "key": "C",
+     "text": "Radioiodine will make her thyroid more active"
+    },
+    {
+     "key": "D",
+     "text": "She can stop all follow-up blood tests"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Radioiodine shrinks the thyroid and slows it, often making it underactive, so thyroid hormone replacement may be needed over time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "replacement may be needed"
+    },
+    {
+     "key": "C",
+     "rationale": "radioiodine slows the thyroid"
+    },
+    {
+     "key": "D",
+     "rationale": "follow-up tests are needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.926",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Overactive thyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0583",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cruz, 62, with hyperparathyroidism, had a parathyroidectomy. Two days later he has tingling and cramps. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check for prolonged low calcium after surgery"
+    },
+    {
+     "key": "B",
+     "text": "Assume the high calcium has returned"
+    },
+    {
+     "key": "C",
+     "text": "Advise a low-calcium diet"
+    },
+    {
+     "key": "D",
+     "text": "Delay review until his next visit"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hungry bone syndrome is prolonged low calcium after surgery for hyperparathyroidism; tingling and cramps suggest low calcium needing assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "tingling suggests low, not high, calcium"
+    },
+    {
+     "key": "C",
+     "rationale": "low calcium needs calcium, not restriction"
+    },
+    {
+     "key": "D",
+     "rationale": "delay risks tetany"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.926",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.947",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Overactive parathyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0584",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does lack of iodine cause the thyroid to enlarge?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Iodine lack causes thyroid cancer"
+    },
+    {
+     "key": "B",
+     "text": "High TSH keeps stimulating the gland"
+    },
+    {
+     "key": "C",
+     "text": "Low TSH lets the gland swell up"
+    },
+    {
+     "key": "D",
+     "text": "The gland fills with blood"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Without iodine, T3 and T4 cannot be made, the feedback loop breaks, TSH rises and colloid accumulates, enlarging the thyroid.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "low iodine is a risk, but goitre is from stimulation"
+    },
+    {
+     "key": "C",
+     "rationale": "TSH is high, not low"
+    },
+    {
+     "key": "D",
+     "rationale": "the swelling is colloid, not blood"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.921",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Goitre and thyroid nodules",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0587",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 55, is admitted to a ward in Batangas with Cushing's syndrome from long-term prednisone. Which care plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Slow taper, fall and infection prevention, skin care"
+    },
+    {
+     "key": "B",
+     "text": "Stop all of the prednisone today and observe him"
+    },
+    {
+     "key": "C",
+     "text": "Encourage a high-salt diet"
+    },
+    {
+     "key": "D",
+     "text": "Let him walk alone to build strength"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Steroids causing Cushing's are tapered slowly to prevent adrenal crisis; care prevents falls, pressure injury and infection and uses a low-sodium diet.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stopping suddenly risks crisis"
+    },
+    {
+     "key": "C",
+     "rationale": "low sodium reduces fluid retention"
+    },
+    {
+     "key": "D",
+     "rationale": "falls are a risk with weakness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.938, p.937",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much cortisol",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0589",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 45, has a pheochromocytoma and nausea. A new order for metoclopramide appears. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it as ordered without question"
+    },
+    {
+     "key": "B",
+     "text": "Give double the dose for faster relief"
+    },
+    {
+     "key": "C",
+     "text": "Hold it and check with the provider"
+    },
+    {
+     "key": "D",
+     "text": "Give it together with dopamine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Metoclopramide is contraindicated in pheochromocytoma because it may cause a hypertensive crisis; dopamine is also contraindicated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is contraindicated in this tumour"
+    },
+    {
+     "key": "B",
+     "rationale": "doubling increases the danger"
+    },
+    {
+     "key": "D",
+     "rationale": "dopamine is also contraindicated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.293",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.672",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much aldosterone, and the adrenaline-secreting tumour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0592",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which medicine treats primary hyperaldosteronism by blocking aldosterone?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Furosemide"
+    },
+    {
+     "key": "B",
+     "text": "Spironolactone"
+    },
+    {
+     "key": "C",
+     "text": "Hydrocortisone"
+    },
+    {
+     "key": "D",
+     "text": "Levothyroxine"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Spironolactone keeps potassium in while competing with aldosterone at its receptors, and it is approved for treating primary hyperaldosteronism.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "furosemide is a loop diuretic"
+    },
+    {
+     "key": "C",
+     "rationale": "hydrocortisone replaces cortisol"
+    },
+    {
+     "key": "D",
+     "rationale": "levothyroxine replaces thyroid hormone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much aldosterone, and the adrenaline-secreting tumour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0594",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 58, with SIADH, is ordered a loop diuretic. Which safety check is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give extra water with each dose"
+    },
+    {
+     "key": "B",
+     "text": "Hold weights while on the diuretic"
+    },
+    {
+     "key": "C",
+     "text": "Give the diuretic only at bedtime"
+    },
+    {
+     "key": "D",
+     "text": "Monitor intake, output, daily weight and sodium"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In SIADH the nurse gives prescribed loop diuretics and monitors intake and output, daily weights and electrolytes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "extra water works against treatment"
+    },
+    {
+     "key": "B",
+     "rationale": "weights track fluid balance"
+    },
+    {
+     "key": "C",
+     "rationale": "timing follows the order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.931",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much water-holding hormone",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0595",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A 12-year-old in Samar is growing much taller than expected with large hands. The provider suspects too much growth hormone. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Measure and record his height and growth pattern"
+    },
+    {
+     "key": "B",
+     "text": "Start growth hormone injections"
+    },
+    {
+     "key": "C",
+     "text": "Tell the family tall height is always healthy"
+    },
+    {
+     "key": "D",
+     "text": "Advise a low-calcium diet"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Excess growth hormone in children causes gigantism, so accurate height and growth measurements support the provider's assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "he may have excess, not deficiency"
+    },
+    {
+     "key": "C",
+     "rationale": "excess growth may signal disease"
+    },
+    {
+     "key": "D",
+     "rationale": "diet is not the first step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.741",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much growth hormone",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0600",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 45, with Cushing's syndrome has a high fasting glucose. How should the nurse read this result?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She has type 1 diabetes"
+    },
+    {
+     "key": "B",
+     "text": "Her thyroid is underactive"
+    },
+    {
+     "key": "C",
+     "text": "The result is a lab error"
+    },
+    {
+     "key": "D",
+     "text": "Excess cortisol is raising her blood sugar"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Excess cortisol increases glucose production and insulin resistance, so fasting glucose may be elevated in Cushing's syndrome.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "type 1 is autoimmune beta-cell loss"
+    },
+    {
+     "key": "B",
+     "rationale": "thyroid is not the cause described"
+    },
+    {
+     "key": "C",
+     "rationale": "the result fits the condition"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.936, p.937",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Reading hormone and related laboratory results",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0603",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 50, is in thyroid storm. Antithyroid medicine and a cooling blanket are ordered. Which safety check is most important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the medicine only once he is cool"
+    },
+    {
+     "key": "B",
+     "text": "Stop his fluids to reduce sweating"
+    },
+    {
+     "key": "C",
+     "text": "Monitor his heart rate and rhythm closely"
+    },
+    {
+     "key": "D",
+     "text": "Give aspirin and wait for the fever to pass"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Thyroid storm is treated with antithyroid medicines and supportive care, with close cardiac monitoring because of tachycardia and heart failure risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "medicine is not delayed"
+    },
+    {
+     "key": "B",
+     "rationale": "fluids are needed"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.922, p.925",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Thyroid storm",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0605",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 65, has hyperparathyroidism and is not having surgery. She has bone pain. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assess for fractures and report the bone pain"
+    },
+    {
+     "key": "B",
+     "text": "Give her calcium supplements"
+    },
+    {
+     "key": "C",
+     "text": "Encourage heavy lifting to build bone"
+    },
+    {
+     "key": "D",
+     "text": "Ignore pain as part of ageing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hyperparathyroidism lowers bone density and can cause fractures; the nurse monitors for bone pain and fractures.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "extra calcium worsens high calcium"
+    },
+    {
+     "key": "C",
+     "rationale": "heavy lifting risks fracture"
+    },
+    {
+     "key": "D",
+     "rationale": "bone pain is a warning sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.926, p.923",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Overactive parathyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0607",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 52, has excessive thirst. Her provider is checking for Conn's syndrome. What should the nurse teach while tests are pending?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink as little as possible"
+    },
+    {
+     "key": "B",
+     "text": "Thirst is normal and needs no follow-up"
+    },
+    {
+     "key": "C",
+     "text": "Report new weakness or muscle cramps"
+    },
+    {
+     "key": "D",
+     "text": "Stop all her current medicines"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Excessive thirst can come from Conn's syndrome, diabetes or hyperparathyroidism; aldosterone excess is linked to low potassium, so weakness and cramps are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "limiting fluids risks dehydration"
+    },
+    {
+     "key": "B",
+     "rationale": "excess thirst needs assessment"
+    },
+    {
+     "key": "D",
+     "rationale": "medicines are not stopped without advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.909",
+     "origin": "us_open"
+    },
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much aldosterone, and the adrenaline-secreting tumour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0609",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does SIADH lower the blood sodium level?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Extra ADH makes the body hold water, diluting sodium"
+    },
+    {
+     "key": "B",
+     "text": "The kidneys lose far too much sodium in the urine"
+    },
+    {
+     "key": "C",
+     "text": "Too little ADH makes the body lose water"
+    },
+    {
+     "key": "D",
+     "text": "The client eats too little salt"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In SIADH, excess ADH prevents urine production and causes excess body water, diluting sodium (hyponatraemia).",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "salt loss is not the mechanism described"
+    },
+    {
+     "key": "C",
+     "rationale": "too little ADH is diabetes insipidus"
+    },
+    {
+     "key": "D",
+     "rationale": "diet is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.930",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much water-holding hormone",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0690",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Ramon, 75, is on a medical ward in Tacloban with SIADH. His sodium level keeps falling. What is the priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Preventing constipation"
+    },
+    {
+     "key": "B",
+     "text": "Teaching about a low-fat diet"
+    },
+    {
+     "key": "C",
+     "text": "Preventing seizures from brain swelling"
+    },
+    {
+     "key": "D",
+     "text": "Improving his sleep"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Low sodium in SIADH puts clients at risk of cerebral oedema and seizures, so seizure precautions and safety are the priority.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "constipation is less urgent"
+    },
+    {
+     "key": "B",
+     "rationale": "diet teaching is not the priority"
+    },
+    {
+     "key": "D",
+     "rationale": "sleep is less urgent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.931",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Too much water-holding hormone",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

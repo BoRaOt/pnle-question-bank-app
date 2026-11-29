@@ -1,0 +1,571 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-II-2",
+ "questions": [
+  {
+   "id": "Q-NP2-0072",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Over a year, a toddler's weight on the growth chart falls from above the 90th percentile to below the 50th. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A normal pattern because the weight is still at the middle"
+    },
+    {
+     "key": "B",
+     "text": "A good sign that the active toddler is slimming down and outgrowing his baby fat"
+    },
+    {
+     "key": "C",
+     "text": "An early sign that the toddler is overweight"
+    },
+    {
+     "key": "D",
+     "text": "A drop across two or more lines that needs a search for the cause"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Normal growth follows the same percentile line; crossing two or more lines, such as from above the 90th to below the 50th, is investigated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the trend matters, not the current position"
+    },
+    {
+     "key": "B",
+     "rationale": "a steep fall is not a healthy loss of fat"
+    },
+    {
+     "key": "C",
+     "rationale": "a fall in weight is the opposite of overweight"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1788",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Measuring growth: weight, length, head size and the growth chart",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0168",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother says her 3-year-old swallows the fluoride toothpaste when he brushes alone each night. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop using fluoride toothpaste until he is older"
+    },
+    {
+     "key": "B",
+     "text": "Use more paste so he brushes longer"
+    },
+    {
+     "key": "C",
+     "text": "Let him brush alone to build independence"
+    },
+    {
+     "key": "D",
+     "text": "Supervise brushing so he spits out the paste"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Children are supervised so they spit out fluoridated toothpaste instead of swallowing it, which can cause toxicity; brushing is still done twice daily.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluoride still protects the teeth"
+    },
+    {
+     "key": "B",
+     "rationale": "more paste raises the swallowing risk"
+    },
+    {
+     "key": "C",
+     "rationale": "he still needs supervision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1853",
+     "origin": "us_open"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.32",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Preventing disease in childhood: screening for vision, hearing, teeth and growth",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0171",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a postnatal home visit, the nurse checks four findings in a 5-day-old. Which needs referral first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yellow palms and soles"
+    },
+    {
+     "key": "B",
+     "text": "Breathing at 48 a minute"
+    },
+    {
+     "key": "C",
+     "text": "Sneezing now and then"
+    },
+    {
+     "key": "D",
+     "text": "Temperature of 37.0 °C"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Yellow palms and soles at any age is a newborn danger sign that needs referral; the other findings are normal.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "48 is within the normal rate"
+    },
+    {
+     "key": "C",
+     "rationale": "sneezing helps clear the airway"
+    },
+    {
+     "key": "D",
+     "rationale": "37.0 °C is not a fever"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Maternal and Newborn Care For…, 2022",
+     "page": "p.13",
+     "origin": "who"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1015",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The well-baby visit: what happens at each contact",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0174",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse in a rural health unit in Bohol has just taught a group of mothers about expanded newborn screening. Which statement by a mother shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The heel-prick test can safely wait until the baby's one-month check-up"
+    },
+    {
+     "key": "B",
+     "text": "If the sample was taken before 24 hours, it must be repeated"
+    },
+    {
+     "key": "C",
+     "text": "Only babies who look sick need the heel test"
+    },
+    {
+     "key": "D",
+     "text": "A baby who feeds well has nothing to find"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Expanded newborn screening is for all newborns, done right after 24 hours of life, with an urgent repeat if it was taken earlier.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delay defeats early detection"
+    },
+    {
+     "key": "C",
+     "rationale": "every newborn is screened"
+    },
+    {
+     "key": "D",
+     "rationale": "screened disorders are hidden in well-looking babies"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.88",
+     "origin": "philippine"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1051",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newborn screening and newborn hearing screening",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0274",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After three months of feeding counselling, Nurse Ella checks a child's growth chart again. Which finding shows the plan has worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The weight has jumped from the 50th to the 95th"
+    },
+    {
+     "key": "B",
+     "text": "The weight percentile is now well above the length"
+    },
+    {
+     "key": "C",
+     "text": "The weight points now follow one percentile line"
+    },
+    {
+     "key": "D",
+     "text": "The length is still at the 3rd percentile"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A normal growth rate means the child's points follow the same percentile line over time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a sharp rise across lines is a new concern"
+    },
+    {
+     "key": "B",
+     "rationale": "weight far above length suggests early obesity"
+    },
+    {
+     "key": "D",
+     "rationale": "length at the 3rd percentile still needs evaluation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1788",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Measuring growth: weight, length, head size and the growth chart",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0306",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A mother whose baby was not screened for hearing before discharge returns to the health centre. Which statement shows she understood the nurse's teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The hearing test should still be done within the first three months"
+    },
+    {
+     "key": "B",
+     "text": "The test can only be done once my baby starts to talk"
+    },
+    {
+     "key": "C",
+     "text": "Only babies with deaf parents need the hearing test"
+    },
+    {
+     "key": "D",
+     "text": "My baby jumps at loud noises, so no test is needed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Universal newborn hearing screening is for all newborns from 24 hours of age; if not done before discharge, it is done within the first three months.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "hearing is screened long before speech"
+    },
+    {
+     "key": "C",
+     "rationale": "screening is for all newborns"
+    },
+    {
+     "key": "D",
+     "rationale": "a startle does not rule out hearing loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.87",
+     "origin": "philippine"
+    },
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1020",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Newborn screening and newborn hearing screening",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0322",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to WHO, when should the first postnatal contact take place for a baby born at home?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Within 24 hours of birth"
+    },
+    {
+     "key": "B",
+     "text": "Between 48 and 72 hours"
+    },
+    {
+     "key": "C",
+     "text": "Between 7 and 14 days"
+    },
+    {
+     "key": "D",
+     "text": "During week six"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For a home birth the first postnatal contact is within 24 hours, followed by at least three more: 48 to 72 hours, 7 to 14 days and week six.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is the second contact"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the third contact"
+    },
+    {
+     "key": "D",
+     "rationale": "that is the last routine contact"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Maternal and Newborn Care For…, 2022",
+     "page": "p.15",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The well-baby visit: what happens at each contact",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0324",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the 7-to-14-day postnatal contact, the nurse examines the baby and finds him well. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell the mother no more visits are needed"
+    },
+    {
+     "key": "B",
+     "text": "Counsel on exclusive breastfeeding and the danger signs to watch for"
+    },
+    {
+     "key": "C",
+     "text": "Advise giving water between breastfeeds"
+    },
+    {
+     "key": "D",
+     "text": "Refer the baby to a paediatrician for a full review to be extra safe"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Each postnatal contact includes counselling and support for exclusive breastfeeding, and families are taught danger signs; a week-six contact still follows.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a week-six contact is still recommended"
+    },
+    {
+     "key": "C",
+     "rationale": "exclusive breastfeeding means no water"
+    },
+    {
+     "key": "D",
+     "rationale": "a well baby needs no referral"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Recommendations on Maternal and Newborn Care For…, 2022",
+     "page": "p.15",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "The well-baby visit: what happens at each contact",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0329",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A baby born at 34 weeks weighing 1.9 kg had expanded newborn screening at 30 hours. Which plan keeps the screening safe and complete?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Repeat the screen at once because it was too early"
+    },
+    {
+     "key": "B",
+     "text": "Skip a repeat because the first screen was on time"
+    },
+    {
+     "key": "C",
+     "text": "Arrange a routine repeat screen on the 28th day"
+    },
+    {
+     "key": "D",
+     "text": "Repeat the screen only if the first result is abnormal"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For preterm and low-birth-weight babies, a routine repeat screen is done on the 28th day even when the first screen was on time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the urgent repeat is for samples taken before 24 hours"
+    },
+    {
+     "key": "B",
+     "rationale": "small and early babies need a routine repeat"
+    },
+    {
+     "key": "D",
+     "rationale": "the repeat is routine, not result-driven"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.88",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Newborn screening and newborn hearing screening",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0348",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse joins the kindergarten vision screening at a public school in Davao. Which pupil should she refer for a full eye examination?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A 5-year-old who reads every line of the chart correctly with each eye in turn"
+    },
+    {
+     "key": "B",
+     "text": "A 5-year-old who tilts her head and shuts one eye to see the chart"
+    },
+    {
+     "key": "C",
+     "text": "A 6-year-old who has lost a lower baby tooth"
+    },
+    {
+     "key": "D",
+     "text": "A 5-year-old who is shy with the screener"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Head tilting, squinting and covering one eye are signs of a vision problem; early screening and treatment before age six can prevent vision loss.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a correct reading with each eye is a pass"
+    },
+    {
+     "key": "C",
+     "rationale": "losing baby teeth is normal at six"
+    },
+    {
+     "key": "D",
+     "rationale": "shyness does not affect vision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1858",
+     "origin": "us_open"
+    },
+    {
+     "name": "RA 11358, National Vision Screening Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Preventing disease in childhood: screening for vision, hearing, teeth and growth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-III-2-b",
+ "questions": [
+  {
+   "id": "Q-NP2-0024",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-b",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy is planning an FP counselling session at a rural health unit. Which plan fits the Philippine standard of informed choice?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Recommend one method and offer the client a gift for choosing it"
+    },
+    {
+     "key": "B",
+     "text": "Choose the method for the client based on her age and number of children"
+    },
+    {
+     "key": "C",
+     "text": "Give accurate information on a range of methods and let her decide freely"
+    },
+    {
+     "key": "D",
+     "text": "Discuss only the method the nurse prefers and has used herself"
+    }
+   ],
+   "answer": "C",
+   "rationale": "DOH defines Informed Choice and Voluntarism as clients freely deciding based on accurate and complete information on a broad range of modern FP methods, without inducements or coercion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "inducements are not allowed"
+    },
+    {
+     "key": "B",
+     "rationale": "the client decides"
+    },
+    {
+     "key": "D",
+     "rationale": "a range of methods is discussed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.26",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Family planning: informed choice and how to counsel",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0119",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A client asks what MEC Category 4 means for a method. The nurse has explained the purpose of the MEC. What should she teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The method is not to be used"
+    },
+    {
+     "key": "B",
+     "text": "The method can be used in any case"
+    },
+    {
+     "key": "C",
+     "text": "The method is generally fine to use"
+    },
+    {
+     "key": "D",
+     "text": "The method is fine with no follow-up"
+    }
+   ],
+   "answer": "A",
+   "rationale": "MEC Category 1: use in any circumstances; 2: generally use; 3: not usually recommended unless no other method; 4: method must not be used.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is Category 1"
+    },
+    {
+     "key": "C",
+     "rationale": "that is Category 2"
+    },
+    {
+     "key": "D",
+     "rationale": "follow-up is not the meaning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.47",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Who can use which method? Medical eligibility in plain words",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0637",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A client chose an IUD after counselling. The nurse has answered her questions. What should the nurse do next before the insertion?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Insert it without any signature"
+    },
+    {
+     "key": "B",
+     "text": "Get her written informed consent"
+    },
+    {
+     "key": "C",
+     "text": "Ask her husband to choose for her"
+    },
+    {
+     "key": "D",
+     "text": "Give her a reward for choosing the IUD"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Informed consent is a written voluntary decision accepting a method such as sterilization, IUD or implant before the procedure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "consent is written"
+    },
+    {
+     "key": "C",
+     "rationale": "the client decides"
+    },
+    {
+     "key": "D",
+     "rationale": "inducements are not allowed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.27",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Family planning: informed choice and how to counsel",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0638",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A breastfeeding mother, 3 weeks after birth, asks to start combined pills. How should the nurse classify this request?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fully eligible with no limits at all"
+    },
+    {
+     "key": "B",
+     "text": "Eligible now because she is breastfeeding"
+    },
+    {
+     "key": "C",
+     "text": "Eligible if she takes the pills only at night"
+    },
+    {
+     "key": "D",
+     "text": "Not eligible now, as MEC Category 4 applies"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Breastfeeding women less than 6 weeks postpartum should not use combined hormonal contraceptives (MEC Category 4).",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she is not fully eligible"
+    },
+    {
+     "key": "B",
+     "rationale": "breastfeeding is the limit"
+    },
+    {
+     "key": "C",
+     "rationale": "timing of pills does not change it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical Eligibility Criteria for Contraceptive Use, Fifth…, WHO, 2015",
+     "page": "p.13",
+     "origin": "who"
+    }
+   ],
+   "lesson_title": "Who can use which method? Medical eligibility in plain words",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0640",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A rural health unit has a midwife and a trained barangay health worker. Which FP task can the nurse give to the BHW?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Inserting an implant"
+    },
+    {
+     "key": "B",
+     "text": "Giving a DMPA injection"
+    },
+    {
+     "key": "C",
+     "text": "Screening a new client for eligibility"
+    },
+    {
+     "key": "D",
+     "text": "Resupplying pills to a current user"
+    }
+   ],
+   "answer": "D",
+   "rationale": "At barangay level, BHWs are only authorized to resupply pills or condoms, follow up clients and do IEC; procedures and screening need trained providers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "implants need a trained provider"
+    },
+    {
+     "key": "B",
+     "rationale": "injections need a trained provider"
+    },
+    {
+     "key": "C",
+     "rationale": "screening needs clinical reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.31",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Family planning: informed choice and how to counsel",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0650",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are progestin-only methods often chosen by breastfeeding mothers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They raise milk supply greatly"
+    },
+    {
+     "key": "B",
+     "text": "They protect against STIs"
+    },
+    {
+     "key": "C",
+     "text": "They do not reduce milk production"
+    },
+    {
+     "key": "D",
+     "text": "They need no follow-up at all"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Progestin-only pills are safe for breastfeeding women and babies and do not affect milk production.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they do not raise supply"
+    },
+    {
+     "key": "B",
+     "rationale": "they do not prevent STIs"
+    },
+    {
+     "key": "D",
+     "rationale": "follow-up is still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.94",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Family planning after childbirth and while breastfeeding",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0658",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do providers use the WHO Medical Eligibility Criteria?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To refuse methods to women over the age of 30"
+    },
+    {
+     "key": "B",
+     "text": "To choose the best method for each client herself"
+    },
+    {
+     "key": "C",
+     "text": "To match methods safely to each client's health"
+    },
+    {
+     "key": "D",
+     "text": "To decide which clients must pay for their method"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The MEC screens clients by evidence, reduces medical barriers, addresses misconceptions, improves access and promotes safe use.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "age alone is not a barrier"
+    },
+    {
+     "key": "B",
+     "rationale": "the client chooses"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not about payment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.47",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_title": "Who can use which method? Medical eligibility in plain words",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,1248 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-B-I-1",
+ "questions": [
+  {
+   "id": "Q-NP5-0081",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In basic communication, what does the receiver send back to the sender?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A channel"
+    },
+    {
+     "key": "B",
+     "text": "Noise"
+    },
+    {
+     "key": "C",
+     "text": "Feedback"
+    },
+    {
+     "key": "D",
+     "text": "The original message"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Effective communication needs a sender, a clear message and a receiver who decodes it; the receiver then gives feedback to the sender in response.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the channel is the medium"
+    },
+    {
+     "key": "B",
+     "rationale": "noise is interference"
+    },
+    {
+     "key": "D",
+     "rationale": "the message comes from the sender"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.54",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The components of therapeutic communication",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0082",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Celso, 48, has been on the medical ward for a week. He quietly tells the nurse he sometimes thinks his family would be better off without him. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Are you thinking of ending your life?\""
+    },
+    {
+     "key": "B",
+     "text": "\"You'll feel better tomorrow.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Let's talk about something happier.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Don't say that; your family loves you.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "Asking directly about suicide does not plant the idea; assessment includes asking about suicidal thoughts, a plan and intent.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is false reassurance"
+    },
+    {
+     "key": "C",
+     "rationale": "changes the subject"
+    },
+    {
+     "key": "D",
+     "rationale": "blocks his feelings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.23, p.24",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 1: the anxious, the sad and the suicidal person",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0083",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Loy, 59, is being seen at a barangay health station. He sighs and tells Nurse Remy he is just tired of everything. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Why are you tired?\""
+    },
+    {
+     "key": "B",
+     "text": "\"Can you give me an example?\""
+    },
+    {
+     "key": "C",
+     "text": "\"We all get tired sometimes.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Get some rest and you'll feel better.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clarification asks the client to define further what they mean when a statement is vague, helping the nurse understand and the client process ideas.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is why question"
+    },
+    {
+     "key": "C",
+     "rationale": "this is generalising"
+    },
+    {
+     "key": "D",
+     "rationale": "advice and reassurance"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.42",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Therapeutic techniques 2: clarifying, focusing, presenting reality, summarising",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0085",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy said to an angry client, \"I understand your frustration. How can we fix this together?\" The client then sat down and talked. How should her response be evaluated?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Effective: empathy and shared problem-solving defused the tension"
+    },
+    {
+     "key": "B",
+     "text": "Effective only because he was tired"
+    },
+    {
+     "key": "C",
+     "text": "Ineffective: she should have argued her point"
+    },
+    {
+     "key": "D",
+     "text": "Ineffective: she should have called security first"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Early crisis strategies include empathetic words and a shared problem-solving approach; the client sitting and talking shows the approach worked.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "outcome followed her approach"
+    },
+    {
+     "key": "C",
+     "rationale": "this is arguing escalates"
+    },
+    {
+     "key": "D",
+     "rationale": "he was not out of control"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.71",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 2: the angry, the suspicious and the over-active person",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0181",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which response is an example of false reassurance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Everything will be all right; don't worry.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Tell me more about your worry.\""
+    },
+    {
+     "key": "C",
+     "text": "\"What would help you right now?\""
+    },
+    {
+     "key": "D",
+     "text": "\"You seem worried today.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "False reassurance offers false hope that everything will be all right and can discourage the client from expressing feelings.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is exploring"
+    },
+    {
+     "key": "C",
+     "rationale": "this is open question"
+    },
+    {
+     "key": "D",
+     "rationale": "this is making observations"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.46",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blocks 1: false reassurance, advice, approval, changing the subject",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0183",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolita, 40, looks frightened and keeps glancing at the corner. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Is it a ghost?\""
+    },
+    {
+     "key": "B",
+     "text": "\"There's nothing in the corner.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Are you seeing or hearing something?\""
+    },
+    {
+     "key": "D",
+     "text": "\"Ignore it and it will go away.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Encouraging descriptions of perceptions, gently and without judgement, lets the client explain what they perceive and lets the nurse check for harmful commands.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is suggests content"
+    },
+    {
+     "key": "B",
+     "rationale": "denies her experience"
+    },
+    {
+     "key": "D",
+     "rationale": "this is advice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.44",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 3: the person with false beliefs, voices or confusion",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0184",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The charge nurse on a psychiatric ward listens as four nurses talk with clients. Which nurse's response should she correct first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nurse Cel: \"I noticed you ate breakfast.\""
+    },
+    {
+     "key": "B",
+     "text": "Nurse Ben: \"You seem upset. Tell me more.\""
+    },
+    {
+     "key": "C",
+     "text": "Nurse Dan: \"What happened before you got angry?\""
+    },
+    {
+     "key": "D",
+     "text": "Nurse Ana: \"Why did you hit your roommate?\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Why questions can be heard as accusations and make clients defensive; the nurse rephrases to avoid the word \"why.\"",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is giving recognition"
+    },
+    {
+     "key": "B",
+     "rationale": "this is therapeutic"
+    },
+    {
+     "key": "C",
+     "rationale": "this is exploring"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.46",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blocks 2: asking 'why', defending, belittling, probing",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0185",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana taught a student about silence as a technique. Which statement by the student shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Silence gives the client time to think.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I should fill every pause with advice.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Silence is used only with angry clients.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Silence means I have nothing to say.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "Silence gives the client quiet time to reflect, while the nurse nods or uses other nonverbal signs to show that they are listening.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "advice blocks the client"
+    },
+    {
+     "key": "C",
+     "rationale": "it is used broadly"
+    },
+    {
+     "key": "D",
+     "rationale": "silence is purposeful"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.43",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Therapeutic techniques 1: listening, silence, broad openings, reflecting",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0281",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the SOLER technique help the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give medicines safely"
+    },
+    {
+     "key": "B",
+     "text": "Show attentive listening through body posture"
+    },
+    {
+     "key": "C",
+     "text": "Write accurate nursing notes"
+    },
+    {
+     "key": "D",
+     "text": "Assess suicide risk"
+    }
+   ],
+   "answer": "B",
+   "rationale": "SOLER is a mnemonic for good nonverbal communication: sit squarely, open posture, lean toward the client, eye contact and a relaxed posture.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not a medicine check"
+    },
+    {
+     "key": "C",
+     "rationale": "it is about nonverbal behaviour"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a listening technique"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.40",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The components of therapeutic communication",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0282",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lito, 19, is admitted after failing his board exam. He tells Nurse Ana he does not see the point of living anymore. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Do you have a plan to hurt yourself?\""
+    },
+    {
+     "key": "B",
+     "text": "\"I'll come back when you feel better.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Have you talked to your parents?\""
+    },
+    {
+     "key": "D",
+     "text": "\"You have so much to live for.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "When suicidal thoughts are expressed, the nurse assesses ideation, plan and intent; asking directly is safe and guides safety measures.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "leaves him alone"
+    },
+    {
+     "key": "C",
+     "rationale": "this is shifts focus"
+    },
+    {
+     "key": "D",
+     "rationale": "arguing with his feeling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.24",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 1: the anxious, the sad and the suicidal person",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0283",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ditas, 25, is newly admitted with psychosis. She points to the bare wall and says snakes are crawling there. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"What colour are the snakes?\""
+    },
+    {
+     "key": "B",
+     "text": "\"Yes, I see them too.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I don't see snakes, but you seem scared.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Don't be silly, there's nothing there.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Presenting reality restructures distorted perceptions with valid information, while acknowledging the client's feelings; the perception feels very real to her.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this focuses on the content"
+    },
+    {
+     "key": "B",
+     "rationale": "agreeing supports the false perception"
+    },
+    {
+     "key": "D",
+     "rationale": "this is belittling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.43",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Therapeutic techniques 2: clarifying, focusing, presenting reality, summarising",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0285",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joel spoke to a manic client who was shouting by setting a limit: \"Please sit down. I will call for help if you can't calm down.\" The client sat. How should this be evaluated?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ineffective: he should have used restraint"
+    },
+    {
+     "key": "B",
+     "text": "Ineffective: limits always anger clients"
+    },
+    {
+     "key": "C",
+     "text": "Effective: the limit guided him"
+    },
+    {
+     "key": "D",
+     "text": "Effective because it was a threat"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Limit-setting describes the desired behaviour and differs from making threats; it helps de-escalate and defuse tension.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "restraint was not needed"
+    },
+    {
+     "key": "B",
+     "rationale": "this is limits de-escalate"
+    },
+    {
+     "key": "D",
+     "rationale": "it was limit-setting, not a threat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 2: the angry, the suspicious and the over-active person",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0502",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Andoy, 66, says, \"Nobody visits me anymore.\" Nurse Rita sits facing him with an open posture. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Your family is probably busy.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I'm sure they'll come soon.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Let's play bingo instead.\""
+    },
+    {
+     "key": "D",
+     "text": "\"You're feeling alone. Tell me more.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Active listening includes verifying understanding by restating, and open-ended leads such as \"tell me more\" encourage the client to continue.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this excuses and stops talk"
+    },
+    {
+     "key": "B",
+     "rationale": "this is false reassurance"
+    },
+    {
+     "key": "C",
+     "rationale": "changing the subject"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.40",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The components of therapeutic communication",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0506",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a busy ward, the clinical instructor watches four nurses start conversations with clients. Which nurse is using the best opening technique?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nurse Ana: \"Why did you stop eating?\""
+    },
+    {
+     "key": "B",
+     "text": "Nurse Dino: \"You should join the group today.\""
+    },
+    {
+     "key": "C",
+     "text": "Nurse Cel: \"What would you like to talk about today?\""
+    },
+    {
+     "key": "D",
+     "text": "Nurse Ben: \"Are you feeling better?\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Broad openings and open-ended questions let clients direct the conversation; yes/no questions are a common barrier to therapeutic communication.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is why question"
+    },
+    {
+     "key": "B",
+     "rationale": "this is advice"
+    },
+    {
+     "key": "D",
+     "rationale": "this is yes/no question"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.43, p.47",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Therapeutic techniques 1: listening, silence, broad openings, reflecting",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0507",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Rio taught a student nurse about summarising at a hospital in Cavite. Which statement by the student shows understanding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I sum up and check I got it right.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I should never check my summary with the client.\""
+    },
+    {
+     "key": "C",
+     "text": "\"I summarise only at the start of a talk.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Summarising means giving my opinion.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "Summarising shows active listening and lets the nurse verify information; ending with a question like \"does that sound correct?\" lets the client correct it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "checking is part of it"
+    },
+    {
+     "key": "C",
+     "rationale": "it is used to close"
+    },
+    {
+     "key": "D",
+     "rationale": "it repeats the client's points"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.45",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Therapeutic techniques 2: clarifying, focusing, presenting reality, summarising",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0509",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mara, 48, is waiting for her biopsy results at a clinic in Iloilo. She asks the nurse what will happen if it is cancer. Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Let's talk about your diet instead.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Not knowing must be hard. What worries you most?\""
+    },
+    {
+     "key": "C",
+     "text": "\"I'm sure it's nothing serious.\""
+    },
+    {
+     "key": "D",
+     "text": "\"If I were you, I wouldn't think about it.\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "When a client is distressed, false reassurance discourages expression of feelings; acknowledging the difficulty and asking how to help is therapeutic.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "changing the subject"
+    },
+    {
+     "key": "C",
+     "rationale": "this is false reassurance"
+    },
+    {
+     "key": "D",
+     "rationale": "this is personal opinion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.46",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blocks 1: false reassurance, advice, approval, changing the subject",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0510",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which response is an example of belittling a client's feelings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I hear what you're saying.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Tell me what happened.\""
+    },
+    {
+     "key": "C",
+     "text": "\"That sounds very upsetting.\""
+    },
+    {
+     "key": "D",
+     "text": "\"You're overreacting; it's only a small thing.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nontherapeutic responses block communication; minimising or dismissing feelings, like judgemental or aggressive responses, discourages the client from sharing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is acceptance"
+    },
+    {
+     "key": "B",
+     "rationale": "this is exploring"
+    },
+    {
+     "key": "C",
+     "rationale": "this is acknowledges feelings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.45",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blocks 2: asking 'why', defending, belittling, probing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0511",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Ester, 72, is being treated for depression on a medical ward. While packing, she tells the nurse she won't need her things where she is going. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Help her pack her things for her trip"
+    },
+    {
+     "key": "B",
+     "text": "Tell her not to talk that way"
+    },
+    {
+     "key": "C",
+     "text": "Ask directly whether she plans to end her life"
+    },
+    {
+     "key": "D",
+     "text": "Note it and check again next week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Statements suggesting death are warning signs; the nurse asks directly about suicide, since asking does not plant the idea, and then assesses plan and intent.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "misses the warning"
+    },
+    {
+     "key": "B",
+     "rationale": "this is blocks disclosure"
+    },
+    {
+     "key": "D",
+     "rationale": "risk needs action now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.515",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 1: the anxious, the sad and the suicidal person",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0512",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Leo first advised Aling Ruth to put her mother in a home. After feedback, he told her they could look at the options for her mother's care together. How should his change be evaluated?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ineffective, since advice saves time"
+    },
+    {
+     "key": "B",
+     "text": "Ineffective, since nurses must decide for families"
+    },
+    {
+     "key": "C",
+     "text": "Effective only if she agrees with him"
+    },
+    {
+     "key": "D",
+     "text": "Effective, since the client now leads the decision"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Personal opinions take the decision away from the client; the client must do the problem-solving, so exploring options is better.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "advice takes away decision-making"
+    },
+    {
+     "key": "B",
+     "rationale": "problem-solving is the client's"
+    },
+    {
+     "key": "C",
+     "rationale": "agreement is not the goal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.46",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blocks 1: false reassurance, advice, approval, changing the subject",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0513",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Gemma, 30, in a manic state, talks fast and interrupts others in the lounge. Which response by the nurse is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Gemma, let's walk to a quieter room.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Tell the group all your ideas.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Why can't you be quiet?\""
+    },
+    {
+     "key": "D",
+     "text": "\"Stop talking; you're annoying everyone.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "In mania, the nurse manages the milieu by reducing stimuli and noise and offers structured one-to-one activity.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is adds stimulation"
+    },
+    {
+     "key": "C",
+     "rationale": "why and belittling"
+    },
+    {
+     "key": "D",
+     "rationale": "this is aggressive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.204",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 2: the angry, the suspicious and the over-active person",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0514",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Tasio, 84, with delirium, asks, \"Where am I? Is this my house?\" Which response is most therapeutic?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Yes, this is your house.\""
+    },
+    {
+     "key": "B",
+     "text": "\"You're in the hospital, Lolo. I'm Ana.\""
+    },
+    {
+     "key": "C",
+     "text": "\"You know where you are.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Why don't you remember?\""
+    }
+   ],
+   "answer": "B",
+   "rationale": "For delirium, nurses help reorient the client with clear information, clocks and calendars in view and family presence.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is false information"
+    },
+    {
+     "key": "C",
+     "rationale": "this is dismissive"
+    },
+    {
+     "key": "D",
+     "rationale": "this is why question"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Best responses 3: the person with false beliefs, voices or confusion",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0524",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which type of listening includes checking back with the speaker that the message was understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Active listening"
+    },
+    {
+     "key": "B",
+     "text": "Selective listening"
+    },
+    {
+     "key": "C",
+     "text": "Competitive listening"
+    },
+    {
+     "key": "D",
+     "text": "Passive listening"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In active listening we show interest verbally and nonverbally and verify our understanding; this feedback step is the main difference from passive listening.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is not one of the types described"
+    },
+    {
+     "key": "C",
+     "rationale": "it focuses on one's own view"
+    },
+    {
+     "key": "D",
+     "rationale": "it assumes understanding without checking"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.40",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "The components of therapeutic communication",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0833",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bong, 31, tells Nurse Liza his wife has left him. Liza tells him they should not talk about that now because it is time for his walk. What would be a more therapeutic response?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"There are other fish in the sea.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I'm so sorry; I'd be devastated too.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Why did she leave you?\""
+    },
+    {
+     "key": "D",
+     "text": "\"That must hurt. Let's talk after your walk.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Changing the subject shows lack of empathy and blocks communication; the nurse acknowledges the concern and makes time to return to it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is minimises"
+    },
+    {
+     "key": "B",
+     "rationale": "sympathy centres the nurse"
+    },
+    {
+     "key": "C",
+     "rationale": "this is why question"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.46",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_title": "Blocks 1: false reassurance, advice, approval, changing the subject",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}
