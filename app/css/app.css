@@ -146,7 +146,9 @@ button.link { border: none; background: none; padding: 0.25rem; min-height: 44px
   flex: none; display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem;
   border-radius: 50%; border: 2px solid var(--accent); color: var(--accent); font-weight: 700;
 }
-.option .mark { margin-left: auto; font-weight: 700; flex: none; padding-left: 0.5rem; }
+.option { flex-wrap: wrap; }
+.option .otext { flex: 1 1 0; min-width: 0; }
+.option .mark { flex: 1 0 100%; font-weight: 700; padding-left: 2.4rem; }
 .option[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
 .option[aria-pressed="true"] .key { background: var(--accent); color: var(--accent-text); }
 .option.is-right { border-color: var(--right); background: var(--right-bg); }

@@ -6,7 +6,7 @@ practice questions.
 - **Not official.** Not made by, endorsed by or affiliated with the Professional Regulation Commission (PRC) or its
   Board of Nursing. See [docs/NOT-OFFICIAL.md](docs/NOT-OFFICIAL.md).
 - **Free.** Shared by link only. Not sold, no ads, no accounts, no tracking. Progress stays on the learner's device.
-- **Original practice questions.** None is a real exam item. Each question names its sources. The full list of
+- **Original practice questions.** None is taken from a licensure examination. Each question names its sources. The full list of
   sources and licences is in [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md).
 - **Works offline** once opened, and can be installed on a phone like an app.
 

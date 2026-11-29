@@ -140,7 +140,9 @@ function render(main) {
   main.append(pace);
 
   const heading = h('h1', { class: 'stem', id: 'stem', tabindex: '-1', text: q.stem });
-  main.append(pictureBlock(q), heading);
+  const pic = pictureBlock(q);
+  if (pic) main.append(pic);
+  main.append(heading);
 
   const showResult = s.instant && it.revealed;
   const list = h('ul', { class: 'options', role: 'list', 'aria-label': 'Options' });
@@ -152,7 +154,7 @@ function render(main) {
       'aria-pressed': String(isPicked),
       'data-key': o.key,
       disabled: showResult,
-    }, h('span', { class: 'key', 'aria-hidden': 'true', text: o.key }), h('span', { class: 'sr-only', text: `Option ${o.key}: ` }), h('span', { text: o.text }));
+    }, h('span', { class: 'key', 'aria-hidden': 'true', text: o.key }), h('span', { class: 'sr-only', text: `Option ${o.key}: ` }), h('span', { class: 'otext', text: o.text }));
     if (showResult) {
       if (o.origKey === q.answer) {
         btn.classList.add('is-right');
@@ -192,7 +194,7 @@ function render(main) {
     actions.append(
       h('button', { type: 'button', class: 'primary grow', id: 'next', onclick: () => next(main) }, last ? 'See results' : 'Next question'),
       flagBtn,
-      last ? null : h('button', { type: 'button', onclick: () => finish() }, 'End'));
+      last ? '' : h('button', { type: 'button', onclick: () => finish() }, 'End'));
     main.append(actions);
   } else {
     // Exam style: answers are shown at the end.

@@ -88,7 +88,8 @@ export function feedbackBlock(q, shown, chosen, { elaborate = true } = {}) {
       h('ul', {}, others.map((o) => h('li', {}, h('strong', { text: `${o.key}. ${o.text}: ` }), cap(why(o.origKey) || 'No reason is given.'))))));
   }
 
-  box.append(sourcesBlock(q));
+  const src = sourcesBlock(q);
+  if (src) box.append(src);
   if (q.lesson_title) box.append(h('p', {}, h('strong', { text: 'Topic: ' }), String(q.lesson_title)));
   const lesson = lessonFor(q);
   if (lesson) box.append(lesson);

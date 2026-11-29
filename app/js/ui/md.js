@@ -7,6 +7,11 @@ import { h } from './dom.js';
 
 const URL_RE = /\bhttps?:\/\/[^\s<>()]+[^\s<>().,;:]/g;
 
+// Every web address the reader would turn into a link.
+export function findUrls(text) {
+  return [...String(text || '').matchAll(URL_RE)].map((m) => m[0]);
+}
+
 function inline(text) {
   const out = [];
   const parts = String(text).split(/(\*\*[^*]+\*\*)/g);
