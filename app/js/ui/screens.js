@@ -192,17 +192,18 @@ export function drillScreen(main, s, line) {
   }
   const stats = lineStats(app.progress, s);
   const list = h('ul', { class: 'list-plain' });
-  let lastParent = null;
+  let lastHead = null;
+  const level = (x) => (app.tos.byId.get(x) || {}).level;
   for (const id of app.tos.linesOf(s)) {
     const l = app.tos.byId.get(id);
     const pathIds = app.tos.path(id);
-    const topic = pathIds.length > 3 ? pathIds[pathIds.length - 2] : null;
-    if (topic && topic !== lastParent && topic !== id) {
-      list.append(h('li', {}, h('h2', { class: 'small', text: app.tos.name(topic) })));
-    }
-    lastParent = topic;
+    const head = [...pathIds].reverse().find((x) => x !== id && level(x) === 'topic')
+      || [...pathIds].reverse().find((x) => x !== id && level(x) === 'part') || null;
+    if (head && head !== lastHead) list.append(h('li', {}, h('h2', { class: 'small', text: app.tos.name(head) })));
+    lastHead = head;
+    const parent = l.parent && l.parent !== head && !['subject', 'part', 'topic'].includes(level(l.parent)) ? `${app.tos.name(l.parent)} › ` : '';
     const st = stats[id];
-    list.append(h('li', {}, h('a', { href: `#/drill/${s}/${encodeURIComponent(id)}` }, app.tos.name(id)),
+    list.append(h('li', {}, h('a', { href: `#/drill/${s}/${encodeURIComponent(id)}` }, `${parent}${app.tos.name(id)}`),
       h('span', { class: 'small muted', text: ` · ${plural(l.questions, 'question')}${st ? ` · ${st.seen} seen · ${pct(st.accuracy)} right` : ''}` })));
   }
   main.append(list);
