@@ -11,6 +11,7 @@ export const PATHS = {
   index: 'data/questions/index.json',
   tos: 'data/outline/tos.json',
   notOfficial: 'docs/NOT-OFFICIAL.md',
+  lessonsIndex: 'data/lessons/index.json',
   attribution: 'docs/ATTRIBUTION.md',
   line: (subject, line) => `data/questions/${subject}/${line}.json`,
 };
@@ -37,6 +38,7 @@ export function dataVersion(publishedText, appVersion) {
 
 export function createLoader(getJson) {
   const lineCache = new Map(); // line id -> Promise<question[]>
+  const done = new Map(); // line id -> question[] once loaded
   const qById = new Map();
   let index = null;
 
@@ -60,6 +62,7 @@ export function createLoader(getJson) {
         const list = Array.isArray(file && file.questions) ? file.questions : [];
         const ok = list.filter(isUsableQuestion);
         for (const q of ok) qById.set(q.id, q);
+        done.set(line, ok);
         return ok;
       })();
       lineCache.set(line, p);
@@ -94,7 +97,8 @@ export function createLoader(getJson) {
     loadLine,
     loadSubject,
     linesOf,
-    loaded: (line) => lineCache.has(line),
+    loaded: (line) => done.has(line),
+    cached: (line) => done.get(line) || null,
     question: (id) => qById.get(id) || null,
   };
 }

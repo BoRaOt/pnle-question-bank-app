@@ -279,3 +279,11 @@ export async function newInOrder({ tos, loader, answers, rng, size = 20, perLine
   }
   return interleave(out, undefined, false);
 }
+
+export { shuffle };
+
+// Put questions that are due for review first, keeping the order otherwise.
+export function dueFirst(qs, answers, now) {
+  const due = new Set(dueIds(answers, now));
+  return [...qs.filter((q) => due.has(q.id)), ...qs.filter((q) => !due.has(q.id))];
+}

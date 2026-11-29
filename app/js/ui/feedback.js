@@ -52,7 +52,8 @@ export function pictureBlock(q) {
 }
 
 // shown: result of arrangeOptions; chosen: original key the learner chose.
-export function feedbackBlock(q, shown, chosen, { elaborate = true } = {}) {
+// conf: the learner's rating ('sure' | 'unsure' | 'guess' | null).
+export function feedbackBlock(q, shown, chosen, { elaborate = true, conf = null, boostLine = null } = {}) {
   const toShown = (orig) => shown.options.find((o) => o.origKey === orig);
   const right = toShown(q.answer);
   const correct = chosen === q.answer;
@@ -68,31 +69,41 @@ export function feedbackBlock(q, shown, chosen, { elaborate = true } = {}) {
     box.append(h('p', { class: 'verdict wrong', text: `✗ Not right. You chose ${toShown(chosen).key}. The answer is ${right.key}.` }));
   }
 
+  if (chosen && !correct && conf === 'sure') {
+    const mine = toShown(chosen);
+    box.append(h('p', { class: 'refute' }, h('strong', { text: 'You were sure, and it was not right. ' }),
+      `“${mine.text}” is not the best answer: ${cap(why(chosen) || 'see the reasons below')}. The answer is “${right.text}”. This question comes back tomorrow.`));
+  }
+  if (correct && (conf === 'unsure' || conf === 'guess')) {
+    box.append(h('p', { class: 'small', text: `Right, but you marked it “${conf === 'guess' ? 'Guess' : 'Unsure'}”, so it comes back soon, like a miss.` }));
+  }
+
   box.append(h('div', { class: 'why' },
     h('h3', { text: `Why ${right.key} is right` }),
     h('p', {}, h('strong', { text: `${right.key}. ${right.text}` })),
     h('p', { text: q.rationale || '' })));
 
-  if (chosen && !correct) {
-    const mine = toShown(chosen);
-    box.append(h('div', { class: 'why' },
-      h('h3', { text: `Why ${mine.key} is not right` }),
-      h('p', {}, h('strong', { text: `${mine.key}. ${mine.text}` })),
-      h('p', { text: cap(why(chosen) || 'No reason is given for this option.') })));
-  }
-
-  const others = shown.options.filter((o) => o.origKey !== q.answer && o.origKey !== chosen);
+  // Why each wrong option is wrong: the learner's choice first.
+  const others = shown.options.filter((o) => o.origKey !== q.answer)
+    .sort((x, y) => (y.origKey === chosen) - (x.origKey === chosen));
   if (others.length) {
-    box.append(h('details', {},
-      h('summary', { text: 'Why the other options are not right' }),
-      h('ul', {}, others.map((o) => h('li', {}, h('strong', { text: `${o.key}. ${o.text}: ` }), cap(why(o.origKey) || 'No reason is given.'))))));
+    box.append(h('div', { class: 'why' },
+      h('h3', { text: 'Why the other options are not right' }),
+      h('ul', { class: 'why-list' }, others.map((o) => h('li', {},
+        h('strong', { text: `${o.key}. ${o.text}${o.origKey === chosen ? ' (your answer)' : ''}: ` }),
+        cap(why(o.origKey) || 'No reason is given for this option.'))))));
   }
 
   const src = sourcesBlock(q);
   if (src) box.append(src);
   if (q.lesson_title) box.append(h('p', {}, h('strong', { text: 'Topic: ' }), String(q.lesson_title)));
-  const lesson = lessonFor(q);
-  if (lesson) box.append(lesson);
+  // MINI-LESSON PLUG-IN POINT: lessonFor() returns null until data/lessons has lessons.
+  const lesson = !correct ? lessonFor(q) : null;
+  if (lesson) box.append(h('div', { class: 'mini-slot' }, lesson));
+  if (boostLine) {
+    box.append(h('p', { class: 'banner warn' }, h('strong', { text: 'Second miss on this TOS line this week. ' }),
+      `Three more questions from “${boostLine}” are added to your reviews over the next three days.`));
+  }
 
   if (elaborate && chosen && !correct) box.append(elaborationBox(q));
   return box;

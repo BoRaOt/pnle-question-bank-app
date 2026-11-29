@@ -18,24 +18,32 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
-    <a class="brand" href="#/">
+    <a class="brand" href="#/today">
       <img src="icons/icon.svg" alt="" width="28" height="28">
       <span>PNLE Question Bank</span>
     </a>
-    <nav class="nav" aria-label="Main">
-      <a href="#/" data-nav="home">Home</a>
-      <a href="#/progress" data-nav="progress">Progress</a>
-      <a href="#/settings" data-nav="settings">Settings</a>
-      <a href="#/about" data-nav="about">About</a>
-    </nav>
+    <div class="top-actions">
+      <a id="profile-chip" class="chip" href="#/profiles" title="Profile"></a>
+      <button type="button" id="btn-help" class="icon-btn" aria-label="Help for this tab" title="Help">?</button>
+      <button type="button" id="btn-settings" class="icon-btn" aria-label="Settings" title="Settings">⚙</button>
+    </div>
   </header>
   <main id="main" tabindex="-1">
     <p class="loading">Loading…</p>
     <noscript><p class="notice">This app needs JavaScript switched on in your browser.</p></noscript>
   </main>
-  <div id="live" class="sr-only" aria-live="polite"></div>
   <footer class="foot">
     <p>Not official. Not affiliated with the PRC. Original practice questions.</p>
   </footer>
+  <nav class="tabs" aria-label="Main">
+    <a href="#/today" data-nav="today"><span aria-hidden="true">☀</span><span>Today</span></a>
+    <a href="#/learn" data-nav="learn"><span aria-hidden="true">▤</span><span>Learn</span></a>
+    <a href="#/practice" data-nav="practice"><span aria-hidden="true">✎</span><span>Practice</span></a>
+    <a href="#/review" data-nav="review"><span aria-hidden="true">↻</span><span>Review</span></a>
+    <a href="#/progress" data-nav="progress"><span aria-hidden="true">▲</span><span>Progress</span></a>
+  </nav>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="live" class="sr-only" aria-live="polite"></div>
 </body>
 </html>

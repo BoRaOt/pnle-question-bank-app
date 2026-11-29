@@ -55,3 +55,52 @@ export function formatBytes(n) {
   if (n < 1024 * 1024) return `${Math.round(n / 1024)} KB`;
   return `${(n / (1024 * 1024)).toFixed(1)} MB`;
 }
+
+// A modal dialog. content: nodes; returns the dialog body.
+export function openModal(title, ...content) {
+  const dlg = document.getElementById('modal');
+  const body = document.getElementById('modal-body');
+  body.replaceChildren(h('h2', { id: 'modal-title', text: title }), ...content.flat());
+  if (!dlg.open) {
+    if (typeof dlg.showModal === 'function') dlg.showModal();
+    else dlg.setAttribute('open', '');
+  }
+  const first = body.querySelector('[autofocus], button, input, select, a');
+  if (first) first.focus();
+  return body;
+}
+
+export function closeModal() {
+  const dlg = document.getElementById('modal');
+  if (dlg && dlg.open) {
+    if (typeof dlg.close === 'function') dlg.close();
+    else dlg.removeAttribute('open');
+  }
+}
+
+let toastTimer = null;
+export function toast(text) {
+  const t = document.getElementById('toast');
+  if (!t) return;
+  t.textContent = text;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+export function plural(n, one, many = `${one}s`) {
+  return `${n} ${n === 1 ? one : many}`;
+}
+
+export function fmtDate(key) {
+  const d = new Date(`${key}T12:00:00`);
+  return Number.isNaN(d.getTime()) ? key : d.toLocaleDateString(undefined, { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric' });
+}
+
+// A "mode" tile: a big button with a title and a line of description.
+export function tile(title, desc, onclick, { disabled = false, why = '' } = {}) {
+  const b = h('button', { type: 'button', class: 'mode', disabled, onclick: disabled ? null : onclick },
+    h('strong', { text: title }),
+    h('span', { class: 'small muted', text: disabled && why ? why : desc }));
+  return b;
+}
