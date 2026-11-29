@@ -96,3 +96,19 @@ export function dayKey(ts) {
   const d = new Date(ts);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
+
+// Calendar days as "YYYY-MM-DD" keys (local time).
+export function keyToTs(key) {
+  return Date.parse(`${key}T12:00:00`);
+}
+export function addDays(key, n) {
+  const d = new Date(keyToTs(key));
+  d.setDate(d.getDate() + n);
+  return dayKey(d.getTime());
+}
+export function daysBetween(a, b) {
+  return Math.round((keyToTs(b) - keyToTs(a)) / DAY);
+}
+export function isDayKey(v) {
+  return typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(keyToTs(v));
+}

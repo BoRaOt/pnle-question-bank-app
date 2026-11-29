@@ -12,10 +12,29 @@ practice questions.
 
 ## What is in it
 
-- Practice: quick quiz, topic drill by Table of Specifications (TOS) line, subject practice, full practice set of
-  100, diagnostic, mock exams 1 to 3, calculation practice, review of mistakes, and today's plan.
-- Spaced review, a readiness meter (a practice score, not a prediction), progress by TOS line, flags and notes.
-- Several profiles on one device (a nickname only), export and import of progress, text size and dark mode.
+Five tabs at the bottom of the screen:
+
+- **Today**: a daily plan. Set your exam date and the time you have each day (15 to 120 minutes) and your rest days;
+  the plan moves through four phases up to the exam: Build, Mix and space, Timed practice and Final week. If you
+  fall behind, you choose to catch up in order or to re-plan the days left; nothing is deleted. With no exam date,
+  the plan is due reviews, then your weakest Table of Specifications (TOS) lines, then new questions.
+- **Learn**: the TOS by subject, with each line's exam items, its questions, your accuracy and a "Drill 10" button,
+  and search by line name or question topic. Lessons and flashcards are coming later.
+- **Practice**: quick quiz, topic drill, interleaved mix, rapid fire (60-second rounds), smart review, timed part
+  exam (one subject, 25, 50 or 100 questions at 72 seconds each), full mock (five subjects, 100 questions each,
+  scored with the pass rule), review mistakes, flagged questions and notes, calculation practice and diagnostic
+  where a subject has enough questions for them.
+- **Review**: due reviews, smart review, mistakes, flagged questions and notes, bookmarks, weak spots.
+- **Progress**: practice score per subject (a readiness meter weighted by the TOS, not a prediction), warning lines,
+  accuracy by TOS line, streak, study time and exam history.
+
+On each question you choose an answer, then rate it Sure, Unsure or Guess (this can be switched off), then see why
+the right answer is right and why each other option is not, with the sources and the topic. Missed, unsure and
+guessed questions come back after 1, 3, 7 and 14 days.
+
+The "?" button gives short help for the tab you are on; the gear opens Settings (profile, study plan, text size,
+dark mode, reduce motion, the rating, download for offline use, export and import, reset). Several profiles can
+share one device (a nickname only). Progress from the first version of the app, and its progress files, carry over.
 
 ## Run it on your computer
 
@@ -44,7 +63,8 @@ from the publish tool. To update the questions, replace them with a new export a
 sees the new `PUBLISHED-FROM.json`, refreshes its offline copy, and keeps every learner's progress.
 
 If you change the app's own files (`index.html`, `app/`, `sw.js`), raise `APP_VERSION` in both `sw.js` and
-`app/js/app.js`, so phones fetch the new version.
+`app/js/app.js`, so phones fetch the new version. After an update, a phone may show the old version once: reload,
+or remove and add the home-screen icon again.
 
 ## Put it on GitHub Pages
 
@@ -56,5 +76,6 @@ because it is shared by link.
 
 - `index.html`, `app/` (JavaScript modules and CSS), `sw.js`, `manifest.webmanifest`, `icons/`: the app
 - `data/`, `images/`, `docs/`, `PUBLISHED-FROM.json`: the questions and notices from the publish tool
-- `tests/`: checks of the data, the engine, the wording, privacy and file names
+- `tests/`: checks of the data, the engine (review ladder, modes, exams, plan, moving old progress), the wording,
+  privacy, file names and colour contrast, and a browser test
 - `tools/`: small helper scripts (plain Node, no packages)

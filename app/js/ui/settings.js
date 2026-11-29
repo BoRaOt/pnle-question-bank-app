@@ -5,7 +5,11 @@ import { app, saveSettings, update, go, loadProfile } from '../app.js';
 import { exportProfile, readImport, mergeProgress } from '../engine/transfer.js';
 import { PATHS } from '../engine/data.js';
 import { renderMarkdown } from './md.js';
-import { INTERVAL_DAYS } from '../engine/review.js';
+import { LADDER, RETIRE_AFTER, SURE_MIN_DAYS } from '../engine/review.js';
+import { DAY_NAMES, MIN_MINUTES, MAX_MINUTES, minutesOf } from '../engine/plan.js';
+import { dayKey } from '../engine/util.js';
+import { TAB_HELP } from './tabs.js';
+import { openModal, closeModal } from './dom.js';
 import { PASS_AVERAGE, PASS_FLOOR, SUBJECT_WARN, AVERAGE_WARN, MIN_ANSWERS, RECENT } from '../engine/stats.js';
 import { offlineReady, estimateBytes, downloadAll, storageUsed } from '../offline.js';
 import { APP_VERSION } from '../app.js';
@@ -26,22 +30,55 @@ function checkbox(label, checked, onChange, hint) {
 
 export function settingsScreen(main) {
   const s = app.settings;
+  const p = app.progress;
   main.append(h('h1', { text: 'Settings' }));
+
+  // Profile
+  const nick = h('input', { type: 'text', id: 'set-nick', maxlength: '30', value: app.profile.name, autocomplete: 'off' });
+  const nickMsg = h('p', { class: 'small', 'aria-live': 'polite' });
+  main.append(h('fieldset', {}, h('legend', { text: 'Profile' }),
+    h('label', { for: 'set-nick' }, 'Nickname', h('span', { class: 'desc', text: 'A nickname only. Do not use your full name.' })), nick,
+    h('div', { class: 'row' },
+      h('button', { type: 'button', onclick: () => { if (app.store.renameProfile(app.profile.id, nick.value)) { loadProfile(); document.getElementById('profile-chip').textContent = app.profile.name; nickMsg.textContent = 'Nickname saved.'; } else nickMsg.textContent = 'Type a nickname first.'; } }, 'Save nickname'),
+      h('a', { class: 'btn ghost', href: '#/profiles' }, 'Switch or add a profile')), nickMsg));
+
+  // Study plan
+  const date = h('input', { type: 'date', id: 'exam-date', value: p.examDate || '' });
+  date.addEventListener('change', () => {
+    const v = /^\d{4}-\d{2}-\d{2}$/.test(date.value) ? date.value : null;
+    const today = dayKey(Date.now());
+    update((x) => ({ ...x, examDate: v, startDate: v && !(x.startDate && x.startDate <= today) ? today : x.startDate, planCache: null }));
+    announce(v ? 'Exam date saved.' : 'Exam date cleared.');
+  });
+  const clearDate = h('button', { type: 'button', class: 'small ghost', onclick: () => { date.value = ''; update((x) => ({ ...x, examDate: null, planCache: null })); announce('Exam date cleared.'); } }, 'Clear the date');
+  const mins = h('select', { id: 'set-min' }, [15, 30, 45, 60, 75, 90, 105, 120].map((m) => h('option', { value: String(m), selected: m === minutesOf(p) }, `${m} minutes`)));
+  mins.addEventListener('change', () => { update((x) => ({ ...x, dailyMinutes: Number(mins.value), planCache: null })); announce('Daily time saved.'); });
+  const restMsg = h('p', { class: 'small', 'aria-live': 'polite' });
+  const rest = h('div', { class: 'days' }, DAY_NAMES.map((d, i) => {
+    const box = h('input', { type: 'checkbox', name: 'rest', value: String(i), checked: (p.restDays || []).includes(i) });
+    box.addEventListener('change', () => {
+      const chosen = [...document.querySelectorAll('input[name="rest"]:checked')].map((x) => Number(x.value));
+      if (chosen.length > 4) {
+        box.checked = false;
+        restMsg.textContent = 'At most 4 rest days a week.';
+        return;
+      }
+      update((x) => ({ ...x, restDays: chosen, planCache: null }));
+      restMsg.textContent = 'Rest days saved.';
+    });
+    return h('label', {}, box, d);
+  }));
+  main.append(h('fieldset', {}, h('legend', { text: 'Study plan' }),
+    h('label', { for: 'exam-date' }, 'Exam date', h('span', { class: 'desc', text: 'Empty at first: the PNLE date for your batch comes from the PRC. With a date, Today shows a plan in phases up to it.' })), date, clearDate,
+    h('label', { for: 'set-min' }, 'Time per day', h('span', { class: 'desc', text: `Between ${MIN_MINUTES} and ${MAX_MINUTES} minutes. The plan never goes past it.` })), mins,
+    h('p', { id: 'rest-l', class: 'small', text: 'Rest days (no tasks planned):' }), h('div', { role: 'group', 'aria-labelledby': 'rest-l' }, rest), restMsg));
+
   main.append(radios('size', 'Text size', [['small', 'Small'], ['medium', 'Medium'], ['large', 'Large']], s.textSize, (v) => saveSettings({ textSize: v })));
   main.append(radios('theme', 'Dark mode', [['system', 'Follow my phone or computer'], ['light', 'Light'], ['dark', 'Dark']], s.theme, (v) => saveSettings({ theme: v })));
-  main.append(h('fieldset', {}, h('legend', { text: 'Other' }),
+  main.append(h('fieldset', {}, h('legend', { text: 'Questions' }),
     checkbox('Reduce motion', s.reduceMotion, (v) => saveSettings({ reduceMotion: v }), 'The app already follows your device setting. This switch turns motion off here too.'),
-    checkbox('Ask “How sure are you?” before showing the answer', s.confidence, (v) => saveSettings({ confidence: v }), 'Off at first. Its only use: answers you were sure of but got wrong are flagged for review.'),
+    checkbox('Rate each answer (Sure, Unsure or Guess) before seeing the result', s.confidence, (v) => saveSettings({ confidence: v }), 'On at first. The rating is used to schedule your reviews: unsure and guessed answers come back sooner. Turned off, a right answer counts as sure.'),
     h('p', { class: 'small', text: 'Sound: there are no sounds in this version.' })));
-
-  const date = h('input', { type: 'date', id: 'exam-date', value: app.progress.examDate || '' });
-  date.addEventListener('change', () => {
-    update((p) => ({ ...p, examDate: /^\d{4}-\d{2}-\d{2}$/.test(date.value) ? date.value : null }));
-    announce('Exam date saved.');
-  });
-  main.append(h('fieldset', {}, h('legend', { text: 'Exam date (optional)' }),
-    h('label', { for: 'exam-date', text: 'Your exam date' }), date,
-    h('p', { class: 'small muted', text: 'Only used to show the days left on Home. It does not change your plan.' })));
 
   // Offline
   const offline = h('section', { class: 'card', 'aria-labelledby': 'off-h' }, h('h2', { id: 'off-h', text: 'Download for offline use' }));
@@ -136,7 +173,7 @@ export function settingsScreen(main) {
       h('button', { type: 'button', onclick: () => { confirmBox.hidden = true; } }, 'Cancel')));
   reset.append(h('button', { type: 'button', class: 'danger', onclick: () => { confirmBox.hidden = false; } }, 'Reset all data'), confirmBox);
   main.append(reset);
-  main.append(h('p', {}, h('a', { href: '#/profiles' }, 'Profiles: switch, rename or delete')));
+  main.append(h('p', {}, h('a', { href: '#/profiles' }, 'Profiles: switch, rename or delete'), ' · ', h('a', { href: '#/about' }, 'About')));
 }
 
 export async function aboutScreen(main) {
@@ -154,12 +191,15 @@ export async function aboutScreen(main) {
       h('li', { text: `The readiness meter shows the share of right answers in your last ${RECENT} answers of a subject, weighted by the Table of Specifications (TOS): lines that carry more exam items count more.` }),
       h('li', { text: `It shows after ${MIN_ANSWERS} answers in a subject. It is a practice score, not a prediction of your exam result.` }),
       h('li', { text: `The PNLE passing rule: a general average of ${PASS_AVERAGE} percent, and no subject below ${PASS_FLOOR} percent. The app warns you when a subject's practice score is below ${SUBJECT_WARN} percent, or the general average is below ${AVERAGE_WARN} percent. These are warning lines only; they do not predict anything.` }),
-      h('li', { text: 'Timed practices give 72 seconds per question. The licensure examination has 100 items and 2 hours per subject, 500 items in all, according to the PRC examination programs. The 100 items per subject are also in the Table of Specifications (TOS) listed in the sources.' })));
+      h('li', { text: 'Timed practices give 72 seconds per question. The licensure examination has 100 items and 2 hours per subject, 500 items in all, according to the PRC examination programs. The 100 items per subject are also in the Table of Specifications (TOS) listed in the sources.' }),
+      h('li', { text: 'The full mock uses the same pass rule, as reported (RA 9173, Section 15). The number of options and how items are grouped in the licensure examination are not published; this app uses four options.' })));
   main.append(h('h2', { text: 'How review works' }),
     h('ul', {},
-      h('li', { text: `A question you get wrong comes back after ${INTERVAL_DAYS[0]} day. Each time you get it right, the gap grows: ${INTERVAL_DAYS[1]} days, then ${INTERVAL_DAYS[2]} days (a week), then ${INTERVAL_DAYS[3]} days (a month). After that it leaves review. A wrong answer starts it again.` }),
+      h('li', { text: `A question you miss comes back after ${LADDER[0]} day. A question you get right but mark Unsure or Guess also climbs this ladder: ${LADDER.join(', ')} days.` }),
+      h('li', { text: `A right answer marked Sure doubles the gap (at least ${SURE_MIN_DAYS} days). After ${RETIRE_AFTER} Sure and right answers in a row, the question leaves review; with an exam date set, it comes back once 30 days before the exam and once in the final week.` }),
+      h('li', { text: 'Two misses on the same Table of Specifications (TOS) line within 7 days add 3 new questions from that line to your reviews, one a day over the next 3 days.' }),
       h('li', { text: 'These gaps are a convention. Research supports spacing practice out over time, but it does not prove one exact schedule.' }),
-      h('li', { text: 'Today’s plan has 20 questions: reviews that are due, then questions from your weakest TOS lines, then new questions.' })));
+      h('li', { text: 'Without an exam date, Today’s plan is due reviews, then questions from your weakest TOS lines, then new questions. With an exam date, it moves through four phases: Build, Mix and space, Timed practice and Final week.' })));
   main.append(h('h2', { text: 'Why the app works this way' }),
     h('ul', {},
       h('li', { text: 'Retrieval practice: trying to recall an answer helps you remember it better than reading it again.' }),
@@ -177,4 +217,17 @@ export async function aboutScreen(main) {
     notOfficial.replaceChildren(h('p', { text: 'Not official. Not affiliated with the Professional Regulation Commission (PRC). Original practice questions. (The full notice could not be opened right now.)' }));
     attribution.replaceChildren(h('p', { text: 'The list of sources could not be opened right now. Each question shows its own sources.' }));
   }
+}
+
+// "?" help: one line per tab, the current one first, and a link to About.
+export function openHelp(tab) {
+  const order = ['today', 'learn', 'practice', 'review', 'progress'];
+  const first = order.includes(tab) ? tab : 'today';
+  const lines = [first, ...order.filter((t) => t !== first)];
+  openModal('Help',
+    h('ul', {}, lines.map((t, i) => h('li', {}, i === 0 ? h('strong', { text: TAB_HELP[t] }) : TAB_HELP[t]))),
+    h('p', { class: 'small', text: 'On a question: choose an answer, then rate how sure you are; the reasons come after. The gear opens Settings.' }),
+    h('div', { class: 'actions' },
+      h('a', { class: 'btn', href: '#/about', onclick: () => closeModal() }, 'About this app'),
+      h('button', { type: 'button', class: 'primary', onclick: closeModal, autofocus: true }, 'Close')));
 }

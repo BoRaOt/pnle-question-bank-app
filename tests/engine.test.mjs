@@ -6,7 +6,7 @@ import { makeRng, allocate, DAY, hashHex } from '../app/js/engine/util.js';
 import { buildTos, SUBJECTS } from '../app/js/engine/tos.js';
 import { createLoader, dataVersion } from '../app/js/engine/data.js';
 import { arrangeOptions, mustKeepOrder, fullSetAllocation, drawLines, isCalculation, examSetFrom, quickQuiz, fullPracticeSet, mistakeIds, loadByIds } from '../app/js/engine/select.js';
-import { applyReview, isDue, dueIds, INTERVAL_DAYS } from '../app/js/engine/review.js';
+import { schedule, isDue, dueIds, LADDER } from '../app/js/engine/review.js';
 import { subjectReadiness, readiness, weakLines } from '../app/js/engine/stats.js';
 import { buildPlan, planSummary, daysLeft } from '../app/js/engine/plan.js';
 import { createStore, memoryStorage, recordAnswer, newProgress, setFlag, setNote } from '../app/js/engine/store.js';
@@ -141,34 +141,28 @@ test('calculation detection', () => {
   assert.ok(!isCalculation(q('Q', { stem: 'How is body mass index calculated?', texts: ['Height over weight', 'Weight times height', 'Weight over height squared', 'Waist over hip'] })));
 });
 
-test('review box timing: 1 day, 3 days, 1 week, 1 month', () => {
+// Stage 6: the 1, 3, 7, 30-day box became the 1, 3, 7, 14-day ladder (full rules in stage6.test.mjs).
+test('review timing: a miss comes back after 1 day, then the ladder climbs 3, 7, 14', () => {
   const now = Date.UTC(2026, 0, 1, 12);
-  let r = applyReview({ b: 0 }, false, now);
-  assert.equal(r.b, 1);
-  assert.equal(r.d, now + 1 * DAY);
+  const day0 = new Date(now); day0.setHours(0, 0, 0, 0);
+  let r = schedule({ st: -1, h: [[now, 0, 'sure', 0]] }, false, 'sure', now);
+  assert.equal(r.st, 0);
+  assert.equal(r.d, day0.getTime() + 1 * DAY);
   assert.ok(!isDue(r, now));
   assert.ok(isDue(r, now + DAY));
-  let t = now;
-  for (const [i, days] of INTERVAL_DAYS.slice(1).entries()) {
-    t = r.d;
-    r = applyReview(r, true, t);
-    assert.equal(r.b, i + 2);
-    assert.equal(r.d, t + days * DAY);
+  for (const [i, days] of LADDER.slice(1).entries()) {
+    r = schedule({ ...r, h: [1, 2] }, true, 'unsure', now);
+    assert.equal(r.st, i + 1);
+    assert.equal(r.iv, days);
   }
-  r = applyReview(r, true, r.d);
-  assert.equal(r.b, 0);
-  assert.equal(r.d, null);
-  // A wrong answer at any box goes back to box 1.
-  const back = applyReview({ b: 3, d: now }, false, now);
-  assert.equal(back.b, 1);
-  // A right answer on a new question does not start a review.
-  assert.equal(applyReview({ b: 0 }, true, now).b, 0);
+  // A wrong answer at any step goes back to the first step.
+  assert.equal(schedule({ st: 3, iv: 14, h: [1, 2] }, false, 'guess', now).st, 0);
 });
 
 test('recordAnswer queues wrong answers and flags sure-but-wrong', () => {
   const now = Date.UTC(2026, 0, 1, 12);
   let p = recordAnswer(newProgress(), q('Q-A'), { correct: false, now, sure: true });
-  assert.equal(p.answers['Q-A'].b, 1);
+  assert.equal(p.answers['Q-A'].st, 0);
   assert.equal(p.answers['Q-A'].sw, 1);
   assert.equal(p.answers['Q-A'].f, 1);
   p = recordAnswer(p, q('Q-B'), { correct: false, now, sure: false });
@@ -290,7 +284,7 @@ test('bad import files are rejected or cleaned, never run', () => {
   assert.equal(readImport('').ok, false);
   assert.equal(readImport('not json').ok, false);
   assert.equal(readImport('{"format":"other"}').ok, false);
-  assert.equal(readImport(JSON.stringify({ format: 'pnle-question-bank-progress', version: 2, progress: { answers: {} } })).ok, false);
+  assert.equal(readImport(JSON.stringify({ format: 'pnle-question-bank-progress', version: 3, progress: { answers: {} } })).ok, false);
   assert.equal(readImport(JSON.stringify({ format: 'pnle-question-bank-progress', version: 1 })).ok, false);
   const evil = {
     format: 'pnle-question-bank-progress',
@@ -312,7 +306,8 @@ test('bad import files are rejected or cleaned, never run', () => {
   assert.ok(!r.nickname.includes('<'));
   assert.deepEqual(Object.keys(r.progress.answers), ['Q-2']);
   assert.equal(r.progress.answers['Q-2'].n, 0);
-  assert.equal(r.progress.answers['Q-2'].b, 0);
+  assert.equal(r.progress.answers['Q-2'].b, undefined);
+  assert.equal(r.progress.answers['Q-2'].st, -1);
   assert.equal(r.progress.answers['Q-2'].extra, undefined);
   assert.equal(r.progress.answers['Q-2'].note, undefined);
   assert.equal(r.progress.history.NP1.length, 1);

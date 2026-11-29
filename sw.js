@@ -8,7 +8,7 @@
 //    export is published, the page asks for new names and old data caches
 //    are deleted. Progress lives elsewhere (localStorage) and is kept.
 
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '2.0.0';
 const SHELL_CACHE = `pnleqb-shell-${APP_VERSION}`;
 const DATA_PREFIX = 'pnleqb-data-';
 
@@ -25,6 +25,7 @@ const SHELL = [
   'app/js/lessons.js',
   'app/js/offline.js',
   'app/js/engine/data.js',
+  'app/js/engine/exam.js',
   'app/js/engine/plan.js',
   'app/js/engine/review.js',
   'app/js/engine/select.js',
@@ -34,12 +35,18 @@ const SHELL = [
   'app/js/engine/tos.js',
   'app/js/engine/transfer.js',
   'app/js/engine/util.js',
+  'app/js/ui/actions.js',
   'app/js/ui/dom.js',
+  'app/js/ui/exam.js',
   'app/js/ui/feedback.js',
+  'app/js/ui/learn.js',
   'app/js/ui/md.js',
+  'app/js/ui/progress.js',
   'app/js/ui/quiz.js',
+  'app/js/ui/rapid.js',
   'app/js/ui/screens.js',
   'app/js/ui/settings.js',
+  'app/js/ui/tabs.js',
   'icons/icon.svg',
   'icons/icon-192.png',
   'icons/icon-512.png',
