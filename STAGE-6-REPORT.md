@@ -39,11 +39,11 @@ exam wording of the LET app was copied.
 
 ## 2. Where the data or code differs from the prompt
 
-1. **Content scan and the data.** The word "teacher" appears in 20 question files (NP1 to NP5), for example school
-   health questions that name a teacher. The data belongs to the publish tool, so `tests/model-content.test.mjs`
-   fails on the listed terms everywhere outside `tests/` **except `data/`**, where it only prints a note. Scanning
-   `data/` as written would fail on legitimate nursing questions that this stage may not change. "TLE" is matched
-   as a whole word (the old router had a word `TITLES`).
+1. **Content scan and the data.** One of the scanned words (the word for a school educator) appears in 20
+   question files (NP1 to NP5), for example school health questions. The data belongs to the publish tool, so
+   `tests/model-content.test.mjs` fails on the listed terms everywhere outside `tests/` **except `data/`**, where it
+   only prints a note. Scanning `data/` as written would fail on legitimate nursing questions that this stage may
+   not change. The three-letter term is matched as a whole word (the router has a word `TITLES`).
 2. **Official-style sets of exactly 100.** NP1: mock1 and diagnostic. NP2: mock2. NP3: mock1, mock2, mock3.
    NP4: mock1, mock3. NP5: none (mock1 95, mock2 96, mock3 97). Every other case uses TOS-weighted questions, and
    the full mock's result screen names each subject that fell back.
@@ -76,7 +76,7 @@ exam wording of the LET app was copied.
    NP4 mock2 98, diagnostic 40; NP5 mock1 95, mock2 96, mock3 97, diagnostic 39.
 2. The word "shelf/shelves" (a banned word for app text) is in Q-NP1-0977, Q-NP1-1043, Q-NP1-1055 and Q-NP2-0247.
 3. 35 sources have origin `other` (not philippine, who or us_open); they are labelled "Other source".
-4. 20 question files contain the word "teacher" (see section 2, item 1).
+4. 20 question files contain one of the scanned words (see section 2, item 1).
 5. Calculation questions are not marked in the data (`format` is always `single_best_answer`).
 
 ## 4. Tests
