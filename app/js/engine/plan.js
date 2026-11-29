@@ -15,7 +15,9 @@ import { lineStats, subjectReadiness } from './stats.js';
 import { drawLines, pickFrom, loadByIds } from './select.js';
 import { SECONDS_PER_ITEM } from './session.js';
 import { SUBJECTS } from './tos.js';
-import { weightedPick, DAY, startOfDay, dayKey, keyToTs, addDays, daysBetween, isDayKey } from './util.js';
+import { weightedPick, DAY, startOfDay, endOfDay, dayKey, keyToTs, addDays, daysBetween, isDayKey } from './util.js';
+
+export const PLAN_CARDS = 10;
 
 export const PLAN_SIZE = 20;
 export const WEAK_SHARE = 0.5; // at most half of what is left after reviews
@@ -178,8 +180,20 @@ export function finalWeekSlot(progress, today) {
   return { slot: i, of: Math.min(SUBJECTS.length, slots.length), subject: SUBJECTS[i] };
 }
 
+// The "10 flashcards" task, when cards are due or new ones exist.
+// cards: { total } from the index (flashcards are counted, not loaded).
+function cardTask(progress, now, cards) {
+  const total = (cards && cards.total) || 0;
+  if (!total) return null;
+  const recs = Object.values(progress.cards || {});
+  const due = recs.filter((r) => r && !r.x && typeof r.d === 'number' && r.d <= endOfDay(now)).length;
+  const fresh = Math.max(0, total - recs.filter((r) => r && r.n > 0).length);
+  if (!due && !fresh) return null;
+  return { key: 'cards', title: `${PLAN_CARDS} flashcards`, detail: due ? `${due} due first, then new ones.` : 'New cards from the video lessons.', min: 5, action: { type: 'cards', n: PLAN_CARDS } };
+}
+
 // Today's plan from the progress alone (no question data is loaded here).
-export function buildDayPlan(progress, tos, now) {
+export function buildDayPlan(progress, tos, now, { cards = null } = {}) {
   const today = dayKey(now);
   const minutes = minutesOf(progress);
   const budget = minutes * 60;
@@ -197,6 +211,8 @@ export function buildDayPlan(progress, tos, now) {
     out.status = 'nodate';
     const n = clamp(Math.round(minutes / 3), 10, 40);
     add({ key: 'plain', title: `Today’s plan: ${n} questions`, detail: 'Due reviews first, then your weakest TOS lines, then new questions.', min: Math.ceil((n * AVG_SEC) / 60), action: { type: 'plain', n } });
+    const ct = cardTask(progress, now, cards);
+    if (ct) add(ct);
     return out;
   }
 
@@ -226,6 +242,11 @@ export function buildDayPlan(progress, tos, now) {
     add({ key: 'reviews', title: `Due reviews: ${reviewN}`, detail: `Oldest first.${due > reviewN ? ` ${due - reviewN} more wait for later days.` : ''}`, min: Math.ceil((reviewN * AVG_SEC) / 60), action: { type: 'reviews', n: reviewN } });
   }
   const left = () => Math.max(0, dayBudget - out.total * 60);
+  const ct = out.daysLeft > 1 ? cardTask(progress, now, cards) : null;
+  if (ct && left() >= 15 * 60) {
+    out.tasks.push(ct);
+    out.total += ct.min;
+  }
 
   if (ph === 'build') {
     const n = clamp(Math.floor((left() * 0.9) / AVG_SEC), 5, 40);
@@ -265,17 +286,17 @@ export function buildDayPlan(progress, tos, now) {
   return out;
 }
 
-function planKey(progress, today) {
-  return [today, progress.examDate, progress.startDate, minutesOf(progress), (progress.restDays || []).join(','), progress.catchUp].join('|');
+function planKey(progress, today, cards) {
+  return [today, progress.examDate, progress.startDate, minutesOf(progress), (progress.restDays || []).join(','), progress.catchUp, (cards && cards.total) || 0].join('|');
 }
 
 // Today's plan, kept fixed for the day so finished tasks stay listed. It is
 // made again when the settings change or the day changes.
 // Returns { plan, planCache } (store planCache in the progress).
-export function todayPlan(progress, tos, now, { fresh = false } = {}) {
-  const key = planKey(progress, dayKey(now));
+export function todayPlan(progress, tos, now, { fresh = false, cards = null } = {}) {
+  const key = planKey(progress, dayKey(now), cards);
   const c = progress.planCache;
-  const live = buildDayPlan(progress, tos, now);
+  const live = buildDayPlan(progress, tos, now, { cards });
   if (!fresh && c && c.key === key && c.plan) return { plan: { ...c.plan, behind: live.behind }, planCache: c };
   return { plan: live, planCache: { key, plan: live } };
 }

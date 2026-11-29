@@ -5,13 +5,24 @@ import { app } from './app.js';
 import { allDataPaths, browserFetchSize } from './engine/data.js';
 
 export const BYTES_PER_QUESTION = 1500; // a rough guide for the size shown before download
+export const BYTES_PER_CARD = 450;
+export const BYTES_PER_DIAGRAM = 3500;
 
 export function offlineReady() {
   return 'serviceWorker' in navigator && !!navigator.serviceWorker.controller;
 }
 
+export function offlineCounts(index = app.index) {
+  return {
+    questions: (index && index.total) || 0,
+    cards: (index && index.flashcards && index.flashcards.total) || 0,
+    diagrams: (index && index.diagrams && index.diagrams.total) || 0,
+  };
+}
+
 export function estimateBytes() {
-  return (app.index && app.index.total ? app.index.total : 0) * BYTES_PER_QUESTION;
+  const c = offlineCounts();
+  return c.questions * BYTES_PER_QUESTION + c.cards * BYTES_PER_CARD + c.diagrams * BYTES_PER_DIAGRAM;
 }
 
 export async function downloadAll(onProgress) {

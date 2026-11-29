@@ -31,7 +31,7 @@ export function cleanName(name) {
   return t;
 }
 
-export const PROGRESS_VERSION = 2;
+export const PROGRESS_VERSION = 3;
 export const DAY_TIME_CAP = 5 * 60 * 1000; // one answer adds at most 5 minutes of study time
 
 // One profile's progress.
@@ -39,6 +39,9 @@ export const DAY_TIME_CAP = 5 * 60 * 1000; // one answer adds at most 5 minutes 
 //   c last right (1/0), f flag, sw sure but wrong, ms time, note,
 //   st ladder step (-1 none), iv gap in days, d due time or null, k sure-right
 //   streak, x retired, h last answers [[time, ok, conf, ms]], boost added by a boost.
+// cards[id]: the same ladder fields for one flashcard (see engine/cards.js).
+// restDays: none at first, so a new learner sees a plan on day one;
+//   restDaysChosen is set once the learner edits them.
 export function newProgress() {
   return {
     v: PROGRESS_VERSION,
@@ -49,7 +52,9 @@ export function newProgress() {
     examDate: null,
     startDate: null,
     dailyMinutes: 60,
-    restDays: [0],
+    restDays: [],
+    restDaysChosen: false,
+    cards: {},
     catchUp: 'order',
     bookmarks: [],
     exams: [],
@@ -67,7 +72,7 @@ export function migrateProgress(src) {
   const base = newProgress();
   if (!src || typeof src !== 'object' || !src.answers || typeof src.answers !== 'object') return base;
   const p = { ...base, ...src };
-  if ((src.v || 1) < PROGRESS_VERSION) {
+  if ((src.v || 1) < 2) {
     const answers = {};
     for (const [id, a] of Object.entries(src.answers)) {
       if (!a || typeof a !== 'object') continue;
@@ -87,7 +92,11 @@ export function migrateProgress(src) {
     p.answers = answers;
   }
   for (const k of ['bookmarks', 'exams', 'sessions', 'restDays']) if (!Array.isArray(p[k])) p[k] = base[k];
-  for (const k of ['days', 'lineMiss', 'boosted', 'history', 'counts']) if (!p[k] || typeof p[k] !== 'object') p[k] = base[k];
+  for (const k of ['days', 'lineMiss', 'boosted', 'history', 'counts', 'cards']) if (!p[k] || typeof p[k] !== 'object' || Array.isArray(p[k])) p[k] = base[k];
+  // Version 2 gave every profile Sunday as an automatic rest day. A profile
+  // that still holds exactly that, and never chose its rest days, gets none.
+  if ((src.v || 1) < 3 && !src.restDaysChosen && p.restDays.length === 1 && p.restDays[0] === 0) p.restDays = [];
+  p.restDaysChosen = !!src.restDaysChosen;
   if (!isDayKey(p.examDate)) p.examDate = null;
   if (!isDayKey(p.startDate)) p.startDate = null;
   p.v = PROGRESS_VERSION;

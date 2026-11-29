@@ -12,6 +12,12 @@ import { PASS_AVERAGE, PASS_FLOOR } from './stats.js';
 export const PART_SIZES = [25, 50, 100];
 export const MOCK_SIZE = 100;
 export const MOCK_SETS = ['mock1', 'mock2', 'mock3'];
+// The two-day pattern of the PRC examination programs found: day 1 is
+// NP1, NP2 and NP3; day 2 is NP4 and NP5. Each subject is 100 items in
+// 2 hours. The PRC sets each year's schedule (see the notice of admission).
+export const MOCK_DAYS = [['NP1', 'NP2', 'NP3'], ['NP4', 'NP5']];
+export const BREAK_MINUTES = 90; // suggested break between subjects; can be skipped
+export const MOCK_WAYS = ['day1', 'day2', 'one'];
 export { SECONDS_PER_ITEM };
 
 // Sets in which a subject has exactly `size` questions.
@@ -60,20 +66,65 @@ export function newPartExam(part, { allowPause = true, taskKey = null, now = Dat
   return { kind: 'part', set: null, allowPause, oneAtATime: false, parts: [part], pi: 0, started: now, onBreak: false, taskKey };
 }
 
+export function dayOf(subject) {
+  return MOCK_DAYS.findIndex((d) => d.includes(subject)) + 1;
+}
+
+// The subjects (indexes into parts) a sitting runs: a day's subjects not done
+// yet, or one subject.
+export function sittingQueue(exam, way, subject = null) {
+  const undone = exam.parts.map((p, i) => (p.done ? -1 : i)).filter((i) => i >= 0);
+  if (way === 'day1' || way === 'day2') {
+    const day = MOCK_DAYS[way === 'day1' ? 0 : 1];
+    return undone.filter((i) => day.includes(exam.parts[i].subject));
+  }
+  const i = exam.parts.findIndex((p) => p.subject === subject);
+  return undone.includes(i) ? [i] : undone.slice(0, 1);
+}
+
 // The full mock: five subjects, 100 questions and 2 hours each. Parts are
 // made when each subject starts, so nothing is loaded before it is needed.
-export function newMock({ set = 'mock1', allowPause = false, oneAtATime = false, taskKey = null, now = Date.now() } = {}) {
-  return {
+// way: 'day1' (NP1 to NP3), 'day2' (NP4 and NP5) or 'one' (one subject, in
+// `subject`). Every way counts toward the same mock record; the other day
+// or the other subjects are started later from the saved mock. Without a
+// way (an exam saved by the earlier version), the parts run in order with a
+// break screen between them.
+export function newMock({ set = 'mock1', allowPause = false, oneAtATime = false, way = null, subject = null, taskKey = null, now = Date.now() } = {}) {
+  const ex = {
     kind: 'mock',
     set: MOCK_SETS.includes(set) ? set : 'mock1',
     allowPause,
-    oneAtATime,
-    parts: SUBJECTS.map((subject) => ({ subject, ids: null, done: false })),
+    oneAtATime: oneAtATime || way === 'one',
+    parts: SUBJECTS.map((s) => ({ subject: s, ids: null, done: false })),
     pi: 0,
     started: now,
     onBreak: false,
     taskKey,
   };
+  if (MOCK_WAYS.includes(way)) return startSitting(ex, way, subject, now);
+  return ex;
+}
+
+// Start a sitting of a saved mock (another day, or one more subject).
+export function startSitting(exam, way, subject = null, now = Date.now()) {
+  const queue = sittingQueue(exam, way, subject);
+  if (!queue.length) return { ...exam, queue: [], waiting: true, onBreak: false };
+  return { ...exam, way, queue, pi: queue[0], waiting: false, onBreak: false, breakStarted: null, sittingStarted: now };
+}
+
+// Subjects of a mock, with whether each is done, grouped by exam day.
+export function mockStatus(exam) {
+  return MOCK_DAYS.map((subjects, d) => ({
+    day: d + 1,
+    subjects: subjects.map((s) => ({ subject: s, done: !!(exam.parts.find((p) => p.subject === s) || {}).done })),
+    done: subjects.every((s) => (exam.parts.find((p) => p.subject === s) || {}).done),
+  }));
+}
+
+// Minutes left of the suggested break (0 when it is over).
+export function breakLeft(exam, now = Date.now()) {
+  if (!exam || !exam.onBreak || !exam.breakStarted) return BREAK_MINUTES * 60;
+  return Math.max(0, BREAK_MINUTES * 60 - Math.floor((now - exam.breakStarted) / 1000));
 }
 
 // Fill the current mock part with questions: the mock set where the subject
@@ -123,14 +174,21 @@ function patchPart(exam, fn) {
   return { ...exam, parts };
 }
 
-// Submit the open part. Returns the exam with the next part waiting behind
-// a break screen, or { finished: true } when every part is done.
-export function submitPart(exam) {
+// Submit the open part. Returns the exam with the next part of the sitting
+// waiting behind a break screen; { waiting: true } when the sitting is over
+// and other subjects are left for another day; { finished: true } when
+// every part is done.
+export function submitPart(exam, now = Date.now()) {
   const parts = exam.parts.slice();
   parts[exam.pi] = { ...parts[exam.pi], done: true };
   const next = parts.findIndex((p) => !p.done);
-  if (next < 0) return { ...exam, parts, finished: true, onBreak: false };
-  return { ...exam, parts, pi: next, onBreak: true };
+  if (next < 0) return { ...exam, parts, finished: true, onBreak: false, waiting: false, queue: [] };
+  if (Array.isArray(exam.queue)) {
+    const queue = exam.queue.filter((i) => i !== exam.pi && !parts[i].done);
+    if (!queue.length) return { ...exam, parts, queue, waiting: true, onBreak: false };
+    return { ...exam, parts, queue, pi: queue[0], onBreak: true, breakStarted: now, waiting: false };
+  }
+  return { ...exam, parts, pi: next, onBreak: true, breakStarted: now };
 }
 
 export function isFinished(exam) {

@@ -8,18 +8,20 @@ import { dueIds } from '../engine/review.js';
 import { weakLines } from '../engine/stats.js';
 import { mistakeIds, smartReviewIds, loadByIds, calculationFrom, examSetCounts } from '../engine/select.js';
 import { markDone, isDone } from '../engine/store.js';
-import { officialSets, PART_SIZES, MOCK_SETS } from '../engine/exam.js';
+import { officialSets, PART_SIZES, MOCK_SETS, MOCK_DAYS, mockStatus } from '../engine/exam.js';
 import { formatClock, SECONDS_PER_ITEM } from '../engine/session.js';
 import { dayKey } from '../engine/util.js';
 import { run, runTask, showChecklist } from './actions.js';
 import { startPartExam, startMock, discardExam } from './exam.js';
 import { startRapid } from './rapid.js';
+import { startCardStudy, startDueCards } from './cards.js';
+import { dueCardIds } from '../engine/cards.js';
 
 export const TAB_HELP = {
   today: 'Today: your daily plan. Do the tasks in order and tick them off; set an exam date to get a plan in phases.',
-  learn: 'Learn: browse the Table of Specifications (TOS) by subject, see your accuracy per line, and drill any line.',
+  learn: 'Learn: browse the Table of Specifications (TOS) by subject, see your accuracy per line, drill any line, and study flashcards.',
   practice: 'Practice: choose a mode, from a quick quiz to a timed part exam or a full mock.',
-  review: 'Review: clear questions that are due, your mistakes, flagged questions, bookmarks and weak spots.',
+  review: 'Review: clear questions and flashcards that are due, your mistakes, flagged questions, bookmarks and weak spots.',
   progress: 'Progress: practice scores per subject, accuracy by TOS line, streak, study time and exam history.',
 };
 
@@ -31,7 +33,8 @@ export function tabHeader(main, title, tab) {
 function examBanner(main) {
   const ex = app.progress.exam;
   if (!ex) return;
-  const what = ex.kind === 'mock' ? `full mock (${ex.parts.filter((p) => p.done).length} of 5 subjects done)` : `timed part exam (${ex.parts[0].subject})`;
+  const days = ex.kind === 'mock' ? mockStatus(ex).filter((d) => d.done).map((d) => `Day ${d.day}`) : [];
+  const what = ex.kind === 'mock' ? `full mock (${ex.parts.filter((p) => p.done).length} of 5 subjects done${days.length ? `; ${days.join(' and ')} done` : ''})` : `timed part exam (${ex.parts[0].subject})`;
   main.append(h('div', { class: 'banner' },
     h('p', { text: `You have an unfinished ${what}.` }),
     h('div', { class: 'row' },
@@ -56,7 +59,7 @@ export function todayScreen(main) {
   const now = Date.now();
   tabHeader(main, 'Today', 'today');
   examBanner(main);
-  const { plan, planCache } = todayPlan(p, app.tos, now);
+  const { plan, planCache } = todayPlan(p, app.tos, now, { cards: app.index && app.index.flashcards });
   if (planCache !== p.planCache) update((x) => ({ ...x, planCache }));
 
   const head = h('div', { class: 'card' }, h('p', { class: 'small muted', text: fmtDate(plan.date) }));
@@ -142,10 +145,11 @@ export function practiceScreen(main) {
     tile('Quick quiz', '10 mixed questions: due reviews first, then new.', (e) => run.quick(e.currentTarget)),
     tile('Topic drill', 'One TOS line of one subject: 5, 10 or 20 questions.', () => drillPicker()),
     tile('Interleaved mix', '20 questions across TOS lines, more from your weak lines and from lines with more exam items.', (e) => run.mix(e.currentTarget)),
-    tile('Rapid fire', '60-second rounds of short questions. Misses come back tomorrow.', (e) => startRapid(e.currentTarget)),
+    tile('Rapid fire', '60-second rounds of short questions, with a flashcard after every two. Misses come back tomorrow.', (e) => startRapid(e.currentTarget)),
+    tile('Flashcards', 'Flip a card, then rate it: Knew it, Not sure or Missed. Due cards first, then new ones.', (e) => startCardStudy({ btn: e.currentTarget }), { disabled: !cardTotal(), why: 'There are no flashcards yet.' }),
     tile('Smart review', 'Your missed, guessed, slow and twice-missed questions.', (e) => run.smart(e.currentTarget), { disabled: !smartN, why: 'Answer some questions first: smart review uses your answers.' }),
     tile('Timed part exam', 'One subject at exam pace: 72 seconds per question. 25, 50 or 100 questions.', () => examPicker()),
-    tile('Full mock', 'Five subjects, 100 questions and 2 hours each, scored with the pass rule.', () => mockPicker()),
+    tile('Full mock', 'Two days like the PRC programs: Day 1 NP1 to NP3, Day 2 NP4 and NP5. 100 questions and 2 hours a subject, scored with the pass rule.', () => mockPicker()),
     tile(`Review mistakes${mistakes ? `: ${mistakes}` : ''}`, 'Questions you answered wrong before, newest first.', () => go('#/mistakes'), { disabled: !mistakes, why: 'No mistakes yet. Questions you answer wrong come here.' }),
     tile('Flagged questions and my notes', `${flagged} flagged · ${notes} notes.`, () => go('#/flagged')),
     tile('Calculation practice', 'Rates and counts, up to 20 at a time, in subjects that have at least 10.', () => subjectSetPicker('calculation')),
@@ -216,19 +220,29 @@ function examPicker() {
 }
 
 function mockPicker() {
-  const set = h('select', { id: 'mock-set' }, MOCK_SETS.map((s, i) => h('option', { value: s, text: `Mock exam ${i + 1}` })));
+  const ex = app.progress.exam;
+  const saved = ex && ex.kind === 'mock' ? ex : null;
+  const set = h('select', { id: 'mock-set' }, MOCK_SETS.map((s, i) => h('option', { value: s, text: `Mock exam ${i + 1}`, selected: saved ? saved.set === s : null })));
+  const one = h('select', { id: 'mock-one' }, SUBJECTS.map((s) => h('option', { value: s }, `${s}: ${SUBJECT_SHORT[s]}`)));
   const way = h('fieldset', {}, h('legend', { text: 'How to take it' }),
-    h('label', { class: 'choice' }, h('input', { type: 'radio', name: 'mock-way', value: 'one', checked: true }), 'One subject at a time, over several days (counts toward the same mock)'),
-    h('label', { class: 'choice' }, h('input', { type: 'radio', name: 'mock-way', value: 'all' }), 'All five in one go, with a break screen between subjects'));
+    h('label', { class: 'choice' }, h('input', { type: 'radio', name: 'mock-way', value: 'day1', checked: true }), `Day 1: ${MOCK_DAYS[0].join(', ')} (6 hours of testing with breaks)`),
+    h('label', { class: 'choice' }, h('input', { type: 'radio', name: 'mock-way', value: 'day2' }), `Day 2: ${MOCK_DAYS[1].join(', ')} (4 hours of testing with a break)`),
+    h('label', { class: 'choice' }, h('input', { type: 'radio', name: 'mock-way', value: 'one' }), 'One subject at a time'),
+    h('label', { for: 'mock-one', class: 'small', text: 'Subject (for one subject at a time)' }), one);
   const pause = h('input', { type: 'checkbox', id: 'mock-pause' });
+  const status = saved ? h('p', { class: 'notice', text: `Saved: ${saved.parts.filter((p) => p.done).map((p) => p.subject).join(', ') || 'nothing'} done in ${saved.set === 'mock1' ? 'Mock exam 1' : saved.set === 'mock2' ? 'Mock exam 2' : 'Mock exam 3'}. Choose a day or a subject to go on with it.` }) : null;
   openModal('Full mock',
-    h('p', { class: 'warn', text: '⚠ This is long: 500 questions, 2 hours per subject, about 10 hours in all. Most learners do one subject at a time over several days.' }),
-    h('p', { text: 'NP1 to NP5, 100 questions each, at exam pace (72 seconds per question). The mock set of the data is used where a subject has exactly 100 of its questions; otherwise TOS-weighted questions are used, and the result screen says so.' }),
-    h('p', { class: 'small muted', text: 'Scored with the pass rule as reported in RA 9173, Section 15 (not verified here): a general average of 75 percent and no subject below 60 percent.' }),
+    h('p', { text: 'This follows the two-day pattern of the PRC programs we found. The PRC sets each year\u2019s schedule; check your notice of admission.' }),
+    h('ul', { class: 'small' },
+      h('li', { text: `Day 1: ${MOCK_DAYS[0].join(', ')}. Each subject is 100 questions in 2 hours, with a break between subjects (about 90 minutes suggested; you can skip it).` }),
+      h('li', { text: `Day 2: ${MOCK_DAYS[1].join(', ')}, the same way.` }),
+      h('li', { text: 'Each day can be started on its own, in any order, or you can do one subject at a time. All of it counts toward the same mock.' })),
+    h('p', { class: 'small muted', text: 'The mock set of the data is used where a subject has exactly 100 of its questions; otherwise TOS-weighted questions are used, and the result screen says so. Scored with the pass rule as reported in RA 9173, Section 15 (not verified here): a general average of 75 percent and no subject below 60 percent.' }),
+    status,
     h('label', { for: 'mock-set', text: 'Mock' }), set, way,
     h('label', { class: 'choice' }, pause, 'Allow pausing (practice mode)'),
     h('div', { class: 'actions' },
-      h('button', { type: 'button', class: 'primary', onclick: () => startMock({ set: set.value, oneAtATime: (document.querySelector('input[name="mock-way"]:checked') || {}).value !== 'all', allowPause: pause.checked }) }, 'Start the mock'),
+      h('button', { type: 'button', class: 'primary', id: 'mock-start', onclick: () => startMock({ set: set.value, way: (document.querySelector('input[name="mock-way"]:checked') || {}).value || 'day1', subject: one.value, allowPause: pause.checked }) }, 'Start'),
       h('button', { type: 'button', class: 'ghost', onclick: closeModal }, 'Cancel')));
 }
 
@@ -271,11 +285,28 @@ function subjectSetPicker(kind) {
     h('div', { class: 'stack' }, buttons), msg, h('div', { class: 'actions' }, h('button', { type: 'button', class: 'ghost', onclick: closeModal }, 'Close')));
 }
 
+function cardTotal() {
+  return (app.index && app.index.flashcards && app.index.flashcards.total) || 0;
+}
+
 // ---------------- Review ----------------
 export function reviewScreen(main) {
   tabHeader(main, 'Review', 'review');
   const p = app.progress;
   const now = Date.now();
+  if (cardTotal()) {
+    const dueC = dueCardIds(p, now);
+    const listBox = h('div');
+    const show = h('button', { type: 'button', class: 'small ghost', disabled: !dueC.length }, 'Show the list');
+    show.addEventListener('click', async () => {
+      show.disabled = true;
+      await app.loader.allCards();
+      listBox.replaceChildren(h('ul', { class: 'list' }, dueC.slice(0, 30).map((id) => app.loader.card(id)).filter(Boolean).map((c) => h('li', { class: 'small', text: `${c.subject} · ${c.front}` }))));
+    });
+    main.append(h('div', { class: 'card' }, h('h2', { text: 'Due flashcards' }), h('p', { class: 'big-num', text: String(dueC.length) }),
+      h('p', { class: 'small muted', text: 'Cards you missed or were not sure of come back after 1, 3, 7 and 14 days.' }),
+      h('div', { class: 'row' }, h('button', { type: 'button', class: 'primary', disabled: !dueC.length, onclick: (e) => startDueCards(e.currentTarget) }, dueC.length ? `Review ${Math.min(30, dueC.length)} cards now` : 'No cards due'), show), listBox));
+  }
   const due = dueIds(p.answers, now, p.examDate);
   const dueBox = h('div');
   const showDue = h('button', { type: 'button', class: 'small ghost', disabled: !due.length }, 'Show the list');

@@ -5,6 +5,7 @@ import { h } from './dom.js';
 import { app, update } from '../app.js';
 import { setNote } from '../engine/store.js';
 import { lessonFor } from '../lessons.js';
+import { coveredText, PICTURE_PATH } from '../engine/data.js';
 
 export const ORIGIN_LABEL = {
   philippine: 'Philippine',
@@ -32,23 +33,34 @@ export function sourcesBlock(q) {
         h('span', { class: 'tag', text: originLabel(s.origin) })))));
 }
 
+// The question's diagram, under the stem, with its alt text written out
+// (the alt text holds the same data, so the question never depends on
+// seeing it) and a "Hide picture" toggle. It fits the screen width.
+let pictureSeq = 0;
+export function pictureSrc(file, version = app.version) {
+  if (typeof file !== 'string' || !PICTURE_PATH.test(file)) return null;
+  return version ? `${file}?v=${encodeURIComponent(version)}` : file;
+}
+
 export function pictureBlock(q) {
   const pic = q.picture;
-  if (!pic || typeof pic.file !== 'string') return null;
-  if (!/^[A-Za-z0-9_-]+(\/[A-Za-z0-9_-]+)*\.(png|jpe?g|svg|webp|gif)$/i.test(pic.file)) return null;
-  const img = h('img', { src: `images/${pic.file}`, alt: String(pic.alt || ''), loading: 'lazy' });
-  const fig = h('figure', {}, img, pic.alt ? h('figcaption', { text: String(pic.alt) }) : null);
+  const src = pic && pictureSrc(pic.file);
+  if (!src) return null;
+  const alt = String(pic.alt || '');
+  const id = `pic-${(pictureSeq += 1)}`;
+  const img = h('img', { src, alt, loading: 'lazy', decoding: 'async' });
+  const fig = h('figure', { class: 'qpic', id }, img, alt ? h('figcaption', { class: 'small', text: alt }) : null);
   img.addEventListener('error', () => {
-    fig.replaceChildren(h('p', { class: 'muted small', text: 'The picture for this question could not be opened.' }));
+    fig.replaceChildren(h('p', { class: 'muted small', text: 'The picture for this question could not be opened.' }), alt ? h('p', { class: 'small', text: alt }) : null);
   });
-  const btn = h('button', { type: 'button', class: 'link', 'aria-expanded': 'true' }, 'Hide picture');
+  const btn = h('button', { type: 'button', class: 'link small', 'aria-expanded': 'true', 'aria-controls': id }, 'Hide picture');
   btn.addEventListener('click', () => {
     const show = fig.hidden;
     fig.hidden = !show;
     btn.textContent = show ? 'Hide picture' : 'Show picture';
     btn.setAttribute('aria-expanded', String(show));
   });
-  return h('div', {}, btn, fig);
+  return h('div', { class: 'qpic-wrap' }, fig, btn);
 }
 
 // shown: result of arrangeOptions; chosen: original key the learner chose.
@@ -96,7 +108,10 @@ export function feedbackBlock(q, shown, chosen, { elaborate = true, conf = null,
 
   const src = sourcesBlock(q);
   if (src) box.append(src);
-  if (q.lesson_title) box.append(h('p', {}, h('strong', { text: 'Topic: ' }), String(q.lesson_title)));
+  // "Covered in": where the topic is taught in the video series (no link).
+  const covered = coveredText(q.lesson_id, app.videos);
+  if (covered) box.append(h('p', { class: 'covered small', text: covered }));
+  else if (q.lesson_title) box.append(h('p', {}, h('strong', { text: 'Topic: ' }), String(q.lesson_title)));
   // MINI-LESSON PLUG-IN POINT: lessonFor() returns null until data/lessons has lessons.
   const lesson = !correct ? lessonFor(q) : null;
   if (lesson) box.append(h('div', { class: 'mini-slot' }, lesson));

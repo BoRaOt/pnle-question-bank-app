@@ -1,8 +1,8 @@
 {
  "app": "PNLE Question Bank",
- "source_commit": "866b135664afcdedfbdc15a9828fa6b275e64e23",
+ "source_commit": "d0628ecf868806fc39ae5d242144a0b6c7888f69",
  "date": "2026-11-29",
- "tool_version": "app_export 1.0",
+ "tool_version": "app_export 1.1",
  "questions": 5918,
  "per_subject": {
   "NP1": 2767,
@@ -277,5 +277,15 @@
   ]
  },
  "not_written": 0,
- "pictures": 0
+ "pictures": 43,
+ "diagrams": 43,
+ "flashcards": 764,
+ "flashcards_per_subject": {
+  "NP1": 764,
+  "NP2": 0,
+  "NP3": 0,
+  "NP4": 0,
+  "NP5": 0
+ },
+ "video_pointers": 1084
 }

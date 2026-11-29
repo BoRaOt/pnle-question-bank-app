@@ -14,22 +14,28 @@ practice questions.
 
 Five tabs at the bottom of the screen:
 
-- **Today**: a daily plan. Set your exam date and the time you have each day (15 to 120 minutes) and your rest days;
+- **Today**: a daily plan. Set your exam date and the time you have each day (15 to 120 minutes) and your rest days (none at first);
   the plan moves through four phases up to the exam: Build, Mix and space, Timed practice and Final week. If you
   fall behind, you choose to catch up in order or to re-plan the days left; nothing is deleted. With no exam date,
   the plan is due reviews, then your weakest Table of Specifications (TOS) lines, then new questions.
 - **Learn**: the TOS by subject, with each line's exam items, its questions, your accuracy and a "Drill 10" button,
-  and search by line name or question topic. Lessons and flashcards are coming later.
+  search by line name or question topic, and flashcards per subject and per TOS line (flip, then rate Knew it,
+  Not sure or Missed; Space and 1, 2, 3 on a keyboard). Lessons are coming later.
 - **Practice**: quick quiz, topic drill, interleaved mix, rapid fire (60-second rounds), smart review, timed part
-  exam (one subject, 25, 50 or 100 questions at 72 seconds each), full mock (five subjects, 100 questions each,
-  scored with the pass rule), review mistakes, flagged questions and notes, calculation practice and diagnostic
-  where a subject has enough questions for them.
-- **Review**: due reviews, smart review, mistakes, flagged questions and notes, bookmarks, weak spots.
+  exam (one subject, 25, 50 or 100 questions at 72 seconds each), full mock (five subjects, 100 questions and 2
+  hours each, on two days, scored with the pass rule), review mistakes, flagged questions and notes, calculation practice and diagnostic
+  where a subject has enough questions for them. The full mock follows the two-day pattern of the PRC programs we
+  found: Day 1 is NP1, NP2 and NP3 (6 hours of testing with breaks), Day 2 is NP4 and NP5. Each day can be started on
+  its own, or one subject at a time; all of it counts toward the same mock and the same pass rule. The PRC sets each
+  year's schedule; check your notice of admission. Rapid fire mixes in a flashcard after every two questions.
+- **Review**: due reviews, due flashcards, smart review, mistakes, flagged questions and notes, bookmarks, weak spots.
 - **Progress**: practice score per subject (a readiness meter weighted by the TOS, not a prediction), warning lines,
   accuracy by TOS line, streak, study time and exam history.
 
 On each question you choose an answer, then rate it Sure, Unsure or Guess (this can be switched off), then see why
-the right answer is right and why each other option is not, with the sources and the topic. Missed, unsure and
+the right answer is right and why each other option is not, with the sources and a "Covered in" line naming the
+playlist and video where the topic is taught (no link; videos are released over time). Some questions have a
+diagram under the stem, with its alt text written out and a "Hide picture" button. Missed, unsure and
 guessed questions come back after 1, 3, 7 and 14 days.
 
 The "?" button gives short help for the tab you are on; the gear opens Settings (profile, study plan, text size,

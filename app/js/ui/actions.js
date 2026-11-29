@@ -11,6 +11,7 @@ import { markDone } from '../engine/store.js';
 import { startSession } from './quiz.js';
 import { startPartExam } from './exam.js';
 import { startRapid } from './rapid.js';
+import { startCardStudy } from './cards.js';
 
 const ctx = () => ({ tos: app.tos, loader: app.loader, answers: app.progress.answers, rng: Math.random });
 
@@ -95,6 +96,7 @@ export function runTask(task, btn) {
       return run.smart(btn, a.n, key);
     }
     case 'weak': return run.weak(btn, a.n, key);
+    case 'cards': return startCardStudy({ n: a.n, title: 'Today’s flashcards', taskKey: key, btn });
     case 'exam': return startPartExam({ subject: a.subject, size: a.size, official: null, allowPause: true, taskKey: key, btn });
     case 'checklist':
       showChecklist();

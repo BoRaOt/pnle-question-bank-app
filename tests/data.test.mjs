@@ -6,7 +6,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { walk, rel, read, ROOT } from './helpers.mjs';
 
-const FIELDS = ['id', 'subject', 'tos_line', 'bloom', 'difficulty', 'format', 'stem', 'options', 'answer', 'rationale', 'wrong_option_rationales', 'sources', 'lesson_title', 'exam_set', 'picture', 'version'];
+const FIELDS = ['id', 'subject', 'tos_line', 'bloom', 'difficulty', 'format', 'stem', 'options', 'answer', 'rationale', 'wrong_option_rationales', 'sources', 'lesson_id', 'lesson_title', 'exam_set', 'picture', 'version'];
 const PRIVATE = ['source_ids', 'private', 'content_hash', 'taken_from', 'videos', 'status', 'pattern'];
 const ORIGINS = ['philippine', 'who', 'us_open'];
 const SETS = ['none', 'diagnostic', 'mock1', 'mock2', 'mock3'];
@@ -68,7 +68,8 @@ test('every question file loads and every record is complete', () => {
       if (!(q.sources || []).length) warnings.push(`${where}: no sources`);
       if (q.picture !== null) {
         if (!q.picture || typeof q.picture.file !== 'string' || typeof q.picture.alt !== 'string') problems.push(`${where}: picture is not {file, alt}`);
-        else if (!existsSync(join(ROOT, 'images', q.picture.file))) problems.push(`${where}: picture file missing`);
+        else if (!/^images\/NP\d\//.test(q.picture.file) || !existsSync(join(ROOT, q.picture.file))) problems.push(`${where}: picture file missing`);
+        else if (!q.picture.alt.trim()) problems.push(`${where}: picture has no alt text`);
       }
     }
   }

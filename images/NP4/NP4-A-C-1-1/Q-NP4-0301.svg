@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<title>Vital signs over two hours</title>
+<rect x="0" y="0" width="1200" height="750" fill="#FFFFFF"/>
+<text x="48.0" y="84.0" font-size="36" text-anchor="start" font-weight="bold" fill="#1A1A1A">Vital signs over two hours</text>
+<line x1="48.0" y1="128.0" x2="88.0" y2="128.0" stroke="#D9480F" stroke-width="6"/>
+<circle cx="68.0" cy="128.0" r="7" fill="#D9480F" stroke="none" stroke-width="0"/>
+<text x="98.0" y="137.0" font-size="26" text-anchor="start" fill="#1A1A1A">Systolic blood pressure (mmHg)</text>
+<line x1="537.5" y1="128.0" x2="577.5" y2="128.0" stroke="#4A4A4A" stroke-width="6"/>
+<circle cx="557.5" cy="128.0" r="7" fill="#4A4A4A" stroke="none" stroke-width="0"/>
+<text x="587.5" y="137.0" font-size="26" text-anchor="start" fill="#1A1A1A">Diastolic blood pressure (mmHg)</text>
+<line x1="48.0" y1="168.0" x2="88.0" y2="168.0" stroke="#006D77" stroke-width="6"/>
+<circle cx="68.0" cy="168.0" r="7" fill="#006D77" stroke="none" stroke-width="0"/>
+<text x="98.0" y="177.0" font-size="26" text-anchor="start" fill="#1A1A1A">Pulse (beats per minute)</text>
+<line x1="110.8" y1="608.0" x2="1092.0" y2="608.0" stroke="#1A1A1A" stroke-width="3"/>
+<text x="98.8" y="617.0" font-size="26" text-anchor="end" fill="#1A1A1A">40</text>
+<line x1="110.8" y1="552.9" x2="1092.0" y2="552.9" stroke="#E6E8EA" stroke-width="2"/>
+<text x="98.8" y="561.9" font-size="26" text-anchor="end" fill="#1A1A1A">60</text>
+<line x1="110.8" y1="497.7" x2="1092.0" y2="497.7" stroke="#E6E8EA" stroke-width="2"/>
+<text x="98.8" y="506.7" font-size="26" text-anchor="end" fill="#1A1A1A">80</text>
+<line x1="110.8" y1="442.6" x2="1092.0" y2="442.6" stroke="#E6E8EA" stroke-width="2"/>
+<text x="98.8" y="451.6" font-size="26" text-anchor="end" fill="#1A1A1A">100</text>
+<line x1="110.8" y1="387.4" x2="1092.0" y2="387.4" stroke="#E6E8EA" stroke-width="2"/>
+<text x="98.8" y="396.4" font-size="26" text-anchor="end" fill="#1A1A1A">120</text>
+<line x1="110.8" y1="332.3" x2="1092.0" y2="332.3" stroke="#E6E8EA" stroke-width="2"/>
+<text x="98.8" y="341.3" font-size="26" text-anchor="end" fill="#1A1A1A">140</text>
+<line x1="110.8" y1="277.1" x2="1092.0" y2="277.1" stroke="#E6E8EA" stroke-width="2"/>
+<text x="98.8" y="286.1" font-size="26" text-anchor="end" fill="#1A1A1A">160</text>
+<line x1="110.8" y1="222.0" x2="1092.0" y2="222.0" stroke="#E6E8EA" stroke-width="2"/>
+<text x="98.8" y="231.0" font-size="26" text-anchor="end" fill="#1A1A1A">180</text>
+<line x1="110.8" y1="222.0" x2="110.8" y2="608.0" stroke="#1A1A1A" stroke-width="3"/>
+<text x="287.5" y="644.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Start</text>
+<text x="915.4" y="644.0" font-size="26" text-anchor="middle" fill="#1A1A1A">Two hours later</text>
+<text x="48.0" y="702.0" font-size="26" text-anchor="start" fill="#1A1A1A">Breathing pattern: became irregular</text>
+<path d="M287.5,359.9 L915.4,249.6" fill="none" stroke="#D9480F" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="287.5" cy="359.9" r="8" fill="#D9480F" stroke="none" stroke-width="0"/>
+<circle cx="915.4" cy="249.6" r="8" fill="#D9480F" stroke="none" stroke-width="0"/>
+<path d="M287.5,497.7 L915.4,525.3" fill="none" stroke="#4A4A4A" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="287.5" cy="497.7" r="8" fill="#4A4A4A" stroke="none" stroke-width="0"/>
+<circle cx="915.4" cy="525.3" r="8" fill="#4A4A4A" stroke="none" stroke-width="0"/>
+<path d="M287.5,475.7 L915.4,574.9" fill="none" stroke="#006D77" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="287.5" cy="475.7" r="8" fill="#006D77" stroke="none" stroke-width="0"/>
+<circle cx="915.4" cy="574.9" r="8" fill="#006D77" stroke="none" stroke-width="0"/>
+<text x="269.5" y="366.2" font-size="26" text-anchor="end" font-weight="bold" fill="#D9480F">130</text>
+<text x="269.5" y="482.0" font-size="26" text-anchor="end" font-weight="bold" fill="#006D77">88</text>
+<text x="269.5" y="512.0" font-size="26" text-anchor="end" font-weight="bold" fill="#4A4A4A">80</text>
+<text x="933.4" y="258.6" font-size="26" text-anchor="start" font-weight="bold" fill="#D9480F">170</text>
+<text x="933.4" y="534.3" font-size="26" text-anchor="start" font-weight="bold" fill="#4A4A4A">70</text>
+<text x="933.4" y="583.9" font-size="26" text-anchor="start" font-weight="bold" fill="#006D77">52</text>
+</svg>

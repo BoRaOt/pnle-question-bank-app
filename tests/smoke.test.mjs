@@ -14,7 +14,7 @@ try {
 
 const FOOTER = 'Not official. Not affiliated with the PRC. Original practice questions.';
 
-test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave and resume, rapid fire, offline', { skip: chromium ? false : 'Playwright is not installed: the interface was not opened in a browser', timeout: 240000 }, async () => {
+test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave and resume, diagram, flashcards, Day 1 mock leave and resume, rapid fire, offline', { skip: chromium ? false : 'Playwright is not installed: the interface was not opened in a browser', timeout: 240000 }, async () => {
   const server = await serve(0);
   const base = `http://127.0.0.1:${server.address().port}/`;
   let browser;
@@ -125,12 +125,104 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
     await page.waitForSelector('#rf-timer');
     assert.match(await page.textContent('#rf-timer'), /^\d+ s left$/);
 
+    // Stage 7. A question with a diagram, on a phone-sized screen: the
+    // picture is under the stem, fits the width, has its alt text, and hides.
+    const idx = await page.evaluate(async () => (await fetch('data/questions/index.json')).json());
+    const picFile = idx.diagrams.files[0];
+    const picId = picFile.split('/').pop().replace('.svg', '');
+    await page.evaluate(([id, file]) => {
+      const cur = JSON.parse(localStorage.getItem('pnleqb:current'));
+      const key = `pnleqb:progress:${cur}`;
+      const p = JSON.parse(localStorage.getItem(key));
+      const [, s, l] = file.split('/');
+      p.bookmarks = [id];
+      p.answers[id] = { s, l, n: 0, r: 0, w: 0, st: -1, d: null, h: [] };
+      localStorage.setItem(key, JSON.stringify(p));
+    }, [picId, picFile]);
+    await page.setViewportSize({ width: 360, height: 740 });
+    await page.goto(`${base}#/review`);
+    await page.click('button:has-text("Quiz my bookmarks")');
+    await page.waitForSelector('figure.qpic img');
+    await page.waitForFunction(() => document.querySelector('figure.qpic img').naturalWidth > 0);
+    const pic = await page.evaluate(() => {
+      const img = document.querySelector('figure.qpic img');
+      const stem = document.querySelector('#stem');
+      const r = img.getBoundingClientRect();
+      return { w: r.width, right: r.right, vw: document.documentElement.clientWidth, below: !!(stem.compareDocumentPosition(img) & Node.DOCUMENT_POSITION_FOLLOWING), alt: img.alt, cap: document.querySelector('figure.qpic figcaption').textContent, scroll: document.documentElement.scrollWidth };
+    });
+    assert.ok(pic.below, 'the picture is under the stem');
+    assert.ok(pic.right <= pic.vw + 1 && pic.w > 200, `the picture fits the phone width (${pic.w} of ${pic.vw})`);
+    assert.ok(pic.scroll <= pic.vw + 1, 'no sideways scrolling');
+    assert.ok(pic.alt.length > 10);
+    assert.equal(pic.cap, pic.alt, 'the alt text is written out');
+    await page.click('button:has-text("Hide picture")');
+    assert.equal(await page.$eval('figure.qpic', (f) => f.hidden), true);
+    await page.click('button:has-text("Show picture")');
+    assert.equal(await page.$eval('figure.qpic', (f) => f.hidden), false);
+    // The "Covered in" line under the explanation.
+    await page.keyboard.press('a');
+    await page.click('[data-conf=sure]');
+    await page.waitForSelector('.verdict');
+    await page.waitForSelector('.feedback .covered');
+    assert.match(await page.textContent('.feedback .covered'), /^Covered in: playlist NP\d .+, video NP\d-\w+, .+/);
+    await page.setViewportSize({ width: 1280, height: 720 });
+
+    // Flip a flashcard and rate it with the keyboard.
+    await page.goto(`${base}#/learn/NP1`);
+    await page.click('button:has-text("Study 10 NP1 flashcards")');
+    await page.waitForSelector('#card-front');
+    assert.equal(await page.$('.card-back'), null, 'the back is hidden before the flip');
+    await page.keyboard.press('Space');
+    await page.waitForSelector('.card-back');
+    assert.match(await page.textContent('.card-back-wrap'), /Table of Specifications \(TOS\) line: /);
+    assert.match(await page.textContent('.card-back-wrap'), /Philippine|WHO|Open or US source, not Philippine|Other source/);
+    assert.equal(await page.getAttribute('.card-back-wrap', 'aria-live'), 'polite');
+    await page.keyboard.press('1');
+    await page.waitForSelector('text=Card 2 of');
+    await page.click('#flip');
+    await page.click('[data-rate=missed]');
+    await page.waitForSelector('text=Card 3 of');
+    await footer();
+    const cards = await page.evaluate(() => {
+      const cur = JSON.parse(localStorage.getItem('pnleqb:current'));
+      return Object.keys(JSON.parse(localStorage.getItem(`pnleqb:progress:${cur}`)).cards || {}).length;
+    });
+    assert.equal(cards, 2, 'two cards rated and saved');
+
+    // Full mock, Day 1: start, answer, leave, reload, resume.
+    await page.goto(`${base}#/practice`);
+    await page.click('button.mode:has-text("Full mock")');
+    await page.waitForSelector('#modal[open] >> text=This follows the two-day pattern of the PRC programs we found.');
+    assert.match(await page.textContent('#modal'), /Day 1: NP1, NP2, NP3 \(6 hours of testing with breaks\)/);
+    await page.click('#mock-start');
+    await page.waitForSelector('#timer', { timeout: 60000 });
+    assert.match(await page.textContent('.qhead'), /NP1 \(part 1 of 5\)/);
+    assert.match(await page.textContent('#timer'), /Time left (1:59:5\d|2:00:00)/);
+    await page.keyboard.press('b');
+    await page.click('button:has-text("Save and leave")');
+    await page.waitForSelector('text=You have an unfinished full mock');
+    await page.reload();
+    await page.waitForSelector('a:has-text("Resume")');
+    await page.click('a:has-text("Resume")');
+    await page.waitForSelector('#timer');
+    assert.match(await page.textContent('main'), /Question 1 of 100 · 1 answered/);
+    await page.click('button:has-text("Save and leave")');
+    await page.waitForSelector('text=You have an unfinished full mock');
+    await page.click('button:has-text("Discard")');
+
     // Other screens open with the footer.
     for (const h of ['#/settings', '#/about', '#/drill/NP1', '#/mistakes', '#/flagged', '#/profiles', '#/learn/NP3']) {
       await page.goto(base + h);
       await page.waitForSelector('main h1');
       await footer();
-      if (h === '#/about') await page.waitForSelector('text=Philippine sources');
+      if (h === '#/about') {
+        await page.waitForSelector('text=Philippine sources');
+        const link = await page.$('a:has-text("PNLE Reviewer on YouTube")');
+        assert.ok(link, 'the channel link is on About');
+        assert.equal(await link.getAttribute('target'), '_blank');
+        assert.equal(await link.getAttribute('rel'), 'noopener noreferrer');
+        assert.match(await page.textContent('main'), /Videos are released over time\. If you cannot find a video yet, it is not out yet\./);
+      }
     }
 
     // Offline: the app opens again with no network.
@@ -140,6 +232,12 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
     await page.click('.tabs a[data-nav=practice]');
     await page.click('button.mode:has-text("Quick quiz")');
     await page.waitForSelector('main h1');
+    // Offline, the flashcards and a diagram still open (kept by the service worker).
+    await page.goto(`${base}#/learn/NP1`);
+    await page.click('button:has-text("Study 10 NP1 flashcards")');
+    await page.waitForSelector('#card-front');
+    const offlinePic = await page.evaluate(async (f) => (await fetch(f)).ok, picFile);
+    assert.ok(offlinePic, 'the diagram is in the offline cache');
     await context.setOffline(false);
 
     assert.deepEqual(outside, [], 'requests to other sites');
