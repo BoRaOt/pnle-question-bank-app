@@ -501,6 +501,171 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0960",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Grace needs to listen to the chest of Toto, 2, who sits on his mother's lap at the clinic. She wants him to cooperate. What should she say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will listen to your chest now. Shall I start at the front or the back?"
+    },
+    {
+     "key": "B",
+     "text": "Toto, may I please listen to your chest now, if that is all right with you?"
+    },
+    {
+     "key": "C",
+     "text": "If you cry or move around, I will have to call the doctor to help me."
+    },
+    {
+     "key": "D",
+     "text": "Your mother wants you to sit still and let me listen to your chest now."
+    }
+   ],
+   "answer": "A",
+   "rationale": "With toddlers, avoid asking permission because the answer is often no; tell them what you will do next and offer simple choices.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a toddler asked permission will often say no"
+    },
+    {
+     "key": "C",
+     "rationale": "threats raise fear"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not give him a real choice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1910",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0017",
+   "lesson_title": "Talking with young children and their parents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0964",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Carlo, 15, has just been diagnosed with a long-term illness on a medical ward. The nurse plans how to explain it to him. What approach fits his age?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain the illness only to his parents and let them decide what to say"
+    },
+    {
+     "key": "B",
+     "text": "Use dolls to show him the treatment"
+    },
+    {
+     "key": "C",
+     "text": "Give him both written and spoken explanations of the illness and its treatment"
+    },
+    {
+     "key": "D",
+     "text": "Explain nothing until he asks"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For adolescents, the nurse encourages independence and expression of feelings and gives written and oral explanations of the disease and its treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "adolescents are given their own explanations and encouraged to be independent"
+    },
+    {
+     "key": "B",
+     "rationale": "dolls suit younger children"
+    },
+    {
+     "key": "D",
+     "rationale": "he needs information to take part in care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0035",
+   "lesson_title": "Talking with school-age children and adolescents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0965",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ella, 10, is in a shared room on a children's ward. The nurse needs to check a wound on her hip this afternoon. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Uncover the wound at once while the other children watch TV"
+    },
+    {
+     "key": "B",
+     "text": "Ask Ella's roommate to help hold the blanket"
+    },
+    {
+     "key": "C",
+     "text": "Knock before entering and give Ella privacy before the check"
+    },
+    {
+     "key": "D",
+     "text": "Wait until visiting hours so her parents can watch"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For school-age children, the nurse provides privacy and knocks before entering the room.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "school-age children need privacy"
+    },
+    {
+     "key": "B",
+     "rationale": "a roommate should not help with her care"
+    },
+    {
+     "key": "D",
+     "rationale": "the check need not wait"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1913",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0035",
+   "lesson_title": "Talking with school-age children and adolescents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

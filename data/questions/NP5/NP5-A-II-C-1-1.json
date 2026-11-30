@@ -226,6 +226,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0867",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana meets Lito, 34, for his admission assessment. She has greeted him by his preferred name and told him her name and role. Using the AIDET framework, what should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him about how long the assessment will take"
+    },
+    {
+     "key": "B",
+     "text": "Thank him and place the call light within reach"
+    },
+    {
+     "key": "C",
+     "text": "Begin the assessment without further explanation"
+    },
+    {
+     "key": "D",
+     "text": "Ask him why he chose this hospital"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The AIDET steps are to acknowledge the client, introduce oneself, give the duration, explain and thank; after the first two, the nurse estimates how long the task will take, then explains what to expect, and thanks him at the end.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "thanking him ends the encounter"
+    },
+    {
+     "key": "C",
+     "rationale": "the explanation step comes before the task"
+    },
+    {
+     "key": "D",
+     "rationale": "this question is not part of the framework"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.184",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0157",
+   "lesson_title": "The orientation stage",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

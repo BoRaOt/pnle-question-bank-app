@@ -331,6 +331,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0767",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Balagtas, 44, is being treated for tuberculosis of the lungs at a health centre in Caloocan. He now has bone pain and stiffness of one knee that limits his walking. After assessing the knee, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him it is a normal effect of coughing"
+    },
+    {
+     "key": "B",
+     "text": "Report it so bone or joint infection can be checked"
+    },
+    {
+     "key": "C",
+     "text": "Advise him to rub the sore knee with a liniment at home each night"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to stop walking for a few months"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Tuberculosis can spread to bone and cause tuberculous osteomyelitis, with bone and joint pain and limited movement, so new joint signs in a client with TB are reported for evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "coughing does not cause knee pain and stiffness"
+    },
+    {
+     "key": "C",
+     "rationale": "home rubbing may delay diagnosis of a spreading infection"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse does not order this; the cause must be found"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.793",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0068",
+   "lesson_title": "Bone infection",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0973",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How can bacteria reach a bone to cause osteomyelitis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only through the lungs after a cough"
+    },
+    {
+     "key": "B",
+     "text": "Only from eating spoiled food"
+    },
+    {
+     "key": "C",
+     "text": "From a lack of calcium that weakens the bone"
+    },
+    {
+     "key": "D",
+     "text": "Through the blood, from nearby tissue, or through an injury"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Osteomyelitis is an infection of a bone; germs reach it by travelling through the bloodstream, by spreading from nearby tissue, or when an injury exposes the bone.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "infection reaches bone in several ways"
+    },
+    {
+     "key": "B",
+     "rationale": "food poisoning does not usually reach bone"
+    },
+    {
+     "key": "C",
+     "rationale": "calcium lack is not an infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1425",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0068",
+   "lesson_title": "Bone infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

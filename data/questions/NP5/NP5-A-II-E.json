@@ -221,6 +221,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0946",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rose leads a ward team that includes a nursing assistant. Which task linked to evaluating care must she keep for herself?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weighing stable clients before breakfast"
+    },
+    {
+     "key": "B",
+     "text": "Deciding if outcomes were met"
+    },
+    {
+     "key": "C",
+     "text": "Taking vital signs of stable clients"
+    },
+    {
+     "key": "D",
+     "text": "Measuring intake and output"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An open fundamentals text assigns the registered nurse to evaluate whether outcomes were attained and revise the care plan; assistants may collect measurements such as weight, intake and output and vital signs in stable clients.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "weighing stable clients can go to an assistant"
+    },
+    {
+     "key": "C",
+     "rationale": "vital signs of stable clients can go to an assistant"
+    },
+    {
+     "key": "D",
+     "rationale": "intake and output can go to an assistant"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.150",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0238",
+   "lesson_title": "Outcome-based evaluation: what it means",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0954",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mila, 29, has an outcome about lowering her anxiety. Under Evaluation in her care plan, a nurse wrote only that relaxation teaching was given at 1000. How should the charge nurse interpret this entry?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is a complete evaluation"
+    },
+    {
+     "key": "B",
+     "text": "It belongs under the Assessment section"
+    },
+    {
+     "key": "C",
+     "text": "It names an action, not the result"
+    },
+    {
+     "key": "D",
+     "text": "It should list the medical diagnosis"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Evaluation looks at how well the interventions worked by checking the expected outcomes against the time frame; an entry that only names the action taken does not evaluate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it does not state the result"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not assessment data either"
+    },
+    {
+     "key": "D",
+     "rationale": "evaluation is about outcomes, not diagnoses"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.152",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0238",
+   "lesson_title": "Outcome-based evaluation: what it means",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -341,6 +341,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0979",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-7",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Grace's birth plan says she wants to move freely and push in the position she chooses. She is in low-risk labour at a district hospital. How should the nurse use the plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Follow every item of the plan even if a complication appears"
+    },
+    {
+     "key": "B",
+     "text": "Set the plan aside, since the staff decide care during labour"
+    },
+    {
+     "key": "C",
+     "text": "Follow the plan if her husband and family agree with it"
+    },
+    {
+     "key": "D",
+     "text": "Respect her stated preferences while following standards of care and orders"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In shared decision-making, preferences in the birth plan are respected by staff while they follow standards of care and implement the provider's orders.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "standards of care still apply if things change"
+    },
+    {
+     "key": "B",
+     "rationale": "shared decision-making respects her preferences"
+    },
+    {
+     "key": "C",
+     "rationale": "her own preferences guide the plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.687",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0224",
+   "lesson_title": "The birth plan and getting ready for labor",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

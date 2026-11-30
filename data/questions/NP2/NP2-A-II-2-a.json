@@ -111,6 +111,171 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0971",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-2-a",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Late in pregnancy, some women report a sudden burst of energy after weeks of tiredness, a sign that labour may be near. What is this commonly called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lightening"
+    },
+    {
+     "key": "B",
+     "text": "Engagement"
+    },
+    {
+     "key": "C",
+     "text": "Quickening"
+    },
+    {
+     "key": "D",
+     "text": "Nesting"
+    }
+   ],
+   "answer": "D",
+   "rationale": "When third-trimester fatigue suddenly resolves, the burst of energy, often called nesting, can be a sign of impending labour.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is the fetus dropping into the pelvis"
+    },
+    {
+     "key": "B",
+     "rationale": "this is the head entering the pelvis"
+    },
+    {
+     "key": "C",
+     "rationale": "this is the first fetal movement felt"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.674",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0234",
+   "lesson_title": "Signs that labor is near",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0972",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-2-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At 38 weeks, Aling Bing says she suddenly has lots of energy and has spent two days cleaning the house for the baby. She has no other symptoms. After screening shows no other problem, what should the nurse tell her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "This is common before labour; she should also rest, drink fluids and eat well"
+    },
+    {
+     "key": "B",
+     "text": "This energy is a sign of a mental illness and needs treatment"
+    },
+    {
+     "key": "C",
+     "text": "She must go to the hospital now because labour has started"
+    },
+    {
+     "key": "D",
+     "text": "She should keep cleaning without rest while the energy lasts"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Once pathology is excluded, the nurse reassures her that the burst of energy is normal and reminds her to rest, stay hydrated and well nourished.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "short-lived energy near term is expected once pathology is excluded"
+    },
+    {
+     "key": "C",
+     "rationale": "energy alone does not mean labour has started"
+    },
+    {
+     "key": "D",
+     "rationale": "the source advises rest and self-care too"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.674",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0234",
+   "lesson_title": "Signs that labor is near",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0973",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-2-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lani, 37 weeks, has more vaginal mucus than before. The nurse has ruled out ruptured membranes. What should the nurse teach next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "That she must stay in bed from now until the baby is born"
+    },
+    {
+     "key": "B",
+     "text": "That more discharge is normal, with the signs of labour, infection or rupture to report"
+    },
+    {
+     "key": "C",
+     "text": "That she should douche each day to reduce the amount of mucus"
+    },
+    {
+     "key": "D",
+     "text": "That the mucus means the baby will be born within the next hour"
+    }
+   ],
+   "answer": "B",
+   "rationale": "After rupture of membranes is ruled out, the nurse reassures her that more discharge is normal and reviews warnings of labour, infection or rupture that need re-evaluation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bed rest is not advised for normal discharge"
+    },
+    {
+     "key": "C",
+     "rationale": "douching is not part of the teaching"
+    },
+    {
+     "key": "D",
+     "rationale": "mucus does not predict birth so soon"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.674",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0234",
+   "lesson_title": "Signs that labor is near",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

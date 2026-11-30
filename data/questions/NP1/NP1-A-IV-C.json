@@ -1048,6 +1048,61 @@
    "version": 1
   },
   {
+   "id": "Q-NP1-0398",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse must dress a wound in a home where cockroaches cover every table. Which plan best keeps her bag and the next family safe?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put the bag on the floor and work quickly"
+    },
+    {
+     "key": "B",
+     "text": "Bag stays in the car; only needed items go in"
+    },
+    {
+     "key": "C",
+     "text": "Keep the bag on her lap during the whole dressing"
+    },
+    {
+     "key": "D",
+     "text": "Skip hand hygiene to save time inside the dirty house"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In an infested home the bag stays on a doorknob or in the car, and only needed supplies come in.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the floor is never used"
+    },
+    {
+     "key": "C",
+     "rationale": "her lap becomes a contaminated surface"
+    },
+    {
+     "key": "D",
+     "rationale": "hand hygiene is never skipped"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Home Health and Hospice Module G (NC SPICE)",
+     "page": "p.2, p.1",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP1-0078",
+   "lesson_title": "The home visit bag and clean technique in the home",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP1-0399",
    "subject": "NP1",
    "tos_line": "NP1-A-IV-C",
@@ -2643,6 +2698,116 @@
    "version": 1
   },
   {
+   "id": "Q-NP1-1268",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse has just removed her gloves after dressing a leg wound at a client's home. She now needs a fresh gauze from her bag. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reach into the bag with her bare hands"
+    },
+    {
+     "key": "B",
+     "text": "Put on new gloves without hand hygiene"
+    },
+    {
+     "key": "C",
+     "text": "Perform hand hygiene"
+    },
+    {
+     "key": "D",
+     "text": "Ask a family member to get the gauze"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hand hygiene comes immediately after removing gloves and before reaching into the clean bag.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "her hands are not yet clean"
+    },
+    {
+     "key": "B",
+     "rationale": "gloves do not replace hand hygiene"
+    },
+    {
+     "key": "D",
+     "rationale": "the family should not handle clean supplies"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Home Care Aide Curriculum, Module 7: Infection Control in the Home (NC DHHS)",
+     "page": "p.5",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0078",
+   "lesson_title": "The home visit bag and clean technique in the home",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1269",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse doing a home visit finds every table cluttered with food and dishes. Where should she put her nursing bag?",
+   "options": [
+    {
+     "key": "A",
+     "text": "On the floor beside her chair"
+    },
+    {
+     "key": "B",
+     "text": "On a cleared, dry part of the table"
+    },
+    {
+     "key": "C",
+     "text": "On the client's own bed pillow"
+    },
+    {
+     "key": "D",
+     "text": "On top of the closed food containers"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The bag goes only on a visibly clean, dry surface, never the floor or a contaminated one.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the floor is never used"
+    },
+    {
+     "key": "C",
+     "rationale": "the bed is the client's own surface"
+    },
+    {
+     "key": "D",
+     "rationale": "food areas are not a clean work surface"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Home Health and Hospice Module G (NC SPICE)",
+     "page": "p.2",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP1-0078",
+   "lesson_title": "The home visit bag and clean technique in the home",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP1-1270",
    "subject": "NP1",
    "tos_line": "NP1-A-IV-C",
@@ -3713,6 +3878,61 @@
    "version": 1
   },
   {
+   "id": "Q-NP1-1300",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse finishes a visit and puts her used stethoscope straight back into the clean section of her bag without cleaning it. How should her supervisor judge this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Safe: stethoscopes are always clean"
+    },
+    {
+     "key": "B",
+     "text": "Unsafe: clean it first or seal it"
+    },
+    {
+     "key": "C",
+     "text": "Safe if the next client is healthy"
+    },
+    {
+     "key": "D",
+     "text": "Unsafe: stethoscopes cannot be reused at all"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Used non-critical equipment is cleaned and disinfected before removal, or bagged for later cleaning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "used equipment carries germs"
+    },
+    {
+     "key": "C",
+     "rationale": "the next client's health does not matter"
+    },
+    {
+     "key": "D",
+     "rationale": "they can be cleaned and reused"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Home Health and Hospice Module G (NC SPICE)",
+     "page": "p.2",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP1-0078",
+   "lesson_title": "The home visit bag and clean technique in the home",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP1-1301",
    "subject": "NP1",
    "tos_line": "NP1-A-IV-C",
@@ -4148,6 +4368,116 @@
    ],
    "lesson_id": "NP1-0069",
    "lesson_title": "From Alma-Ata to Astana: where primary health care came from",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1314",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy enters a home with a clean, dry table cleared for her. Where should she place her nursing bag?",
+   "options": [
+    {
+     "key": "A",
+     "text": "On the floor beside her"
+    },
+    {
+     "key": "B",
+     "text": "On the clean, dry table"
+    },
+    {
+     "key": "C",
+     "text": "On the client's bed"
+    },
+    {
+     "key": "D",
+     "text": "On the client's lap"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The bag goes on a visibly clean, dry surface, never the floor or a contaminated surface.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the floor is never used"
+    },
+    {
+     "key": "C",
+     "rationale": "the bed is the client's surface"
+    },
+    {
+     "key": "D",
+     "rationale": "the lap is not a clean surface"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Home Health and Hospice Module G (NC SPICE)",
+     "page": "p.2",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP1-0078",
+   "lesson_title": "The home visit bag and clean technique in the home",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1315",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse arrives at a home with cockroaches on every surface. What should she do with her nursing bag?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put it on the cleanest chair she can find in the house"
+    },
+    {
+     "key": "B",
+     "text": "Hold it on her shoulder throughout"
+    },
+    {
+     "key": "C",
+     "text": "Spray the room and then use the table"
+    },
+    {
+     "key": "D",
+     "text": "Hang it on a doorknob or leave it in the car"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In an infested home the bag goes on a doorknob or stays in the car.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no surface is clean here"
+    },
+    {
+     "key": "B",
+     "rationale": "she needs her hands free"
+    },
+    {
+     "key": "C",
+     "rationale": "not a step the source gives"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Home Health and Hospice Module G (NC SPICE)",
+     "page": "p.2",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP1-0078",
+   "lesson_title": "The home visit bag and clean technique in the home",
    "exam_set": "none",
    "picture": null,
    "version": 1
@@ -5038,6 +5368,66 @@
    "version": 1
   },
   {
+   "id": "Q-NP1-1337",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After removing her soiled gloves, a nurse needs fresh gauze from her bag. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Reach in with bare hands"
+    },
+    {
+     "key": "B",
+     "text": "Put on new gloves at once"
+    },
+    {
+     "key": "C",
+     "text": "Perform hand hygiene"
+    },
+    {
+     "key": "D",
+     "text": "Ask the client to get it"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hand hygiene comes immediately after removing gloves and before reaching into the clean bag.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hands are not yet clean"
+    },
+    {
+     "key": "B",
+     "rationale": "gloves do not replace hand hygiene"
+    },
+    {
+     "key": "D",
+     "rationale": "the client should not handle supplies"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Standard Precautions for the Prevention and Control…, WHO, 2022",
+     "page": "p.3",
+     "origin": "who"
+    },
+    {
+     "name": "Home Care Aide Curriculum, Module 7: Infection Control in the Home (NC DHHS)",
+     "page": "p.5",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0078",
+   "lesson_title": "The home visit bag and clean technique in the home",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP1-1339",
    "subject": "NP1",
    "tos_line": "NP1-A-IV-C",
@@ -5698,6 +6088,61 @@
    "version": 1
   },
   {
+   "id": "Q-NP1-1353",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under WHO's standard precautions, in which settings do these precautions apply?",
+   "options": [
+    {
+     "key": "A",
+     "text": "In hospitals alone"
+    },
+    {
+     "key": "B",
+     "text": "In operating rooms alone"
+    },
+    {
+     "key": "C",
+     "text": "In infectious disease wards alone"
+    },
+    {
+     "key": "D",
+     "text": "In every setting, homes included"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Standard precautions apply to all patients, at all times, in all settings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "homes are settings too"
+    },
+    {
+     "key": "B",
+     "rationale": "not limited to surgery"
+    },
+    {
+     "key": "C",
+     "rationale": "not limited to infection wards"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Standard Precautions for the Prevention and Control…, WHO, 2022",
+     "page": "p.1",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP1-0078",
+   "lesson_title": "The home visit bag and clean technique in the home",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP1-1354",
    "subject": "NP1",
    "tos_line": "NP1-A-IV-C",
@@ -5913,6 +6358,61 @@
    ],
    "lesson_id": "NP1-0076",
    "lesson_title": "What shapes health? The social determinants",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1359",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse's hands are visibly soiled after helping a client in the bathroom. What should she use, and for how long?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alcohol handrub, about 20 to 30 seconds"
+    },
+    {
+     "key": "B",
+     "text": "Alcohol handrub, 5 seconds"
+    },
+    {
+     "key": "C",
+     "text": "A dry towel only"
+    },
+    {
+     "key": "D",
+     "text": "Soap and water, 40 to 60 seconds"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Visibly soiled hands are washed with soap and water for 40 to 60 seconds.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "handrub is for hands not visibly soiled"
+    },
+    {
+     "key": "B",
+     "rationale": "too short and the wrong method"
+    },
+    {
+     "key": "C",
+     "rationale": "wiping does not clean hands"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Standard Precautions for the Prevention and Control…, WHO, 2022",
+     "page": "p.2",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP1-0078",
+   "lesson_title": "The home visit bag and clean technique in the home",
    "exam_set": "none",
    "picture": null,
    "version": 1
@@ -6863,6 +7363,71 @@
    ],
    "lesson_id": "NP1-0073",
    "lesson_title": "What is community health nursing?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-1383",
+   "subject": "NP1",
+   "tos_line": "NP1-A-IV-C",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A health centre is writing its rules for nurses who carry bags from home to home. Which rule set fits the infection control guidance best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bags on the floor, gloves in place of hand hygiene"
+    },
+    {
+     "key": "B",
+     "text": "One pair of gloves for the whole day"
+    },
+    {
+     "key": "C",
+     "text": "Carry supplies used in one home into the next"
+    },
+    {
+     "key": "D",
+     "text": "Hand hygiene, clean dry surfaces, clean and dirty apart"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clean hands, a clean surface and clean and dirty kept apart keep the bag from spreading germs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "both steps are unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "gloves are changed between patients"
+    },
+    {
+     "key": "C",
+     "rationale": "supplies are not carried between homes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Standard Precautions for the Prevention and Control…, WHO, 2022",
+     "page": "p.3",
+     "origin": "who"
+    },
+    {
+     "name": "Home Health and Hospice Module G (NC SPICE)",
+     "page": "p.2",
+     "origin": "us_open"
+    },
+    {
+     "name": "Home Care Aide Curriculum, Module 7: Infection Control in the Home (NC DHHS)",
+     "page": "p.14",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0078",
+   "lesson_title": "The home visit bag and clean technique in the home",
    "exam_set": "none",
    "picture": null,
    "version": 1

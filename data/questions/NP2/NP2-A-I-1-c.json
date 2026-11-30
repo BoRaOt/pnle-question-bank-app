@@ -221,6 +221,116 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0956",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a second-trimester visit, Aling Cora, 22 weeks pregnant, tells the nurse she has felt pelvic pressure and lower abdominal cramping since yesterday. Which complication should the nurse consider?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Expected round ligament stretching only"
+    },
+    {
+     "key": "B",
+     "text": "Cervical insufficiency or preterm labour"
+    },
+    {
+     "key": "C",
+     "text": "Normal Braxton Hicks contractions that need no follow-up"
+    },
+    {
+     "key": "D",
+     "text": "Heartburn from slowed stomach emptying"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In the second trimester, pelvic pressure with lower abdominal cramping is a listed sign of cervical insufficiency or preterm labour and needs follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pressure with cramping needs more than reassurance"
+    },
+    {
+     "key": "C",
+     "rationale": "this combination is listed as a sign of a complication"
+    },
+    {
+     "key": "D",
+     "rationale": "heartburn is felt high in the chest, not in the pelvis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.530",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0206",
+   "lesson_title": "The three trimesters: what happens to mother and baby in each",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0957",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-1-c",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why might a woman in her third pregnancy feel her baby move earlier than a woman pregnant for the first time?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her uterus grows more slowly in later pregnancies"
+    },
+    {
+     "key": "B",
+     "text": "Her baby is always larger than a first baby would be"
+    },
+    {
+     "key": "C",
+     "text": "Women who have given birth before often notice fetal movement sooner"
+    },
+    {
+     "key": "D",
+     "text": "The fetus moves only in later pregnancies"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Quickening depends on the woman's build, and multiparous women are often aware of fetal movements sooner than women pregnant for the first time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "slower growth would not make movement felt earlier"
+    },
+    {
+     "key": "B",
+     "rationale": "baby size is not the reason given"
+    },
+    {
+     "key": "D",
+     "rationale": "every fetus moves"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.530",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0206",
+   "lesson_title": "The three trimesters: what happens to mother and baby in each",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

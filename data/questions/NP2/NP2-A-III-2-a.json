@@ -386,6 +386,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0928",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-a",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The parents of a sick newborn in the NICU stand back from the incubator and say they are afraid to touch him with all the tubes. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell them to wait until he is off all equipment"
+    },
+    {
+     "key": "B",
+     "text": "Do all his care herself so they can rest"
+    },
+    {
+     "key": "C",
+     "text": "Ask them to visit less often for now so that they are less upset by the equipment"
+    },
+    {
+     "key": "D",
+     "text": "Acknowledge their fear and guide them in safe care they can give him"
+    }
+   ],
+   "answer": "D",
+   "rationale": "NICU parents are at risk for attachment problems; nurses foster bonding by acknowledging feelings and encouraging parents to take part in appropriate care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting adds to the risk to attachment"
+    },
+    {
+     "key": "B",
+     "rationale": "parents should take part in care they can do"
+    },
+    {
+     "key": "C",
+     "rationale": "less contact works against bonding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.919",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0279",
+   "lesson_title": "The aims of nursing care in the puerperium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

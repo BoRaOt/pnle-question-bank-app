@@ -276,6 +276,116 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0849",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A pregnant woman's partner develops nausea, tiredness, weight gain and indigestion, and no physical cause is found. What is this called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Couvade syndrome"
+    },
+    {
+     "key": "B",
+     "text": "Quickening"
+    },
+    {
+     "key": "C",
+     "text": "Hyperemesis gravidarum"
+    },
+    {
+     "key": "D",
+     "text": "Ambivalence"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In couvade syndrome a partner takes on pregnancy symptoms such as nausea, fatigue, weight gain and indigestion with no physiologic explanation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is the first fetal movement the mother feels"
+    },
+    {
+     "key": "C",
+     "rationale": "this is severe vomiting in the pregnant woman herself"
+    },
+    {
+     "key": "D",
+     "rationale": "this is mixed feelings about the pregnancy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.457",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0212",
+   "lesson_title": "The emotional side of pregnancy, trimester by trimester",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0852",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At 24 weeks, Joy tells the nurse that her husband was excited at first but now seems less interested in the pregnancy, and she feels rejected. What should the nurse tell her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His interest has ended, so she should plan to manage the baby alone"
+    },
+    {
+     "key": "B",
+     "text": "Many partners lose some interest in the middle months and refocus as the due date nears"
+    },
+    {
+     "key": "C",
+     "text": "She should ask the doctor to refer her husband for a mental health check at once"
+    },
+    {
+     "key": "D",
+     "text": "Partners who lose interest in pregnancy usually do not bond with the baby"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Partners often become less interested as the weeks pass and then focus on the pregnancy again as the due date approaches; knowing this helps her not read it as rejection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the change is usually not permanent"
+    },
+    {
+     "key": "C",
+     "rationale": "a common phase is not by itself a reason for referral"
+    },
+    {
+     "key": "D",
+     "rationale": "the source says interest usually returns before the birth"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.457",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0212",
+   "lesson_title": "The emotional side of pregnancy, trimester by trimester",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

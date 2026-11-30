@@ -881,6 +881,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0982",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "After his grandfather dies, Jun, 4, keeps asking when Lolo will come back. Why do children in Piaget's preoperational stage find it hard to understand that death is permanent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are not yet able to feel grief"
+    },
+    {
+     "key": "B",
+     "text": "They forget people very quickly"
+    },
+    {
+     "key": "C",
+     "text": "They have learned that death is temporary from their parents"
+    },
+    {
+     "key": "D",
+     "text": "Their egocentric thinking makes it hard to grasp someone else's experience"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Understanding the irreversibility of death is especially hard in the preoperational stage, possibly because egocentrism makes it hard to understand someone else's experience.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "young children do grieve"
+    },
+    {
+     "key": "B",
+     "rationale": "forgetting is not the reason given"
+    },
+    {
+     "key": "C",
+     "rationale": "the source names egocentrism, not teaching"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.905",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0169",
+   "lesson_title": "Piaget 1: how a baby and a preschooler think",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0983",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Piaget's stages, which stage is marked by pretend play, egocentrism and fast language growth, with words and images used before logical reasoning develops?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Preoperational"
+    },
+    {
+     "key": "B",
+     "text": "Sensorimotor"
+    },
+    {
+     "key": "C",
+     "text": "Concrete operational"
+    },
+    {
+     "key": "D",
+     "text": "Formal operational"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In the preoperational stage, children use words and images to represent things but lack logical reasoning; pretend play, egocentrism and language development are its issues.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this stage centres on senses, actions and object permanence"
+    },
+    {
+     "key": "C",
+     "rationale": "this stage brings conservation and logical thought about concrete things"
+    },
+    {
+     "key": "D",
+     "rationale": "this stage brings abstract reasoning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.34",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0169",
+   "lesson_title": "Piaget 1: how a baby and a preschooler think",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

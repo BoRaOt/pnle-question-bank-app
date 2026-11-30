@@ -3751,6 +3751,721 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0723",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a medical ward in Batangas, the nurse receives four clients at the start of the shift. Which client should the nurse see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mrs. Reyes, 52, with type 2 diabetes, who asks when her foot check will be done"
+    },
+    {
+     "key": "B",
+     "text": "Mr. Santos, 47, with hypothyroidism, who feels tired and wants an extra blanket"
+    },
+    {
+     "key": "C",
+     "text": "Ms. Garcia, 39, with Graves' disease, who wants to talk about her low-iodine meals"
+    },
+    {
+     "key": "D",
+     "text": "Mr. Dela Cruz, 60, on insulin, who is drowsy, with cold, clammy skin and a fast pulse"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Drowsiness with cold, clammy skin and a fast pulse in a client on insulin points to moderate low blood sugar, which can progress to loss of consciousness; he is the least stable and is seen first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a routine check can wait; nothing in her report is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "tiredness and feeling cold are expected in a known, treated thyroid condition"
+    },
+    {
+     "key": "C",
+     "rationale": "a teaching request can wait for a stable client"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.874, p.875",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0211",
+   "lesson_title": "Low blood sugar",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0746",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the provider check a client's glycated haemoglobin (HbA1c) rather than only a single blood sugar reading?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It shows the sugar level at this very moment"
+    },
+    {
+     "key": "B",
+     "text": "It shows how much insulin the pancreas has left"
+    },
+    {
+     "key": "C",
+     "text": "It shows average sugar control over the past few months"
+    },
+    {
+     "key": "D",
+     "text": "It shows whether the client ate breakfast"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Haemoglobin A1C reflects average blood sugar over about three months, so it shows long-term control in a way that one reading cannot.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a single finger-prick or blood test shows the present level"
+    },
+    {
+     "key": "B",
+     "rationale": "HbA1c measures sugar control, not insulin supply"
+    },
+    {
+     "key": "D",
+     "rationale": "one meal does not change a months-long average"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.592",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0209",
+   "lesson_title": "Checking blood sugar at home and the long-term sugar test",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0747",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 64, who uses insulin, is found in his bed on a ward in Tarlac. He does not respond when called and cannot swallow. His finger-prick reading is very low. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him a glass of orange juice by mouth"
+    },
+    {
+     "key": "B",
+     "text": "Call for emergency help and give glucagon as ordered"
+    },
+    {
+     "key": "C",
+     "text": "Recheck his blood sugar again in an hour"
+    },
+    {
+     "key": "D",
+     "text": "Give his next due dose of insulin"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Severe low blood sugar with unconsciousness or inability to swallow can be life-threatening; the nurse calls for emergency help and gives glucagon or IV dextrose per protocol.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a client who cannot swallow may choke on fluids"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting is unsafe in severe low blood sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "insulin would lower his sugar further"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.875",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0211",
+   "lesson_title": "Low blood sugar",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0748",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Fernandez, 50, has acute pancreatitis on a ward in Davao. Today the nurse sees bruising around his navel. How should the nurse read this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A sign of bleeding inside the abdomen that needs urgent reporting"
+    },
+    {
+     "key": "B",
+     "text": "A bruise from the IV line that needs no action"
+    },
+    {
+     "key": "C",
+     "text": "A sign of liver failure from alcohol"
+    },
+    {
+     "key": "D",
+     "text": "An expected sign that the pancreas is healing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Cullen's sign, bruising around the navel, is one of the signs of bleeding in pancreatitis and points to bleeding into the peritoneum; it must be reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the IV is not in the abdomen and the sign points to internal bleeding"
+    },
+    {
+     "key": "C",
+     "rationale": "the bruising pattern in pancreatitis points to bleeding"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a warning sign, not healing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0192",
+   "lesson_title": "Acute pancreatitis on the ward",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0923",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group of findings makes up metabolic syndrome?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low blood pressure, low sugar and a small waist"
+    },
+    {
+     "key": "B",
+     "text": "Raised blood pressure, blood sugar and triglycerides with a large waist"
+    },
+    {
+     "key": "C",
+     "text": "Fever, cough and weight loss"
+    },
+    {
+     "key": "D",
+     "text": "Thirst, frequent urination and hunger in a child"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Metabolic syndrome is a group of conditions, raised blood pressure, blood glucose and triglycerides and a larger waist circumference, that raises the risk of heart disease, diabetes and stroke.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "metabolic syndrome involves raised values"
+    },
+    {
+     "key": "C",
+     "rationale": "these are signs of infection such as TB"
+    },
+    {
+     "key": "D",
+     "rationale": "these are classic signs of diabetes itself"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.870",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0200",
+   "lesson_title": "Type 1, type 2 and other types",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0924",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Manalo, 48, is overweight and comes to a health centre in Quezon for a check-up. The nurse sees dark, velvety patches of skin on the back of his neck and in his armpits. How should the nurse read this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A skin sign linked with diabetes that needs checking"
+    },
+    {
+     "key": "B",
+     "text": "A fungal rash that only needs cream"
+    },
+    {
+     "key": "C",
+     "text": "Dirt from poor hygiene"
+    },
+    {
+     "key": "D",
+     "text": "Sunburn from working in the fields all day in the heat"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Acanthosis nigricans, a darkening of the skin often in the armpits, groin and folds of the neck, is a skin finding listed among the manifestations of diabetes, so he should be checked.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "these patches are a skin sign seen in diabetes"
+    },
+    {
+     "key": "C",
+     "rationale": "the patches do not wash away; they are a skin change"
+    },
+    {
+     "key": "D",
+     "rationale": "the folds of the neck and armpits are not sun-exposed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.878",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0201",
+   "lesson_title": "How diabetes is found: signs and tests",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0925",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do ketones appear in the urine of a client with type 1 diabetes who is ill and not eating?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The kidneys are leaking protein"
+    },
+    {
+     "key": "B",
+     "text": "The client is drinking too much water"
+    },
+    {
+     "key": "C",
+     "text": "The insulin dose is too high for the meals he is eating"
+    },
+    {
+     "key": "D",
+     "text": "The body is breaking down fat as its main energy source"
+    }
+   ],
+   "answer": "D",
+   "rationale": "When the body cannot use glucose, as with no food or developing DKA in type 1 diabetes, raised urine ketones show it is using fat as its major source of energy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "protein in urine is a different finding"
+    },
+    {
+     "key": "B",
+     "rationale": "fluid intake does not create ketones"
+    },
+    {
+     "key": "C",
+     "rationale": "too much insulin causes low sugar, not ketones"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.884",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0212",
+   "lesson_title": "Very high blood sugar: the two emergencies in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0926",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does sugar appear in the urine when blood sugar is very high?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The bladder makes sugar when it is irritated"
+    },
+    {
+     "key": "B",
+     "text": "Sugar is always present in normal urine"
+    },
+    {
+     "key": "C",
+     "text": "The kidney tubules can take back only a limited amount of sugar"
+    },
+    {
+     "key": "D",
+     "text": "Insulin pushes the extra sugar out through the kidneys and into the urine"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Normally glucose filtered by the kidneys is reabsorbed in the first part of the tubule, but this has a limit; when blood sugar is very high, glucose spills over into the urine.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the bladder does not make sugar"
+    },
+    {
+     "key": "B",
+     "rationale": "normal urine has very little or no glucose"
+    },
+    {
+     "key": "D",
+     "rationale": "insulin moves sugar into cells, not into urine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.884",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0212",
+   "lesson_title": "Very high blood sugar: the two emergencies in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0927",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 54, on insulin, is scheduled for a fasting blood sugar test tomorrow morning at a clinic in Batangas. What should the nurse teach her to prepare?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat a full breakfast before the test so she does not feel weak"
+    },
+    {
+     "key": "B",
+     "text": "Take only water overnight and wait to take insulin until after the blood is drawn"
+    },
+    {
+     "key": "C",
+     "text": "Take her insulin at the usual time before leaving"
+    },
+    {
+     "key": "D",
+     "text": "Drink sweet coffee to keep her sugar from dropping"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A fasting blood glucose is taken after no caloric intake overnight, with water allowed, and the sample is collected before food, insulin or oral diabetes medicines are given.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "food before the test makes the result wrong"
+    },
+    {
+     "key": "C",
+     "rationale": "the sample is taken before insulin"
+    },
+    {
+     "key": "D",
+     "rationale": "anything with calories breaks the fast"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.880",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0201",
+   "lesson_title": "How diabetes is found: signs and tests",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0928",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Villanueva, 67, has had diabetes for many years. His feet are dry and cracked and do not sweat. How should the nurse read this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nerve damage that dries the skin and raises ulcer risk"
+    },
+    {
+     "key": "B",
+     "text": "A normal effect of walking barefoot"
+    },
+    {
+     "key": "C",
+     "text": "A sign that his sugar is now well controlled"
+    },
+    {
+     "key": "D",
+     "text": "An allergy to the soap he uses each day in the shower"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Sudomotor neuropathy in diabetes causes absent sweating in the extremities, giving dry skin that can lead to foot ulcers.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "absent sweating is a nerve change in diabetes"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a complication, not good control"
+    },
+    {
+     "key": "D",
+     "rationale": "the absent sweating points to nerve damage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.878",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0215",
+   "lesson_title": "Foot care in diabetes",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0929",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Dacuycuy, 60, has type 2 diabetes and lives in Ilocos Norte. She often gets small cuts in the kitchen. What should the nurse teach about her skin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave small cuts uncovered and ignore them"
+    },
+    {
+     "key": "B",
+     "text": "Soak each cut in very hot water"
+    },
+    {
+     "key": "C",
+     "text": "Check her skin only once a month at her clinic visit"
+    },
+    {
+     "key": "D",
+     "text": "Check her skin daily and report slow-healing cuts"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Diabetes increases susceptibility to infections and slows wound healing, so clients are taught to check the skin often and report slow-healing or infected wounds.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diabetes slows healing and raises infection risk"
+    },
+    {
+     "key": "B",
+     "rationale": "hot water can burn skin that may have reduced feeling"
+    },
+    {
+     "key": "C",
+     "rationale": "daily checks catch problems early"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.878",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0213",
+   "lesson_title": "Long-term damage: eyes, kidneys, nerves, heart and vessels",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0930",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does long-standing diabetes raise the risk of a stroke?",
+   "options": [
+    {
+     "key": "A",
+     "text": "High sugar thins the blood so it cannot clot"
+    },
+    {
+     "key": "B",
+     "text": "Insulin injections block the arteries of the neck"
+    },
+    {
+     "key": "C",
+     "text": "High sugar damages brain blood vessels so they clot or burst"
+    },
+    {
+     "key": "D",
+     "text": "Low thyroid levels from diabetes slow the brain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Diabetes increases the risk of stroke through its effect on the blood vessels of the brain, making them prone to clot formation or rupture.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diabetes makes vessels prone to clots"
+    },
+    {
+     "key": "B",
+     "rationale": "insulin does not block arteries"
+    },
+    {
+     "key": "D",
+     "rationale": "the cause is vessel damage, not thyroid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.871",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0213",
+   "lesson_title": "Long-term damage: eyes, kidneys, nerves, heart and vessels",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0931",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which sign is bruising on the flanks in a client with acute pancreatitis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cullen's sign"
+    },
+    {
+     "key": "B",
+     "text": "Grey-Turner's sign"
+    },
+    {
+     "key": "C",
+     "text": "Murphy's sign"
+    },
+    {
+     "key": "D",
+     "text": "Chvostek's sign"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Grey-Turner's sign is bruising of the flanks that points to bleeding behind the peritoneum in pancreatitis; Cullen's sign is bruising around the navel.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Cullen's sign is bruising around the navel"
+    },
+    {
+     "key": "C",
+     "rationale": "this is pain on breathing in during gallbladder palpation"
+    },
+    {
+     "key": "D",
+     "rationale": "this is facial twitching in low calcium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0192",
+   "lesson_title": "Acute pancreatitis on the ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

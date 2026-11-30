@@ -13,6 +13,7 @@ import { openModal, closeModal } from './dom.js';
 import { PASS_AVERAGE, PASS_FLOOR, SUBJECT_WARN, AVERAGE_WARN, MIN_ANSWERS, RECENT } from '../engine/stats.js';
 import { offlineReady, estimateBytes, downloadAll, storageUsed, offlineCounts } from '../offline.js';
 import { APP_VERSION } from '../app.js';
+import { SUBJECTS } from '../engine/tos.js';
 
 // The video channel: a link the learner can open. Nothing is requested from it.
 export const CHANNEL_URL = 'https://www.youtube.com/@PNLE-Reviewer';
@@ -180,11 +181,20 @@ export function settingsScreen(main) {
   main.append(h('p', {}, h('a', { href: '#/profiles' }, 'Profiles: switch, rename or delete'), ' · ', h('a', { href: '#/about' }, 'About')));
 }
 
+// Counts come from PUBLISHED-FROM.json, else from the question index; never typed in.
+function perSubject(pub, s) {
+  if (pub.per_subject && Number.isFinite(pub.per_subject[s])) return pub.per_subject[s];
+  const x = app.index && app.index.subjects && app.index.subjects[s];
+  return (x && x.questions) || 0;
+}
+const num = (n) => Number(n || 0).toLocaleString('en-US');
+
 export async function aboutScreen(main) {
   const pub = app.published || {};
   main.append(h('h1', { text: 'About' }));
   main.append(h('p', { text: 'PNLE Question Bank is a free study app for the Philippine Nurse Licensure Examination (PNLE), Nursing Practice I to V. Every question is an original practice question. It is shared by link only. It is not sold, and it has no ads, no accounts and no tracking. Your progress stays on your device.' }));
-  main.append(h('p', { text: `This version has ${pub.questions || app.index.total} questions, published on ${pub.date || 'an unknown date'}. App version ${APP_VERSION}.` }));
+  main.append(h('p', { text: `This version has ${num(pub.questions || app.index.total)} questions, published on ${pub.date || 'an unknown date'}. App version ${APP_VERSION}.` }));
+  main.append(h('p', { text: `Questions per subject: ${SUBJECTS.map((s) => `${s} ${num(perSubject(pub, s))}`).join(', ')}. Flashcards: ${num(offlineCounts().cards)}. Diagrams: ${num(offlineCounts().diagrams)}.` }));
   main.append(h('p', { class: 'notice', text: 'This app does not replace review classes or official PRC announcements. It is for practice only and gives no advice for the care of real patients.' }));
 
   const notOfficial = h('section', { class: 'card' }, h('p', { class: 'loading', text: 'Loading…' }));

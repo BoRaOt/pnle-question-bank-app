@@ -1886,6 +1886,666 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0773",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which domain of learning centres on a client's feelings, attitudes and values?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cognitive"
+    },
+    {
+     "key": "B",
+     "text": "Psychomotor"
+    },
+    {
+     "key": "C",
+     "text": "Sensory"
+    },
+    {
+     "key": "D",
+     "text": "Affective"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Affective learning is centred on feelings, including attitudes, interests and values, and is used alongside cognitive and psychomotor learning in client teaching.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cognitive learning is about knowledge and thinking"
+    },
+    {
+     "key": "B",
+     "rationale": "psychomotor learning is about physical skills"
+    },
+    {
+     "key": "C",
+     "rationale": "sensory is not one of the learning domains used in teaching"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.730",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0259",
+   "lesson_title": "Teaching self-care in diabetes: a complete session plan",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0774",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Valdez, 66, is learning to change his own wound dressing before going home from a ward in Bacolod. The nurse has explained the steps and shown him how to do it. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "End the session, since he has seen it done once"
+    },
+    {
+     "key": "B",
+     "text": "Tell his family to do it without him"
+    },
+    {
+     "key": "C",
+     "text": "Give him written steps with pictures to keep at home"
+    },
+    {
+     "key": "D",
+     "text": "Repeat the whole talk again in more detail"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Verbal teaching and demonstration are best supported by written and visual aids, which give clients something to refer to after the session and reinforce what they remember.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one showing is easy to forget without something to refer to"
+    },
+    {
+     "key": "B",
+     "rationale": "the aim is for him to learn self-care"
+    },
+    {
+     "key": "D",
+     "rationale": "more talk does not give him a reminder for later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.730",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0260",
+   "lesson_title": "Teaching ostomy self-care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0775",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After a diabetes foot care class at a health centre in Antipolo, Mr. Sarmiento, 59, says, 'I now see why checking my feet is worth it, and I want to do it every day.' How should the nurse read this statement?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He has reached only the receiving level"
+    },
+    {
+     "key": "B",
+     "text": "He has reached the valuing level of affective learning"
+    },
+    {
+     "key": "C",
+     "text": "He has fully mastered the skill of checking his own feet"
+    },
+    {
+     "key": "D",
+     "text": "He has not learned anything from the class"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In the affective domain, valuing means seeing worth in something and showing motivation and commitment; his words show he values daily foot checks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "receiving is passive awareness; he is now committing to it"
+    },
+    {
+     "key": "C",
+     "rationale": "a statement of commitment is not proof of the skill"
+    },
+    {
+     "key": "D",
+     "rationale": "seeing worth and committing shows learning"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.730",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0259",
+   "lesson_title": "Teaching self-care in diabetes: a complete session plan",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0889",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ocampo, 57, has just been started on insulin on a ward in Bulacan. The nurse arrives to teach him, but he is in severe pain from his foot ulcer and is anxious. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach the whole insulin lesson now while she has time"
+    },
+    {
+     "key": "B",
+     "text": "Give him a leaflet and leave him to read it"
+    },
+    {
+     "key": "C",
+     "text": "Teach his wife instead and skip teaching him"
+    },
+    {
+     "key": "D",
+     "text": "Ease his pain and anxiety and teach once he is ready"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Learning works best when the client is ready, which includes being free of pain, anxiety or worry; a client who is not ready cannot absorb self-care teaching.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a client in pain or worry cannot take in teaching"
+    },
+    {
+     "key": "B",
+     "rationale": "he is not ready to learn while in pain"
+    },
+    {
+     "key": "C",
+     "rationale": "he needs to learn self-care when ready"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.726",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0259",
+   "lesson_title": "Teaching self-care in diabetes: a complete session plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0890",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse use the moment when a client starts asking questions about his illness to begin teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It shows he already knows everything he needs"
+    },
+    {
+     "key": "B",
+     "text": "It means the family has asked for the teaching"
+    },
+    {
+     "key": "C",
+     "text": "It shows interest, a sign he is ready to learn"
+    },
+    {
+     "key": "D",
+     "text": "It is the only time teaching is allowed by hospital rules on the ward"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nurses look for teaching moments, when clients show eagerness or interest in learning, often through their own questions, because learning is best when the learner is ready.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "questions show interest, not full knowledge"
+    },
+    {
+     "key": "B",
+     "rationale": "the cue is the client's own questions"
+    },
+    {
+     "key": "D",
+     "rationale": "no such rule exists; it is about readiness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.726",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0259",
+   "lesson_title": "Teaching self-care in diabetes: a complete session plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0891",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What are the three domains of learning used in client teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Visual, auditory and written"
+    },
+    {
+     "key": "B",
+     "text": "Cognitive, affective and psychomotor"
+    },
+    {
+     "key": "C",
+     "text": "Primary, secondary and tertiary"
+    },
+    {
+     "key": "D",
+     "text": "Assessment, planning and evaluation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Three methods or domains of learning are identified: cognitive, affective and psychomotor; they work together rather than in isolation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are teaching media, not the learning domains"
+    },
+    {
+     "key": "C",
+     "rationale": "these are levels of prevention"
+    },
+    {
+     "key": "D",
+     "rationale": "these are steps of the nursing process"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.728",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0259",
+   "lesson_title": "Teaching self-care in diabetes: a complete session plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0892",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Kyle, 17, was just found to have type 1 diabetes at a hospital in Iloilo. He must learn to check his blood sugar with a meter. Which teaching approach should the nurse use for this skill?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Show him how, then have him do it while she watches"
+    },
+    {
+     "key": "B",
+     "text": "Give him a talk on how the pancreas works"
+    },
+    {
+     "key": "C",
+     "text": "Ask his mother to check his sugar for him from now on"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to watch an online video later at home"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Skills such as using a glucometer and injecting insulin are taught through psychomotor learning, with demonstration and practice so the learner shows he can do them.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the skill needs hands-on practice"
+    },
+    {
+     "key": "C",
+     "rationale": "he needs to learn his own self-care"
+    },
+    {
+     "key": "D",
+     "rationale": "a skill is learned through guided practice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.731",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0259",
+   "lesson_title": "Teaching self-care in diabetes: a complete session plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0893",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse on a surgical ward in Makati must teach several clients. Which client is best taught one-to-one rather than in a group?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Four clients who all need the same general walking exercises"
+    },
+    {
+     "key": "B",
+     "text": "Families who want to learn general hand hygiene before visiting their relatives"
+    },
+    {
+     "key": "C",
+     "text": "A class of new mothers learning general baby bathing"
+    },
+    {
+     "key": "D",
+     "text": "Ms. Cruz, 45, who will learn to care for her breast surgery wound and drains"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Individual teaching suits private, specific content, such as caring for an incision and drains after breast cancer surgery, and lets the client ask questions freely.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "shared general content suits a group"
+    },
+    {
+     "key": "B",
+     "rationale": "general hygiene suits group teaching"
+    },
+    {
+     "key": "C",
+     "rationale": "general skills suit a group class"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.733",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0259",
+   "lesson_title": "Teaching self-care in diabetes: a complete session plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0894",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Esguerra, 68, a retired fisherman in Samar, is going home after a stroke. He reads well, but the nurse notices he does not know words like hypertension or anticoagulant. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use the medical terms since he reads well"
+    },
+    {
+     "key": "B",
+     "text": "Skip the teaching because he will not understand"
+    },
+    {
+     "key": "C",
+     "text": "Define each medical term in plain words before teaching"
+    },
+    {
+     "key": "D",
+     "text": "Teach all the details at once before he goes home today"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Even people who read well may not understand health information, so medical terms are defined in plain language first and teaching moves from simple to complex.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "good reading does not mean he knows health terms"
+    },
+    {
+     "key": "B",
+     "rationale": "plain words help him understand"
+    },
+    {
+     "key": "D",
+     "rationale": "a simple-to-complex order works better"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.735",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0261",
+   "lesson_title": "Teaching after a stroke: the patient and the family",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0895",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse plans teaching for Lola Basya, 74, who reads very little, about using her new walker at home in Leyte. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A detailed written handout only"
+    },
+    {
+     "key": "B",
+     "text": "Talk, demonstrate and use pictures together"
+    },
+    {
+     "key": "C",
+     "text": "A lecture with no demonstration"
+    },
+    {
+     "key": "D",
+     "text": "A video sent to her grandson's phone after she has gone home"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Written information is not well received by people with very limited reading, so several complementary methods, such as talking, demonstration and pictures, are more effective than one alone.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "written material alone does not reach a poor reader"
+    },
+    {
+     "key": "C",
+     "rationale": "one method alone is less effective"
+    },
+    {
+     "key": "D",
+     "rationale": "she needs guided practice now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.737",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0263",
+   "lesson_title": "Teaching a person who cannot see or hear well",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0896",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tolentino, 60, does not follow her new diet plan. She says her neighbour gave her other advice than what the nurse taught. How should the nurse read this barrier to learning?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Conflicting information from different sources"
+    },
+    {
+     "key": "B",
+     "text": "Lack of time to learn"
+    },
+    {
+     "key": "C",
+     "text": "Severe anxiety about her illness"
+    },
+    {
+     "key": "D",
+     "text": "Inability to do the task with her hands"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Barriers to self-care learning include conflicting information from several sources, cultural or spiritual beliefs, inability to perform tasks, low motivation, lack of time and severe anxiety.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "she did not say time was the problem"
+    },
+    {
+     "key": "C",
+     "rationale": "nothing shows severe anxiety"
+    },
+    {
+     "key": "D",
+     "rationale": "the issue is mixed advice, not physical skill"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.726",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0267",
+   "lesson_title": "Judging whether teaching worked",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0897",
+   "subject": "NP4",
+   "tos_line": "NP4-B-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 50, will need teaching on his new ostomy before discharge from a ward in Laguna. He is busy with visitors this morning. After assessing his needs, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start teaching in front of all his visitors now"
+    },
+    {
+     "key": "B",
+     "text": "Leave the teaching for the night shift to sort out"
+    },
+    {
+     "key": "C",
+     "text": "Cancel the teaching, since he seems unwilling to learn"
+    },
+    {
+     "key": "D",
+     "text": "Tell him the time she plans to come back to teach"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Knowing roughly when a teaching session will happen helps a client get ready for it, so the nurse sets a time with him.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a set time helps him be ready, and privacy matters"
+    },
+    {
+     "key": "B",
+     "rationale": "this delays planned teaching without telling him"
+    },
+    {
+     "key": "C",
+     "rationale": "visitors do not mean he is unwilling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.726",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0267",
+   "lesson_title": "Judging whether teaching worked",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

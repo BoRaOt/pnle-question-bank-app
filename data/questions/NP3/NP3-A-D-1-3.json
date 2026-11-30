@@ -276,6 +276,226 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0899",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana works on a COVID-19 ward where three patients must share one blood pressure cuff today. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use it on all three, then clean it at the end of the shift"
+    },
+    {
+     "key": "B",
+     "text": "Clean and disinfect the cuff between each patient"
+    },
+    {
+     "key": "C",
+     "text": "Wipe it with a dry cloth between patients"
+    },
+    {
+     "key": "D",
+     "text": "Skip the blood pressure checks to avoid sharing"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO advises disposable or dedicated equipment where possible; when equipment must be shared, it is cleaned and disinfected between each patient.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "shared equipment is cleaned between each patient"
+    },
+    {
+     "key": "C",
+     "rationale": "dry wiping does not disinfect"
+    },
+    {
+     "key": "D",
+     "rationale": "vital signs are still needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Management of COVID-19: Living Guideline, WHO, 2023",
+     "page": "p.23",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP3-0185",
+   "lesson_title": "COVID-19 2: nursing care, oxygen and positioning",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0900",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rico has just cared for a patient with COVID-19 and is still wearing his gloves. He needs to switch on the room light before leaving. What should he do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Switch it on with his gloved hand"
+    },
+    {
+     "key": "B",
+     "text": "Use the sleeve of his isolation gown to press it"
+    },
+    {
+     "key": "C",
+     "text": "Remove the gloves and clean his hands first"
+    },
+    {
+     "key": "D",
+     "text": "Ask the patient to switch it on for him"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Health workers avoid contaminating surfaces that are not part of patient care, such as door handles and light switches, and clean hands after removing PPE.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "used gloves contaminate surfaces not part of care"
+    },
+    {
+     "key": "B",
+     "rationale": "the gown is also contaminated"
+    },
+    {
+     "key": "D",
+     "rationale": "this does not deal with his contaminated gloves"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Management of COVID-19: Living Guideline, WHO, 2023",
+     "page": "p.23",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP3-0185",
+   "lesson_title": "COVID-19 2: nursing care, oxygen and positioning",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0901",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does WHO link home pulse oximetry for COVID-19 to teaching between providers and patients?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Home oximeters give exact readings with no errors"
+    },
+    {
+     "key": "B",
+     "text": "Teaching replaces the need for follow-up"
+    },
+    {
+     "key": "C",
+     "text": "Only a doctor may read the device at home"
+    },
+    {
+     "key": "D",
+     "text": "Users must understand the readings and how to act on them"
+    }
+   ],
+   "answer": "D",
+   "rationale": "WHO notes that home pulse oximetry should come with education about what the readings mean and the ability to act on the results.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the guideline stresses reliable devices and teaching, not perfect readings"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching and follow-up go together"
+    },
+    {
+     "key": "C",
+     "rationale": "patients read it themselves after teaching"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Management of COVID-19: Living Guideline, WHO, 2023",
+     "page": "p.38",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP3-0185",
+   "lesson_title": "COVID-19 2: nursing care, oxygen and positioning",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0902",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under WHO COVID-19 guidance, when should hand hygiene be done in relation to personal protective equipment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "After taking it off, not before"
+    },
+    {
+     "key": "B",
+     "text": "Before putting it on and after taking it off"
+    },
+    {
+     "key": "C",
+     "text": "Before putting it on, not after"
+    },
+    {
+     "key": "D",
+     "text": "Only when a glove tears during patient care"
+    }
+   ],
+   "answer": "B",
+   "rationale": "WHO advises hand hygiene before PPE use and after PPE removal, and whenever indicated during care according to the Five Moments.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hand hygiene is also done before putting it on"
+    },
+    {
+     "key": "C",
+     "rationale": "hand hygiene is also done after taking it off"
+    },
+    {
+     "key": "D",
+     "rationale": "hand hygiene is routine, not only after a tear"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Management of COVID-19: Living Guideline, WHO, 2023",
+     "page": "p.23",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP3-0185",
+   "lesson_title": "COVID-19 2: nursing care, oxygen and positioning",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

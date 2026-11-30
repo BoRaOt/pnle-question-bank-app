@@ -166,6 +166,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0885",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which medicine appears in the usual list of treatments for hepatic encephalopathy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lactulose"
+    },
+    {
+     "key": "B",
+     "text": "Octreotide"
+    },
+    {
+     "key": "C",
+     "text": "Sodium polystyrene"
+    },
+    {
+     "key": "D",
+     "text": "Insulin infusion"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A medical-surgical nursing text lists treatment of hepatic encephalopathy as finding and treating the cause, with antibiotics, lactulose, L-ornithine L-aspartate, zinc and, if needed, intubation to protect the airway.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "octreotide is used for bleeding varices"
+    },
+    {
+     "key": "C",
+     "rationale": "it is used to remove extra potassium"
+    },
+    {
+     "key": "D",
+     "rationale": "insulin infusions treat ketoacidosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0316",
+   "lesson_title": "Acute liver failure",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0987",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ernie, 59, has hepatic encephalopathy. He is now hard to rouse and makes gurgling sounds as he breathes. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Protect his airway and call for urgent help"
+    },
+    {
+     "key": "B",
+     "text": "Give his next meal to raise his energy"
+    },
+    {
+     "key": "C",
+     "text": "Let him sleep, as rest helps the liver"
+    },
+    {
+     "key": "D",
+     "text": "Record it and review at the next round"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Treatment of hepatic encephalopathy may include intubation to protect against aspiration or breathing compromise; a falling level of consciousness with gurgling needs airway protection and urgent help.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "eating risks aspiration"
+    },
+    {
+     "key": "C",
+     "rationale": "drowsiness here is a warning sign"
+    },
+    {
+     "key": "D",
+     "rationale": "waiting delays urgent care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.824",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0316",
+   "lesson_title": "Acute liver failure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

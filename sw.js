@@ -8,7 +8,7 @@
 //    export is published, the page asks for new names and old data caches
 //    are deleted. Progress lives elsewhere (localStorage) and is kept.
 
-const APP_VERSION = '2.1.0';
+const APP_VERSION = '2.2.0';
 const SHELL_CACHE = `pnleqb-shell-${APP_VERSION}`;
 const DATA_PREFIX = 'pnleqb-data-';
 

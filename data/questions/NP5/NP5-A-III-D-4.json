@@ -276,6 +276,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0919",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jomar, 19, is in status epilepticus in the emergency room. The provider orders phenytoin by vein. Which nursing point about this medicine is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Push it fast to stop the seizure sooner"
+    },
+    {
+     "key": "B",
+     "text": "Give it by mouth once he is awake enough"
+    },
+    {
+     "key": "C",
+     "text": "No monitoring is needed with this medicine"
+    },
+    {
+     "key": "D",
+     "text": "Give it slowly with the heart monitor on"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Phenytoin is an older anti-seizure medicine that can be given by vein for status epilepticus, but it must be given slowly with the heart monitor running because it can cause dangerous rhythms.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a fast push risks heart rhythm problems"
+    },
+    {
+     "key": "B",
+     "rationale": "the order is for the vein during the emergency"
+    },
+    {
+     "key": "C",
+     "rationale": "cardiac monitoring is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1197",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0332",
+   "lesson_title": "Seizures and prolonged seizures",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

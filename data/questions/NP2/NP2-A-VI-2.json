@@ -1046,6 +1046,391 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0844",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza is the only nurse on a postpartum ward at the start of her shift. Four mothers call for her at the same moment. Which mother should she see first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A mother a day after a caesarean whose incision pain is the kind her care plan expects"
+    },
+    {
+     "key": "B",
+     "text": "A mother two days after a normal birth who has suddenly become short of breath"
+    },
+    {
+     "key": "C",
+     "text": "A mother with long-standing knee arthritis who asks for her usual pain tablet"
+    },
+    {
+     "key": "D",
+     "text": "A mother who wants help filling in her baby's birth registration form"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A sudden, acute and unexpected change comes first: unexpected findings need immediate action, while expected or chronic problems can wait briefly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "expected pain is already covered by the plan"
+    },
+    {
+     "key": "C",
+     "rationale": "a chronic, stable problem can wait a little"
+    },
+    {
+     "key": "D",
+     "rationale": "paperwork is not a clinical need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.30, p.31",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0152",
+   "lesson_title": "Managing time: setting priorities in a busy labor room",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0848",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "On a maternity unit, what is the brief meeting called that is held before or during a shift to share awareness of the situation and adjust the team's plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Huddle"
+    },
+    {
+     "key": "B",
+     "text": "Debrief"
+    },
+    {
+     "key": "C",
+     "text": "Endorsement"
+    },
+    {
+     "key": "D",
+     "text": "Case conference"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A huddle is a brief meeting before or during a shift to establish situation awareness, reinforce plans and adjust the teamwork plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it reviews the team after a significant event"
+    },
+    {
+     "key": "C",
+     "rationale": "it hands over care between shifts"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a longer planning meeting about one client"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.167",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0151",
+   "lesson_title": "Managing people in a maternity unit: staffing, assignment and delegation to midwives and aides",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0876",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lia checked the medication rights three times but gave a mother the wrong medicine, because two look-alike vials are stored side by side. She reported it at once. Under the Just Culture model, what should the nurse manager do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Suspend Lia from work for the error"
+    },
+    {
+     "key": "B",
+     "text": "Keep the error quiet to protect the ward"
+    },
+    {
+     "key": "C",
+     "text": "Console Lia and change how the two vials are labelled and kept"
+    },
+    {
+     "key": "D",
+     "text": "Ask Lia to check each medicine five times from now on before giving it"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A simple human error from a poor process is managed by consoling the person and fixing the cause, such as the labelling and storage of look-alike medicines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "punishment fits reckless behaviour, not a simple human error"
+    },
+    {
+     "key": "B",
+     "rationale": "errors are reported and studied, not hidden"
+    },
+    {
+     "key": "D",
+     "rationale": "the cause is the system, not her checking"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0153",
+   "lesson_title": "Managing supplies, equipment and medicines in maternal care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0877",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a postpartum ward, a nurse's barcode scanner shows an error message. She thinks it is a technical glitch, gives the medicine anyway, and the dose turns out to be wrong. How is her behaviour classed under the Just Culture model?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Simple human error"
+    },
+    {
+     "key": "B",
+     "text": "At-risk behaviour"
+    },
+    {
+     "key": "C",
+     "text": "Reckless behaviour"
+    },
+    {
+     "key": "D",
+     "text": "A system error with no personal choice"
+    }
+   ],
+   "answer": "B",
+   "rationale": "At-risk behaviour is a choice that raises risk when the risk is not recognised or is wrongly believed to be justified, such as ignoring a scanner error.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she made a choice to go on, not a slip"
+    },
+    {
+     "key": "C",
+     "rationale": "she did not consciously disregard a known risk"
+    },
+    {
+     "key": "D",
+     "rationale": "her choice to ignore the warning was part of it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0153",
+   "lesson_title": "Managing supplies, equipment and medicines in maternal care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0931",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before her shift on a busy maternity ward, Nurse Rhea checks herself with the I'M SAFE checklist. She finds she has a high fever and has hardly slept. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Work the shift as planned but avoid caring for the sickest mothers"
+    },
+    {
+     "key": "B",
+     "text": "Take medicine for the fever and start work"
+    },
+    {
+     "key": "C",
+     "text": "Tell her charge nurse that she is not fit to work today"
+    },
+    {
+     "key": "D",
+     "text": "Ask a student nurse to cover her patients"
+    }
+   ],
+   "answer": "C",
+   "rationale": "I'M SAFE checks Illness, Medication, Stress, Alcohol and drugs, Fatigue, and Eating and elimination; problems here make a worker unfit to give safe care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "illness and fatigue affect all of her care"
+    },
+    {
+     "key": "B",
+     "rationale": "masking the fever does not make her fit"
+    },
+    {
+     "key": "D",
+     "rationale": "a student cannot take her assignment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.169",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0151",
+   "lesson_title": "Managing people in a maternity unit: staffing, assignment and delegation to midwives and aides",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0932",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the Just Culture model, what is an error called when the person acts with conscious disregard of a substantial and unjustifiable risk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Simple human error"
+    },
+    {
+     "key": "B",
+     "text": "At-risk behaviour"
+    },
+    {
+     "key": "C",
+     "text": "Reckless behaviour"
+    },
+    {
+     "key": "D",
+     "text": "A near miss"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Reckless behaviour is an action taken with conscious disregard for a substantial and unjustifiable risk, such as working while intoxicated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is an unintended slip"
+    },
+    {
+     "key": "B",
+     "rationale": "here the risk is not recognised or wrongly thought justified"
+    },
+    {
+     "key": "D",
+     "rationale": "this is an error caught before harm"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0153",
+   "lesson_title": "Managing supplies, equipment and medicines in maternal care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0933",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A postpartum mother with a history of asthma has an actual problem of poor airway clearance and a risk problem of skin breakdown from staying in bed. The nurse finds her newly short of breath. What should come first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Turning her to protect her skin"
+    },
+    {
+     "key": "B",
+     "text": "Walking her in the corridor"
+    },
+    {
+     "key": "C",
+     "text": "Teaching her about bathing the baby"
+    },
+    {
+     "key": "D",
+     "text": "Care to improve her breathing"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Actual problems give cues for priority; when the client becomes more short of breath, care to improve breathing comes before other planned care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a risk problem ranks after the actual breathing problem"
+    },
+    {
+     "key": "B",
+     "rationale": "walking can wait until breathing improves"
+    },
+    {
+     "key": "C",
+     "rationale": "teaching waits until she is stable"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.30",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0152",
+   "lesson_title": "Managing time: setting priorities in a busy labor room",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

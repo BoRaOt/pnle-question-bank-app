@@ -781,6 +781,501 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0865",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A student nurse writes 'disturbed sleep pattern related to schizophrenia' for Leo, 26. Nurse Mia reviews the care plan with her. Which teaching point is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The statement is correct as it is written"
+    },
+    {
+     "key": "B",
+     "text": "Name a cause nursing can treat, not the medical diagnosis"
+    },
+    {
+     "key": "C",
+     "text": "Leave out the related factor altogether"
+    },
+    {
+     "key": "D",
+     "text": "Replace the problem with the psychiatric diagnosis"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Related factors are the causes of the client's response and should not be a medical diagnosis; they should be something nursing care can change or remove, so the interventions can target the cause.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a medical diagnosis is not a related factor"
+    },
+    {
+     "key": "C",
+     "rationale": "a problem-focused statement includes its related factors"
+    },
+    {
+     "key": "D",
+     "rationale": "the problem part names the client's response, not the disorder"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.134",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0142",
+   "lesson_title": "Writing nursing diagnoses in mental health",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0866",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Paolo lists two diagnoses for Ella, 19, admitted after an overdose: an actual problem of impaired social interaction and a risk for suicide. How should he interpret their priority?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An actual problem always outranks any risk diagnosis"
+    },
+    {
+     "key": "B",
+     "text": "Both wait until her medical diagnosis is final"
+    },
+    {
+     "key": "C",
+     "text": "Risk diagnoses belong in the discharge plan"
+    },
+    {
+     "key": "D",
+     "text": "The risk diagnosis can outrank the actual problem"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A risk diagnosis describes a response that has not yet happened, but problem diagnoses are not automatically more important; a risk diagnosis such as risk for suicide can carry the highest priority.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the source warns against ranking problems above risks by default"
+    },
+    {
+     "key": "B",
+     "rationale": "nursing diagnoses guide care from admission"
+    },
+    {
+     "key": "C",
+     "rationale": "risk diagnoses are used whenever risk factors are found"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.134",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0148",
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0937",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jo reviews four problems on the care plan of Mang Lino, 58, who has long-standing schizophrenia. Which problem should she address first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Poor personal hygiene over many years"
+    },
+    {
+     "key": "B",
+     "text": "Slow weight gain over the past two years"
+    },
+    {
+     "key": "C",
+     "text": "New chest pain with heavy sweating this morning"
+    },
+    {
+     "key": "D",
+     "text": "Little contact with friends for a long time"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Besides Maslow's hierarchy and airway, breathing and circulation, the nurse weighs whether a problem is acute or chronic; acute, uncompensated conditions generally come before chronic ones.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a long-standing hygiene problem can wait"
+    },
+    {
+     "key": "B",
+     "rationale": "gradual weight gain is chronic"
+    },
+    {
+     "key": "D",
+     "rationale": "long-term social withdrawal is chronic"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.138",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0148",
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0938",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Tess writes 'anxiety related to an unfamiliar ward routine' for Ana, 20, admitted yesterday. Which intervention best targets the related factor?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the ordered anti-anxiety medicine"
+    },
+    {
+     "key": "B",
+     "text": "Explain the daily schedule and what to expect"
+    },
+    {
+     "key": "C",
+     "text": "Move her to a different ward"
+    },
+    {
+     "key": "D",
+     "text": "Teach her about her psychiatric diagnosis"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nursing interventions should aim to remove or reduce the related factors of a diagnosis; here the cause is not knowing the ward routine, so explaining the schedule addresses it directly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the medicine eases symptoms but not the cause"
+    },
+    {
+     "key": "C",
+     "rationale": "a new ward is just as unfamiliar"
+    },
+    {
+     "key": "D",
+     "rationale": "the cause here is the routine, not the diagnosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.144",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0142",
+   "lesson_title": "Writing nursing diagnoses in mental health",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0941",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A student nurse writes an outcome for Ana, 30, who has depression. It reads: Ana will attend group therapy and shower daily by Friday. Which teaching point should Nurse Mae give the student?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is correct because it has a time frame"
+    },
+    {
+     "key": "B",
+     "text": "Split it into two outcomes so each can be measured"
+    },
+    {
+     "key": "C",
+     "text": "Add a third action to save space"
+    },
+    {
+     "key": "D",
+     "text": "Remove the time frame to make it simpler"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Each expected outcome should hold only one action so it can be evaluated precisely; with two actions, the client might meet one and not the other, so the statement is split.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a time frame does not fix two actions in one"
+    },
+    {
+     "key": "C",
+     "rationale": "more actions make evaluation harder"
+    },
+    {
+     "key": "D",
+     "rationale": "outcomes need a time frame"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.141",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0148",
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0942",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Celso, 50, has just learned that he has bipolar disorder and is very worried. His medicine orders are not yet written. What can the nurse do first on her own?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start a mood stabiliser from ward stock"
+    },
+    {
+     "key": "B",
+     "text": "Order blood tests for him"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the orders before talking with him"
+    },
+    {
+     "key": "D",
+     "text": "Use therapeutic communication to help him cope"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Independent nursing interventions need no prescription; using therapeutic communication to help a person cope with a new diagnosis is one, while medicines and tests are dependent on an order.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "medicines need a prescription"
+    },
+    {
+     "key": "B",
+     "rationale": "tests are ordered by an authorised provider"
+    },
+    {
+     "key": "C",
+     "rationale": "support should not wait for orders"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.145",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0148",
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0943",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The care plan for Lolo Nonoy, 77, who is constipated, lists prune juice at breakfast, but he says he dislikes it. The nurse has confirmed his bowel pattern. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plan another option with him that he will accept"
+    },
+    {
+     "key": "B",
+     "text": "Keep the prune juice, since the plan lists it"
+    },
+    {
+     "key": "C",
+     "text": "Serve the prune juice anyway in a larger glass"
+    },
+    {
+     "key": "D",
+     "text": "Remove all bowel care from the plan"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Interventions must be individualised to work; prune juice helps constipation only if the person will drink it, so the nurse chooses another option together with him.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a plan he will not follow will not work"
+    },
+    {
+     "key": "C",
+     "rationale": "more of a disliked drink will not be taken"
+    },
+    {
+     "key": "D",
+     "rationale": "his constipation still needs care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.146",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0148",
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0944",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jun, 28, is pacing and raising his voice on the ward but has not hurt anyone. Several actions are possible. Which should the nurse take first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Apply restraints to him right away"
+    },
+    {
+     "key": "B",
+     "text": "Give him an injection at once"
+    },
+    {
+     "key": "C",
+     "text": "Talk with him calmly somewhere quieter"
+    },
+    {
+     "key": "D",
+     "text": "Place him in seclusion straight away"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When planned interventions are prioritised, the least invasive actions are usually preferred because more invasive ones carry a risk of injury.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "restraint is not the first step"
+    },
+    {
+     "key": "B",
+     "rationale": "an injection is more invasive than talking"
+    },
+    {
+     "key": "D",
+     "rationale": "seclusion is more restrictive than talking"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0148",
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0945",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Hazel finds Aling Delia, 40, unresponsive and not breathing on the floor of a room filling with smoke. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start chest compressions where she lies"
+    },
+    {
+     "key": "B",
+     "text": "Open her airway where she lies"
+    },
+    {
+     "key": "C",
+     "text": "Move her out of the smoke-filled room"
+    },
+    {
+     "key": "D",
+     "text": "Check her blood sugar"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Maslow's hierarchy joins physiological needs with safety; as in the source's example of a burning car, the rescuer first moves the person to safety and then starts resuscitation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "compressions come after moving her to safety"
+    },
+    {
+     "key": "B",
+     "rationale": "airway care comes after reaching a safe place"
+    },
+    {
+     "key": "D",
+     "rationale": "a sugar check does not address the danger"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.138",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0148",
+   "lesson_title": "Setting priorities and outcomes in mental health care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

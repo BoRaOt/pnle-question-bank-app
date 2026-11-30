@@ -606,6 +606,171 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0868",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bert explains to student nurses why the staff stay respectful toward Ramon, 41, who was admitted after hurting his wife while drunk. Which teaching point fits the nursing standard?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Respect is earned through good behaviour on the ward"
+    },
+    {
+     "key": "B",
+     "text": "Care may be limited for clients who harmed others"
+    },
+    {
+     "key": "C",
+     "text": "Every client is shown unconditional positive regard"
+    },
+    {
+     "key": "D",
+     "text": "Regard is kept for clients who ask for help"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A US nursing scope and standards document says the profession, rooted in caring relationships, calls for unconditional positive regard for every patient; accepting the person does not mean approving the act.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "regard is not conditional on behaviour"
+    },
+    {
+     "key": "B",
+     "rationale": "care is not reduced because of a client's past acts"
+    },
+    {
+     "key": "D",
+     "rationale": "regard is given to every client"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.19",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0156",
+   "lesson_title": "Before you meet: knowing yourself",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0869",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Cora, 55, tells Nurse Mila that her son died in a road crash last month and she cannot stop crying. Which response by the nurse shows empathy rather than sympathy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"I'm so sorry. I would fall apart if I lost my son.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Don't worry, time heals every wound.\""
+    },
+    {
+     "key": "C",
+     "text": "\"You should be strong for your other children.\""
+    },
+    {
+     "key": "D",
+     "text": "\"This must be very painful for you. Tell me about it.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Sympathy shifts the focus to the nurse's own feelings and shows pity, while empathy stays with the client's experience and invites her to share it; reassurance and advice also shut down her feelings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this centres on the nurse's feelings, which is sympathy"
+    },
+    {
+     "key": "B",
+     "rationale": "false reassurance dismisses her grief"
+    },
+    {
+     "key": "C",
+     "rationale": "advice tells her how to feel instead of listening"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.46",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0155",
+   "lesson_title": "A helping relationship is not a friendship",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0981",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Peplau's interpersonal relations theory, whose feelings, emotions and behaviours are considered in the therapeutic relationship?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The client's, but not the nurse's"
+    },
+    {
+     "key": "B",
+     "text": "The nurse's as well as the client's"
+    },
+    {
+     "key": "C",
+     "text": "The nurse's, but not the client's"
+    },
+    {
+     "key": "D",
+     "text": "The family's above all"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Peplau's theory describes a professional relationship where the feelings, emotions and behaviours of client and nurse alike are taken into account, which is why self-awareness matters.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the nurse's reactions also shape the relationship"
+    },
+    {
+     "key": "C",
+     "rationale": "the focus stays on the client's needs"
+    },
+    {
+     "key": "D",
+     "rationale": "the family is not the centre of the relationship"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.184",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0155",
+   "lesson_title": "A helping relationship is not a friendship",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

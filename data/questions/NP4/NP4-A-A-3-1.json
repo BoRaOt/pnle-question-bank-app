@@ -1021,6 +1021,666 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0732",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Aquino, 66, has had vomiting and diarrhoea from gastroenteritis since yesterday at home in Bulacan. His daughter says he cannot keep any fluid down and is now very dry and weak. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Arrange for him to be seen in hospital for fluid replacement"
+    },
+    {
+     "key": "B",
+     "text": "Give him an antidiarrhoeal medicine and keep him at home"
+    },
+    {
+     "key": "C",
+     "text": "Advise a bland diet and review him next week"
+    },
+    {
+     "key": "D",
+     "text": "Tell the family to give him only water"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Most gastroenteritis is managed at home, but a client who is severely dehydrated and cannot stop vomiting may need hospital care for fluids and electrolytes.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "these medicines are debated in gastroenteritis and do not fix his dehydration"
+    },
+    {
+     "key": "C",
+     "rationale": "a week's wait is unsafe for a client who cannot keep fluids down"
+    },
+    {
+     "key": "D",
+     "rationale": "he is vomiting everything and also loses electrolytes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1544",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0151",
+   "lesson_title": "Diarrhea in adults",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0733",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a city health centre in Pasig sees four adults with gastroenteritis. Which client most needs to be referred to hospital?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mr. Cruz, 25, with loose stools who drinks fluids well"
+    },
+    {
+     "key": "B",
+     "text": "Ms. Lim, 22, with mild nausea who is passing urine normally"
+    },
+    {
+     "key": "C",
+     "text": "Mr. Reyes, 40, with cramps that ease after a bland meal"
+    },
+    {
+     "key": "D",
+     "text": "Mrs. Santos, 30, who is pregnant and has had diarrhoea all day"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Gastroenteritis is usually managed at home, but pregnancy is one of the conditions in which hospital care may be required, along with severe dehydration and constant vomiting.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he is keeping up with fluids and can be cared for at home"
+    },
+    {
+     "key": "B",
+     "rationale": "normal urine shows she is not badly dehydrated"
+    },
+    {
+     "key": "C",
+     "rationale": "easing cramps with eating show a mild illness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1544",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0151",
+   "lesson_title": "Diarrhea in adults",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0867",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can a client who is dehydrated from gastroenteritis show a haemoglobin result that looks higher than usual?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The infection makes the body produce many new red cells"
+    },
+    {
+     "key": "B",
+     "text": "Fluid loss concentrates the blood, making the value falsely high"
+    },
+    {
+     "key": "C",
+     "text": "Vomiting adds iron to the blood"
+    },
+    {
+     "key": "D",
+     "text": "The laboratory machine reads higher in sick clients"
+    }
+   ],
+   "answer": "B",
+   "rationale": "With dehydration the blood becomes concentrated, so red cell count, haemoglobin and haematocrit may appear falsely raised in gastroenteritis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the rise comes from concentration, not new cells"
+    },
+    {
+     "key": "C",
+     "rationale": "vomiting does not add iron"
+    },
+    {
+     "key": "D",
+     "rationale": "the result reflects real concentration from fluid loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1541",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0151",
+   "lesson_title": "Diarrhea in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0868",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does gastroenteritis cause frequent watery stools?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Germs and their toxins make the gut lining pour out fluid"
+    },
+    {
+     "key": "B",
+     "text": "The stomach makes too much acid that turns stool to liquid"
+    },
+    {
+     "key": "C",
+     "text": "The client drinks too much water"
+    },
+    {
+     "key": "D",
+     "text": "The large bowel stops working for good"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Toxins from bacteria and viruses can make the lining of the intestine secrete fluid, which together with the infection produces the frequent, watery diarrhoea of gastroenteritis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "acid is not the cause of the watery stools"
+    },
+    {
+     "key": "C",
+     "rationale": "drinking does not cause the diarrhoea"
+    },
+    {
+     "key": "D",
+     "rationale": "the change is short-term and from infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1540",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0151",
+   "lesson_title": "Diarrhea in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0869",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Gaerlan, 48, was admitted with gastroenteritis and could not keep food down. On his second day the nurse reviews his outcomes. Which finding best shows his diet goal is met?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He refuses all food but drinks a little water"
+    },
+    {
+     "key": "B",
+     "text": "He vomits after each meal but feels hungry"
+    },
+    {
+     "key": "C",
+     "text": "He had three loose stools after breakfast this morning"
+    },
+    {
+     "key": "D",
+     "text": "He eats a bland diet without nausea, vomiting or diarrhoea"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A sample outcome in gastroenteritis is that the client tolerates a bland diet without nausea, vomiting or diarrhoea within a set time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "refusing food does not show the diet goal is met"
+    },
+    {
+     "key": "B",
+     "rationale": "vomiting shows the goal is not met"
+    },
+    {
+     "key": "C",
+     "rationale": "loose stools after meals show it is not met"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1543",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0151",
+   "lesson_title": "Diarrhea in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0870",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Lola Pacita, 80, has had diarrhoea from gastroenteritis for three days on a ward in Laguna. The nurse checks the skin goal of her care plan. Which finding shows it is met?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The skin around her anus is red and moist"
+    },
+    {
+     "key": "B",
+     "text": "She has a small open sore near the anus"
+    },
+    {
+     "key": "C",
+     "text": "The skin around her anus is intact with no redness or breakdown"
+    },
+    {
+     "key": "D",
+     "text": "She asks for more barrier cream because her skin stings badly after each stool"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A sample outcome in gastroenteritis is skin in the perianal area of normal colour and free from breakdown during the illness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "redness shows the skin is being harmed"
+    },
+    {
+     "key": "B",
+     "rationale": "an open sore shows breakdown"
+    },
+    {
+     "key": "D",
+     "rationale": "stinging skin suggests damage is starting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1543",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0151",
+   "lesson_title": "Diarrhea in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0871",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How is irritable bowel syndrome usually diagnosed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "By a stool test that finds a specific germ"
+    },
+    {
+     "key": "B",
+     "text": "By a pattern of symptoms over time, as no single test confirms it"
+    },
+    {
+     "key": "C",
+     "text": "By a blood test for a raised IBS enzyme"
+    },
+    {
+     "key": "D",
+     "text": "By finding ulcers along the large bowel during a colonoscopy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "No single test proves IBS; the provider applies the Rome IV criteria, which look for repeated belly pain tied to changes in how often stools come or how they look.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "there is no specific test for IBS"
+    },
+    {
+     "key": "C",
+     "rationale": "no blood test confirms IBS"
+    },
+    {
+     "key": "D",
+     "rationale": "ulcers point to other bowel diseases"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1601",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0153",
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0872",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Abad, 29, a bank teller in Makati, has had cramping belly pain on and off for months. The pain eases after she passes stool, and her stools change between loose and hard. She has no blood in her stool and no weight loss. Which condition do these findings fit best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Irritable bowel syndrome"
+    },
+    {
+     "key": "B",
+     "text": "Appendicitis"
+    },
+    {
+     "key": "C",
+     "text": "Bowel obstruction"
+    },
+    {
+     "key": "D",
+     "text": "Bleeding from piles"
+    }
+   ],
+   "answer": "A",
+   "rationale": "IBS causes abdominal pain that improves after a bowel movement, with changes in stool frequency and appearance, such as alternating diarrhoea and constipation, without alarm signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "appendicitis is sudden and does not come and go for months"
+    },
+    {
+     "key": "C",
+     "rationale": "obstruction stops stool and gas and causes vomiting"
+    },
+    {
+     "key": "D",
+     "rationale": "she has no blood in her stool"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1601",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0153",
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0873",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Navarro, 34, has irritable bowel syndrome and does not know which foods upset him. He lives in Caloocan. What should the nurse teach first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop eating all fruit and vegetables"
+    },
+    {
+     "key": "B",
+     "text": "Eat only one large meal each day"
+    },
+    {
+     "key": "C",
+     "text": "Take a laxative after each meal to clear his bowel"
+    },
+    {
+     "key": "D",
+     "text": "Keep a food diary to find his own triggers"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients with IBS are taught to keep a food diary to identify their personal food triggers, along with avoiding known triggers and managing stress.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cutting out whole groups is not advised and harms nutrition"
+    },
+    {
+     "key": "B",
+     "rationale": "this does not help him find triggers"
+    },
+    {
+     "key": "C",
+     "rationale": "laxatives are not the first step for finding triggers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1606",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0153",
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0874",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lorenzo, 41, a teacher in Antipolo, says her IBS flares during exam weeks at school. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop working until her bowel settles"
+    },
+    {
+     "key": "B",
+     "text": "Drink cold drinks to calm her bowel"
+    },
+    {
+     "key": "C",
+     "text": "Use stress management such as deep breathing"
+    },
+    {
+     "key": "D",
+     "text": "Avoid all fluids during stressful weeks at school"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Calming methods like slow deep breaths or meditation can lessen IBS flares, so they belong in her teaching.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping work is not the advised step"
+    },
+    {
+     "key": "B",
+     "rationale": "cold liquids can speed up the gut"
+    },
+    {
+     "key": "D",
+     "rationale": "fluids are needed, especially with diarrhoea"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1606",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0153",
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0875",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Javier, 36, has IBS with diarrhoea and is mildly dry on a ward in Cavite. He asks for ice-cold drinks. After encouraging fluids, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him the ice-cold drinks he asked for"
+    },
+    {
+     "key": "B",
+     "text": "Offer room-temperature drinks instead of cold ones"
+    },
+    {
+     "key": "C",
+     "text": "Limit his fluids so he passes fewer stools"
+    },
+    {
+     "key": "D",
+     "text": "Give him a large cup of strong coffee to perk him up after his stools"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Oral fluids are encouraged to prevent dehydration when diarrhoea is present in IBS, but cold liquids should be avoided because they can increase gastrointestinal motility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "cold liquids can speed up the gut"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids are needed to prevent dehydration"
+    },
+    {
+     "key": "D",
+     "rationale": "coffee is not the advised fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1605",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0153",
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0876",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Mercado, 27, has IBS with constipation and was prescribed a fibre supplement at a clinic in Pasay. What should the nurse teach with it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink more fluids along with the extra fibre"
+    },
+    {
+     "key": "B",
+     "text": "Take it with as little water as possible"
+    },
+    {
+     "key": "C",
+     "text": "Stop it if her stools become soft"
+    },
+    {
+     "key": "D",
+     "text": "Take it only on days when she has gone without stool for over a week"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For IBS with constipation, fibre supplements or laxatives may be prescribed, and a high-fibre diet with increased fluid intake is encouraged.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fibre needs fluid to help, not less"
+    },
+    {
+     "key": "C",
+     "rationale": "soft formed stools are the aim"
+    },
+    {
+     "key": "D",
+     "rationale": "it is used regularly as prescribed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1606",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0153",
+   "lesson_title": "Irritable bowel and loss of bowel control",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

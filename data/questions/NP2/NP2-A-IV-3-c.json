@@ -1,0 +1,171 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-A-IV-3-c",
+ "questions": [
+  {
+   "id": "Q-NP2-0911",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-c",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the DOH MNCHN service delivery network, which facility is the end referral facility for mothers and newborns?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The CEmONC-capable facility or network of facilities"
+    },
+    {
+     "key": "B",
+     "text": "The barangay health station"
+    },
+    {
+     "key": "C",
+     "text": "The BEmONC-capable network of facilities and providers"
+    },
+    {
+     "key": "D",
+     "text": "The community health team"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The network runs from the community level through the BEmONC-capable network up to the end referral facility, the CEmONC-capable facility or network of facilities.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is part of the community level"
+    },
+    {
+     "key": "C",
+     "rationale": "this is the middle level that refers on"
+    },
+    {
+     "key": "D",
+     "rationale": "the team works at the household and community level"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.43",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0331",
+   "lesson_title": "BEmONC and CEmONC: what each facility can do",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0912",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-c",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When a province designates its CEmONC-capable hospital, why does the checklist ask whether the hospital can perform caesarean operations and has a safe blood supply?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are needed for every normal birth"
+    },
+    {
+     "key": "B",
+     "text": "These are core services a CEmONC facility must provide"
+    },
+    {
+     "key": "C",
+     "text": "They are the services of the community health team"
+    },
+    {
+     "key": "D",
+     "text": "They decide whether the hospital may give prenatal care"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The checklist of core services for CEmONC-capable providers asks about staff, caesarean operations, newborn emergencies and a safe blood supply.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "normal births do not need them"
+    },
+    {
+     "key": "C",
+     "rationale": "the team gives community-level services"
+    },
+    {
+     "key": "D",
+     "rationale": "prenatal care is given at every level"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.48",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0331",
+   "lesson_title": "BEmONC and CEmONC: what each facility can do",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0913",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A municipal health officer in a mountain town finds that the nearest CEmONC-capable hospital is more than two hours away. The nurse helps plan which BEmONC to designate under the MNCHN manual. Which type fits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A stand-alone BEmONC-capable birthing facility"
+    },
+    {
+     "key": "B",
+     "text": "A BEmONC with network arrangements only"
+    },
+    {
+     "key": "C",
+     "text": "No BEmONC, with direct referral to the CEmONC"
+    },
+    {
+     "key": "D",
+     "text": "A hospital-based BEmONC with blood services"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If the CEmONC is more than 2 hours away, the manual designates a hospital-based BEmONC with blood services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this fits when the CEmONC is one to two hours away"
+    },
+    {
+     "key": "B",
+     "rationale": "this fits when the CEmONC is under an hour away"
+    },
+    {
+     "key": "C",
+     "rationale": "direct referral fits only when the CEmONC is closer"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.50",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0331",
+   "lesson_title": "BEmONC and CEmONC: what each facility can do",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

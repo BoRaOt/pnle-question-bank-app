@@ -111,6 +111,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0927",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ana is going home from a lying-in clinic one day after a normal birth, so there was little time to teach her. Besides normal changes, what must the nurse make sure she and her husband know?",
+   "options": [
+    {
+     "key": "A",
+     "text": "How to give the baby formula at night"
+    },
+    {
+     "key": "B",
+     "text": "The signs of complications and how to reach a health worker with questions"
+    },
+    {
+     "key": "C",
+     "text": "How to apply a tight binder to flatten her abdomen in the first weeks at home"
+    },
+    {
+     "key": "D",
+     "text": "When to start the baby on solid food"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Early discharge limits teaching time and can lead to complications, so parents are taught the signs of complications and how to contact providers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "formula is not part of the needed teaching"
+    },
+    {
+     "key": "C",
+     "rationale": "a binder is not on the list"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not urgent teaching at discharge"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.920",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0280",
+   "lesson_title": "Going home: teaching, danger signs and follow-up visits",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -1801,6 +1801,996 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0752",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Gatchalian, 32, has hyperthyroidism and has lost weight. She sweats a lot and is always thirsty. What should the nurse teach about her diet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat high-calorie meals and drink plenty of fluids"
+    },
+    {
+     "key": "B",
+     "text": "Eat low-calorie meals to slow her metabolism"
+    },
+    {
+     "key": "C",
+     "text": "Limit fluids to reduce her sweating"
+    },
+    {
+     "key": "D",
+     "text": "Skip breakfast to rest her stomach"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hyperthyroidism raises the metabolic rate and causes thirst and sweating, so nurses encourage a high-calorie diet and adequate fluids and monitor weight.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "her body is using more energy, so she needs more calories"
+    },
+    {
+     "key": "C",
+     "rationale": "she needs fluids to replace what she loses in sweat"
+    },
+    {
+     "key": "D",
+     "rationale": "skipping meals worsens her weight loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.924",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0230",
+   "lesson_title": "Overactive thyroid",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0753",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Villareal, 37, has Graves' disease and is started on propranolol along with his antithyroid medicine. He asks whether the propranolol will fix his thyroid. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It lowers the amount of thyroid hormone his gland makes"
+    },
+    {
+     "key": "B",
+     "text": "It replaces his antithyroid medicine from now on"
+    },
+    {
+     "key": "C",
+     "text": "It cures his Graves' disease within a few weeks"
+    },
+    {
+     "key": "D",
+     "text": "It eases his fast heartbeat but not his hormone levels"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Beta-blockers such as propranolol relieve symptoms of hyperthyroidism like a fast heartbeat, tremor and anxiety, but they do not affect thyroid hormone levels.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is what the antithyroid medicine does"
+    },
+    {
+     "key": "B",
+     "rationale": "it is given with, not instead of, the antithyroid medicine"
+    },
+    {
+     "key": "C",
+     "rationale": "it controls symptoms only"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.921",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0230",
+   "lesson_title": "Overactive thyroid",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0754",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Alcaraz, 35, visits a clinic in Naga. She has warm, moist skin, frequent loose stools, missed periods, and her fingernails are lifting from the nail beds. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of an underactive thyroid"
+    },
+    {
+     "key": "B",
+     "text": "Signs of a fungal nail infection only"
+    },
+    {
+     "key": "C",
+     "text": "Signs of an overactive thyroid"
+    },
+    {
+     "key": "D",
+     "text": "Signs of low blood sugar"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hyperthyroidism commonly causes warm, moist skin, frequent loose stools, menstrual changes and nails separating from the nail bed, so these findings fit an overactive thyroid.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an underactive thyroid gives dry skin and constipation"
+    },
+    {
+     "key": "B",
+     "rationale": "the other findings point to a body-wide cause"
+    },
+    {
+     "key": "D",
+     "rationale": "low sugar gives sweating with shakiness and confusion, not these changes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.919",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0230",
+   "lesson_title": "Overactive thyroid",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0839",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which body change is a classic sign of too much cortisol?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Darkening of the skin in the skin creases"
+    },
+    {
+     "key": "B",
+     "text": "A fat pad between the shoulders and a round face"
+    },
+    {
+     "key": "C",
+     "text": "Bulging eyes and a fine tremor of the hands"
+    },
+    {
+     "key": "D",
+     "text": "Large hands, feet and jaw"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Too much cortisol-type hormone adds weight in a typical pattern: a fat pad high on the back, a full round face, and raised blood pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "skin darkening is a sign of adrenal insufficiency"
+    },
+    {
+     "key": "C",
+     "rationale": "these are signs of an overactive thyroid"
+    },
+    {
+     "key": "D",
+     "rationale": "these are signs of too much growth hormone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.938",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0240",
+   "lesson_title": "Too much cortisol",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0840",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does Cushing's syndrome differ from Cushing's disease in its usual cause?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The syndrome usually comes from steroid medicine taken for another illness"
+    },
+    {
+     "key": "B",
+     "text": "The syndrome usually comes from too little cortisol"
+    },
+    {
+     "key": "C",
+     "text": "The syndrome is always caused by a lung infection"
+    },
+    {
+     "key": "D",
+     "text": "The syndrome is caused by a lack of iodine in the diet"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A tumour that overproduces hormone usually lies behind Cushing's disease; the syndrome more often follows steroid treatment given for something else, such as lung disease or a transplant.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "both conditions involve too much glucocorticoid"
+    },
+    {
+     "key": "C",
+     "rationale": "medicine for lung disease can cause it, not infection"
+    },
+    {
+     "key": "D",
+     "rationale": "iodine relates to the thyroid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.938",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0240",
+   "lesson_title": "Too much cortisol",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0841",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 50, has taken prednisone for months for a lung condition. She now has purple stretch marks on her abdomen, bruises easily, and her skin looks thin. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of an allergic rash to her inhaler"
+    },
+    {
+     "key": "B",
+     "text": "Expected signs of normal ageing"
+    },
+    {
+     "key": "C",
+     "text": "Signs that her blood clots too quickly and blocks small vessels under the skin"
+    },
+    {
+     "key": "D",
+     "text": "Skin signs of too much glucocorticoid"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Long steroid treatment can produce Cushing's syndrome, whose skin signs include fragile thin skin that bruises readily and purple or reddish stretch marks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are lasting skin changes, not a rash"
+    },
+    {
+     "key": "B",
+     "rationale": "she is fifty and the signs fit excess glucocorticoid"
+    },
+    {
+     "key": "C",
+     "rationale": "easy bruising means fragile skin, not fast clotting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.938",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0240",
+   "lesson_title": "Too much cortisol",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0842",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Velasquez, 45, has Cushing's syndrome and is going home from a ward in Batangas. What should the nurse include in his teaching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He may skip hand hygiene because steroids protect him"
+    },
+    {
+     "key": "B",
+     "text": "He should eat a high-salt diet to raise his blood pressure"
+    },
+    {
+     "key": "C",
+     "text": "Report signs of infection early, since he catches infections more easily"
+    },
+    {
+     "key": "D",
+     "text": "He should stay in bed to protect his weak muscles"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Cushing's disease and syndrome increase susceptibility to infection, so clients are taught to watch for and report signs of infection early.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "excess cortisol raises the risk of infection"
+    },
+    {
+     "key": "B",
+     "rationale": "his blood pressure is usually already high"
+    },
+    {
+     "key": "D",
+     "rationale": "regular activity is advised to build strength"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.938",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0240",
+   "lesson_title": "Too much cortisol",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0843",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Torres, 58, developed Cushing's syndrome from prednisone she takes for an autoimmune disease. She tells the nurse she will stop the tablets tonight because she dislikes how she looks. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Support her plan to stop the tablets tonight"
+    },
+    {
+     "key": "B",
+     "text": "Explain that only her provider can lower or stop the dose safely"
+    },
+    {
+     "key": "C",
+     "text": "Tell her to take the tablets every other day on her own"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to double the dose so she can stop sooner"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When Cushing's comes from glucocorticoid therapy for another condition, the provider may stop or reduce the medicine if possible; a sudden stop can bring on adrenal crisis, so she must not stop on her own.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping steroids suddenly can cause an adrenal crisis"
+    },
+    {
+     "key": "C",
+     "rationale": "changing the dose without the provider is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "a higher dose worsens her Cushing's"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.941",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0240",
+   "lesson_title": "Too much cortisol",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0844",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dacanay, 52, has primary hyperaldosteronism and high blood pressure. He likes salty dried fish and instant noodles. What should the nurse teach about his diet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cut down on salty foods"
+    },
+    {
+     "key": "B",
+     "text": "Add more salt to replace what he loses in sweat"
+    },
+    {
+     "key": "C",
+     "text": "Drink more coffee to lower his blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "Eat only once a day to cut calories"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Excess aldosterone makes the body hold sodium, and clients may be advised to reduce sodium intake, which also helps control fluid balance and blood pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "excess aldosterone already makes him hold sodium"
+    },
+    {
+     "key": "C",
+     "rationale": "coffee does not lower blood pressure"
+    },
+    {
+     "key": "D",
+     "rationale": "skipping meals is not the change advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.942",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0242",
+   "lesson_title": "Too much aldosterone, and the adrenaline-secreting tumour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0845",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 46, is being tested for an adrenal tumour that makes too much aldosterone. Which pair of blood results fits this condition?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Low sodium and high potassium"
+    },
+    {
+     "key": "B",
+     "text": "High calcium and low phosphate"
+    },
+    {
+     "key": "C",
+     "text": "Low blood sugar and a low cortisol level in the morning"
+    },
+    {
+     "key": "D",
+     "text": "High sodium and low potassium"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Excessive aldosterone causes the kidneys to keep sodium and lose potassium, so high sodium and low potassium are expected and electrolytes are monitored.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this pattern fits too little aldosterone"
+    },
+    {
+     "key": "B",
+     "rationale": "this pattern fits an overactive parathyroid"
+    },
+    {
+     "key": "C",
+     "rationale": "this fits adrenal insufficiency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.940",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0242",
+   "lesson_title": "Too much aldosterone, and the adrenaline-secreting tumour",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0846",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Velasquez, 45, with Cushing's syndrome, has a care goal for fluid balance on a ward in Cavite. After a week of care, which finding best shows the goal is met?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ankle swelling that is now spreading up to the knees"
+    },
+    {
+     "key": "B",
+     "text": "A blood pressure higher than on admission"
+    },
+    {
+     "key": "C",
+     "text": "Normal blood pressure with no swelling and balanced intake and output"
+    },
+    {
+     "key": "D",
+     "text": "Urine output much lower than his fluid intake for three days"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The expected outcome for fluid balance in Cushing's is a normal blood pressure, no oedema and balanced intake and output within normal limits.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "spreading oedema shows fluid excess"
+    },
+    {
+     "key": "B",
+     "rationale": "a rise shows the goal is not met"
+    },
+    {
+     "key": "D",
+     "rationale": "this shows fluid is being retained"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.940",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0240",
+   "lesson_title": "Too much cortisol",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0847",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Torres, 58, with Cushing's syndrome and muscle weakness, was taught about activity at a clinic in Pampanga. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will rest in bed all day to save my strength"
+    },
+    {
+     "key": "B",
+     "text": "I will exercise regularly at a level that suits my energy"
+    },
+    {
+     "key": "C",
+     "text": "I will do heavy lifting to build my muscles fast"
+    },
+    {
+     "key": "D",
+     "text": "I will exercise only when my weight is back to normal again"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Regular activity helps rebuild muscle strength in Cushing's, and the routine is set to what her energy and body can manage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "inactivity worsens muscle weakness"
+    },
+    {
+     "key": "C",
+     "rationale": "routines should match her energy and ability"
+    },
+    {
+     "key": "D",
+     "rationale": "activity is part of reaching a healthy weight"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.943",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0240",
+   "lesson_title": "Too much cortisol",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0848",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What most often causes hyperparathyroidism?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A parathyroid tumour"
+    },
+    {
+     "key": "B",
+     "text": "A lack of vitamin D in the diet"
+    },
+    {
+     "key": "C",
+     "text": "Removal of the thyroid gland"
+    },
+    {
+     "key": "D",
+     "text": "A lack of iodine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Most cases of an overactive parathyroid come from a tumour of the gland, and removing it surgically cures the problem.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "low vitamin D is not the common cause given"
+    },
+    {
+     "key": "C",
+     "rationale": "thyroid surgery can cause an underactive parathyroid"
+    },
+    {
+     "key": "D",
+     "rationale": "iodine lack affects the thyroid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.948",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0236",
+   "lesson_title": "Overactive parathyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0849",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Navarro, 63, is seen at a clinic in Iloilo with constipation, great thirst, passing urine often, bone pain and tiredness. She passed a kidney stone last month. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They fit a low blood calcium level"
+    },
+    {
+     "key": "B",
+     "text": "They fit an underactive thyroid"
+    },
+    {
+     "key": "C",
+     "text": "They are separate problems that are not related to each other in any way"
+    },
+    {
+     "key": "D",
+     "text": "They fit a high blood calcium level"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Signs of hypercalcaemia include nausea, vomiting, constipation, increased thirst and urination, bone pain, kidney stones, fatigue and muscle weakness, as seen in hyperparathyroidism.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "low calcium gives tingling and muscle spasms"
+    },
+    {
+     "key": "B",
+     "rationale": "an underactive thyroid does not cause stones and thirst"
+    },
+    {
+     "key": "C",
+     "rationale": "together they point to one cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.948",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0236",
+   "lesson_title": "Overactive parathyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0850",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ancheta, 57, had surgery to remove a parathyroid tumour this morning on a ward in Dagupan. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mild pain at the incision eased by his ordered pain medicine"
+    },
+    {
+     "key": "B",
+     "text": "A small amount of dry blood on the dressing"
+    },
+    {
+     "key": "C",
+     "text": "A swelling neck and noisy breathing"
+    },
+    {
+     "key": "D",
+     "text": "A request for ice chips"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Complications after parathyroid surgery include a haematoma that can obstruct the airway, low calcium and laryngeal nerve injury, so a swelling neck with noisy breathing is reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "controlled pain is expected"
+    },
+    {
+     "key": "B",
+     "rationale": "a little dried blood is expected"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a comfort need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.948",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0236",
+   "lesson_title": "Overactive parathyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0851",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Alvarez, 66, has SIADH on a medical ward in Cebu. Today he is lethargic, speaks slowly and his deep tendon reflexes are sluggish. How should the nurse read these changes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal sleepiness after a busy day"
+    },
+    {
+     "key": "B",
+     "text": "Nervous system effects of his sodium imbalance"
+    },
+    {
+     "key": "C",
+     "text": "Signs of too little fluid in his body"
+    },
+    {
+     "key": "D",
+     "text": "Signs of a stroke on one side of his brain only"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The sodium imbalance of SIADH can dull the nervous system, giving drowsiness, slowed speech, weak reflexes and tremor, so these changes are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these changes are neurological signs to report"
+    },
+    {
+     "key": "C",
+     "rationale": "SIADH causes water retention, not loss"
+    },
+    {
+     "key": "D",
+     "rationale": "these signs are general, not one-sided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.931",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0247",
+   "lesson_title": "Too much water-holding hormone",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0852",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bernardo, 70, has SIADH and is weighed daily on a ward in Laguna. Yesterday she was weighed after breakfast on a chair scale. What should the nurse do for today's weight?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weigh her at the same time each day on the same scale"
+    },
+    {
+     "key": "B",
+     "text": "Weigh her whenever there is time in the shift"
+    },
+    {
+     "key": "C",
+     "text": "Use a different scale each day to check accuracy"
+    },
+    {
+     "key": "D",
+     "text": "Skip the weight since her urine output is recorded"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In SIADH the nurse monitors intake and output and daily weights, weighing the client at the same time each day and on the same scale where possible.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "weights at different times are hard to compare"
+    },
+    {
+     "key": "C",
+     "rationale": "changing scales adds error"
+    },
+    {
+     "key": "D",
+     "rationale": "daily weight is needed with intake and output"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.931",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0247",
+   "lesson_title": "Too much water-holding hormone",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0853",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse on a medical ward in Davao plans care with Mrs. Torres, 58, who has Cushing's syndrome, weight gain and distress about her looks. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A strict fasting plan to lose weight quickly"
+    },
+    {
+     "key": "B",
+     "text": "Bed rest until her face returns to normal"
+    },
+    {
+     "key": "C",
+     "text": "Avoid talking about her appearance so she is not upset by it"
+    },
+    {
+     "key": "D",
+     "text": "Plan meals with a dietitian, a suitable exercise routine and emotional support"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Care for Cushing's includes meal plans with dietitians on portion control and healthy choices, regular activity matched to the client's energy, and emotional support for body image changes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a balanced plan with portion control is advised"
+    },
+    {
+     "key": "B",
+     "rationale": "activity is advised; rest alone weakens muscles"
+    },
+    {
+     "key": "C",
+     "rationale": "open communication and support help body image"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.943",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0240",
+   "lesson_title": "Too much cortisol",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

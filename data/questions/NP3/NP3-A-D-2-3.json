@@ -166,6 +166,391 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0825",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Carlo, 27, has had loose stools with blood and mucus for three weeks. He has cramping on the left side of his lower abdomen and a constant urge to pass stool even after he has gone. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A picture that fits Crohn's disease"
+    },
+    {
+     "key": "B",
+     "text": "Simple food poisoning that will settle"
+    },
+    {
+     "key": "C",
+     "text": "A picture that fits ulcerative colitis"
+    },
+    {
+     "key": "D",
+     "text": "Appendicitis needing surgery"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Bloody diarrhoea with mucus, left-sided lower pain and tenesmus (a constant urge to pass stool) are typical of ulcerative colitis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Crohn's more often brings non-bloody diarrhoea and right lower pain"
+    },
+    {
+     "key": "B",
+     "rationale": "three weeks of bloody stools is not simple food poisoning"
+    },
+    {
+     "key": "D",
+     "rationale": "appendicitis pain is on the right and does not cause weeks of bloody stools"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1588",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0204",
+   "lesson_title": "Crohn's disease and ulcerative colitis side by side",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0871",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In ulcerative colitis, where does the inflammation usually begin, and how does it spread?",
+   "options": [
+    {
+     "key": "A",
+     "text": "In the rectum, spreading evenly up the colon"
+    },
+    {
+     "key": "B",
+     "text": "In the small bowel, in patches with normal bowel between"
+    },
+    {
+     "key": "C",
+     "text": "In the stomach, spreading down into the colon"
+    },
+    {
+     "key": "D",
+     "text": "Anywhere from the mouth down to the anus"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In ulcerative colitis the inflammation spreads in a uniform way, starting in the rectum and moving up the colon.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "patchy skip lesions are the pattern of Crohn's disease"
+    },
+    {
+     "key": "C",
+     "rationale": "ulcerative colitis does not start in the stomach"
+    },
+    {
+     "key": "D",
+     "rationale": "that is where Crohn's disease can occur"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1585",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0203",
+   "lesson_title": "Ulcerative colitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0872",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does removing the whole colon for ulcerative colitis not cure every problem the disease causes?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The colon slowly grows back after the operation"
+    },
+    {
+     "key": "B",
+     "text": "The disease then moves on to the small bowel"
+    },
+    {
+     "key": "C",
+     "text": "The stoma becomes inflamed in the same way"
+    },
+    {
+     "key": "D",
+     "text": "It does not stop inflammation outside the bowel"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A total colectomy cures the bowel symptoms of ulcerative colitis but not its extraintestinal manifestations, such as inflammation in joints, eyes, skin or bile ducts.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a removed colon does not grow back"
+    },
+    {
+     "key": "B",
+     "rationale": "ulcerative colitis affects the colon; surgery cures the bowel symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "the stoma is not where the problem continues"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1595, p.1586",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0203",
+   "lesson_title": "Ulcerative colitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0873",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mely, 44, has ulcerative colitis that is now in remission. She asks whether she can take ibuprofen from the pharmacy for her headaches. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take it with a glass of milk to protect her bowel"
+    },
+    {
+     "key": "B",
+     "text": "Take double doses only on her worst days"
+    },
+    {
+     "key": "C",
+     "text": "Use it freely, since her disease is quiet now"
+    },
+    {
+     "key": "D",
+     "text": "Ask her provider for another pain reliever"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients with inflammatory bowel disease are taught to avoid NSAIDs such as ibuprofen because they may increase symptoms.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dairy can also increase her symptoms"
+    },
+    {
+     "key": "B",
+     "rationale": "doubling the dose adds to the harm"
+    },
+    {
+     "key": "C",
+     "rationale": "these medicines can bring symptoms back"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1598",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0203",
+   "lesson_title": "Ulcerative colitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0874",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ocampo, 36, has a flare of ulcerative colitis and has lost weight. He asks which foods he should choose until the flare settles. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Coffee and milk tea to keep his energy up"
+    },
+    {
+     "key": "B",
+     "text": "Bland foods high in protein and calories"
+    },
+    {
+     "key": "C",
+     "text": "Raw vegetables and whole grains for fibre"
+    },
+    {
+     "key": "D",
+     "text": "Fried foods to win back the weight he lost"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Dairy, caffeine, alcohol and foods high in fat and fibre may increase symptoms; a bland diet high in protein, calories and vitamins may help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "caffeine and dairy can increase his symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "high-fibre foods can increase symptoms"
+    },
+    {
+     "key": "D",
+     "rationale": "high-fat foods can increase symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1598",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0203",
+   "lesson_title": "Ulcerative colitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0875",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bautista, 50, has ulcerative colitis with frequent loose stools. The skin around her anus is now red and sore. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wash the area once a day and leave it uncovered"
+    },
+    {
+     "key": "B",
+     "text": "Rub the skin dry with a rough towel"
+    },
+    {
+     "key": "C",
+     "text": "Clean the skin after each stool and apply barrier cream"
+    },
+    {
+     "key": "D",
+     "text": "Wipe the area with an alcohol pad to dry it"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nursing actions in inflammatory bowel disease include peri-care after bowel movements and barrier cream as needed to protect the skin.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "once a day is not enough with frequent stools"
+    },
+    {
+     "key": "B",
+     "rationale": "rubbing damages already sore skin"
+    },
+    {
+     "key": "D",
+     "rationale": "alcohol stings and dries out sore skin"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1597",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0204",
+   "lesson_title": "Crohn's disease and ulcerative colitis side by side",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0876",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a client with long-standing inflammatory bowel disease encouraged to have regular colonoscopies?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The disease raises the risk of colon cancer"
+    },
+    {
+     "key": "B",
+     "text": "Colonoscopy treats the inflammation directly"
+    },
+    {
+     "key": "C",
+     "text": "It is the only way to check his weight and nutrition"
+    },
+    {
+     "key": "D",
+     "text": "Colonoscopy keeps the disease from spreading to the joints"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Frequent colonoscopies are encouraged in inflammatory bowel disease because of the high risk of cancer development.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "colonoscopy looks and takes samples; medicines treat the inflammation"
+    },
+    {
+     "key": "C",
+     "rationale": "nutrition is checked by weight, diet and blood tests"
+    },
+    {
+     "key": "D",
+     "rationale": "a colonoscopy does not prevent joint problems"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1597",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0204",
+   "lesson_title": "Crohn's disease and ulcerative colitis side by side",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

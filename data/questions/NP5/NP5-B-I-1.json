@@ -1266,6 +1266,611 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0897",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which therapeutic technique acknowledges a client's positive health behaviour without giving an outright compliment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giving approval"
+    },
+    {
+     "key": "B",
+     "text": "Offering self"
+    },
+    {
+     "key": "C",
+     "text": "Making observations"
+    },
+    {
+     "key": "D",
+     "text": "Giving recognition"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Giving recognition notes and highlights a client's positive behaviour without an overt compliment, which can seem condescending; offering self is being present, and making observations voices what the nurse notices.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "approval judges the behaviour as good and can block"
+    },
+    {
+     "key": "B",
+     "rationale": "offering self means giving time and presence"
+    },
+    {
+     "key": "C",
+     "rationale": "observations describe what the nurse sees"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.42",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0169",
+   "lesson_title": "Therapeutic techniques 1: listening, silence, broad openings, reflecting",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0898",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza says to Toni, 40, \"You look tired today.\" Toni then says he has not slept because of racing thoughts. How should this technique be classified?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Making an observation"
+    },
+    {
+     "key": "B",
+     "text": "Giving recognition"
+    },
+    {
+     "key": "C",
+     "text": "Belittling his feelings"
+    },
+    {
+     "key": "D",
+     "text": "Probing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Making observations voices what the nurse notices about the client, which can draw attention to a problem; here it opened a talk about his sleep and racing thoughts.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "recognition highlights a positive behaviour"
+    },
+    {
+     "key": "C",
+     "rationale": "the remark does not dismiss his feelings"
+    },
+    {
+     "key": "D",
+     "rationale": "probing pushes for information the client has not offered"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.44",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0170",
+   "lesson_title": "Therapeutic techniques 2: clarifying, focusing, presenting reality, summarising",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0899",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Lolo Andoy, 79, is lonely on a long hospital stay. For a week Nurse Gemma has sat with him for a few quiet minutes each shift. Which finding best shows that offering self is helping?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He asks her to bring him more pillows"
+    },
+    {
+     "key": "B",
+     "text": "He seeks her out to talk and feels less alone"
+    },
+    {
+     "key": "C",
+     "text": "He sleeps through most of her visits"
+    },
+    {
+     "key": "D",
+     "text": "He asks to be moved to a private room"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Offering self supports a client by being present; spending time with lonely clients shows they are valued, so a client who seeks the nurse out and feels less alone shows the technique is working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a comfort request does not show less loneliness"
+    },
+    {
+     "key": "C",
+     "rationale": "sleeping through visits shows no engagement"
+    },
+    {
+     "key": "D",
+     "rationale": "wanting more isolation suggests no benefit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.44",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0169",
+   "lesson_title": "Therapeutic techniques 1: listening, silence, broad openings, reflecting",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0966",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which therapeutic technique affirms that a client's message has been heard, without having to agree with it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Giving approval"
+    },
+    {
+     "key": "B",
+     "text": "Acceptance"
+    },
+    {
+     "key": "C",
+     "text": "Agreeing"
+    },
+    {
+     "key": "D",
+     "text": "Reassuring"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Acceptance shows the client that their feelings or message were heard, for example with eye contact and a short reply; it is not the same as agreeing, and approval or reassurance can block feelings.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "approval judges the client's choice as good"
+    },
+    {
+     "key": "C",
+     "rationale": "agreeing takes a side rather than acknowledging"
+    },
+    {
+     "key": "D",
+     "rationale": "reassurance can dismiss the feeling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.42",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0169",
+   "lesson_title": "Therapeutic techniques 1: listening, silence, broad openings, reflecting",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0967",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which technique puts a client's message into other words to make it clearer and invite more talk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Paraphrasing"
+    },
+    {
+     "key": "B",
+     "text": "Summarising"
+    },
+    {
+     "key": "C",
+     "text": "Focusing"
+    },
+    {
+     "key": "D",
+     "text": "Providing silence"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Paraphrasing restates the client's words and main ideas to clarify the message; summarising sums up a whole talk, focusing picks out one key statement, and silence gives time to reflect.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "summarising sums up the discussion at the end"
+    },
+    {
+     "key": "C",
+     "rationale": "focusing directs attention to one important point"
+    },
+    {
+     "key": "D",
+     "rationale": "silence gives quiet time instead of words"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.43",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0170",
+   "lesson_title": "Therapeutic techniques 2: clarifying, focusing, presenting reality, summarising",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0968",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tess, 52, tells Nurse Rina that she grew up with five siblings, a mother who was always at work and often no food in the house. Which response uses focusing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"Many families were poor back then.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Why didn't your father help more?\""
+    },
+    {
+     "key": "C",
+     "text": "\"Let's talk about something happier.\""
+    },
+    {
+     "key": "D",
+     "text": "\"Your childhood sounds very hard.\""
+    }
+   ],
+   "answer": "D",
+   "rationale": "Focusing picks out a statement that seems important and invites the client to explore it further; the nurse, as an impartial listener, notices the stress in her early life and names it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this belittles her experience"
+    },
+    {
+     "key": "B",
+     "rationale": "asking why can make her defensive"
+    },
+    {
+     "key": "C",
+     "rationale": "changing the subject blocks her feelings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.42",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0170",
+   "lesson_title": "Therapeutic techniques 2: clarifying, focusing, presenting reality, summarising",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0969",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ben, 47, is unsure about a new treatment his doctor offered. He asks Nurse Kris whether he should try it. Which response uses reflecting?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"What do you see as the pros and cons?\""
+    },
+    {
+     "key": "B",
+     "text": "\"Yes, you should try it.\""
+    },
+    {
+     "key": "C",
+     "text": "\"The doctor knows best, so do what he says.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I would not try it if I were you.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "Reflecting turns the question back so clients weigh what to do, take responsibility for their choices and find their own solutions, instead of the nurse giving advice.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this gives advice"
+    },
+    {
+     "key": "C",
+     "rationale": "this defers to authority and blocks his thinking"
+    },
+    {
+     "key": "D",
+     "rationale": "this gives the nurse's own opinion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.43",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0170",
+   "lesson_title": "Therapeutic techniques 2: clarifying, focusing, presenting reality, summarising",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0970",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lito, 29, has been on the ward for a week and seems upset. He tells Nurse Ana that all the staff here hate him. Which response uses restating?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"That's not true; we all like you.\""
+    },
+    {
+     "key": "B",
+     "text": "\"Who exactly hates you?\""
+    },
+    {
+     "key": "C",
+     "text": "\"You feel the staff don't like you?\""
+    },
+    {
+     "key": "D",
+     "text": "\"You should be grateful for the care.\""
+    }
+   ],
+   "answer": "C",
+   "rationale": "Restating uses different words for the same content the client gave, inviting him to say more without arguing, probing or judging.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "arguing with him blocks his feelings"
+    },
+    {
+     "key": "B",
+     "rationale": "a probing demand can make him defensive"
+    },
+    {
+     "key": "D",
+     "rationale": "this judges him"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.43",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0170",
+   "lesson_title": "Therapeutic techniques 2: clarifying, focusing, presenting reality, summarising",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0971",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At their first meeting, Mang Dodong, 50, tells Nurse Gary he hardly drinks, though his wife says he drinks every night. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Confront him at once with his wife's words"
+    },
+    {
+     "key": "B",
+     "text": "Tell him he is lying"
+    },
+    {
+     "key": "C",
+     "text": "End the meeting until he is honest"
+    },
+    {
+     "key": "D",
+     "text": "Build trust before challenging his account"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Confronting challenges a client's account and can help break harmful patterns, but it is used only in the working phase once trust is built; at a first meeting the nurse builds rapport.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "confrontation comes after trust is built"
+    },
+    {
+     "key": "B",
+     "rationale": "calling him a liar damages the relationship"
+    },
+    {
+     "key": "C",
+     "rationale": "ending the meeting gives up the chance to build trust"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.45",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0170",
+   "lesson_title": "Therapeutic techniques 2: clarifying, focusing, presenting reality, summarising",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0973",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a talk with Nurse Joy, Rommel, 33, grows more and more agitated and starts to threaten another client. How should the nurse interpret her priority now?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She should keep exploring his feelings"
+    },
+    {
+     "key": "B",
+     "text": "Safety now comes before therapeutic talk"
+    },
+    {
+     "key": "C",
+     "text": "She should use silence and wait"
+    },
+    {
+     "key": "D",
+     "text": "She should ask him why he is angry"
+    }
+   ],
+   "answer": "B",
+   "rationale": "When a client escalates and becomes a danger to self, staff or others, keeping everyone safe becomes the first priority, and therapeutic talk waits.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "exploring feelings is not the priority in danger"
+    },
+    {
+     "key": "C",
+     "rationale": "silence does not keep others safe"
+    },
+    {
+     "key": "D",
+     "rationale": "asking why can make him more defensive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0176",
+   "lesson_title": "Best responses 2: the angry, the suspicious and the over-active person",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0974",
+   "subject": "NP5",
+   "tos_line": "NP5-B-I-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Paolo had been asking Mang Celso, 58, one question after another, and Celso stopped talking. Paolo switched to one open lead and waited. Which finding shows the change worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Celso began to talk freely"
+    },
+    {
+     "key": "B",
+     "text": "Celso answered only yes or no"
+    },
+    {
+     "key": "C",
+     "text": "Celso asked to end the talk"
+    },
+    {
+     "key": "D",
+     "text": "Celso repeated his earlier silence"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Too many probing questions can make a client feel interrogated, leading to defensiveness or refusal to talk; an open lead lets the client direct the talk, so free speech shows the change helped.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "closed answers show no change"
+    },
+    {
+     "key": "C",
+     "rationale": "wanting to stop shows no benefit"
+    },
+    {
+     "key": "D",
+     "rationale": "continued silence shows no benefit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0173",
+   "lesson_title": "Blocks 2: asking 'why', defending, belittling, probing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

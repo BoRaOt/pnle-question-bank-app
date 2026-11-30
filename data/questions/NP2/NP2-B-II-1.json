@@ -3731,6 +3731,611 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0892",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Bing says her son Jun, 4, dresses himself and uses the toilet on his own in the day, but he still wets the bed some nights. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A sign of a urinary tract infection that needs urine tests"
+    },
+    {
+     "key": "B",
+     "text": "A sign of emotional problems needing counselling"
+    },
+    {
+     "key": "C",
+     "text": "Within what is expected at his age"
+    },
+    {
+     "key": "D",
+     "text": "A failure of toilet training that should be restarted"
+    }
+   ],
+   "answer": "C",
+   "rationale": "By age four, children can usually dress, undress and use the toilet independently, although they may still have incontinence at night.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nothing else in his history points to infection"
+    },
+    {
+     "key": "B",
+     "rationale": "night wetting alone is not a sign of emotional problems"
+    },
+    {
+     "key": "D",
+     "rationale": "his daytime training is complete"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1856",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0027",
+   "lesson_title": "The preschooler: imagination, fears and readiness for school",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0984",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tess worries that her son Bong, 4, eats much less than he did as a toddler. He is growing well on his chart. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Make him finish everything on his plate at each meal, even if he is full"
+    },
+    {
+     "key": "B",
+     "text": "Appetite often drops as growth slows; offer healthy foods and let him choose how much"
+    },
+    {
+     "key": "C",
+     "text": "Give him sweet drinks between meals so that he still gets enough energy"
+    },
+    {
+     "key": "D",
+     "text": "Feed him with a spoon yourself so that he eats more and eats faster"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Preschoolers often have a reduced appetite because growth slows; parents offer healthy choices and let the child decide how much to eat.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "forcing intake works against letting the child decide"
+    },
+    {
+     "key": "C",
+     "rationale": "added sugars should be limited"
+    },
+    {
+     "key": "D",
+     "rationale": "spoon-feeding takes away his own choice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1860",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0032",
+   "lesson_title": "Eating well from preschool to adolescence",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0985",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A mother says her 3-year-old refuses vegetables, so she has stopped serving them. Why does the nurse encourage her to keep offering them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Repeated offers of healthy foods are the main way to build healthy eating"
+    },
+    {
+     "key": "B",
+     "text": "Vegetables give young children most of the nutrients they need each day"
+    },
+    {
+     "key": "C",
+     "text": "A child who refuses a food at first will not learn to like it later"
+    },
+    {
+     "key": "D",
+     "text": "A child needs to eat each food that is served to him at a meal"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The most important way to encourage children to eat healthy foods is to offer them repeatedly, with small servings, dips or involving the child in preparing meals.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "other foods also give nutrients"
+    },
+    {
+     "key": "C",
+     "rationale": "repeated offers can change acceptance"
+    },
+    {
+     "key": "D",
+     "rationale": "the child decides how much to eat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1860",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0032",
+   "lesson_title": "Eating well from preschool to adolescence",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0986",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The mother of Mia, 4, says that at night Mia sometimes sits up screaming, cannot be comforted, does not seem to know her mother is there, then sleeps again and remembers nothing next morning. What is Mia most likely having?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Night terrors"
+    },
+    {
+     "key": "B",
+     "text": "Nightmares"
+    },
+    {
+     "key": "C",
+     "text": "Sleepwalking"
+    },
+    {
+     "key": "D",
+     "text": "Seizures from a fever"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In night terrors the child seems to wake but is very upset, screaming and not consolable or aware of help, then sleeps and usually does not remember it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "nightmares usually wake the child, who can be comforted"
+    },
+    {
+     "key": "C",
+     "rationale": "sleepwalking involves walking or doing activities asleep"
+    },
+    {
+     "key": "D",
+     "rationale": "nothing suggests fever"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1857",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0027",
+   "lesson_title": "The preschooler: imagination, fears and readiness for school",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0987",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A father tells the nurse that his 5-year-old son sometimes walks around the house while still asleep. What should the nurse teach him to do when this happens?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shout to wake him quickly"
+    },
+    {
+     "key": "B",
+     "text": "Gently guide him back to bed"
+    },
+    {
+     "key": "C",
+     "text": "Tie him to the bed at night"
+    },
+    {
+     "key": "D",
+     "text": "Give him a sleeping tablet"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Sleepwalking is walking or doing activities while asleep; parents can be taught to gently guide the child back to bed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waking him suddenly is not the advice"
+    },
+    {
+     "key": "C",
+     "rationale": "restraint is unsafe"
+    },
+    {
+     "key": "D",
+     "rationale": "medicine is not the advised step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1857",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0027",
+   "lesson_title": "The preschooler: imagination, fears and readiness for school",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0988",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse suggest that parents give a preschooler small daily chores, such as putting toys away?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chores suited to the child's level build a sense of accomplishment and self-confidence"
+    },
+    {
+     "key": "B",
+     "text": "Chores keep the child from playing too much"
+    },
+    {
+     "key": "C",
+     "text": "Children should do the same chores as adults"
+    },
+    {
+     "key": "D",
+     "text": "Chores are a form of punishment for bad behaviour"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Daily chores based on the child's developmental level build a sense of accomplishment and self-confidence.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "play is important at this age"
+    },
+    {
+     "key": "C",
+     "rationale": "chores should fit the child's developmental level"
+    },
+    {
+     "key": "D",
+     "rationale": "chores are not meant as punishment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1857",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0027",
+   "lesson_title": "The preschooler: imagination, fears and readiness for school",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0996",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do newborns lose body heat more easily than adults?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Little brown fat, no shivering, and a large surface for their weight"
+    },
+    {
+     "key": "B",
+     "text": "They sweat much more than adults do in a warm room"
+    },
+    {
+     "key": "C",
+     "text": "Their blood vessels lie deep below the skin, away from the air"
+    },
+    {
+     "key": "D",
+     "text": "Their brains do not sense changes in temperature at all"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Newborns have very little brown adipose tissue, cannot shiver, have less subcutaneous fat and a large surface-to-weight ratio, so they lose heat easily.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sweating is not the stated reason"
+    },
+    {
+     "key": "C",
+     "rationale": "their vessels are closer to the skin"
+    },
+    {
+     "key": "D",
+     "rationale": "the brain's centre responds to blood temperature"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.995, p.996",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0005",
+   "lesson_title": "Caring for a newborn at home: cord, bathing, warmth, sleep",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0997",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother in Quezon City lets her newborn sleep in an air-conditioned room under a ceiling fan. His skin is dry and nothing cold touches him. Which kind of heat loss is he most exposed to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Convection"
+    },
+    {
+     "key": "B",
+     "text": "Conduction"
+    },
+    {
+     "key": "C",
+     "text": "Evaporation"
+    },
+    {
+     "key": "D",
+     "text": "Shivering"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Convection is heat lost from the body surface to moving air, such as from a fan or an air-conditioned room.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "nothing cold touches him"
+    },
+    {
+     "key": "C",
+     "rationale": "his skin is dry"
+    },
+    {
+     "key": "D",
+     "rationale": "newborns cannot shiver, and shivering makes heat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.997",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0005",
+   "lesson_title": "Caring for a newborn at home: cord, bathing, warmth, sleep",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0998",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse is about to give a newborn his first bath on the postpartum ward. His temperature has been stable. How should she limit heat loss by evaporation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Expose only the part being washed and dry him promptly"
+    },
+    {
+     "key": "B",
+     "text": "Bathe him under a fan to dry him quickly"
+    },
+    {
+     "key": "C",
+     "text": "Leave him wet to cool down slowly"
+    },
+    {
+     "key": "D",
+     "text": "Bathe him in cold water so he does not overheat"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Newborns are at risk of evaporative heat loss during the bath, so the nurse exposes only the necessary areas and bathes only after temperatures are stable.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a fan adds heat loss"
+    },
+    {
+     "key": "C",
+     "rationale": "wet skin loses heat by evaporation"
+    },
+    {
+     "key": "D",
+     "rationale": "cold water chills him"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.996",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0005",
+   "lesson_title": "Caring for a newborn at home: cord, bathing, warmth, sleep",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-1000",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On day 2, the parents of baby Ana are alarmed to find a little red discharge from her vagina in the diaper. Her examination is otherwise normal. What should the nurse teach them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is a bleeding disorder that needs blood tests today"
+    },
+    {
+     "key": "B",
+     "text": "It means she has a urinary infection that needs treatment"
+    },
+    {
+     "key": "C",
+     "text": "It is expected in the first days, from the mother's hormones"
+    },
+    {
+     "key": "D",
+     "text": "It means she was injured during the birth"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Milky or reddish vaginal discharge, called pseudomenstruation, is expected for the first few days after birth because of maternal hormones; parents are taught this.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this discharge is expected, not a bleeding disorder"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not a sign of infection"
+    },
+    {
+     "key": "D",
+     "rationale": "it is not from birth injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1021",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0002",
+   "lesson_title": "Examining a well newborn from head to toe",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-1001",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "While examining a newborn boy, the nurse finds the urethral opening on the underside of the penis. His parents want him circumcised before going home. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A normal variation that needs no action"
+    },
+    {
+     "key": "B",
+     "text": "Hypospadias; circumcision waits for a paediatric urology consult"
+    },
+    {
+     "key": "C",
+     "text": "Epispadias, which is corrected by circumcision"
+    },
+    {
+     "key": "D",
+     "text": "A sign of a urinary infection"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hypospadias is a urethral opening on the ventral side of the penis; newborns with hypospadias or epispadias are not circumcised until a paediatric urology consultation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an opening on the underside is abnormal"
+    },
+    {
+     "key": "C",
+     "rationale": "epispadias is an opening on the top side"
+    },
+    {
+     "key": "D",
+     "rationale": "the finding is about the opening's position"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1021",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0002",
+   "lesson_title": "Examining a well newborn from head to toe",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

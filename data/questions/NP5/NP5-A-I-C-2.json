@@ -221,6 +221,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0852",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-C-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Erikson's model, which best describes the main task of adults aged 30 to 64?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Making sense of life and its meaning"
+    },
+    {
+     "key": "B",
+     "text": "Building close bonds with a partner"
+    },
+    {
+     "key": "C",
+     "text": "Contributing to society and to a family"
+    },
+    {
+     "key": "D",
+     "text": "Trying out roles to form an identity"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Erikson's seventh stage, generativity versus stagnation, covers about ages 30 to 64; the task is to add to society and belong to a family, and failing at it brings a sense of stagnation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is integrity versus despair, from age 65"
+    },
+    {
+     "key": "B",
+     "rationale": "this is intimacy versus isolation, ages 19 to 29"
+    },
+    {
+     "key": "D",
+     "rationale": "this is identity versus confusion, ages 12 to 18"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.69",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0108",
+   "lesson_title": "Erikson's developmental model in psychiatric nursing",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -56,6 +56,171 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0942",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-m",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is anaphylactoid syndrome of pregnancy, also called amniotic fluid embolism, most likely around the time the membranes rupture or during birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The fetus moves less once the waters break, so amniotic fluid stays still"
+    },
+    {
+     "key": "B",
+     "text": "The placenta separates fully from the uterus when the membranes rupture"
+    },
+    {
+     "key": "C",
+     "text": "Her blood pressure always rises sharply at that moment in labour"
+    },
+    {
+     "key": "D",
+     "text": "An opening forms between the sac and her veins, so fluid can enter her blood"
+    }
+   ],
+   "answer": "D",
+   "rationale": "For the syndrome to occur there must be an opening between the amniotic sac and the mother's venous system, which happens at rupture of membranes or at other times in labour and birth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fetal movement has nothing to do with it"
+    },
+    {
+     "key": "B",
+     "rationale": "placental separation is not required for it"
+    },
+    {
+     "key": "C",
+     "rationale": "a rise in pressure is not the mechanism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.867",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0356",
+   "lesson_title": "Amniotic fluid embolism",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0943",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-m",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a birth at a provincial hospital, Aling Tess suddenly becomes cyanotic and hypotensive and has a seizure. The doctor suspects anaphylactoid syndrome of pregnancy and starts resuscitation. What is the nurse's role next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave to update the family first, then return to the room"
+    },
+    {
+     "key": "B",
+     "text": "Give fluids by mouth to raise her blood pressure"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the doctor's written order before doing anything"
+    },
+    {
+     "key": "D",
+     "text": "Assist the doctor, support Tess, and prepare for transfer to intensive care and the NICU"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The nurse assists the provider, supports the woman, keeps the family up to date, and anticipates escalation to intensive care for her and the NICU for the newborn.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the nurse stays to assist; the family is updated as care goes on"
+    },
+    {
+     "key": "B",
+     "rationale": "oral fluids are unsafe in a collapsing patient"
+    },
+    {
+     "key": "C",
+     "rationale": "emergency support starts at once"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.867",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0356",
+   "lesson_title": "Amniotic fluid embolism",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0944",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-m",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "An hour after Lorna was resuscitated for anaphylactoid syndrome of pregnancy, the nurse finds her bleeding from her IV sites, with new petechiae and falling blood pressure. How should the nurse interpret these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal bleeding after a vaginal birth"
+    },
+    {
+     "key": "B",
+     "text": "Disseminated intravascular coagulation"
+    },
+    {
+     "key": "C",
+     "text": "An allergic reaction to the IV tape"
+    },
+    {
+     "key": "D",
+     "text": "A reaction to the oxygen mask"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Most people with the syndrome develop DIC, whose signs include bleeding, petechiae, hypotension and hypoxia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "bleeding from IV sites with petechiae is not normal"
+    },
+    {
+     "key": "C",
+     "rationale": "tape allergy does not cause bleeding and low pressure"
+    },
+    {
+     "key": "D",
+     "rationale": "oxygen does not cause these signs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.867",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0356",
+   "lesson_title": "Amniotic fluid embolism",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

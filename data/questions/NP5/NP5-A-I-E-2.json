@@ -676,6 +676,171 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0856",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Hoarding disorder is reported to be more common in which group?",
+   "options": [
+    {
+     "key": "A",
+     "text": "School-age children"
+    },
+    {
+     "key": "B",
+     "text": "Young men"
+    },
+    {
+     "key": "C",
+     "text": "Adolescents"
+    },
+    {
+     "key": "D",
+     "text": "Older adults"
+    }
+   ],
+   "answer": "D",
+   "rationale": "An open psychiatric nursing text reports higher rates of hoarding disorder in older adults, rising after age sixty-five, and in women more than in men.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is not described as a childhood condition"
+    },
+    {
+     "key": "B",
+     "rationale": "women are more likely than men to develop it"
+    },
+    {
+     "key": "C",
+     "rationale": "rates rise with age, not in the teenage years"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.569",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0021",
+   "lesson_title": "Obsessions and compulsions",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0857",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bea, 22, has a panic attack in a clinic waiting room in Taguig. Nurse Ivy has moved her to a quiet corner and stays with her. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave her alone so she can calm down by herself"
+    },
+    {
+     "key": "B",
+     "text": "Teach her the causes of panic disorder now"
+    },
+    {
+     "key": "C",
+     "text": "Guide her to notice the floor under her and her breathing"
+    },
+    {
+     "key": "D",
+     "text": "Tell her firmly that nothing is wrong with her"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Grounding keeps a person in the present during panic: the nurse helps her focus on her senses, such as feeling the floor underfoot or listening to her breathing, while staying with her and reassuring her that it will pass.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the nurse stays with a person in panic"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching waits until the anxiety is lower"
+    },
+    {
+     "key": "D",
+     "rationale": "dismissing her fear is not supportive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.561",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0018",
+   "lesson_title": "Generalised anxiety and panic",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0860",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Nena, 68, cannot use her kitchen because her house in Marikina is filled with things she cannot throw away. She starts cognitive behavioural therapy. Which teaching point about the therapy is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It works by clearing her whole house for her in one day"
+    },
+    {
+     "key": "B",
+     "text": "It mainly explores her childhood to find the cause"
+    },
+    {
+     "key": "C",
+     "text": "It relies on medicine alone to stop the urge to keep things"
+    },
+    {
+     "key": "D",
+     "text": "It may expose her step by step to the worry of discarding"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Cognitive behavioural therapy for hoarding helps change beliefs about possessions, may gradually expose the person to the anxiety of discarding them, and builds skills in organising, deciding and managing time.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sudden clearing is not the therapy and can raise distress"
+    },
+    {
+     "key": "B",
+     "rationale": "therapy focuses on present thoughts and behaviour"
+    },
+    {
+     "key": "C",
+     "rationale": "the therapy is psychological, not medicine alone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.570",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0021",
+   "lesson_title": "Obsessions and compulsions",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

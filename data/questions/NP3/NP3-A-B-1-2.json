@@ -721,6 +721,831 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0802",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 63, on a medical ward, suddenly becomes restless and breathless, and his oxygen saturation is dropping. He has no oxygen order yet. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until the physician writes an oxygen order"
+    },
+    {
+     "key": "B",
+     "text": "Give the ordered sedative to settle his restlessness"
+    },
+    {
+     "key": "C",
+     "text": "Start oxygen under the emergency protocol and call for help"
+    },
+    {
+     "key": "D",
+     "text": "Recheck his saturation again in thirty minutes"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypoxia is an emergency. Most agencies allow the nurse to start oxygen as part of the airway, breathing and circulation response and get the order afterwards, while calling for help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delaying oxygen in hypoxia can cause serious harm or death"
+    },
+    {
+     "key": "B",
+     "rationale": "restlessness here is a sign of low oxygen, not a reason to sedate"
+    },
+    {
+     "key": "D",
+     "rationale": "hypoxia is an emergency and is treated now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.713",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0027",
+   "lesson_title": "Pulmonary edema and acute respiratory failure: an introduction",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0803",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Pedring, 72, has COPD and gets breathless walking to the bathroom. The nurse is teaching him pursed-lip breathing. Which instruction is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Breathe in through the nose, then out slowly through puckered lips"
+    },
+    {
+     "key": "B",
+     "text": "Breathe in through puckered lips, then out quickly through the nose"
+    },
+    {
+     "key": "C",
+     "text": "Hold each breath in for as long as he can before letting go"
+    },
+    {
+     "key": "D",
+     "text": "Take short, quick breaths through the mouth until the feeling passes"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pursed-lip breathing is a slow breath in through the nose and a slow, controlled breath out through puckered lips; the long breath out keeps the airways open and lets trapped air out.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this reverses the technique and shortens the breath out"
+    },
+    {
+     "key": "C",
+     "rationale": "breath-holding does not prolong the controlled breath out"
+    },
+    {
+     "key": "D",
+     "rationale": "fast shallow breaths worsen air trapping"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.715",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0015",
+   "lesson_title": "Chronic obstructive lung disease 2: oxygen, breathing techniques, medicines and flare-ups",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0804",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Remy, 66, is in bed and very breathless. She is already sitting up in high Fowler's position and is still struggling to breathe. What position can the nurse help her into next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lying flat on her back with her legs raised"
+    },
+    {
+     "key": "B",
+     "text": "Sitting up and leaning forward over the bedside table"
+    },
+    {
+     "key": "C",
+     "text": "Lying on her left side with the bed flat"
+    },
+    {
+     "key": "D",
+     "text": "Half-sitting with her arms kept down at her sides"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Besides high Fowler's position, a breathless client can sit up and lean over a bedside table (the tripod position), which helps the chest expand.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat makes breathing harder"
+    },
+    {
+     "key": "C",
+     "rationale": "a flat side-lying position does not ease breathlessness"
+    },
+    {
+     "key": "D",
+     "rationale": "she is already upright; leaning forward on a table helps more"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.714",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0027",
+   "lesson_title": "Pulmonary edema and acute respiratory failure: an introduction",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0805",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mang Ben, 68, has COPD. The nurse taught him pursed-lip breathing yesterday and watches him use it after walking in the hallway today. Which finding shows the technique is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He breathes out quickly through a wide-open mouth"
+    },
+    {
+     "key": "B",
+     "text": "He says he feels less breathless and breathes with less effort"
+    },
+    {
+     "key": "C",
+     "text": "His breathing rate goes up while he uses it"
+    },
+    {
+     "key": "D",
+     "text": "He holds his breath at the end of each breath in"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Pursed-lip breathing works when the client feels less short of breath and the work of breathing falls; a slow, puckered breath out is the sign it is done right.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a fast open-mouth breath out is the opposite of the technique"
+    },
+    {
+     "key": "C",
+     "rationale": "a rising rate shows more distress, not less"
+    },
+    {
+     "key": "D",
+     "rationale": "breath-holding is not part of pursed-lip breathing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.715",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0015",
+   "lesson_title": "Chronic obstructive lung disease 2: oxygen, breathing techniques, medicines and flare-ups",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0888",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is pneumonia called when it begins during or just after a stay in a hospital or long-term care facility?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Community-acquired pneumonia"
+    },
+    {
+     "key": "B",
+     "text": "Ventilator-associated pneumonia"
+    },
+    {
+     "key": "C",
+     "text": "Hospital-acquired pneumonia"
+    },
+    {
+     "key": "D",
+     "text": "Aspiration pneumonia"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hospital-acquired pneumonia begins during or right after a stay in a health care setting such as a hospital, long-term care facility or dialysis centre.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "community-acquired pneumonia begins outside a health care setting"
+    },
+    {
+     "key": "B",
+     "rationale": "this class needs a ventilator"
+    },
+    {
+     "key": "D",
+     "rationale": "aspiration pneumonia comes from inhaling food, drink or vomit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.768",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0025",
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0889",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does pneumonia make breathing difficult?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The airways tighten from muscle spasm"
+    },
+    {
+     "key": "B",
+     "text": "The air sacs fill with fluid or pus"
+    },
+    {
+     "key": "C",
+     "text": "The lungs slowly lose their stretch over years"
+    },
+    {
+     "key": "D",
+     "text": "Air leaks into the space around the lung"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In pneumonia the alveoli become inflamed and infected and fill with fluid or purulent material, causing cough, fever and difficulty breathing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "airway spasm is the problem in asthma"
+    },
+    {
+     "key": "C",
+     "rationale": "loss of elasticity is the problem in emphysema"
+    },
+    {
+     "key": "D",
+     "rationale": "air around the lung is a pneumothorax"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.767",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0025",
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0890",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea reviews four patients on a medical ward. Which patient has the highest risk of aspiration pneumonia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman with a sprained wrist from a fall"
+    },
+    {
+     "key": "B",
+     "text": "A man whose blood pressure is well controlled"
+    },
+    {
+     "key": "C",
+     "text": "A woman walking well on the ward two days after knee surgery"
+    },
+    {
+     "key": "D",
+     "text": "A man with a brain injury and weak gag reflex"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Risk factors for aspiration pneumonia include difficulty swallowing, a brain injury that impairs the gag reflex, oversedation and heavy alcohol or drug use.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a wrist injury does not affect swallowing"
+    },
+    {
+     "key": "B",
+     "rationale": "controlled blood pressure is not an aspiration risk"
+    },
+    {
+     "key": "C",
+     "rationale": "she is alert and mobile"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.769",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0025",
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0891",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Ising, 82, lives in a care home. Since this morning she is newly confused, breathing fast and not eating. She has no fever. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Treat the confusion as part of normal ageing"
+    },
+    {
+     "key": "B",
+     "text": "Give her a sleeping aid to settle the confusion"
+    },
+    {
+     "key": "C",
+     "text": "Report a possible chest infection to the provider"
+    },
+    {
+     "key": "D",
+     "text": "Wait until she develops a fever before acting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pneumonia can show as new confusion, fast breathing and poor appetite; nurses recognise these early and notify the provider of suspected pneumonia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "new confusion is a sign to act on, not normal ageing"
+    },
+    {
+     "key": "B",
+     "rationale": "a sedative hides the problem and adds aspiration risk"
+    },
+    {
+     "key": "D",
+     "rationale": "pneumonia can present without fever; new confusion is enough"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.770, p.769",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0025",
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0892",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ramil, 50, is recovering from pneumonia at home. He has a fever and thick sputum, and he has no fluid limit. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink plenty of water to loosen the mucus"
+    },
+    {
+     "key": "B",
+     "text": "Drink less so that he coughs up less sputum"
+    },
+    {
+     "key": "C",
+     "text": "Avoid drinks in the evening so he can sleep"
+    },
+    {
+     "key": "D",
+     "text": "Swallow the mucus he coughs up instead of spitting"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Clients with pneumonia are encouraged to drink enough water to stay hydrated and loosen secretions, unless they are on a fluid restriction.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "less fluid makes secretions thicker"
+    },
+    {
+     "key": "C",
+     "rationale": "he needs fluids through the day and evening"
+    },
+    {
+     "key": "D",
+     "rationale": "mucus is coughed out, not swallowed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.778",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0025",
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0893",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Herrera, 44, is going home with community-acquired pneumonia. On day three of his antibiotic he feels much better and asks whether he can stop. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop once the fever has gone"
+    },
+    {
+     "key": "B",
+     "text": "Take the full course as prescribed"
+    },
+    {
+     "key": "C",
+     "text": "Keep the rest for the next time he is ill"
+    },
+    {
+     "key": "D",
+     "text": "Take half doses until the pack runs out"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nurses teach clients the purpose of their medicines and the importance of taking the full course of antibiotics as directed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping early can leave the infection untreated"
+    },
+    {
+     "key": "C",
+     "rationale": "leftover antibiotics are not saved for later"
+    },
+    {
+     "key": "D",
+     "rationale": "doses are taken as prescribed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.778",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0025",
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0894",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Josie, 57, is one day after abdominal surgery and is learning to use an incentive spirometer to prevent pneumonia. She is sitting upright. Which instruction is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Blow out hard into the mouthpiece to raise the piston"
+    },
+    {
+     "key": "B",
+     "text": "Breathe in as fast as she can through the tube"
+    },
+    {
+     "key": "C",
+     "text": "Lie flat in bed whenever she uses it"
+    },
+    {
+     "key": "D",
+     "text": "Breathe in slowly and deeply, then hold the breath"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With the incentive spirometer the client sits upright, seals the lips around the mouthpiece, breathes in slowly and as deeply as possible, holds the breath, then breathes out and rests.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the device is used by breathing in, not out"
+    },
+    {
+     "key": "B",
+     "rationale": "a fast breath in is avoided; the indicator checks the speed"
+    },
+    {
+     "key": "C",
+     "rationale": "sitting upright is best when possible"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.718",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0025",
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0895",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Gina asks a nursing aide to coach a stable post-surgery patient through his incentive spirometer sessions. What part of this care stays with the nurse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Monitoring how often it is done and the volume reached"
+    },
+    {
+     "key": "B",
+     "text": "Nothing, since the aide now answers for the task"
+    },
+    {
+     "key": "C",
+     "text": "Teaching the aide to change the patient's oxygen rate"
+    },
+    {
+     "key": "D",
+     "text": "Coaching him herself only on the night shift"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Incentive spirometry may be delegated to unlicensed assistive personnel, but the frequency and volume achieved are documented and monitored by the nurse.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the nurse still monitors the delegated task"
+    },
+    {
+     "key": "C",
+     "rationale": "changing oxygen is not part of this task"
+    },
+    {
+     "key": "D",
+     "rationale": "the issue is monitoring, not who coaches at night"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.718",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0025",
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0896",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In diaphragmatic breathing done correctly, what should the client feel as they breathe in?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The chest rises while the stomach stays still"
+    },
+    {
+     "key": "B",
+     "text": "Both shoulders lift up toward the ears"
+    },
+    {
+     "key": "C",
+     "text": "The stomach rises while the chest stays still"
+    },
+    {
+     "key": "D",
+     "text": "The stomach pulls in tightly"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In diaphragmatic breathing the client breathes in slowly through the nose so the stomach moves out while the hand on the chest stays still, then tightens the stomach to breathe out.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this reverses the technique"
+    },
+    {
+     "key": "B",
+     "rationale": "lifting the shoulders is not part of it"
+    },
+    {
+     "key": "D",
+     "rationale": "the stomach moves in when breathing out"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.717",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0015",
+   "lesson_title": "Chronic obstructive lung disease 2: oxygen, breathing techniques, medicines and flare-ups",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0897",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Dumlao, 63, was admitted with pneumonia three days ago and is on antibiotics, oxygen and breathing exercises. The nurse evaluates her progress today. Which finding shows the care is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her white cell count is higher than on admission"
+    },
+    {
+     "key": "B",
+     "text": "She needs more oxygen today than yesterday"
+    },
+    {
+     "key": "C",
+     "text": "Her fever now climbs higher each evening"
+    },
+    {
+     "key": "D",
+     "text": "She reports less breathlessness at rest than on admission"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Expected outcomes in pneumonia include oxygen saturation in the target range, improving signs of infection and less breathlessness at rest and with activity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a rising count points to worsening infection"
+    },
+    {
+     "key": "B",
+     "rationale": "a rising oxygen need shows worsening"
+    },
+    {
+     "key": "C",
+     "rationale": "a rising fever shows the infection is not settling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.772",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0025",
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0898",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are clients who have had pneumonia encouraged to receive the pneumococcal vaccine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To help prevent future episodes of pneumonia"
+    },
+    {
+     "key": "B",
+     "text": "To cure the current pneumonia faster"
+    },
+    {
+     "key": "C",
+     "text": "To take the place of antibiotics next time"
+    },
+    {
+     "key": "D",
+     "text": "To protect against every kind of lung disease"
+    }
+   ],
+   "answer": "A",
+   "rationale": "To prevent future episodes of pneumonia, clients are encouraged to receive influenza, COVID-19 and pneumococcal vaccines.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "vaccines prevent; they do not treat the present infection"
+    },
+    {
+     "key": "C",
+     "rationale": "a vaccine does not replace treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "it protects against one cause of pneumonia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.774",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0025",
+   "lesson_title": "Pneumonia in adults",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

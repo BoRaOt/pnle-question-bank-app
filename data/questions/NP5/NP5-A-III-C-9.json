@@ -221,6 +221,226 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0844",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-9",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lea is orienting a new ICU nurse to the care of Mang Tonyo, 63, who has acute kidney injury after days of vomiting. Which teaching point about tracking his fluid status is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Weigh him only once swelling of his legs can be seen"
+    },
+    {
+     "key": "B",
+     "text": "Measure only his urine, since his intake does not change the balance"
+    },
+    {
+     "key": "C",
+     "text": "Weigh him at the same time each day and compare the readings"
+    },
+    {
+     "key": "D",
+     "text": "Rely on his urea level alone to judge how his kidneys are doing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In acute kidney injury, strict intake and output records are a priority because falling urine output can be an early sign, and daily weights taken at the same time and compared show fluid being retained.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "visible swelling is a late sign; daily weights pick up retention early"
+    },
+    {
+     "key": "B",
+     "rationale": "both intake and output are measured strictly"
+    },
+    {
+     "key": "D",
+     "rationale": "urea also rises with dehydration or gut bleeding, so it is not reliable alone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1429",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0324",
+   "lesson_title": "Acute kidney failure in critical care",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0845",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-9",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Edgar, 70, is in the ICU with acute kidney injury and fluid overload. A diuretic is ordered, and Nurse Kim reviews it before giving it. Which statement about this medicine is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It can add to kidney harm, so the lowest dose that works is used"
+    },
+    {
+     "key": "B",
+     "text": "It is safe for the kidneys whatever dose is given"
+    },
+    {
+     "key": "C",
+     "text": "It restores blood flow to the kidneys after fluid loss"
+    },
+    {
+     "key": "D",
+     "text": "It is ordered for every patient with kidney injury, whatever the cause"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Diuretics remove extra fluid in some kinds of acute kidney injury, but they have harmful effects on the kidney of their own, so they are used with caution at the lowest dose; the cause decides between fluids and diuretics.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the source warns that diuretics have nephrotoxic qualities"
+    },
+    {
+     "key": "C",
+     "rationale": "restoring flow after fluid loss is the role of IV fluid in prerenal injury"
+    },
+    {
+     "key": "D",
+     "rationale": "the choice between fluids and diuretics depends on the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1429",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0324",
+   "lesson_title": "Acute kidney failure in critical care",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0887",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-9",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lucio, 67, in the ICU with acute kidney injury, has a very high potassium level and a new irregular rhythm. The provider orders calcium gluconate by vein. Which statement about this medicine is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It flushes the potassium out through the kidneys"
+    },
+    {
+     "key": "B",
+     "text": "It replaces the need for heart monitoring"
+    },
+    {
+     "key": "C",
+     "text": "It treats the infection that caused the injury"
+    },
+    {
+     "key": "D",
+     "text": "It steadies the heart muscle made irritable by potassium"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In acute kidney injury with high potassium, calcium gluconate is used in an emergency to stabilise heart muscle cells made overexcitable by the potassium; other treatments move potassium into cells or remove it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "other treatments remove potassium"
+    },
+    {
+     "key": "B",
+     "rationale": "continuous heart monitoring is still needed"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not an anti-infective"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1429",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0324",
+   "lesson_title": "Acute kidney failure in critical care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0988",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-9",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 62, has bleeding from a stomach ulcer. His blood urea nitrogen has risen, but his creatinine is unchanged. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His kidneys have certainly failed"
+    },
+    {
+     "key": "B",
+     "text": "Creatinine is never useful for the kidneys"
+    },
+    {
+     "key": "C",
+     "text": "Gut bleeding can raise urea; creatinine is surer"
+    },
+    {
+     "key": "D",
+     "text": "Both results prove dehydration only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Urea nitrogen can rise with dehydration or gut bleeding, so it is not the most reliable sign of kidney injury on its own; creatinine is made at a steady rate and is a better marker.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a urea rise alone does not prove kidney failure"
+    },
+    {
+     "key": "B",
+     "rationale": "creatinine is a key kidney marker"
+    },
+    {
+     "key": "D",
+     "rationale": "bleeding can also raise urea"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1429",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0324",
+   "lesson_title": "Acute kidney failure in critical care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -2179,6 +2179,171 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0724",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ilagan, 68, has Parkinson's disease and takes carbidopa-levodopa. His daughter says his stiffness worsens after the large meals of meat and eggs she cooks for him. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the medicine on days when he eats a lot of meat"
+    },
+    {
+     "key": "B",
+     "text": "Take an iron tablet with each dose to help it work"
+    },
+    {
+     "key": "C",
+     "text": "Spread protein foods through the day rather than in large meals with his doses"
+    },
+    {
+     "key": "D",
+     "text": "Double the dose before each large meal"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Amino acids from protein compete with levodopa for absorption and entry to the brain, so large protein meals near a dose weaken its effect; spacing protein through the day protects the dose.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping the medicine on his own worsens his symptoms; the meals are the problem"
+    },
+    {
+     "key": "B",
+     "rationale": "iron salts bind levodopa and lower how much is absorbed"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse does not change a dose; extra levodopa adds side effects"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pharmacology for Nurses, OpenStax, 2024",
+     "page": "p.327",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0009",
+   "lesson_title": "Parkinson's disease 2: medicines, safety, eating and moving",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0755",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Castro, 47, has myasthenia gravis that did not improve with steroids, so she was started on azathioprine. At her clinic visit in Iloilo the nurse reviews her blood results. Which result should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A slightly higher hemoglobin than last month"
+    },
+    {
+     "key": "B",
+     "text": "A low white blood cell count"
+    },
+    {
+     "key": "C",
+     "text": "A normal blood sugar result on today's test"
+    },
+    {
+     "key": "D",
+     "text": "A normal level of potassium in today's blood test"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Azathioprine suppresses the immune system and can cause leukopenia and liver damage, so white cell counts and liver tests are monitored and a low white cell count is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a small rise in hemoglobin is not a danger sign of this medicine"
+    },
+    {
+     "key": "C",
+     "rationale": "a normal sugar needs no report"
+    },
+    {
+     "key": "D",
+     "rationale": "a normal level needs no action"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1253",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0011",
+   "lesson_title": "Myasthenia gravis 2: medicines and the two crises",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0756",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Gatdula, 55, has myasthenia gravis and is on a surgical ward in Bulacan. He must have nothing by mouth this morning, and his pyridostigmine tablet is due now. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask the provider about giving the dose another way"
+    },
+    {
+     "key": "B",
+     "text": "Skip the dose until he can eat again later today"
+    },
+    {
+     "key": "C",
+     "text": "Give the tablet with a full glass of water anyway"
+    },
+    {
+     "key": "D",
+     "text": "Give a double dose after the surgery is over"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pyridostigmine must be given on time, since delays can worsen weakness, and it may be given intravenously when the client cannot take it by mouth, so the nurse asks the provider about the route.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a late or missed dose can worsen his muscle weakness"
+    },
+    {
+     "key": "C",
+     "rationale": "this ignores the nothing-by-mouth order"
+    },
+    {
+     "key": "D",
+     "rationale": "doubling a dose risks too much medicine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1253",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0011",
+   "lesson_title": "Myasthenia gravis 2: medicines and the two crises",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

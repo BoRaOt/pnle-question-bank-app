@@ -281,6 +281,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0900",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At a health centre in Tarlac, a tired father says that when his 3-month-old will not stop crying, he sometimes shakes him to quiet him. What should the nurse teach first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shaking is fine if it is gentle and short"
+    },
+    {
+     "key": "B",
+     "text": "He should give the baby a sleeping medicine instead"
+    },
+    {
+     "key": "C",
+     "text": "He should let the mother handle all the crying from now on"
+    },
+    {
+     "key": "D",
+     "text": "Shaking a baby can cause a serious brain injury, so he should never do it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Abusive head trauma, once called shaken baby syndrome, is a serious brain injury from forcefully shaking an infant and may not be visible.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "forceful shaking injures the brain"
+    },
+    {
+     "key": "B",
+     "rationale": "medicine is not the answer to crying"
+    },
+    {
+     "key": "C",
+     "rationale": "this does not stop the harmful act"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.460",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0108",
+   "lesson_title": "Child abuse 1: recognising physical, sexual and emotional abuse and neglect",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

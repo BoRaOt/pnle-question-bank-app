@@ -661,6 +661,281 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0831",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does superior vena cava syndrome cause swelling of the face and neck?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fluid from the tumour collects around the heart"
+    },
+    {
+     "key": "B",
+     "text": "A tumour blocks blood flow back through the great vein"
+    },
+    {
+     "key": "C",
+     "text": "The cancer spreads into the skin of the face"
+    },
+    {
+     "key": "D",
+     "text": "High calcium from the tumour makes the tissues swell"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In superior vena cava syndrome a tumour, often a lung cancer, obstructs blood flow through the superior vena cava, so the face and neck swell and the client coughs and is breathless at rest.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a malignant pericardial effusion, a different emergency"
+    },
+    {
+     "key": "C",
+     "rationale": "the swelling comes from blocked blood flow, not skin spread"
+    },
+    {
+     "key": "D",
+     "rationale": "high calcium causes confusion and weakness, not facial swelling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0246",
+   "lesson_title": "Cancer emergencies 1: pressure on the cord and on the great vein; high calcium",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0832",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 63, has lung cancer. He has had back pain for two weeks. Today he has trouble passing urine, is constipated, and says both legs feel numb. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Expected side effects of his pain medicine"
+    },
+    {
+     "key": "B",
+     "text": "Superior vena cava syndrome from the lung tumour"
+    },
+    {
+     "key": "C",
+     "text": "Low blood sodium from tumour hormone"
+    },
+    {
+     "key": "D",
+     "text": "Possible spinal cord compression that needs emergency treatment"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Spinal cord compression starts with back pain and progresses to trouble urinating, constipation and changed sensation in the legs; untreated it causes paralysis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a pain medicine can constipate, but it does not explain the numb legs"
+    },
+    {
+     "key": "B",
+     "rationale": "that syndrome swells the face and neck; it does not numb the legs"
+    },
+    {
+     "key": "C",
+     "rationale": "low sodium can bring nausea and weakness, but not leg numbness with urine trouble"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0246",
+   "lesson_title": "Cancer emergencies 1: pressure on the cord and on the great vein; high calcium",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0833",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Paredes, 66, has small-cell lung cancer and a low blood sodium from his tumour making antidiuretic hormone. He has nausea and weakness. Treatment to raise his sodium is ordered. What should the nurse keep in mind?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Raise the sodium as fast as possible to stop the nausea"
+    },
+    {
+     "key": "B",
+     "text": "Give him extra plain water to settle his stomach"
+    },
+    {
+     "key": "C",
+     "text": "Check the sodium once, after treatment is finished"
+    },
+    {
+     "key": "D",
+     "text": "Raise the sodium slowly and check it often"
+    }
+   ],
+   "answer": "D",
+   "rationale": "SIADH from small-cell lung cancer lowers the sodium; the nurse watches the sodium level, and it is corrected slowly and carefully with ongoing assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sodium is corrected slowly and carefully"
+    },
+    {
+     "key": "B",
+     "rationale": "extra water would lower the sodium further"
+    },
+    {
+     "key": "C",
+     "rationale": "the level is checked often during correction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0272",
+   "lesson_title": "Lung cancer 1: risk, signs and diagnosis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0931",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is lung cancer often found late?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Its early symptoms are blamed on smoking"
+    },
+    {
+     "key": "B",
+     "text": "It causes no symptoms at all until it spreads"
+    },
+    {
+     "key": "C",
+     "text": "It is usually found by autopsy"
+    },
+    {
+     "key": "D",
+     "text": "Its symptoms appear only in non-smokers"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Lung cancer symptoms such as chronic cough, breathlessness, hoarseness and repeated chest infections are often linked to smoking or chemical exposure, which can delay care until the cancer is advanced.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it does cause symptoms, but they are often dismissed"
+    },
+    {
+     "key": "C",
+     "rationale": "imaging and biopsy can find it in life"
+    },
+    {
+     "key": "D",
+     "rationale": "smokers are at highest risk and do get symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1272, p.1273",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0272",
+   "lesson_title": "Lung cancer 1: risk, signs and diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0932",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cruz, 55, has never smoked and has had no work exposure to chemicals or dust. She asks for a yearly lung CT scan to check for cancer. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Everyone over fifty should have a yearly lung scan"
+    },
+    {
+     "key": "B",
+     "text": "It is not routine for people who never smoked or had exposure"
+    },
+    {
+     "key": "C",
+     "text": "A chest X-ray every month is the better choice for exposure"
+    },
+    {
+     "key": "D",
+     "text": "She needs no checks of any kind ever again"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Low-dose CT screening for lung cancer is not routinely considered for people with no smoking or chemical exposure history; screening is chosen with the clinician based on risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "screening targets people with a smoking or exposure history"
+    },
+    {
+     "key": "C",
+     "rationale": "monthly X-rays are not a screening plan"
+    },
+    {
+     "key": "D",
+     "rationale": "other screenings still depend on her risks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1281",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0272",
+   "lesson_title": "Lung cancer 1: risk, signs and diagnosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

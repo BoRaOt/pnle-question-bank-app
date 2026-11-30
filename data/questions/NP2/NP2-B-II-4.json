@@ -56,6 +56,171 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0889",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does WHO advise that physiotherapy start early in a child's burn care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To shorten the time the child needs pain relief"
+    },
+    {
+     "key": "B",
+     "text": "Because burn scars across joints tend to contract and limit movement"
+    },
+    {
+     "key": "C",
+     "text": "Because early exercise makes the wound heal without a scar"
+    },
+    {
+     "key": "D",
+     "text": "To let the child go home before the wound has closed"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Burn scars across flexor surfaces contract even with good treatment, so physiotherapy and rehabilitation begin early and continue throughout burn care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pain control is a separate part of care"
+    },
+    {
+     "key": "C",
+     "rationale": "exercise does not prevent scarring"
+    },
+    {
+     "key": "D",
+     "rationale": "rehabilitation continues throughout the stay"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.296",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP2-0037",
+   "lesson_title": "Helping a child recover and regain function after illness",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0893",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ana, 1, is recovering on a ward after a long illness. The nurse reviews today's play session led by her mother. Which finding shows the session followed WHO guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ana watched cartoons quietly on a phone for the whole of the session"
+    },
+    {
+     "key": "B",
+     "text": "Ana played alone on the bed with a small toy while her mother rested on a chair"
+    },
+    {
+     "key": "C",
+     "text": "Her mother let Ana sleep through the session so that she could save energy"
+    },
+    {
+     "key": "D",
+     "text": "Her mother sang songs, talked with her and urged the next motor step with a toy"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Each play session should include language and motor activities and activities with toys, with songs, talking, and encouragement of the next motor activity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "passive viewing has no language or motor activity"
+    },
+    {
+     "key": "B",
+     "rationale": "the session needs language and motor activity with an adult"
+    },
+    {
+     "key": "C",
+     "rationale": "no play took place"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.339",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP2-0037",
+   "lesson_title": "Helping a child recover and regain function after illness",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0894",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-4",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ramon, 6, has a deep burn across the inside of his elbow and will stay in a provincial hospital for several weeks. Which rehabilitation plan best fits WHO guidance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the arm still in a bent position until the wound has healed"
+    },
+    {
+     "key": "B",
+     "text": "Early physiotherapy, gentle passive movement, a night splint keeping the elbow straight, and play"
+    },
+    {
+     "key": "C",
+     "text": "Avoid toys so the arm can rest"
+    },
+    {
+     "key": "D",
+     "text": "Start physiotherapy only after he goes home"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Contractures are prevented by passive mobilisation and by splinting flexor surfaces extended, worn at night; physiotherapy starts early, and a child staying long gets toys and play.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a bent position lets the scar contract"
+    },
+    {
+     "key": "C",
+     "rationale": "access to toys and play is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "physiotherapy should begin early"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pocket Book of Hospital Care for Children, Second Edition, WHO, 2013",
+     "page": "p.296",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP2-0037",
+   "lesson_title": "Helping a child recover and regain function after illness",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

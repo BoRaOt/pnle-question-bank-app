@@ -221,6 +221,226 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0952",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-e",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to the Philippine Family Planning Handbook, which type of vasectomy is the standard, DOH-approved method?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Conventional vasectomy with a scalpel"
+    },
+    {
+     "key": "B",
+     "text": "Laparoscopic vasectomy"
+    },
+    {
+     "key": "C",
+     "text": "No-scalpel vasectomy"
+    },
+    {
+     "key": "D",
+     "text": "Vasectomy by injection"
+    }
+   ],
+   "answer": "C",
+   "rationale": "No-scalpel vasectomy, using special forceps to puncture the scrotal skin, is the standardised, DOH-approved method, with less discomfort, bleeding and infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it uses an incision and is not the standard"
+    },
+    {
+     "key": "B",
+     "rationale": "this is not a listed vasectomy type"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not a listed vasectomy type"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.199",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0294",
+   "lesson_title": "Permanent methods: tubal ligation and vasectomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0953",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-e",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rudy, 40, asks the RHU nurse for a vasectomy after careful counselling, but his wife has not given permission. Under the Philippine Family Planning Handbook, what should the nurse conclude?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He cannot have it, despite counselling, unless his wife signs too"
+    },
+    {
+     "key": "B",
+     "text": "He must wait until he has more children"
+    },
+    {
+     "key": "C",
+     "text": "He may have it, since counselling and his own informed consent are enough"
+    },
+    {
+     "key": "D",
+     "text": "He needs a court order first"
+    }
+   ],
+   "answer": "C",
+   "rationale": "With proper counselling and informed consent, any man can have a vasectomy, including men who do not have their wife's permission.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the handbook lists men without their wife's permission as eligible"
+    },
+    {
+     "key": "B",
+     "rationale": "men with no or few children may have it"
+    },
+    {
+     "key": "D",
+     "rationale": "no court order is required"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.199",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0294",
+   "lesson_title": "Permanent methods: tubal ligation and vasectomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0954",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-e",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Arnel, 33, is scheduled for a vasectomy at the RHU today. During screening he says he has a painful discharge from his penis that started this week. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Proceed with the vasectomy as scheduled, since he is ready today"
+    },
+    {
+     "key": "B",
+     "text": "Cancel his request for good and refer him to a hospital instead"
+    },
+    {
+     "key": "C",
+     "text": "Delay it until the infection is treated, and give him another method meanwhile"
+    },
+    {
+     "key": "D",
+     "text": "Do the vasectomy now and give him the medicine for it afterward"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An active sexually transmitted infection is a reason to delay vasectomy until it is treated and resolved; the client is given another method to use until then.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an active infection delays the procedure"
+    },
+    {
+     "key": "B",
+     "rationale": "the delay is only until it is resolved"
+    },
+    {
+     "key": "D",
+     "rationale": "the infection is treated first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.200",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0294",
+   "lesson_title": "Permanent methods: tubal ligation and vasectomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0955",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2-e",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Nena signed the consent for tubal ligation at the district hospital after counselling. The nurse checks what she understood. Which statement shows she understood her consent?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Once I have signed, I can no longer change my mind"
+    },
+    {
+     "key": "B",
+     "text": "I can still decide against it at any time before the operation"
+    },
+    {
+     "key": "C",
+     "text": "The operation will also protect me from HIV"
+    },
+    {
+     "key": "D",
+     "text": "I will be able to have more children if I want later"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The consent states the method is permanent, does not protect against infections including HIV, and the client can decide against it at any time before the operation without losing services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she may decide against it before the operation"
+    },
+    {
+     "key": "C",
+     "rationale": "sterilization does not protect against infections"
+    },
+    {
+     "key": "D",
+     "rationale": "the method is to be considered permanent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.28",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0294",
+   "lesson_title": "Permanent methods: tubal ligation and vasectomy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -331,6 +331,226 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0901",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jessa's ward uses charting by exception. During her assessment of Aling Pilar, 61, she finds new ankle swelling. Which note should she write about this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A full narrative of the whole shift"
+    },
+    {
+     "key": "B",
+     "text": "No note, since only normal findings are charted"
+    },
+    {
+     "key": "C",
+     "text": "A discharge summary"
+    },
+    {
+     "key": "D",
+     "text": "A brief focused DAR note on that problem"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Charting by exception confirms normal findings on a list and adds brief notes for abnormal ones; focused DAR notes, giving data, action and response for one problem, are often used with it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a narrative covers the whole shift, not one finding"
+    },
+    {
+     "key": "B",
+     "rationale": "abnormal findings are exactly what is written"
+    },
+    {
+     "key": "C",
+     "rationale": "a discharge summary is written when the client leaves"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0247",
+   "lesson_title": "Methods of charting in mental health settings",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0902",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A SOAPIE note for Mang Gerry, 50, reads under A: anxiety related to his upcoming court hearing. How should the charge nurse interpret where this entry is placed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wrong; it belongs under S, as he said it"
+    },
+    {
+     "key": "B",
+     "text": "Correct; the A section holds the interpretation of the data"
+    },
+    {
+     "key": "C",
+     "text": "Wrong; it belongs under E, the evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Wrong; diagnoses are kept out of SOAPIE notes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In a SOAPIE note the Assessment section interprets the subjective and objective data, such as a nursing diagnosis; S holds what the client said, and E records the response to care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "S holds the client's own words, not the nurse's conclusion"
+    },
+    {
+     "key": "C",
+     "rationale": "E records the response to interventions"
+    },
+    {
+     "key": "D",
+     "rationale": "the A section is where a nursing diagnosis goes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0247",
+   "lesson_title": "Methods of charting in mental health settings",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0960",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the electronic record, where does a nurse document the medicines given?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The history and physical"
+    },
+    {
+     "key": "B",
+     "text": "The medication administration record"
+    },
+    {
+     "key": "C",
+     "text": "The treatment administration record"
+    },
+    {
+     "key": "D",
+     "text": "The laboratory results section"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Medication administration records link providers' orders with pharmacists and are where nurses document medicines given; treatments go on the treatment record.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the history and physical is the provider's admission summary"
+    },
+    {
+     "key": "C",
+     "rationale": "this records treatments, not medicines"
+    },
+    {
+     "key": "D",
+     "rationale": "this section holds test results"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.73",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0247",
+   "lesson_title": "Methods of charting in mental health settings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0964",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben admits Lito, 45, and wants his allergies, past operations and current medicines quickly. Which part of the electronic record should he check first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The treatment administration record"
+    },
+    {
+     "key": "B",
+     "text": "The diagnostic test results"
+    },
+    {
+     "key": "C",
+     "text": "The nursing care plan"
+    },
+    {
+     "key": "D",
+     "text": "The history and physical"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The history and physical, written by the provider on admission, summarises the reason for admission, health and surgical history, allergies, current medicines, examination findings, diagnoses and the plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it records treatments given"
+    },
+    {
+     "key": "B",
+     "rationale": "it holds test results"
+    },
+    {
+     "key": "C",
+     "rationale": "the care plan holds nursing goals and interventions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.73",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0247",
+   "lesson_title": "Methods of charting in mental health settings",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

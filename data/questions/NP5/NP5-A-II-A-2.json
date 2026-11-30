@@ -1216,6 +1216,281 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0862",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a mental status exam, Nurse Ben sees that Mang Lando, 58, sits slumped, moves very slowly and pauses long before each word. Which term should he use to document this motor activity?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Psychomotor retardation"
+    },
+    {
+     "key": "B",
+     "text": "Psychomotor agitation"
+    },
+    {
+     "key": "C",
+     "text": "Akathisia"
+    },
+    {
+     "key": "D",
+     "text": "Flat affect"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Psychomotor retardation means very slow movements, a slumped posture or slow speech; psychomotor agitation is purposeless excess activity, akathisia is inner restlessness, and flat affect describes emotional expression.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "agitation is excess, purposeless movement"
+    },
+    {
+     "key": "C",
+     "rationale": "akathisia is a restless urge to move"
+    },
+    {
+     "key": "D",
+     "rationale": "affect describes emotion, not movement"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0133",
+   "lesson_title": "The mental status examination 1: appearance, behaviour, speech, mood and affect",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0863",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jun, 27, tells Nurse Rica that two strangers laughing in the hospital canteen were laughing at him, though they never looked his way. How should the nurse interpret this thought content?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thought broadcasting"
+    },
+    {
+     "key": "B",
+     "text": "Ideas of reference"
+    },
+    {
+     "key": "C",
+     "text": "An illusion"
+    },
+    {
+     "key": "D",
+     "text": "A grandiose delusion"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Ideas of reference are false beliefs that chance events relate to oneself, such as believing that strangers who laugh are laughing at you; an illusion misreads a real sensory stimulus, and grandiosity is an inflated sense of self.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "broadcasting is the belief that others hear one's thoughts"
+    },
+    {
+     "key": "C",
+     "rationale": "an illusion is a misread sight or sound"
+    },
+    {
+     "key": "D",
+     "rationale": "nothing here inflates his worth or power"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.261",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0135",
+   "lesson_title": "The mental status examination 2: thought process, thought content and perception",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0975",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is rumination in a mental status exam?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Seeing things that others do not see"
+    },
+    {
+     "key": "B",
+     "text": "Speaking in made-up words"
+    },
+    {
+     "key": "C",
+     "text": "Repetitive, excessive thoughts that crowd out other thinking"
+    },
+    {
+     "key": "D",
+     "text": "A sudden stop in the flow of speech"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Rumination is obsessional thinking with excessive, repetitive thoughts that interfere with other mental activity; hallucinations are false perceptions, and neologisms are made-up words.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is a visual hallucination"
+    },
+    {
+     "key": "B",
+     "rationale": "that is neologism"
+    },
+    {
+     "key": "D",
+     "rationale": "that describes thought blocking"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0135",
+   "lesson_title": "The mental status examination 2: thought process, thought content and perception",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0976",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Tino, 60, stopped drinking three days ago. He scratches his arms and says bugs are crawling under his skin, but nothing is there. How should the nurse classify this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An olfactory hallucination"
+    },
+    {
+     "key": "B",
+     "text": "A delusion of grandeur"
+    },
+    {
+     "key": "C",
+     "text": "An illusion"
+    },
+    {
+     "key": "D",
+     "text": "A tactile hallucination"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hallucinations are false sensory perceptions without a real stimulus and can involve any sense, including touch; an illusion misreads a real stimulus, and grandiosity is an inflated belief.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "olfactory means smell"
+    },
+    {
+     "key": "B",
+     "rationale": "nothing here inflates his importance"
+    },
+    {
+     "key": "C",
+     "rationale": "there is no real stimulus being misread"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.86",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0135",
+   "lesson_title": "The mental status examination 2: thought process, thought content and perception",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0978",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does homicidal ideation refer to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thoughts of harming oneself"
+    },
+    {
+     "key": "B",
+     "text": "Fear of being harmed by others"
+    },
+    {
+     "key": "C",
+     "text": "Belief that one has special powers"
+    },
+    {
+     "key": "D",
+     "text": "Threatened or actual deadly harm to others"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Homicidal ideation means threats or acts that could kill or gravely harm someone else, while suicidal ideation describes thoughts of harming oneself.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is suicidal ideation"
+    },
+    {
+     "key": "B",
+     "rationale": "that describes a persecutory fear"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a grandiose belief"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.87",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0135",
+   "lesson_title": "The mental status examination 2: thought process, thought content and perception",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

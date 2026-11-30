@@ -579,6 +579,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0989",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the usual first treatment for functional amblyopia, or lazy eye, in a young child?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Surgery on the eye muscles at once, before age two"
+    },
+    {
+     "key": "B",
+     "text": "Patching the weaker eye so that it can rest and heal"
+    },
+    {
+     "key": "C",
+     "text": "Eye drops to enlarge the pupil of the weak eye"
+    },
+    {
+     "key": "D",
+     "text": "Patching the stronger eye so the weaker eye is used"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Initial treatment of functional amblyopia is patching the dominant eye to build strength in the weaker eye.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "surgery is not the first step named"
+    },
+    {
+     "key": "B",
+     "rationale": "the weaker eye needs to be used, not covered"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the initial treatment named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1860",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0040",
+   "lesson_title": "Preventing disease in childhood: screening for vision, hearing, teeth and growth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0992",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Paolo, 10, wants to join his school's basketball team in Davao. His mother asks the school nurse what he needs first. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only a new pair of good basketball shoes for the season"
+    },
+    {
+     "key": "B",
+     "text": "Nothing, since healthy children do not need any check before sports"
+    },
+    {
+     "key": "C",
+     "text": "A pre-participation sports exam so he can be cleared to play"
+    },
+    {
+     "key": "D",
+     "text": "A blood test, which every child must have before joining sports"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Children should have a pre-participation exam, a sports physical, before joining sports so a provider can clear them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "equipment does not check his health"
+    },
+    {
+     "key": "B",
+     "rationale": "a sports physical is advised before participation"
+    },
+    {
+     "key": "D",
+     "rationale": "blood tests for all are not the stated step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1866",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0040",
+   "lesson_title": "Preventing disease in childhood: screening for vision, hearing, teeth and growth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -2061,6 +2061,941 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0749",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Dizon, 67, has hypothyroidism and is on a surgical ward in Bulacan after a hip operation. An opioid is ordered for her pain. Which safety check matters most?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the dose double strength to control pain"
+    },
+    {
+     "key": "B",
+     "text": "Hold her thyroid tablet on days she has an opioid"
+    },
+    {
+     "key": "C",
+     "text": "Check only her blood sugar before each dose"
+    },
+    {
+     "key": "D",
+     "text": "Watch her breathing and sleepiness closely after each dose"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients with hypothyroidism react more strongly to sedatives and opioids, with more sleepiness and slowed breathing, so these medicines are used with caution and breathing is watched.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "people with low thyroid are more sensitive to opioid effects"
+    },
+    {
+     "key": "B",
+     "rationale": "thyroid tablets are continued"
+    },
+    {
+     "key": "C",
+     "rationale": "sugar is not the main risk with opioids here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.916",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0227",
+   "lesson_title": "Underactive thyroid",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0750",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bacani, 59, takes a thyroid hormone tablet for hypothyroidism. At a clinic visit in Lucena he says the pharmacy gave him a different brand this month to save money. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him all brands are the same and to carry on"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to stop the tablet until he finds his old brand"
+    },
+    {
+     "key": "C",
+     "text": "Tell him to check with his provider before changing the brand"
+    },
+    {
+     "key": "D",
+     "text": "Tell him to take both brands together"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clients on thyroid hormone are taught not to change the brand of their medicine without asking their provider, so the nurse refers him back to the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "brands should not be changed without the provider"
+    },
+    {
+     "key": "B",
+     "rationale": "stopping thyroid hormone brings back his symptoms"
+    },
+    {
+     "key": "D",
+     "rationale": "taking both doubles the dose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.916",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0227",
+   "lesson_title": "Underactive thyroid",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0751",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Agustin, 41, comes to a rural health unit in Ilocos Sur with a swelling in the front of her neck. The doctor says it is a goitre. How should the nurse read this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It always means the thyroid is overactive"
+    },
+    {
+     "key": "B",
+     "text": "It can occur with an underactive or an overactive thyroid"
+    },
+    {
+     "key": "C",
+     "text": "It always means thyroid cancer"
+    },
+    {
+     "key": "D",
+     "text": "It is a swollen lymph node from infection"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An enlarged or lumpy thyroid is found in underactive and overactive thyroid disease alike, so hormone tests are needed to tell which problem she has.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a goitre is found in both kinds of thyroid problem"
+    },
+    {
+     "key": "C",
+     "rationale": "a goitre is a swelling, not proof of cancer"
+    },
+    {
+     "key": "D",
+     "rationale": "a goitre is an enlarged thyroid gland"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.909",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0234",
+   "lesson_title": "Goitre and thyroid nodules",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0854",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the most common cause of an underactive thyroid?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Graves' disease"
+    },
+    {
+     "key": "B",
+     "text": "Too much iodine in the diet"
+    },
+    {
+     "key": "C",
+     "text": "Hashimoto's thyroiditis"
+    },
+    {
+     "key": "D",
+     "text": "A tumour of the adrenal gland"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypothyroidism has several causes, such as surgery, radiation, medicines and iodine lack, but the most common is Hashimoto's thyroiditis, in which the immune system attacks the gland.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Graves' disease makes the thyroid overactive"
+    },
+    {
+     "key": "B",
+     "rationale": "lack of iodine, not excess, is a listed cause"
+    },
+    {
+     "key": "D",
+     "rationale": "adrenal tumours affect cortisol or aldosterone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.911",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0227",
+   "lesson_title": "Underactive thyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0855",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which sign is the hallmark of myxoedema coma?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A very high fever"
+    },
+    {
+     "key": "B",
+     "text": "A very low body temperature"
+    },
+    {
+     "key": "C",
+     "text": "A very fast pulse"
+    },
+    {
+     "key": "D",
+     "text": "Bulging eyes that do not close fully"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Myxoedema coma is the severe form of hypothyroidism; hypothermia is its hallmark sign, with severe bradycardia, low blood pressure, shallow breathing and reduced consciousness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "high fever is seen in thyroid storm"
+    },
+    {
+     "key": "C",
+     "rationale": "the pulse is very slow in myxoedema coma"
+    },
+    {
+     "key": "D",
+     "rationale": "bulging eyes go with an overactive thyroid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.910",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0228",
+   "lesson_title": "Severe underactive thyroid crisis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0856",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the TSH level usually high in a person with an underactive thyroid?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The pituitary makes more TSH to push the weak gland"
+    },
+    {
+     "key": "B",
+     "text": "The thyroid gland itself makes too much TSH"
+    },
+    {
+     "key": "C",
+     "text": "High TSH is what damages the thyroid"
+    },
+    {
+     "key": "D",
+     "text": "TSH rises whenever the person eats more iodine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When the thyroid does not make enough hormone, the pituitary increases TSH to stimulate it, so TSH is typically elevated in hypothyroidism.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "TSH comes from the pituitary"
+    },
+    {
+     "key": "C",
+     "rationale": "the high TSH is a response, not the cause"
+    },
+    {
+     "key": "D",
+     "rationale": "iodine intake is not why TSH rises here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.913",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0227",
+   "lesson_title": "Underactive thyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0857",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ignacio, 55, has hypothyroidism and is often constipated. She lives in Pangasinan and eats mostly rice and fish. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take a laxative every day without asking anyone"
+    },
+    {
+     "key": "B",
+     "text": "Eat less food so the bowel has less to move"
+    },
+    {
+     "key": "C",
+     "text": "Stop her thyroid tablet until her bowels improve"
+    },
+    {
+     "key": "D",
+     "text": "Add fibre and fluids and stay physically active"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients with hypothyroidism may need dietary changes to prevent constipation, such as more fluids, more fibre and more physical activity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "daily laxatives are not the first step"
+    },
+    {
+     "key": "B",
+     "rationale": "eating less does not prevent constipation"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping the tablet worsens her hypothyroidism"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.915",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0227",
+   "lesson_title": "Underactive thyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0858",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Cabrera, 60, started levothyroxine three months ago at a clinic in Batangas. Which result best shows his dose is right?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His TSH is higher than before treatment"
+    },
+    {
+     "key": "B",
+     "text": "He has gained more weight and feels cold"
+    },
+    {
+     "key": "C",
+     "text": "His TSH is now within the normal range"
+    },
+    {
+     "key": "D",
+     "text": "He says he takes the tablet only on most days of the week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The goal of levothyroxine treatment is a stable TSH within the normal range, showing adequate thyroid hormone; TSH is checked routinely to adjust the dose.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a rising TSH shows too little hormone"
+    },
+    {
+     "key": "B",
+     "rationale": "these are signs of continued hypothyroidism"
+    },
+    {
+     "key": "D",
+     "rationale": "missed doses do not show success"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0227",
+   "lesson_title": "Underactive thyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0859",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ignacio, 55, with hypothyroidism, often feels tired doing housework. The nurse taught her ways to save energy. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will do all my chores in one morning to finish fast"
+    },
+    {
+     "key": "B",
+     "text": "I will spread my chores through the day and rest between them"
+    },
+    {
+     "key": "C",
+     "text": "I will stop my tablets on days I feel tired"
+    },
+    {
+     "key": "D",
+     "text": "I will sleep all afternoon and skip my evening walk with my husband"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An expected outcome for fatigue in hypothyroidism is that the client explains energy conservation, such as pacing tasks and resting between them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "doing everything at once drains her energy"
+    },
+    {
+     "key": "C",
+     "rationale": "her medicine is needed every day"
+    },
+    {
+     "key": "D",
+     "rationale": "rest is paced with activity, not instead of it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.914",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0227",
+   "lesson_title": "Underactive thyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0860",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the blood pressure fall in an Addisonian crisis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Loss of aldosterone stops the body from holding on to sodium"
+    },
+    {
+     "key": "B",
+     "text": "Too much cortisol widens the blood vessels"
+    },
+    {
+     "key": "C",
+     "text": "The heart beats too slowly from high calcium"
+    },
+    {
+     "key": "D",
+     "text": "Blood is lost from a stomach ulcer that has started bleeding"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Without aldosterone the kidneys let sodium go, water follows it, and blood volume drops, which is why a very low pressure marks an Addisonian crisis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cortisol is low, not high, in Addison's disease"
+    },
+    {
+     "key": "C",
+     "rationale": "calcium is not the cause here"
+    },
+    {
+     "key": "D",
+     "rationale": "the fall comes from hormone loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.931",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0239",
+   "lesson_title": "Adrenal crisis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0861",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Dominguez, 36, tells the nurse at a clinic in Cebu that she craves salty food, feels weak, has lost weight and gets dizzy on standing. Her skin is darker on her face and arms. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They fit an overactive thyroid"
+    },
+    {
+     "key": "B",
+     "text": "They fit too much cortisol"
+    },
+    {
+     "key": "C",
+     "text": "They fit a sunburn from working outdoors at the market each day"
+    },
+    {
+     "key": "D",
+     "text": "They fit an underactive adrenal gland"
+    }
+   ],
+   "answer": "D",
+   "rationale": "An underactive adrenal gland typically brings tiredness, weight loss and a craving for salt, dizziness from low pressure, and skin that darkens most where the sun reaches it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an overactive thyroid does not cause salt craving and darker skin"
+    },
+    {
+     "key": "B",
+     "rationale": "too much cortisol causes weight gain, not loss"
+    },
+    {
+     "key": "C",
+     "rationale": "the full set of findings points to an adrenal cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.932",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0238",
+   "lesson_title": "Underactive adrenal glands",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0862",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Pascua, 50, takes hydrocortisone and fludrocortisone for Addison's disease. He read that salt is bad for the heart and wants to stop salting his food. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cut out all salt to protect his heart"
+    },
+    {
+     "key": "B",
+     "text": "Stop the fludrocortisone if he eats salty food"
+    },
+    {
+     "key": "C",
+     "text": "Keep enough salt in his diet as his care team advises"
+    },
+    {
+     "key": "D",
+     "text": "Use salt only when he feels very thirsty after work"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clients on mineralocorticoid replacement need an adequate sodium intake, and nurses involve a dietitian to plan a balanced diet with enough sodium.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he needs adequate sodium with his replacement therapy"
+    },
+    {
+     "key": "B",
+     "rationale": "his medicines must not be stopped on his own"
+    },
+    {
+     "key": "D",
+     "rationale": "his sodium need is daily, not only when thirsty"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.937",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0238",
+   "lesson_title": "Underactive adrenal glands",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0863",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lacson, 44, has Addison's disease and travels often for work between Manila and Mindanao. What should the nurse advise her to wear?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A pressure stocking on both legs"
+    },
+    {
+     "key": "B",
+     "text": "A medical alert bracelet that names her condition"
+    },
+    {
+     "key": "C",
+     "text": "A pedometer to count her steps"
+    },
+    {
+     "key": "D",
+     "text": "Dark glasses at all times to protect her darker skin"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clients with adrenal insufficiency are taught to wear a medical alert bracelet or necklace so health workers know the diagnosis if an emergency occurs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this does not help her condition in an emergency"
+    },
+    {
+     "key": "C",
+     "rationale": "a step counter gives no emergency information"
+    },
+    {
+     "key": "D",
+     "rationale": "sun care does not tell rescuers her diagnosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.937",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0238",
+   "lesson_title": "Underactive adrenal glands",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0864",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ms. Dominguez, 36, was admitted with adrenal insufficiency and dehydration. After three days of care, which finding best shows her fluid goal is met?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her vital signs are stable and she has no signs of dehydration"
+    },
+    {
+     "key": "B",
+     "text": "She still feels dizzy every time she stands up"
+    },
+    {
+     "key": "C",
+     "text": "Her mouth is dry and her urine is dark"
+    },
+    {
+     "key": "D",
+     "text": "Her blood pressure falls when she sits up and her pulse races"
+    }
+   ],
+   "answer": "A",
+   "rationale": "An expected outcome in adrenal insufficiency is adequate fluid balance shown by stable vital signs and no signs of dehydration or fluid overload.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dizziness on standing shows low fluid volume persists"
+    },
+    {
+     "key": "C",
+     "rationale": "these are signs of dehydration"
+    },
+    {
+     "key": "D",
+     "rationale": "these show the goal is not yet met"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.934",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0238",
+   "lesson_title": "Underactive adrenal glands",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0865",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Sarmiento, 42, had a head injury. He now passes very large amounts of pale urine during the day and night and drinks water all the time. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They suggest too much antidiuretic hormone"
+    },
+    {
+     "key": "B",
+     "text": "They suggest a simple bladder infection"
+    },
+    {
+     "key": "C",
+     "text": "They show he is only drinking more water than he needs because he is bored"
+    },
+    {
+     "key": "D",
+     "text": "They suggest too little antidiuretic hormone"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In diabetes insipidus, too little ADH stops the kidneys from holding water; extreme thirst and large urine volumes both day and night are its main signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too much ADH makes the body hold water"
+    },
+    {
+     "key": "B",
+     "rationale": "an infection does not cause huge volumes and great thirst"
+    },
+    {
+     "key": "C",
+     "rationale": "thirst here follows the water loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.929",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0246",
+   "lesson_title": "Too little water-holding hormone",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0866",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Fabros, 52, has severe low calcium from an underactive parathyroid and is on a medical ward in Iloilo. Her hands are twitching. What should the nurse put in place first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A high-calcium snack and discharge teaching"
+    },
+    {
+     "key": "B",
+     "text": "Restraints to stop the hand movements"
+    },
+    {
+     "key": "C",
+     "text": "Seizure precautions and cardiac monitoring"
+    },
+    {
+     "key": "D",
+     "text": "A warm bath to relax her muscles before she sleeps tonight"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Care for hypoparathyroidism includes giving calcium as ordered, monitoring the heart rhythm, seizure precautions and readiness to support the airway if breathing is affected.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching waits until she is stable"
+    },
+    {
+     "key": "B",
+     "rationale": "restraints do not treat the cause and can harm her"
+    },
+    {
+     "key": "D",
+     "rationale": "this does not address the risks of low calcium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.927",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0235",
+   "lesson_title": "Underactive parathyroid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0998",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which hormone released from the posterior pituitary makes the kidneys reabsorb water?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Oxytocin"
+    },
+    {
+     "key": "B",
+     "text": "Growth hormone"
+    },
+    {
+     "key": "C",
+     "text": "Antidiuretic hormone"
+    },
+    {
+     "key": "D",
+     "text": "Prolactin"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The posterior pituitary releases antidiuretic hormone, which stimulates water reabsorption by the kidneys, and oxytocin, which stimulates uterine contractions.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "oxytocin causes uterine contractions"
+    },
+    {
+     "key": "B",
+     "rationale": "growth hormone comes from the anterior pituitary"
+    },
+    {
+     "key": "D",
+     "rationale": "prolactin promotes milk production"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.928",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0246",
+   "lesson_title": "Too little water-holding hormone",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

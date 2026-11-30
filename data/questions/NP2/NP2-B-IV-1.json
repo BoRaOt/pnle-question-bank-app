@@ -1751,6 +1751,336 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0904",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 11358, the National Vision Screening Act, which agency leads the vision screening programme for kindergarten pupils?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Department of Education"
+    },
+    {
+     "key": "B",
+     "text": "Philippine Health Insurance Corporation"
+    },
+    {
+     "key": "C",
+     "text": "Philippine Eye Research Institute"
+    },
+    {
+     "key": "D",
+     "text": "Department of Health"
+    }
+   ],
+   "answer": "A",
+   "rationale": "RA 11358 places the National Vision Screening Program under the Department of Education, which leads it with the DOH and the Philippine Eye Research Institute.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it develops a benefit package for eye care"
+    },
+    {
+     "key": "C",
+     "rationale": "it trains trainers and does research"
+    },
+    {
+     "key": "D",
+     "rationale": "it works in coordination with the lead agency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11358, National Vision Screening Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0185",
+   "lesson_title": "The laws on screening and immunizing newborns and children",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0905",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In a malpractice case, which element means that a nurse-client relationship existed?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Harm"
+    },
+    {
+     "key": "B",
+     "text": "Breach"
+    },
+    {
+     "key": "C",
+     "text": "Cause"
+    },
+    {
+     "key": "D",
+     "text": "Duty"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The elements of malpractice are duty (a nurse-client relationship exists), breach, cause and harm.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is the damage that resulted"
+    },
+    {
+     "key": "B",
+     "rationale": "this means the standard of care was not met"
+    },
+    {
+     "key": "C",
+     "rationale": "this links the injury to the breach"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.92",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0183",
+   "lesson_title": "Children's health and the law: an overview",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0906",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ana arrives for the day shift on a children's ward. At 7:15 she accepts the handoff report for Ben, 5, from the night nurse. At what point does her legal duty to Ben begin?",
+   "options": [
+    {
+     "key": "A",
+     "text": "When she first enters the hospital building"
+    },
+    {
+     "key": "B",
+     "text": "When she took responsibility for him at handoff"
+    },
+    {
+     "key": "C",
+     "text": "When the doctor writes her name on Ben's chart after the handoff"
+    },
+    {
+     "key": "D",
+     "text": "When she gives Ben his first medicine of the day"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A duty is created when the nurse accepts responsibility for a client, which in inpatient care generally happens on accepting the handoff report.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no nurse-client relationship exists yet"
+    },
+    {
+     "key": "C",
+     "rationale": "duty comes from accepting responsibility, not the chart"
+    },
+    {
+     "key": "D",
+     "rationale": "duty already exists before care is given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.92",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0183",
+   "lesson_title": "Children's health and the law: an overview",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0909",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A public school in Naga ran the national vision screening programme for its kindergarten pupils this year. The school nurse reviews it. Which result best shows it met the aims of RA 11358?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pupils with possible vision problems were referred to eye care practitioners and their results recorded"
+    },
+    {
+     "key": "B",
+     "text": "Pupils were screened, but no one was told the results"
+    },
+    {
+     "key": "C",
+     "text": "The screening was done once by a visiting eye doctor and was not recorded"
+    },
+    {
+     "key": "D",
+     "text": "Only pupils whose parents asked were screened"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The programme aims to screen kindergarten pupils, identify visual problems early, refer them to eye care practitioners and keep a results database.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "results lead to referral and a database"
+    },
+    {
+     "key": "C",
+     "rationale": "results are kept in a screening database"
+    },
+    {
+     "key": "D",
+     "rationale": "the programme aims to screen all public kindergarten pupils"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RA 11358, National Vision Screening Act, 2019",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0185",
+   "lesson_title": "The laws on screening and immunizing newborns and children",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0935",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the failure to use the ordinary care that a reasonable person would use in similar circumstances called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assault"
+    },
+    {
+     "key": "B",
+     "text": "Negligence"
+    },
+    {
+     "key": "C",
+     "text": "Battery"
+    },
+    {
+     "key": "D",
+     "text": "Defamation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Negligence is the failure to exercise the ordinary care a reasonable person would use in similar circumstances; malpractice is negligence by a licensed professional.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is a threat of harm"
+    },
+    {
+     "key": "C",
+     "rationale": "this is touching without consent"
+    },
+    {
+     "key": "D",
+     "rationale": "this is harm to a reputation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.92",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0183",
+   "lesson_title": "Children's health and the law: an overview",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0936",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A child on a ward fell from a bed whose rails a nurse left down, against the ward's fall policy, and broke his arm. In a malpractice claim, which element does leaving the rails down show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Duty"
+    },
+    {
+     "key": "B",
+     "text": "Harm"
+    },
+    {
+     "key": "C",
+     "text": "Breach"
+    },
+    {
+     "key": "D",
+     "text": "Cause"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Breach means the standard of care was not met and harm was a foreseeable result, such as not following the fall policy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "duty is the nurse-client relationship"
+    },
+    {
+     "key": "B",
+     "rationale": "harm is the injury and its damages"
+    },
+    {
+     "key": "D",
+     "rationale": "cause links the injury to the breach"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.92",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0183",
+   "lesson_title": "Children's health and the law: an overview",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

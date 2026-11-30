@@ -1746,6 +1746,1216 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0729",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a client with years of acid reflux watched for changes in the lining of the oesophagus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The lining can harden and block all food"
+    },
+    {
+     "key": "B",
+     "text": "The acid can dissolve the oesophagus muscle"
+    },
+    {
+     "key": "C",
+     "text": "The lining can spread infection to the lungs"
+    },
+    {
+     "key": "D",
+     "text": "The lining can change into cells that may become cancer"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In Barrett's oesophagus, long reflux makes the lining cells change to look like intestinal cells; these cells can be precancerous and raise the risk of oesophageal cancer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hardening and blockage are not how the lining changes in reflux"
+    },
+    {
+     "key": "B",
+     "rationale": "acid irritates the lining; it does not dissolve the muscle"
+    },
+    {
+     "key": "C",
+     "rationale": "a change of lining cells is not an infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.800",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0730",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bernal, 52, is having chemotherapy at a cancer centre in Davao. Her mouth is sore and it hurts to chew. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat crunchy raw vegetables to keep the teeth clean"
+    },
+    {
+     "key": "B",
+     "text": "Rinse with a strong alcohol mouthwash after meals"
+    },
+    {
+     "key": "C",
+     "text": "Gargle with warm water, salt and baking soda, and choose soft foods"
+    },
+    {
+     "key": "D",
+     "text": "Skip meals until the sores have healed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Chemotherapy can cause stomatitis, a painful inflammation of the mouth lining; gargling with warm water, salt and baking soda helps it heal, and soft, nutrient-rich foods are easier to chew.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hard, rough food hurts the sore lining further"
+    },
+    {
+     "key": "B",
+     "rationale": "alcohol stings and dries the sore lining"
+    },
+    {
+     "key": "D",
+     "rationale": "skipping meals worsens nutrition during treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1284",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0129",
+   "lesson_title": "Mouth inflammation, infections and tooth and gum disease",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0731",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tolentino, 56, has had frequent heartburn for years. He carries extra weight around his belly, smokes and has a brother with oesophageal disease. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of a bleeding stomach ulcer today"
+    },
+    {
+     "key": "B",
+     "text": "Risk factors for a precancerous lining change"
+    },
+    {
+     "key": "C",
+     "text": "Expected findings that need no follow-up"
+    },
+    {
+     "key": "D",
+     "text": "Early signs of gallbladder disease"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Long-standing reflux, central obesity, smoking and family history are risk factors for Barrett's oesophagus, a change in the lining that can be precancerous, so he needs follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nothing here points to bleeding such as black stools or vomited blood"
+    },
+    {
+     "key": "C",
+     "rationale": "long reflux with these risks needs follow-up"
+    },
+    {
+     "key": "D",
+     "rationale": "gallbladder pain follows fatty meals and sits under the right ribs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.800",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0807",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is dental plaque?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A hole that has formed in the tooth enamel"
+    },
+    {
+     "key": "B",
+     "text": "A sticky film of food bits and bacteria on the teeth"
+    },
+    {
+     "key": "C",
+     "text": "A hard white spot of extra calcium on a tooth"
+    },
+    {
+     "key": "D",
+     "text": "A swelling of the gums from infection"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Plaque is a sticky film of leftover food particles and bacteria on the teeth; with poor hygiene it breaks down tooth enamel and causes caries.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a hole is a cavity, the result of decay"
+    },
+    {
+     "key": "C",
+     "rationale": "plaque is soft and made of food and bacteria"
+    },
+    {
+     "key": "D",
+     "rationale": "gum swelling is a sign of gum disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.790",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0129",
+   "lesson_title": "Mouth inflammation, infections and tooth and gum disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0808",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do frequent sugary snacks raise the risk of tooth decay?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mouth bacteria turn sugar into acid that dissolves the enamel"
+    },
+    {
+     "key": "B",
+     "text": "Sugar dries the mouth and stops saliva for good"
+    },
+    {
+     "key": "C",
+     "text": "Sugar sticks to the gums and makes them bleed"
+    },
+    {
+     "key": "D",
+     "text": "Sugar softens the tooth roots from inside the jawbone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bacteria living in plaque turn starches and sugars into acids, and the acid slowly dissolves the calcium of the enamel, causing caries.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the main harm is acid from bacteria"
+    },
+    {
+     "key": "C",
+     "rationale": "bleeding gums are a different problem"
+    },
+    {
+     "key": "D",
+     "rationale": "decay starts on the enamel surface"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.791",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0129",
+   "lesson_title": "Mouth inflammation, infections and tooth and gum disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0809",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Medina, 38, brings her family to a dental mission in Zambales. She asks how they can prevent cavities at home. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Brush once a week with salt and water"
+    },
+    {
+     "key": "B",
+     "text": "Rinse with water after meals instead of brushing"
+    },
+    {
+     "key": "C",
+     "text": "Chew sugar candy after meals to make more saliva"
+    },
+    {
+     "key": "D",
+     "text": "Brush twice a day with fluoride toothpaste and floss daily"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Cavities are prevented mainly by twice-daily brushing using a toothpaste with fluoride, cleaning between teeth with floss each day, and regular dental visits.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is too seldom and lacks fluoride"
+    },
+    {
+     "key": "B",
+     "rationale": "rinsing does not remove plaque like brushing"
+    },
+    {
+     "key": "C",
+     "rationale": "sugar feeds the bacteria that cause decay"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.791",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0129",
+   "lesson_title": "Mouth inflammation, infections and tooth and gum disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0810",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a coastal health centre in Palawan screens four adults for mouth cancer risk. Which client has the most risk factors?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ms. Reyes, 30, who drinks coffee every morning before work"
+    },
+    {
+     "key": "B",
+     "text": "Mr. Uy, 25, who brushes his teeth twice a day"
+    },
+    {
+     "key": "C",
+     "text": "Mang Lito, 55, a fisherman who smokes and is in the sun all day"
+    },
+    {
+     "key": "D",
+     "text": "Mrs. Lim, 45, who eats spicy food"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Smoking, heavy drinking, HPV infection, too much sun on the lips and weak immunity all add to mouth cancer risk, so the fisherman who smokes and works in the sun has the most.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "coffee is not a listed risk factor"
+    },
+    {
+     "key": "B",
+     "rationale": "good hygiene is not a risk"
+    },
+    {
+     "key": "D",
+     "rationale": "spicy food is not a listed risk factor"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.792",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0137",
+   "lesson_title": "Cancer of the mouth and esophagus: nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0811",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bacani, 62, returned to the ward in Cebu after surgery for cancer of the floor of the mouth. The nurse enters his room for the first check. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach him about his diet at home"
+    },
+    {
+     "key": "B",
+     "text": "Check that his airway is open"
+    },
+    {
+     "key": "C",
+     "text": "Give him a pen and paper to write"
+    },
+    {
+     "key": "D",
+     "text": "Offer him a mirror to look at his face"
+    }
+   ],
+   "answer": "B",
+   "rationale": "During treatment for oral cancer the priorities include keeping the airway open and maintaining nutrition, so the first check after surgery is the airway.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "teaching comes later once he is stable"
+    },
+    {
+     "key": "C",
+     "rationale": "this matters, but the airway comes first"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the first need after mouth surgery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.793",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0137",
+   "lesson_title": "Cancer of the mouth and esophagus: nursing care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0812",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Dagohoy, 40, has jaw pain from a temporomandibular disorder and has followed her care plan for a month. Which finding best shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her jaw pain is less frequent and she can eat normally"
+    },
+    {
+     "key": "B",
+     "text": "She now chews gum often to relax her jaw"
+    },
+    {
+     "key": "C",
+     "text": "She still wakes with jaw pain most days"
+    },
+    {
+     "key": "D",
+     "text": "She has stopped her stretching exercises"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Success in TMD care means the symptoms ease; the nurse checks how often the jaw hurts and whether pain still gets in the way of daily tasks like eating.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "gum chewing adds strain to the joint"
+    },
+    {
+     "key": "C",
+     "rationale": "frequent pain shows the plan is not yet working"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping exercises is not a sign of success"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.795",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0129",
+   "lesson_title": "Mouth inflammation, infections and tooth and gum disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0813",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the nasogastric tube used for suctioning the stomach larger and stiffer than one used for feeding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It must be easier to swallow for the client"
+    },
+    {
+     "key": "B",
+     "text": "It must reach the small intestine"
+    },
+    {
+     "key": "C",
+     "text": "It must last for many years at a time without being changed"
+    },
+    {
+     "key": "D",
+     "text": "It must not collapse while suction drains the contents"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nasogastric tubes for feeding and medicines are small and flexible, while those for suctioning are larger and more rigid so that they can drain the stomach under suction.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "size and stiffness are about suction, not comfort"
+    },
+    {
+     "key": "B",
+     "rationale": "a nasogastric tube ends in the stomach"
+    },
+    {
+     "key": "C",
+     "rationale": "NG tubes are short-term tubes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.798",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0138",
+   "lesson_title": "Nasogastric tubes for drainage, and care after surgery on the esophagus",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0814",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does stomach acid flow back into the oesophagus in gastro-oesophageal reflux disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The stomach makes no acid at all"
+    },
+    {
+     "key": "B",
+     "text": "The oesophagus squeezes food back up on purpose"
+    },
+    {
+     "key": "C",
+     "text": "The lower oesophageal valve relaxes at the wrong time"
+    },
+    {
+     "key": "D",
+     "text": "The stomach is blocked by a gallstone that has slipped down into it"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The lower oesophageal sphincter normally opens only for food; in GERD it relaxes at the wrong times and lets acidic stomach contents flow back into the oesophagus.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "acid is present; the valve lets it flow back"
+    },
+    {
+     "key": "B",
+     "rationale": "the oesophagus normally moves food down"
+    },
+    {
+     "key": "D",
+     "rationale": "gallstones do not sit in the stomach"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1562",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0815",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is done in a Nissen fundoplication for reflux disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Part of the oesophagus is removed and replaced"
+    },
+    {
+     "key": "B",
+     "text": "The upper stomach is folded around the lower oesophagus"
+    },
+    {
+     "key": "C",
+     "text": "A feeding tube is placed through the skin into the stomach"
+    },
+    {
+     "key": "D",
+     "text": "The vagus nerve is cut to lower acid"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Fundoplication folds the upper part of the stomach around the bottom of the oesophagus, forming a wrap that keeps acid from rising.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fundoplication does not remove the oesophagus"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a feeding procedure, not reflux surgery"
+    },
+    {
+     "key": "D",
+     "rationale": "that is a vagotomy for ulcers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1567",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0816",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santiago, 50, had a laparoscopic Nissen fundoplication for reflux at a hospital in Manila. She is going home and asks what to expect. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Some bloating, burping and trouble swallowing are common afterwards"
+    },
+    {
+     "key": "B",
+     "text": "She will never have stomach symptoms again"
+    },
+    {
+     "key": "C",
+     "text": "Bloating means the wrap has failed"
+    },
+    {
+     "key": "D",
+     "text": "She should eat large meals to stretch the stomach"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Common problems after Nissen fundoplication are abdominal bloating, difficulty swallowing and more burping, although most clients' reflux symptoms improve.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "common problems after surgery include bloating and swallowing trouble"
+    },
+    {
+     "key": "C",
+     "rationale": "bloating is a common, expected problem"
+    },
+    {
+     "key": "D",
+     "rationale": "large meals are not advised after reflux surgery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1567",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0817",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lucero, 58, has GERD. At a clinic in Pasig she says she has had chest pain since this morning that feels like her usual heartburn. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her it is heartburn and to take an antacid"
+    },
+    {
+     "key": "B",
+     "text": "Ask her to come back next week"
+    },
+    {
+     "key": "C",
+     "text": "Advise her to lie flat in bed and rest at home until the pain passes"
+    },
+    {
+     "key": "D",
+     "text": "Assess the chest pain fully and report it so heart causes are checked"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Reflux pain can feel like a heart attack, more so in women, so any chest pain is assessed in full and heart causes are ruled out first.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "GERD pain can look like a heart attack, especially in women"
+    },
+    {
+     "key": "B",
+     "rationale": "chest pain needs assessment now"
+    },
+    {
+     "key": "C",
+     "rationale": "lying flat can worsen reflux and delays care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1569",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0818",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Fajardo, 47, has had GERD for years. He now has a chronic cough, hoarseness and new wheezing at night. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of a cold that will clear by itself"
+    },
+    {
+     "key": "B",
+     "text": "Signs that his reflux medicine is working well"
+    },
+    {
+     "key": "C",
+     "text": "Signs that acid may be reaching his airway"
+    },
+    {
+     "key": "D",
+     "text": "Signs of a stomach ulcer that has started to bleed into the gut"
+    }
+   ],
+   "answer": "C",
+   "rationale": "GERD can cause aspiration, shown by wheezing, new asthma, chronic cough and hoarseness, so these findings suggest acid is reaching his airway.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "long-lasting cough and hoarseness with GERD point to aspiration"
+    },
+    {
+     "key": "B",
+     "rationale": "these are warning signs, not success"
+    },
+    {
+     "key": "D",
+     "rationale": "bleeding gives black stools or vomited blood"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1569",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0819",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Javier, 44, has GERD and usually eats two very large meals a day because of his work at a port in Batangas. What should the nurse teach about his meals?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat one very large meal at night"
+    },
+    {
+     "key": "B",
+     "text": "Eat smaller meals more often"
+    },
+    {
+     "key": "C",
+     "text": "Drink fizzy drinks to help the food go down"
+    },
+    {
+     "key": "D",
+     "text": "Lie down right after eating to rest his stomach"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Little meals taken often are easier on digestion and can ease reflux, so they are advised in place of big ones.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "large meals and late eating worsen reflux"
+    },
+    {
+     "key": "C",
+     "rationale": "carbonated drinks can worsen reflux"
+    },
+    {
+     "key": "D",
+     "rationale": "lying down soon after eating lets acid flow back"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1569",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0820",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Rivera, 60, has GERD and also takes ibuprofen every day for knee pain that she buys herself. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Advise her to discuss the ibuprofen with her provider"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to double the ibuprofen to ease both pains"
+    },
+    {
+     "key": "C",
+     "text": "Tell her ibuprofen protects the oesophagus lining"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to take the ibuprofen at bedtime only"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Medicines such as NSAIDs and aspirin, calcium channel blockers, anticholinergics, benzodiazepines and nitroglycerin are risk factors for GERD, so daily ibuprofen is discussed with the provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "NSAIDs are among medicines that worsen reflux"
+    },
+    {
+     "key": "C",
+     "rationale": "NSAIDs can worsen GERD"
+    },
+    {
+     "key": "D",
+     "rationale": "timing does not remove the reflux risk of NSAIDs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1561",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0821",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Dizon, 39, a call centre agent in Cebu, has GERD and was taught about lifestyle changes. Which statement shows he understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will have a big snack just before I sleep"
+    },
+    {
+     "key": "B",
+     "text": "I will drink more soda to settle my stomach"
+    },
+    {
+     "key": "C",
+     "text": "I will lower the head of my bed at night"
+    },
+    {
+     "key": "D",
+     "text": "I will cut down on coffee, chocolate and fizzy drinks"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Lifestyle changes for GERD include stopping food three hours before bed, raising the head of the bed and avoiding chocolate, caffeine, coffee, spicy and citrus foods and carbonated drinks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "eating within three hours of bed worsens reflux"
+    },
+    {
+     "key": "B",
+     "rationale": "carbonated drinks can worsen reflux"
+    },
+    {
+     "key": "C",
+     "rationale": "the head of the bed should be raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1566",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0822",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse at a workplace clinic in Makati plans care for an employee newly found to have mild GERD. Which plan is best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer straight away for reflux surgery"
+    },
+    {
+     "key": "B",
+     "text": "Start strong medicines and skip lifestyle advice"
+    },
+    {
+     "key": "C",
+     "text": "Start with lifestyle and diet changes, adding medicines if symptoms continue"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to sleep flat and eat a large meal before bed each night"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Lifestyle changes are typically the first step in treating GERD; if they do not control symptoms, medicines such as proton pump inhibitors are prescribed, and surgery is reserved for cases that do not respond.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "surgery is for reflux that does not respond to medicine"
+    },
+    {
+     "key": "B",
+     "rationale": "lifestyle changes are typically the first step"
+    },
+    {
+     "key": "D",
+     "rationale": "both of these worsen reflux"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1566",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0823",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bautista, 57, has had erosive GERD for a long time and now feels tired and looks pale. Her complete blood count was taken today. How should the nurse read her signs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are expected effects of her reflux medicine"
+    },
+    {
+     "key": "B",
+     "text": "They may point to anaemia from blood loss in the oesophagus"
+    },
+    {
+     "key": "C",
+     "text": "They show that her reflux has now healed"
+    },
+    {
+     "key": "D",
+     "text": "They are signs of too much iron in her diet from the fish she eats"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Erosive GERD can cause anaemia, so the complete blood count is reviewed for signs of anaemia in a pale, tired client.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tiredness and pallor point to anaemia here"
+    },
+    {
+     "key": "C",
+     "rationale": "these are warning signs, not healing"
+    },
+    {
+     "key": "D",
+     "rationale": "too much iron does not cause pallor"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1569",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0131",
+   "lesson_title": "Acid reflux disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0981",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bunag, 59, has heartburn, a long-standing cough, food coming back up into her mouth and pain when she swallows. Her barium study shows part of her stomach above the diaphragm. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Symptoms of a stomach ulcer that has perforated"
+    },
+    {
+     "key": "B",
+     "text": "Symptoms of gallstones"
+    },
+    {
+     "key": "C",
+     "text": "Symptoms of a cold that will pass"
+    },
+    {
+     "key": "D",
+     "text": "Symptoms of a hiatal hernia"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Common signs of a hiatal hernia are heartburn and other reflux symptoms, chronic cough or asthma, regurgitation and difficult or painful swallowing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "perforation causes sudden severe pain and a rigid abdomen"
+    },
+    {
+     "key": "B",
+     "rationale": "gallstones cause right upper pain after fatty meals"
+    },
+    {
+     "key": "C",
+     "rationale": "these findings match the study result"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1630",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0133",
+   "lesson_title": "Hiatal hernia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0982",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When is surgery usually considered for a hiatal hernia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "As soon as the hernia is found"
+    },
+    {
+     "key": "B",
+     "text": "Only when the client is under twenty"
+    },
+    {
+     "key": "C",
+     "text": "When medicines do not control symptoms or the hernia is large"
+    },
+    {
+     "key": "D",
+     "text": "When the client wants to stop all meals"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hiatal hernia symptoms are often managed with proton pump inhibitors and lifestyle changes; surgery is considered when symptoms are not controlled, when reflux has severely damaged the oesophagus, or when the hernia is large.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "many are managed with medicine and lifestyle changes"
+    },
+    {
+     "key": "B",
+     "rationale": "age is not the deciding factor"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not a reason for surgery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1633",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0133",
+   "lesson_title": "Hiatal hernia",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

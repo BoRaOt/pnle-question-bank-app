@@ -2011,6 +2011,611 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0782",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza, 29, works on an oncology ward in Manila where several clients died this month. She says she feels drained and is sleeping poorly. After listening to her, what should the charge nurse suggest next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take extra shifts so that her mind is kept busy"
+    },
+    {
+     "key": "B",
+     "text": "Keep her feelings to herself at work"
+    },
+    {
+     "key": "C",
+     "text": "Plan time off and a healthy habit such as prayer"
+    },
+    {
+     "key": "D",
+     "text": "Ask to move to the night shift only from now on"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Self-care helps prevent compassion fatigue and burnout; nurses are encouraged to take time off, use healthy coping such as prayer, meditation, exercise, art or music, and voice concerns at work.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more work adds to the strain she feels"
+    },
+    {
+     "key": "B",
+     "rationale": "voicing concerns at work is part of self-care"
+    },
+    {
+     "key": "D",
+     "rationale": "a shift change does not address her coping"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.291",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0304",
+   "lesson_title": "Looking after yourself: stress, burnout and resilience",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0783",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ramon has worked in a hospice in Cebu for five years. His co-workers notice that he now seems numb and detached when clients die and no longer seems to feel for the families. How should this be read?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Signs of normal professional calm"
+    },
+    {
+     "key": "B",
+     "text": "Signs of compassion fatigue"
+    },
+    {
+     "key": "C",
+     "text": "Signs that he is ready for promotion"
+    },
+    {
+     "key": "D",
+     "text": "Signs of a lack of knowledge"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Compassion fatigue comes from prolonged exposure to difficult situations and can leave a nurse unable to empathise, detached and numb to what is happening.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "being numb and unable to empathise is not healthy calm"
+    },
+    {
+     "key": "C",
+     "rationale": "these are warning signs, not readiness"
+    },
+    {
+     "key": "D",
+     "rationale": "the problem is emotional strain, not knowledge"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.291",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0304",
+   "lesson_title": "Looking after yourself: stress, burnout and resilience",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0784",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza followed a self-care plan for two months after a hard period on her ward. Which finding best shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She takes her days off and says she feels renewed"
+    },
+    {
+     "key": "B",
+     "text": "She works through her breaks every day"
+    },
+    {
+     "key": "C",
+     "text": "She has stopped telling anyone how she feels"
+    },
+    {
+     "key": "D",
+     "text": "She has taken on two more ward committees this month"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Self-care that includes recognising the need for time off and doing what brings personal renewal helps prevent burnout, so rested days off and a sense of renewal show success.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "skipping rest goes against self-care"
+    },
+    {
+     "key": "C",
+     "rationale": "voicing concerns is part of self-care"
+    },
+    {
+     "key": "D",
+     "rationale": "more work does not show renewal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.291",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0304",
+   "lesson_title": "Looking after yourself: stress, burnout and resilience",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0915",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which set names the four phases of Peplau's theory of interpersonal relations, in order?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assessment, diagnosis, planning and evaluation"
+    },
+    {
+     "key": "B",
+     "text": "Orientation, identification, exploitation and resolution"
+    },
+    {
+     "key": "C",
+     "text": "Pre-interaction, introduction, working and termination"
+    },
+    {
+     "key": "D",
+     "text": "Orientation, working, exploitation and termination"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Peplau's theory views the nurse-patient relationship as a therapeutic process with four phases: orientation, identification, exploitation and resolution.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are steps of the nursing process"
+    },
+    {
+     "key": "C",
+     "rationale": "these name another way of describing the helping relationship"
+    },
+    {
+     "key": "D",
+     "rationale": "this mixes terms; Peplau's phases are different"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.63",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0335",
+   "lesson_title": "Nursing theorists 2: Roy, Johnson, Rogers and Leininger",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0916",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lumbera, 58, has diabetes and has worked with the same nurse for several visits at a clinic in Pasig. She now actively uses the help offered, asks questions and practises her insulin skills. Which phase of Peplau's theory is she in?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Exploitation"
+    },
+    {
+     "key": "B",
+     "text": "Orientation"
+    },
+    {
+     "key": "C",
+     "text": "Identification"
+    },
+    {
+     "key": "D",
+     "text": "Resolution"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In Peplau's exploitation phase the patient makes use of the help the nurse offers to work on the identified problem and to better understand the situation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "orientation is when the client first seeks help and a connection is made"
+    },
+    {
+     "key": "C",
+     "rationale": "identification is when feelings and the problem are clarified"
+    },
+    {
+     "key": "D",
+     "rationale": "resolution is when the problem is solved and she is independent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.63",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0335",
+   "lesson_title": "Nursing theorists 2: Roy, Johnson, Rogers and Leininger",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0917",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse has worked with Mr. Abaya, 63, on managing his new colostomy over several weeks. Which finding best shows that their relationship has reached Peplau's resolution phase?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is meeting the nurse for the first time"
+    },
+    {
+     "key": "B",
+     "text": "He is still unsure what his problem is"
+    },
+    {
+     "key": "C",
+     "text": "He depends on the nurse for every pouch change he does at home"
+    },
+    {
+     "key": "D",
+     "text": "He now manages his care on his own with confidence"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Peplau's last phase is reached when the client has solved the problem and stands on his own, so the helping relationship can close.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "first meetings belong to orientation"
+    },
+    {
+     "key": "B",
+     "rationale": "clarifying the problem is identification"
+    },
+    {
+     "key": "C",
+     "rationale": "dependence shows the work is not finished"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.63",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0335",
+   "lesson_title": "Nursing theorists 2: Roy, Johnson, Rogers and Leininger",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0918",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Peplau's theory, why is the nurse described as a facilitator, resource and counsellor?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nurse is seen mainly as the doctor's assistant"
+    },
+    {
+     "key": "B",
+     "text": "The nurse's main role is to clean the client's surroundings"
+    },
+    {
+     "key": "C",
+     "text": "Nursing is seen as a helping relationship between nurse and client"
+    },
+    {
+     "key": "D",
+     "text": "The nurse decides everything for the client without asking him"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For Peplau, nursing is a healing relationship between two people; the nurse helps, informs and counsels, and talking together is at its heart.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "Peplau sees nursing as its own therapeutic process"
+    },
+    {
+     "key": "B",
+     "rationale": "that focus belongs to Nightingale's theory"
+    },
+    {
+     "key": "D",
+     "rationale": "the client takes an active part in the relationship"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.63",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0335",
+   "lesson_title": "Nursing theorists 2: Roy, Johnson, Rogers and Leininger",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0919",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does Florence Nightingale's theory mainly focus on in caring for the sick?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The client's stages of growth across life"
+    },
+    {
+     "key": "B",
+     "text": "Shaping the client's surroundings to help healing"
+    },
+    {
+     "key": "C",
+     "text": "The client's ability to meet self-care needs"
+    },
+    {
+     "key": "D",
+     "text": "The four adaptive modes of a person living with illness"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nightingale's environmental theory stresses fresh air, pure water, drainage, cleanliness, nutrition, natural light and noise control to create an environment that supports healing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this describes developmental theories"
+    },
+    {
+     "key": "C",
+     "rationale": "this is Orem's focus"
+    },
+    {
+     "key": "D",
+     "rationale": "this is Roy's model"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.63",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0334",
+   "lesson_title": "Nursing theorists 1: Nightingale, Henderson and Orem",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0920",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nurse on a crowded ward in Manila wants to apply Nightingale's theory for a client who cannot sleep. After making sure the bed is clean, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lower the noise and let in fresh air and daylight"
+    },
+    {
+     "key": "B",
+     "text": "Give a sleeping tablet without an order"
+    },
+    {
+     "key": "C",
+     "text": "Move the client to a dark, closed room with no air"
+    },
+    {
+     "key": "D",
+     "text": "Keep the television on all night in the room for company"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nightingale emphasised natural light, fresh air and noise control, along with cleanliness, as parts of an environment that aids comfort and healing.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "medicine needs an order and is not the theory's focus"
+    },
+    {
+     "key": "C",
+     "rationale": "fresh air and light are key factors"
+    },
+    {
+     "key": "D",
+     "rationale": "noise control supports healing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fundamentals of Nursing, OpenStax, 2024",
+     "page": "p.63",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0334",
+   "lesson_title": "Nursing theorists 1: Nightingale, Henderson and Orem",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0921",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ces has worked double shifts on a medical ward in Quezon City for months. She says she no longer cares about her work and has headaches and poor sleep. How should this be read?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal tiredness that needs no action"
+    },
+    {
+     "key": "B",
+     "text": "Signs that she needs more shifts to stay busy"
+    },
+    {
+     "key": "C",
+     "text": "Signs that she should change her career at once"
+    },
+    {
+     "key": "D",
+     "text": "Signs of burnout"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Burnout shows in body and mind alike, and losing the drive to do one's work is a key sign; catching stress early helps prevent it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "loss of motivation with physical signs points to burnout"
+    },
+    {
+     "key": "B",
+     "rationale": "more work adds to burnout"
+    },
+    {
+     "key": "C",
+     "rationale": "early action and support come first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.285",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0304",
+   "lesson_title": "Looking after yourself: stress, burnout and resilience",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0922",
+   "subject": "NP4",
+   "tos_line": "NP4-B-D",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivan, 27, notices he has become irritable and tense after a hard month on an emergency ward in Davao. After recognising these signs, what should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ignore the signs until they become severe"
+    },
+    {
+     "key": "B",
+     "text": "Take on more overtime to prove he can cope"
+    },
+    {
+     "key": "C",
+     "text": "Act early on his stress before it leads to burnout"
+    },
+    {
+     "key": "D",
+     "text": "Keep his feelings to himself so no one at work thinks less of him"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Health professionals must recognise emerging signs of stress from job demands, and taking action early can help prevent workplace burnout.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "early action helps prevent burnout"
+    },
+    {
+     "key": "B",
+     "rationale": "more strain worsens stress"
+    },
+    {
+     "key": "D",
+     "rationale": "voicing concerns is part of self-care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.285",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0304",
+   "lesson_title": "Looking after yourself: stress, burnout and resilience",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

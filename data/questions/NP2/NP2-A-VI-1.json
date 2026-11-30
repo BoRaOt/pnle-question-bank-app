@@ -2281,6 +2281,226 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0874",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A nurse knows the right ethical action for a mother in her care but feels blocked from doing it by the rules of the institution or by other people. What is this called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Moral conflict"
+    },
+    {
+     "key": "B",
+     "text": "Moral outrage"
+    },
+    {
+     "key": "C",
+     "text": "Moral injury"
+    },
+    {
+     "key": "D",
+     "text": "Moral distress"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Moral distress occurs when the nurse identifies the correct ethical action but feels constrained by competing values of an organization or other people.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is uncertainty about which principle applies"
+    },
+    {
+     "key": "B",
+     "rationale": "this is a response to immoral acts one cannot change"
+    },
+    {
+     "key": "C",
+     "rationale": "this is the lasting aftermath of events against deep beliefs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.130",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0149",
+   "lesson_title": "Ethical dilemmas in the delivery room: working one through",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0875",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why might a maternity nurse ask the hospital's ethics committee for guidance on a dilemma in the delivery room?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It decides the legal penalty for the staff involved"
+    },
+    {
+     "key": "B",
+     "text": "It replaces the client's own decision"
+    },
+    {
+     "key": "C",
+     "text": "Its team from many disciplines helps solve ethical dilemmas"
+    },
+    {
+     "key": "D",
+     "text": "It approves every research study on mothers"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Ethics committees are interdisciplinary teams, such as physicians, nurses, social workers and clergy, that problem-solve ethical dilemmas and give guidance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it gives guidance, not penalties"
+    },
+    {
+     "key": "B",
+     "rationale": "it supports, but does not replace, the client's choices"
+    },
+    {
+     "key": "D",
+     "rationale": "research review is the work of an institutional review board"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.134",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0149",
+   "lesson_title": "Ethical dilemmas in the delivery room: working one through",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0878",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A hospital in Cebu wants to study a new comfort measure with women in labour. The review board checks the plan. Which finding shows the study meets the ethical criteria?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Every woman admitted in labour is enrolled automatically"
+    },
+    {
+     "key": "B",
+     "text": "Taking part is voluntary, and each woman gives informed consent and may decline"
+    },
+    {
+     "key": "C",
+     "text": "Women are told only the benefits, so they will not worry"
+    },
+    {
+     "key": "D",
+     "text": "The doctors decide which women take part"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An institutional review board makes sure participation is voluntary, informed consent is obtained from people able to decline, and participants know the risks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "participation must be voluntary"
+    },
+    {
+     "key": "C",
+     "rationale": "participants must know the potential risks"
+    },
+    {
+     "key": "D",
+     "rationale": "each woman decides for herself"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.134",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0139",
+   "lesson_title": "Ethical principles at the bedside of a mother",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0879",
+   "subject": "NP2",
+   "tos_line": "NP2-A-VI-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "After a hard month of maternal deaths and difficult choices, many nurses on a maternity unit say they feel morally distressed and drained. Which plan should the nurse manager make?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell the nurses to keep their feelings private so that they stay professional at work"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the feelings to pass on their own with time"
+    },
+    {
+     "key": "C",
+     "text": "Rotate the most upset nurses to another unit without discussion"
+    },
+    {
+     "key": "D",
+     "text": "Make it safe to speak up and offer structured support and ethics guidance"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Leaders support moral courage by making it safe to speak up, and organisations help staff process moral injury with structured support such as employee assistance programmes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "silence adds to distress and burnout"
+    },
+    {
+     "key": "B",
+     "rationale": "unprocessed moral injury can lead to burnout"
+    },
+    {
+     "key": "C",
+     "rationale": "moving staff does not address the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.130, p.134",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0149",
+   "lesson_title": "Ethical dilemmas in the delivery room: working one through",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

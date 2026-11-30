@@ -551,6 +551,171 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0961",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lia, 2, is in a children's ward and needs a blood sample taken this morning. Her mother is with her at the bedside. Where should the nurse do the procedure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "In a treatment room, not in Lia's own room"
+    },
+    {
+     "key": "B",
+     "text": "In Lia's own bed, so she stays in a familiar place"
+    },
+    {
+     "key": "C",
+     "text": "In the hallway, so other children can see it is quick"
+    },
+    {
+     "key": "D",
+     "text": "In the playroom, where she is busy with toys"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For toddlers, unpleasant or painful procedures are performed in a room other than their own.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "her own room should not be where painful things happen"
+    },
+    {
+     "key": "C",
+     "rationale": "public procedures do not reduce fear"
+    },
+    {
+     "key": "D",
+     "rationale": "the playroom should stay a safe place"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1910",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0036",
+   "lesson_title": "The child in hospital: easing fear and separation by age",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0962",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a toddler not taught about a scheduled procedure until about the day before it?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Toddlers cannot understand any explanation at all given to them"
+    },
+    {
+     "key": "B",
+     "text": "It saves the nurse's time on a busy ward"
+    },
+    {
+     "key": "C",
+     "text": "The parents should teach instead of the nurse"
+    },
+    {
+     "key": "D",
+     "text": "Teaching too early can cause anxiety that is not needed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Teaching a toddler about a procedure only the day before it prevents unnecessary anxiety.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "simple explanations still help toddlers"
+    },
+    {
+     "key": "B",
+     "rationale": "timing is chosen for the child, not for staff"
+    },
+    {
+     "key": "C",
+     "rationale": "the nurse teaches with the parents"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1910",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0036",
+   "lesson_title": "The child in hospital: easing fear and separation by age",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0963",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Each time Nurse Ben comes to change the dressing of Paolo, 9, the boy suddenly needs the toilet, asks for water, or wants one more game first. How should Ben interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He may be trying to delay the procedure, which is common at his age"
+    },
+    {
+     "key": "B",
+     "text": "Paolo has a urinary infection, so his urine should be tested today"
+    },
+    {
+     "key": "C",
+     "text": "Paolo is too young to understand why his dressing is changed"
+    },
+    {
+     "key": "D",
+     "text": "Paolo needs his dressing changed less often from now on"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Some school-age children use manipulation to try to avoid or delay procedures, so the nurse recognises the pattern and plans for it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the pattern ties to the procedure, not to illness"
+    },
+    {
+     "key": "C",
+     "rationale": "school-age children can understand simple explanations"
+    },
+    {
+     "key": "D",
+     "rationale": "the pattern does not change the wound's needs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1913",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0036",
+   "lesson_title": "The child in hospital: easing fear and separation by age",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

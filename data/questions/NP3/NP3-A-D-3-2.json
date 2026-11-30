@@ -386,6 +386,226 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0921",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What happens in the body in systemic lupus erythematosus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A virus slowly destroys the joints and skin"
+    },
+    {
+     "key": "B",
+     "text": "The bone marrow stops making white cells"
+    },
+    {
+     "key": "C",
+     "text": "Antibodies attack the body's own tissues"
+    },
+    {
+     "key": "D",
+     "text": "Uric acid crystals collect in many organs"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In lupus the immune system cannot tell foreign substances from healthy tissue and makes autoantibodies that attack the body's own cells, causing inflammation and damage.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lupus is autoimmune, not a viral infection"
+    },
+    {
+     "key": "B",
+     "rationale": "marrow failure is not the cause of lupus"
+    },
+    {
+     "key": "D",
+     "rationale": "uric acid crystals are the cause of gout"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.465",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0215",
+   "lesson_title": "Lupus 1: a disease of many organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0922",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Garcia, 27, has lupus. She asks the nurse what can bring on a flare so she can try to avoid one. What should the nurse include?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drinking water and eating fruit"
+    },
+    {
+     "key": "B",
+     "text": "Stress, infections and too much sunlight"
+    },
+    {
+     "key": "C",
+     "text": "Regular gentle exercise such as walking"
+    },
+    {
+     "key": "D",
+     "text": "Wearing sunscreen when she goes outdoors"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Lupus follows a pattern of flares and remissions; flares can be triggered by stress, infections, sunlight exposure or certain medicines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are part of healthy living, not triggers"
+    },
+    {
+     "key": "C",
+     "rationale": "exercise is part of the advised lifestyle"
+    },
+    {
+     "key": "D",
+     "rationale": "sun protection helps prevent flares"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.465",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0216",
+   "lesson_title": "Lupus 2: flares, medicines and daily life",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0923",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Santos, 38, has lupus and takes an immunosuppressant. Her grandson has a bad cold and wants to stay with her this week. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let him stay, since a cold is a mild illness"
+    },
+    {
+     "key": "B",
+     "text": "Stop the immunosuppressant until he leaves"
+    },
+    {
+     "key": "C",
+     "text": "Wear a mask only while she sleeps"
+    },
+    {
+     "key": "D",
+     "text": "Avoid close contact with sick people"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients on immunosuppressant medicines for lupus are taught good hand hygiene and to avoid people with infections to lower their risk of complications.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "even mild infections are a risk on immunosuppressants"
+    },
+    {
+     "key": "B",
+     "rationale": "medicines are not stopped without her provider"
+    },
+    {
+     "key": "C",
+     "rationale": "protection is needed whenever she is near him"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.470",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0216",
+   "lesson_title": "Lupus 2: flares, medicines and daily life",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0924",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Tess, 34, has lupus. Today she has new swelling of her ankles, and her urine test shows protein. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Possible kidney involvement from lupus"
+    },
+    {
+     "key": "B",
+     "text": "A side effect of drinking too much water"
+    },
+    {
+     "key": "C",
+     "text": "Normal changes during a lupus remission"
+    },
+    {
+     "key": "D",
+     "text": "A sign of joint inflammation spreading"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Protein or blood in the urine in lupus suggests kidney inflammation, which is one of the disease's serious organ effects.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "water does not put protein in the urine"
+    },
+    {
+     "key": "C",
+     "rationale": "new protein in the urine is not part of remission"
+    },
+    {
+     "key": "D",
+     "rationale": "joint disease does not cause protein in the urine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.467",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0215",
+   "lesson_title": "Lupus 1: a disease of many organs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -116,6 +116,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0970",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-6-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Under the DOH Omnibus Health Guidelines for Adolescents, a school health nurse reviews four female students for cervical cancer screening. Which student is recommended for screening now?",
+   "options": [
+    {
+     "key": "A",
+     "text": "An 18-year-old living with HIV"
+    },
+    {
+     "key": "B",
+     "text": "A 17-year-old with heavy periods"
+    },
+    {
+     "key": "C",
+     "text": "A 15-year-old who has received the HPV vaccine"
+    },
+    {
+     "key": "D",
+     "text": "A 19-year-old without HIV who has no symptoms"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The guidelines recommend cervical cancer screening for adolescent females 18 to 19 years old living with HIV; for women without HIV, screening starts at 30.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "heavy periods are screened for anaemia, not cervical cancer"
+    },
+    {
+     "key": "C",
+     "rationale": "vaccination is not a reason to screen at 15"
+    },
+    {
+     "key": "D",
+     "rationale": "without HIV, screening starts at an older age"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Adolescents, 3rd ed., DOH, 2025",
+     "page": "p.84",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0125",
+   "lesson_title": "HPV and other sexually transmitted infections in adolescents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

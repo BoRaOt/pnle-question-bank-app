@@ -166,6 +166,391 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0879",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a chest tube placed high in the front of the chest when a pneumothorax must be drained?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fluid settles in the upper chest when the person lies down"
+    },
+    {
+     "key": "B",
+     "text": "Lower sites cannot be reached in an adult"
+    },
+    {
+     "key": "C",
+     "text": "Air rises, so it gathers in the upper chest"
+    },
+    {
+     "key": "D",
+     "text": "A high tube allows suction to be avoided"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An open advanced skills text explains that air rises, so a tube to remove air from the pleural space sits high in the chest, while a tube to drain blood or fluid sits low because fluid settles with gravity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fluid settles low, which is why fluid tubes sit lower"
+    },
+    {
+     "key": "B",
+     "rationale": "lower sites are routinely used for fluid"
+    },
+    {
+     "key": "D",
+     "rationale": "suction is set by the provider, not by the site"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.152",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0274",
+   "lesson_title": "Tension pneumothorax and other pneumothorax in critical care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0880",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Isko, 52, has a chest tube for a pneumothorax. On rounds, Nurse Gina finds the drainage system lying on its side on the bed beside his shoulder. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Clamp the tube until the provider arrives"
+    },
+    {
+     "key": "B",
+     "text": "Set it upright on a stable surface below his chest"
+    },
+    {
+     "key": "C",
+     "text": "Leave it in place since the tube is still connected"
+    },
+    {
+     "key": "D",
+     "text": "Raise it to his chest level so he can see it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The drainage system must stay upright and below the client's chest so it can drain, and it is placed on a stable surface or hung on the bed so it is not knocked over or pulled out.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clamping is not the first step and can trap air"
+    },
+    {
+     "key": "C",
+     "rationale": "a tipped unit above the chest drains poorly"
+    },
+    {
+     "key": "D",
+     "rationale": "the unit must sit below chest level"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.152",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0274",
+   "lesson_title": "Tension pneumothorax and other pneumothorax in critical care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0881",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rey checks the chest drainage system of Aling Bebs, 60, who had a pneumothorax. There is constant bubbling in the water seal chamber. He has checked her breathing and it is unchanged. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Record it as a sign the tube is working well"
+    },
+    {
+     "key": "B",
+     "text": "Add more water to stop the bubbling"
+    },
+    {
+     "key": "C",
+     "text": "Remove the tube, since the lung has expanded"
+    },
+    {
+     "key": "D",
+     "text": "Check for an air leak and report it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Water that rises and falls with breathing shows the tube is open, but steady bubbling in that chamber can point to an air leak, which can mean air is getting back into the pleural space.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tidaling, not constant bubbling, shows the tube works"
+    },
+    {
+     "key": "B",
+     "rationale": "adding water does not fix a leak"
+    },
+    {
+     "key": "C",
+     "rationale": "a re-expanded lung is a reason tidaling may stop, not for removal by the nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0274",
+   "lesson_title": "Tension pneumothorax and other pneumothorax in critical care",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0989",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-8",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Isagani, 45, has had a chest tube for a pneumothorax for four days. The water in the water seal chamber no longer rises and falls, and today's X-ray shows his lung is fully expanded. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The water level is too high"
+    },
+    {
+     "key": "B",
+     "text": "There is a large air leak"
+    },
+    {
+     "key": "C",
+     "text": "The suction is set too strong"
+    },
+    {
+     "key": "D",
+     "text": "The lung may have re-expanded"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If tidaling stops, the system may be faulty, the tube blocked, or the lung re-expanded; with an expanded lung on X-ray, re-expansion is the likely reason.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the water level is not described as changed"
+    },
+    {
+     "key": "B",
+     "rationale": "an air leak shows as continuous bubbling"
+    },
+    {
+     "key": "C",
+     "rationale": "suction strength does not explain the X-ray"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.158",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0274",
+   "lesson_title": "Tension pneumothorax and other pneumothorax in critical care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0990",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-8",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What does the water seal chamber of a chest drainage system do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Collects and measures the drained fluid"
+    },
+    {
+     "key": "B",
+     "text": "Lets air out but not back in"
+    },
+    {
+     "key": "C",
+     "text": "Sets the amount of suction"
+    },
+    {
+     "key": "D",
+     "text": "Warms the air going into the lungs"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The water seal chamber works as a one-way valve: air leaves the pleural space during exhalation but cannot re-enter during inhalation; the collection chamber measures drainage and the suction chamber controls suction.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the collection chamber"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the suction control chamber"
+    },
+    {
+     "key": "D",
+     "rationale": "the system does not warm air"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0274",
+   "lesson_title": "Tension pneumothorax and other pneumothorax in critical care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0991",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ella orients a new nurse to a wet suction chest drainage system on a client with a pneumothorax. Which teaching point about the suction control chamber is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Any bubbling there means an air leak"
+    },
+    {
+     "key": "B",
+     "text": "It should bubble as hard as possible"
+    },
+    {
+     "key": "C",
+     "text": "Gentle bubbling there is normal while it runs"
+    },
+    {
+     "key": "D",
+     "text": "It must stay completely still"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In a wet suction system the suction control chamber is attached to suction and should bubble gently; heavy bubbling makes the water evaporate quickly, and air leaks show in the water seal chamber.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "air leaks show in the water seal chamber"
+    },
+    {
+     "key": "B",
+     "rationale": "heavy bubbling evaporates the water"
+    },
+    {
+     "key": "D",
+     "rationale": "gentle bubbling is the normal finding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0274",
+   "lesson_title": "Tension pneumothorax and other pneumothorax in critical care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0992",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-A-8",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jun sees bubbling in the water seal chamber of Aling Precy's chest drain, which has an air leak meter. How should he document the leak?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Note the numbered column where bubbling is seen"
+    },
+    {
+     "key": "B",
+     "text": "Write only that bubbling was present"
+    },
+    {
+     "key": "C",
+     "text": "Record the colour of the drained fluid"
+    },
+    {
+     "key": "D",
+     "text": "Skip it, since the meter records it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "An air leak meter has numbered columns from low to high; by documenting the column through which bubbling occurs, the nurse can track whether the leak is growing or shrinking.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a vague note cannot show change"
+    },
+    {
+     "key": "C",
+     "rationale": "fluid colour does not measure air"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse records the reading"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.154",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0274",
+   "lesson_title": "Tension pneumothorax and other pneumothorax in critical care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

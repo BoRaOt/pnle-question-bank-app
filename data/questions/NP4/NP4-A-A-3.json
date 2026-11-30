@@ -1066,6 +1066,336 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0975",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which test is the gold standard for diagnosing peptic ulcer disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Barium swallow"
+    },
+    {
+     "key": "B",
+     "text": "Oesophagogastroduodenoscopy (EGD)"
+    },
+    {
+     "key": "C",
+     "text": "Abdominal CT scan"
+    },
+    {
+     "key": "D",
+     "text": "Stool test for hidden blood"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The gold standard for diagnosing peptic ulcer disease is an EGD, because it lets the provider see the ulcer and take biopsies to test for H. pylori.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is used when a client cannot have an EGD"
+    },
+    {
+     "key": "C",
+     "rationale": "it is used when a complication such as perforation is suspected"
+    },
+    {
+     "key": "D",
+     "rationale": "it shows bleeding but not the ulcer itself"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1575",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0147",
+   "lesson_title": "Peptic ulcer disease 1: stomach and duodenal ulcers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0976",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does a urea breath test show that H. pylori is present?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The bacteria break down the swallowed urea, which shows in the breath"
+    },
+    {
+     "key": "B",
+     "text": "The bacteria make the breath smell of fruit"
+    },
+    {
+     "key": "C",
+     "text": "The test measures how fast the client breathes"
+    },
+    {
+     "key": "D",
+     "text": "The test detects blood coughed up from the stomach"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The client drinks a urea-containing test liquid and then breathes into a collector; the bacteria split the urea, and the products show up in the exhaled air.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a fruity breath smell is linked with ketones"
+    },
+    {
+     "key": "C",
+     "rationale": "it analyses a breath sample, not breathing rate"
+    },
+    {
+     "key": "D",
+     "rationale": "it detects broken-down urea, not blood"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1576",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0147",
+   "lesson_title": "Peptic ulcer disease 1: stomach and duodenal ulcers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0977",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does H. pylori infection lead to a peptic ulcer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It makes the stomach produce no acid"
+    },
+    {
+     "key": "B",
+     "text": "It blocks the bile duct and backs up bile"
+    },
+    {
+     "key": "C",
+     "text": "It causes the oesophagus valve to relax"
+    },
+    {
+     "key": "D",
+     "text": "It inflames the stomach lining and reduces its acid protection"
+    }
+   ],
+   "answer": "D",
+   "rationale": "H. pylori inflames the gastrointestinal mucosa, causing erosions and ulcers, and disrupts bicarbonate release so acidity rises; it also raises the risk of cancer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the problem is more acidity, not none"
+    },
+    {
+     "key": "B",
+     "rationale": "that describes gallstones"
+    },
+    {
+     "key": "C",
+     "rationale": "valve relaxation causes reflux"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1574",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0147",
+   "lesson_title": "Peptic ulcer disease 1: stomach and duodenal ulcers",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0978",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cayabyab, 66, has a history of peptic ulcer but must keep taking an NSAID for severe arthritis. Which medicine should the nurse expect the provider to add to help prevent a new ulcer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Aspirin"
+    },
+    {
+     "key": "B",
+     "text": "Prednisone"
+    },
+    {
+     "key": "C",
+     "text": "Misoprostol"
+    },
+    {
+     "key": "D",
+     "text": "Metformin"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When NSAIDs cannot be stopped, the provider may add misoprostol, a drug that acts like the stomach's protective prostaglandins, to lower ulcer risk.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "aspirin is itself a cause of ulcers"
+    },
+    {
+     "key": "B",
+     "rationale": "steroids are not given to prevent ulcers"
+    },
+    {
+     "key": "D",
+     "rationale": "metformin is a diabetes medicine"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1579",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0149",
+   "lesson_title": "Peptic ulcer disease 2: bleeding, perforation and surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0979",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lapitan, 45, has a duodenal ulcer and drinks several cups of decaffeinated coffee a day because he thinks it is safe. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decaffeinated coffee is safe in any amount"
+    },
+    {
+     "key": "B",
+     "text": "Avoid decaffeinated coffee too, since it can raise stomach acid"
+    },
+    {
+     "key": "C",
+     "text": "Switch to strong caffeinated coffee instead"
+    },
+    {
+     "key": "D",
+     "text": "Drink the coffee only on an empty stomach in the morning"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clients with peptic ulcer disease are taught to avoid caffeinated drinks and decaffeinated coffee, as these increase stomach acid production.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it can also increase acid"
+    },
+    {
+     "key": "C",
+     "rationale": "caffeine also increases acid"
+    },
+    {
+     "key": "D",
+     "rationale": "timing does not remove the acid effect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1581",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0149",
+   "lesson_title": "Peptic ulcer disease 2: bleeding, perforation and surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0980",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Diwa, 50, has a gastric ulcer and was taught about her diet at a clinic in Naga. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will avoid sour, spicy and oily foods"
+    },
+    {
+     "key": "B",
+     "text": "I will eat spicy dishes to help my stomach heal"
+    },
+    {
+     "key": "C",
+     "text": "I will take aspirin for my headaches"
+    },
+    {
+     "key": "D",
+     "text": "I will drink more coffee to stay awake at work during the day"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Teaching for peptic ulcer disease includes avoiding aspirin and other NSAIDs, avoiding acidic, spicy or oily foods and avoiding caffeinated drinks and decaffeinated coffee.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "spicy food can worsen symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "aspirin should be avoided"
+    },
+    {
+     "key": "D",
+     "rationale": "coffee raises acid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1581",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0149",
+   "lesson_title": "Peptic ulcer disease 2: bleeding, perforation and surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -441,6 +441,281 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0840",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are muscle-strengthening activities such as light weights or yoga part of the exercise advice for adults?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They protect joints and muscles from injury and improve balance"
+    },
+    {
+     "key": "B",
+     "text": "They replace the need for walking or other aerobic activity"
+    },
+    {
+     "key": "C",
+     "text": "They are the main way to bring down blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "They are meant only for athletes in training"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Muscle-strengthening activities protect joints and muscles from injury, improve balance and help with weight management, so they are advised along with aerobic activity.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "they are added to aerobic activity, not used instead of it"
+    },
+    {
+     "key": "C",
+     "rationale": "aerobic activity and diet do most for blood pressure"
+    },
+    {
+     "key": "D",
+     "rationale": "they are advised for ordinary adults too"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.121",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0334",
+   "lesson_title": "Teaching exercise and activity after illness or surgery",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0842",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Perla, 62, has heart failure that is well controlled. She tells the nurse she wants to start a brisk walking programme with her neighbours next week. What should the nurse advise first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Start at the full weekly amount for adults right away"
+    },
+    {
+     "key": "B",
+     "text": "Avoid exercise because of her heart condition"
+    },
+    {
+     "key": "C",
+     "text": "Talk with her provider before she starts the exercise plan"
+    },
+    {
+     "key": "D",
+     "text": "Walk during the hottest part of the day to sweat more"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clients with chronic disease are advised to consult their provider before starting an exercise programme, then build up gradually from their current fitness level.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "activity is increased gradually, starting at her fitness level"
+    },
+    {
+     "key": "B",
+     "rationale": "activity within her limits is encouraged"
+    },
+    {
+     "key": "D",
+     "rationale": "sweating more is not the aim and heat adds strain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.119",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0334",
+   "lesson_title": "Teaching exercise and activity after illness or surgery",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0843",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Susan, 48, runs a small store and says she has no time for a long workout. She wants to be more active. What should the nurse suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Short bouts of activity spread through the day"
+    },
+    {
+     "key": "B",
+     "text": "One long workout on Sundays when the store is closed"
+    },
+    {
+     "key": "C",
+     "text": "No exercise until she can free up a whole hour"
+    },
+    {
+     "key": "D",
+     "text": "The hardest workout she can manage, to save time"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Exercise in small chunks is effective: for a new exerciser, a few short sessions each day can be less overwhelming than one long one.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "regular activity through the week works better than one long session"
+    },
+    {
+     "key": "C",
+     "rationale": "short bouts are effective, so she need not wait"
+    },
+    {
+     "key": "D",
+     "rationale": "activity should match her fitness level and increase gradually"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.119",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0334",
+   "lesson_title": "Teaching exercise and activity after illness or surgery",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0948",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 45, has started cycling to work to get more exercise. What safety advice should the nurse give?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wear a helmet every time he rides"
+    },
+    {
+     "key": "B",
+     "text": "Ride as fast as he can to get the most benefit"
+    },
+    {
+     "key": "C",
+     "text": "Ride only on weekends to avoid traffic"
+    },
+    {
+     "key": "D",
+     "text": "Skip a warm-up so he is not late"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Guidelines for safe physical activity include matching activity to fitness level, increasing it gradually and using protective equipment such as helmets.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "activity is matched to fitness and built up gradually"
+    },
+    {
+     "key": "C",
+     "rationale": "regular activity through the week is the aim"
+    },
+    {
+     "key": "D",
+     "rationale": "safety advice includes building up gradually"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.119",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0334",
+   "lesson_title": "Teaching exercise and activity after illness or surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0949",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Fely, 72, walks every morning and does light weights. She asks what else she should add to her exercise. What should the nurse suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Long runs to build endurance quickly"
+    },
+    {
+     "key": "B",
+     "text": "Stopping the weights to protect her joints"
+    },
+    {
+     "key": "C",
+     "text": "Nothing more, since walking is enough"
+    },
+    {
+     "key": "D",
+     "text": "Activities that train her balance"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In addition to moderate activity and muscle strengthening, older adults are advised to take part in activities that support balance.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "activity is matched to her ability and built up gradually"
+    },
+    {
+     "key": "B",
+     "rationale": "strength activities protect joints and are advised"
+    },
+    {
+     "key": "C",
+     "rationale": "older adults are advised to add balance activities"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.121",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0334",
+   "lesson_title": "Teaching exercise and activity after illness or surgery",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

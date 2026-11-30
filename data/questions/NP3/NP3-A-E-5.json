@@ -881,6 +881,336 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0834",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Charing, 67, has multiple myeloma and a high blood calcium that is being treated. Besides her calcium level, which assessment should the nurse include in her care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her skin for a new rash on the trunk"
+    },
+    {
+     "key": "B",
+     "text": "Her mental alertness and the strength of her muscles"
+    },
+    {
+     "key": "C",
+     "text": "Her hearing in both ears each morning"
+    },
+    {
+     "key": "D",
+     "text": "Her mouth for white patches on the tongue"
+    }
+   ],
+   "answer": "B",
+   "rationale": "High calcium is common in multiple myeloma because of bone destruction; besides the calcium level the nurse assesses mental function and muscle weakness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a rash is not a sign of high calcium"
+    },
+    {
+     "key": "C",
+     "rationale": "hearing is not what high calcium affects"
+    },
+    {
+     "key": "D",
+     "rationale": "white patches point to a fungal infection, not high calcium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1286",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0271",
+   "lesson_title": "Lymphomas and multiple myeloma",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0838",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Joan's patient on chemotherapy has a low white cell count and a temperature that keeps rising. A new nurse describes her plan. Which plan shows the right order of actions?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a fever medicine first, then recheck the vital signs tomorrow"
+    },
+    {
+     "key": "B",
+     "text": "Check vital signs, then take cultures, then get antibiotic orders"
+    },
+    {
+     "key": "C",
+     "text": "Start antibiotics first, then take the cultures later in the day"
+    },
+    {
+     "key": "D",
+     "text": "Take cultures, then wait for the results before telling anyone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A rising temperature with a low white cell count points to infection: the nurse first checks pulse, blood pressure and breathing, next obtains cultures, then obtains antibiotic and other orders.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fever in a patient with low white cells needs prompt action today"
+    },
+    {
+     "key": "C",
+     "rationale": "cultures are taken before antibiotics are ordered and started"
+    },
+    {
+     "key": "D",
+     "rationale": "the provider is told now; waiting risks septic shock"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1287",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0253",
+   "lesson_title": "Worked case: fever on day ten after chemotherapy",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0933",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can a benign bone tumour cause the same symptoms as a cancerous one?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bone cannot make room for an extra mass"
+    },
+    {
+     "key": "B",
+     "text": "Benign bone tumours always turn into cancer"
+    },
+    {
+     "key": "C",
+     "text": "Benign tumours spread to other bones quickly"
+    },
+    {
+     "key": "D",
+     "text": "The body treats every lump as an infection"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Benign bone tumours cause the same symptoms as malignant ones, such as local pain, swelling and fractures without injury, because bone is a finite space.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "benign tumours do not always become cancer"
+    },
+    {
+     "key": "C",
+     "rationale": "spreading is a feature of malignant tumours"
+    },
+    {
+     "key": "D",
+     "rationale": "the symptoms come from pressure in a fixed space"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0282",
+   "lesson_title": "Cancers of the bladder, kidney, skin, bone and brain in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0934",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the main risk factor for skin cancer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eating spicy food often"
+    },
+    {
+     "key": "B",
+     "text": "Frequent hot baths"
+    },
+    {
+     "key": "C",
+     "text": "Ultraviolet rays from sunlight"
+    },
+    {
+     "key": "D",
+     "text": "Using soap every day"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The primary risk factor for skin cancer is ultraviolet radiation from the sun or from artificial sources such as tanning beds.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "diet is not the main skin cancer risk"
+    },
+    {
+     "key": "B",
+     "rationale": "hot water is not a cancer risk"
+    },
+    {
+     "key": "D",
+     "rationale": "soap is not a cancer risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1273",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0282",
+   "lesson_title": "Cancers of the bladder, kidney, skin, bone and brain in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0935",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Dodong, 50, a fisherman, is learning to check his own skin for signs of skin cancer. Which instruction should the nurse include?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Check only the face and arms, where the sun hits"
+    },
+    {
+     "key": "B",
+     "text": "Check all skin, even between the toes"
+    },
+    {
+     "key": "C",
+     "text": "Check once and stop if nothing is found"
+    },
+    {
+     "key": "D",
+     "text": "Ignore dark spots that do not itch"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Melanoma can develop in areas not usually exposed to the sun, such as between the toes and on the genitals, so people watch for changes in moles, lesions and sores all over the body.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "melanoma can appear where the sun does not reach"
+    },
+    {
+     "key": "C",
+     "rationale": "changes are watched for over time"
+    },
+    {
+     "key": "D",
+     "rationale": "a changing mole needs checking even without itch"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1273",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0282",
+   "lesson_title": "Cancers of the bladder, kidney, skin, bone and brain in brief",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0936",
+   "subject": "NP3",
+   "tos_line": "NP3-A-E-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Small-cell lung cancer has spread to Mr. Dela Rosa's spine. Why is the growth in his bone still called lung cancer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bone cannot develop a cancer of its own"
+    },
+    {
+     "key": "B",
+     "text": "The bone growth will turn back into lung tissue"
+    },
+    {
+     "key": "C",
+     "text": "Only the spine is named after the lungs"
+    },
+    {
+     "key": "D",
+     "text": "A cancer keeps the name of where it started"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Cancer is always named for its original site; if small-cell lung cancer spreads to bone, the bone lesions are still classified as small-cell lung cancer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "primary bone cancers do exist"
+    },
+    {
+     "key": "B",
+     "rationale": "cells do not change back into lung tissue"
+    },
+    {
+     "key": "C",
+     "rationale": "the rule applies to any site of spread"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1300",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0233",
+   "lesson_title": "Benign or malignant, and how cancer spreads",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

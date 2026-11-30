@@ -1106,6 +1106,281 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0851",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the WHO Surgical Safety Checklist, which device must be confirmed on the patient and working before anaesthesia starts?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A urinary catheter"
+    },
+    {
+     "key": "B",
+     "text": "A warming blanket"
+    },
+    {
+     "key": "C",
+     "text": "A pulse oximeter"
+    },
+    {
+     "key": "D",
+     "text": "A nasogastric tube"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Before induction the checklist coordinator confirms that a pulse oximeter is on the patient and working, ideally with its reading visible and audible to the team.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a catheter is not a sign in check"
+    },
+    {
+     "key": "B",
+     "rationale": "warming helps, but it is not the device named at sign in"
+    },
+    {
+     "key": "D",
+     "rationale": "a nasogastric tube is not a checklist item"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.108",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP3-0298",
+   "lesson_title": "The surgical safety checklist: three pauses",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0852",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does WHO advise that one person leads the surgical safety checklist?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So the surgeon does not need to attend the checks"
+    },
+    {
+     "key": "B",
+     "text": "So only one person is blamed if an error happens"
+    },
+    {
+     "key": "C",
+     "text": "So the checks can be done after the patient leaves"
+    },
+    {
+     "key": "D",
+     "text": "So no check is skipped in the rush of the operation"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Having a single checklist coordinator ensures that safety steps are not left out as the team moves quickly from one phase of the operation to the next.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the surgeon still takes part; one person leads"
+    },
+    {
+     "key": "B",
+     "rationale": "the purpose is to prevent missed steps, not to assign blame"
+    },
+    {
+     "key": "C",
+     "rationale": "the checks are done at set points during the operation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.107",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP3-0298",
+   "lesson_title": "The surgical safety checklist: three pauses",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0853",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "In the operating room, the team is about to make the first incision on Mang Fred. An anaesthesia trainee has joined the team for the first time today. What should happen at this pause?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Skip introductions so the incision is not delayed"
+    },
+    {
+     "key": "B",
+     "text": "Introduce the trainee after the operation ends"
+    },
+    {
+     "key": "C",
+     "text": "Let the surgeon introduce only the senior staff"
+    },
+    {
+     "key": "D",
+     "text": "Each member states their name and role before the incision"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Before skin incision every team member introduces themselves by name and role, then the team confirms the patient, the site and the operation out loud.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "introductions are a named step before the incision"
+    },
+    {
+     "key": "B",
+     "rationale": "introductions are done before skin incision"
+    },
+    {
+     "key": "C",
+     "rationale": "every team member introduces themselves"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.107",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP3-0298",
+   "lesson_title": "The surgical safety checklist: three pauses",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0854",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Andoy, 84, has dementia and arrives for surgery. At the sign in, he cannot confirm his name, the site or the operation. His daughter, who is his guardian, is with him. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask his guardian to confirm who he is, the site and the operation"
+    },
+    {
+     "key": "B",
+     "text": "Skip the identity check because his chart is complete"
+    },
+    {
+     "key": "C",
+     "text": "Keep asking him until he answers yes"
+    },
+    {
+     "key": "D",
+     "text": "Cancel the operation until he can answer without his guardian"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When the patient cannot confirm identity, site, procedure and consent, as with an incapacitated patient, a guardian or family member can take this role.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the identity, site and procedure are always confirmed"
+    },
+    {
+     "key": "C",
+     "rationale": "a forced yes from a confused patient is not a real confirmation"
+    },
+    {
+     "key": "D",
+     "rationale": "a guardian may confirm for a patient who cannot"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.107",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP3-0298",
+   "lesson_title": "The surgical safety checklist: three pauses",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0957",
+   "subject": "NP3",
+   "tos_line": "NP3-A-A-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the end of Aling Delia's operation, a tissue sample was taken for testing. The team is doing the sign out before she leaves the room. What should the nurse confirm about the sample?",
+   "options": [
+    {
+     "key": "A",
+     "text": "That it is sent only after she reaches the ward"
+    },
+    {
+     "key": "B",
+     "text": "That it is thrown away if the operation went well"
+    },
+    {
+     "key": "C",
+     "text": "That the surgeon will label it the next day"
+    },
+    {
+     "key": "D",
+     "text": "That it is labelled correctly"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Before the patient leaves the operating room the team reviews the operation done, the completion of counts and the labelling of any specimens obtained.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the label check is part of sign out in the room"
+    },
+    {
+     "key": "B",
+     "rationale": "specimens are kept and sent for testing"
+    },
+    {
+     "key": "C",
+     "rationale": "labelling is checked before the patient leaves the room"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WHO Guidelines for Safe Surgery: Safe Surgery Saves Lives, 2009",
+     "page": "p.107",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP3-0298",
+   "lesson_title": "The surgical safety checklist: three pauses",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

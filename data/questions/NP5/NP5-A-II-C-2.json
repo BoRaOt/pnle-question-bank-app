@@ -881,6 +881,171 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0870",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the mhGAP guide, which approach is used for a brief intervention about a person's substance use?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Problem-solving counselling"
+    },
+    {
+     "key": "B",
+     "text": "Motivational interviewing"
+    },
+    {
+     "key": "C",
+     "text": "Exposure therapy"
+    },
+    {
+     "key": "D",
+     "text": "Behavioural activation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The mhGAP guide describes the brief intervention for substance use as motivational interviewing: a non-judgemental talk that helps the person reflect on their own choices about using substances.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "problem-solving counselling is offered for depression"
+    },
+    {
+     "key": "C",
+     "rationale": "exposure is used for fears and trauma"
+    },
+    {
+     "key": "D",
+     "rationale": "behavioural activation is a treatment for depression"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.131",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP5-0197",
+   "lesson_title": "Psychosocial interventions in mhGAP",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0871",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the mhGAP guide advise that the choice to cut down or stop substance use should come from the person?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Health workers may not talk about substance use"
+    },
+    {
+     "key": "B",
+     "text": "Treatment works only when the family forces it"
+    },
+    {
+     "key": "C",
+     "text": "People succeed more often when the decision is their own"
+    },
+    {
+     "key": "D",
+     "text": "The law forbids advice about substance use"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The guide notes that a person is more likely to reduce or stop substance use when the choice is theirs, so the health worker invites reflection without judging and welcomes them back to talk again.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "health workers are asked to discuss it"
+    },
+    {
+     "key": "B",
+     "rationale": "forcing change is not the approach"
+    },
+    {
+     "key": "D",
+     "rationale": "no such law is described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.131",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP5-0197",
+   "lesson_title": "Psychosocial interventions in mhGAP",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0872",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Divina taught the daughter of Lolo Ambo, 82, who has dementia, how to help him stay oriented at home in Nueva Ecija. At the follow-up visit, which report shows the teaching worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She tells him the day, date and visitors' names each morning"
+    },
+    {
+     "key": "B",
+     "text": "She keeps him in his room so he is not confused"
+    },
+    {
+     "key": "C",
+     "text": "She corrects him sharply whenever he forgets"
+    },
+    {
+     "key": "D",
+     "text": "She has stopped sharing family news with him"
+    }
+   ],
+   "answer": "A",
+   "rationale": "mhGAP advises carers to give regular orientation information, such as the day, date, time and names of people, and to use newspapers, radio, family albums and household items to keep the person oriented and stir memories.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "isolation removes the cues that help orientation"
+    },
+    {
+     "key": "C",
+     "rationale": "harsh correction adds distress, not orientation"
+    },
+    {
+     "key": "D",
+     "rationale": "current events and family news help orientation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
+     "page": "p.109",
+     "origin": "who"
+    }
+   ],
+   "lesson_id": "NP5-0197",
+   "lesson_title": "Psychosocial interventions in mhGAP",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

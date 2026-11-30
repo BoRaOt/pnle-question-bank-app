@@ -189,6 +189,12 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
     });
     assert.equal(cards, 2, 'two cards rated and saved');
 
+    // Stage 9. Diagnostic for NP3: a full set of 100 in the data, so it starts with 100 questions.
+    await page.goto(`${base}#/practice`);
+    await page.click('button.mode:has-text("Diagnostic")');
+    await page.click('#modal button.wide:has-text("NP3:")');
+    await page.waitForSelector('text=Question 1 of 100', { timeout: 60000 });
+
     // Full mock, Day 1: start, answer, leave, reload, resume.
     await page.goto(`${base}#/practice`);
     await page.click('button.mode:has-text("Full mock")');
@@ -222,6 +228,9 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
         assert.equal(await link.getAttribute('target'), '_blank');
         assert.equal(await link.getAttribute('rel'), 'noopener noreferrer');
         assert.match(await page.textContent('main'), /Videos are released over time\. If you cannot find a video yet, it is not out yet\./);
+        const pub = await page.evaluate(async () => (await fetch('PUBLISHED-FROM.json')).json());
+        assert.ok((await page.textContent('main')).includes(`This version has ${pub.questions.toLocaleString('en-US')} questions, published on ${pub.date}.`));
+        assert.ok((await page.textContent('main')).includes(`NP3 ${pub.per_subject.NP3.toLocaleString('en-US')}`));
       }
     }
 

@@ -1241,6 +1241,501 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0757",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cabahug, 62, who takes insulin, suddenly has slurred speech and weakness of her right arm on a medical ward in Cebu. The nurse has called the stroke team. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give her a full meal to settle her down"
+    },
+    {
+     "key": "B",
+     "text": "Give her next insulin dose early"
+    },
+    {
+     "key": "C",
+     "text": "Ask her to walk to see how strong her leg is"
+    },
+    {
+     "key": "D",
+     "text": "Check her finger-prick blood sugar level"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Low blood sugar can produce signs that mimic a stroke, so blood glucose is checked early in any client with sudden stroke signs, especially one on insulin.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she may not swallow safely and food is not the first step"
+    },
+    {
+     "key": "B",
+     "rationale": "insulin could make a low sugar worse"
+    },
+    {
+     "key": "C",
+     "rationale": "walking a client with new weakness risks a fall"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.592",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0025",
+   "lesson_title": "Worked case: sudden weakness and slurred speech on a ward",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0758",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Salvador, 69, was admitted to a ward in Lipa with a bleeding stroke. Over the last hour his blood pressure has kept rising and he has become harder to wake. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is tired from the tests and needs to sleep"
+    },
+    {
+     "key": "B",
+     "text": "These are expected changes that will settle soon"
+    },
+    {
+     "key": "C",
+     "text": "His condition is getting worse and needs urgent reporting"
+    },
+    {
+     "key": "D",
+     "text": "His blood pressure rise is a sign of pain only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Blood pressure can keep rising after a bleeding stroke because of raised pressure inside the skull and other effects of the bleed, and swelling can cause rapid decline, so falling alertness with rising pressure is reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "harder waking with rising pressure is a warning sign"
+    },
+    {
+     "key": "B",
+     "rationale": "a bleed can keep growing and cause rapid decline"
+    },
+    {
+     "key": "D",
+     "rationale": "rising pressure here can come from the bleed and brain swelling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.599",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0017",
+   "lesson_title": "Stroke 3: nursing care in the first days",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0956",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which test is the gold standard for telling an ischaemic stroke from a bleeding stroke?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A head CT scan without contrast"
+    },
+    {
+     "key": "B",
+     "text": "A lumbar puncture of the lower back"
+    },
+    {
+     "key": "C",
+     "text": "An electroencephalogram of brain waves"
+    },
+    {
+     "key": "D",
+     "text": "A blood sugar test"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A head CT is the gold standard for deciding whether a stroke is ischaemic or haemorrhagic; it is done first without contrast.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a lumbar puncture is not the first stroke test"
+    },
+    {
+     "key": "C",
+     "rationale": "this records brain waves for seizures"
+    },
+    {
+     "key": "D",
+     "rationale": "sugar is checked, but it cannot show a bleed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.589",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0014",
+   "lesson_title": "Stroke 1: the two kinds and the warning signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0957",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is the area called the penumbra important in ischaemic stroke care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is brain tissue that has already died"
+    },
+    {
+     "key": "B",
+     "text": "It is the vessel that bled"
+    },
+    {
+     "key": "C",
+     "text": "It is the part of the brain that controls speech"
+    },
+    {
+     "key": "D",
+     "text": "It is at-risk tissue that can still be saved"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The penumbra is the area around the infarction that gets marginal blood flow; it is at greatest risk but still salvageable if perfusion is restored.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the dead core is the infarct; the penumbra can be saved"
+    },
+    {
+     "key": "B",
+     "rationale": "this describes a haemorrhagic stroke"
+    },
+    {
+     "key": "C",
+     "rationale": "the penumbra is defined by blood flow, not function"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.589",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0014",
+   "lesson_title": "Stroke 1: the two kinds and the warning signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0958",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must a bleed be ruled out by head CT before a clot-dissolving medicine is given for stroke?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The medicine works only on bleeding strokes"
+    },
+    {
+     "key": "B",
+     "text": "The CT dye is needed to activate the medicine"
+    },
+    {
+     "key": "C",
+     "text": "The medicine could make a bleed worse"
+    },
+    {
+     "key": "D",
+     "text": "The scan tells the dose of the medicine to give"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clot-dissolving drugs like alteplase go into a vein only once a CT has shown no bleeding, since they can enlarge a bleed; bleeding is their main danger.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is for clot strokes"
+    },
+    {
+     "key": "B",
+     "rationale": "the first CT is done without dye"
+    },
+    {
+     "key": "D",
+     "rationale": "the CT is to exclude bleeding, not to set the dose"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.594",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0014",
+   "lesson_title": "Stroke 1: the two kinds and the warning signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0959",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 64, was treated with a clot-dissolving medicine for an ischaemic stroke two days ago. He suddenly reports a bad headache, becomes lethargic, and his pupils no longer react to light. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give a pain reliever and let him sleep"
+    },
+    {
+     "key": "B",
+     "text": "Call the rapid response team at once"
+    },
+    {
+     "key": "C",
+     "text": "Recheck him at the next routine assessment"
+    },
+    {
+     "key": "D",
+     "text": "Ask the aide to take his vital signs again in one hour"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A sudden headache, lethargy and newly unreactive pupils after treatment for ischaemic stroke can mean haemorrhagic transformation, so the nurse calls the rapid response team immediately.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these signs point to bleeding in the brain"
+    },
+    {
+     "key": "C",
+     "rationale": "rapid decline needs immediate help"
+    },
+    {
+     "key": "D",
+     "rationale": "this delays urgent care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.596",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0017",
+   "lesson_title": "Stroke 3: nursing care in the first days",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0960",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a transient ischaemic attack treated as a warning even though the signs go away?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It often means a full stroke may follow"
+    },
+    {
+     "key": "B",
+     "text": "It leaves permanent damage in every case"
+    },
+    {
+     "key": "C",
+     "text": "It is caused by a bleed that heals by itself"
+    },
+    {
+     "key": "D",
+     "text": "It only happens to people with seizures"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In a transient ischaemic attack the clot dissolves or dislodges before permanent damage, but it usually signals that a full stroke may occur, so its cause is sought and treated.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a TIA leaves no permanent loss of function"
+    },
+    {
+     "key": "C",
+     "rationale": "a TIA is caused by a blocked vessel"
+    },
+    {
+     "key": "D",
+     "rationale": "seizures are not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.591",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0014",
+   "lesson_title": "Stroke 1: the two kinds and the warning signs",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0961",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 70, was admitted yesterday after a bleeding stroke on a ward in Davao. His oral medicines are due, but no swallowing evaluation has been done. After checking his alertness, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Crush the tablets and give them with water"
+    },
+    {
+     "key": "B",
+     "text": "Give the tablets with a small sip of juice"
+    },
+    {
+     "key": "C",
+     "text": "Skip the medicines without telling anyone on the team"
+    },
+    {
+     "key": "D",
+     "text": "Hold the oral medicines and ask the provider about another route"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nothing goes by mouth after a stroke until swallowing has been formally checked, so the tablets are held and the provider is asked about another way to give them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he may aspirate before a swallow check"
+    },
+    {
+     "key": "B",
+     "rationale": "any oral intake waits for the swallow evaluation"
+    },
+    {
+     "key": "C",
+     "rationale": "the provider must be told"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.602",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0017",
+   "lesson_title": "Stroke 3: nursing care in the first days",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0962",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Dante, 72, has blood pressure readings in which only the top number is high, and he has not started treatment. Why is this finding important?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It protects him from stroke"
+    },
+    {
+     "key": "B",
+     "text": "It shows his heart is getting stronger"
+    },
+    {
+     "key": "C",
+     "text": "It raises his risk of stroke"
+    },
+    {
+     "key": "D",
+     "text": "It is normal at his age and has no effect on his health"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When only the top number is raised, as is common past fifty, the chance of stroke goes up; care starts with changes in daily habits.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is linked with higher stroke risk"
+    },
+    {
+     "key": "B",
+     "rationale": "high pressure strains the vessels"
+    },
+    {
+     "key": "D",
+     "rationale": "it is linked with increased stroke risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.591",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0018",
+   "lesson_title": "Stroke 4: rehabilitation, communication and preventing another",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

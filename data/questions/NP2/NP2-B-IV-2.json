@@ -1271,6 +1271,501 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0845",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A toddler on the children's ward stopped breathing and was revived by the team an hour ago. The charge nurse wants the team to learn from the event. Which plan should she make?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hold a short team debrief soon after, asking what went well, whether roles and communication were clear, and what to improve"
+    },
+    {
+     "key": "B",
+     "text": "Ask the nurse assigned to the toddler to write an explanation of what she did wrong during the emergency"
+    },
+    {
+     "key": "C",
+     "text": "Wait for the next monthly staff meeting and present the event there as a general reminder to all staff"
+    },
+    {
+     "key": "D",
+     "text": "File an incident report only, so the event is recorded without taking more of the team's time"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A debrief is an informal team review after a significant event that reinforces what went well and reflects on lessons, using questions on communication, roles and what to improve.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it blames one person instead of reviewing the team"
+    },
+    {
+     "key": "C",
+     "rationale": "a late, general talk loses the lessons"
+    },
+    {
+     "key": "D",
+     "rationale": "a report records the event but does not improve teamwork"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.167",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0195",
+   "lesson_title": "Hand-offs and communication in a children's ward",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0847",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which team tool reminds a charge nurse to keep track of the status of the patients, the team members, the environment and progress toward the goal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "SBAR"
+    },
+    {
+     "key": "B",
+     "text": "CUS"
+    },
+    {
+     "key": "C",
+     "text": "I'M SAFE"
+    },
+    {
+     "key": "D",
+     "text": "STEP"
+    }
+   ],
+   "answer": "D",
+   "rationale": "STEP is the situation monitoring tool: Status of the patients, Team members, Environment and Progress toward goal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it structures a report to another clinician"
+    },
+    {
+     "key": "B",
+     "rationale": "it is a set of assertive safety statements"
+    },
+    {
+     "key": "C",
+     "rationale": "it is a checklist of a worker's own fitness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.167, p.169, p.170",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0193",
+   "lesson_title": "The child health team: who does what",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0907",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy tells the doctor on a children's ward that she is worried an order may be unsafe for a toddler. The doctor keeps writing and does not answer. What should Joy do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the medicine, since the doctor heard her"
+    },
+    {
+     "key": "B",
+     "text": "State her concern again, firmly, so it is acknowledged"
+    },
+    {
+     "key": "C",
+     "text": "Ask the child's mother to raise it with the doctor"
+    },
+    {
+     "key": "D",
+     "text": "Write the concern in her own notes and drop it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Under the two-challenge rule, an ignored safety concern is voiced at least twice so the decision-maker acknowledges it; if still unresolved, the chain of command is used.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an unheard concern is not resolved"
+    },
+    {
+     "key": "C",
+     "rationale": "the nurse speaks up herself"
+    },
+    {
+     "key": "D",
+     "rationale": "the safety issue stays open"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.170",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0197",
+   "lesson_title": "Resolving disagreement in the team or with parents",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0908",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The charge nurse of a paediatric ward saw a staff nurse skip hand hygiene before touching a child. Which way of giving feedback meets the standards in the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Telling her off in front of the parents straight away"
+    },
+    {
+     "key": "B",
+     "text": "Talking with her privately soon after, about that specific act and how to improve"
+    },
+    {
+     "key": "C",
+     "text": "Saying nothing now and raising it at next month's review"
+    },
+    {
+     "key": "D",
+     "text": "Posting a general reminder for all staff on the board without speaking to her directly"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Effective feedback is timely, respectful, specific, directed toward improvement and considerate, with privacy provided.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "feedback should be private and respectful"
+    },
+    {
+     "key": "C",
+     "rationale": "feedback should be timely"
+    },
+    {
+     "key": "D",
+     "rationale": "feedback should be specific to the behaviour"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.169, p.170",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0195",
+   "lesson_title": "Hand-offs and communication in a children's ward",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0910",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-2",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A children's ward wants every staff member, from aides to senior nurses, to feel able to stop care when they see a safety problem. Which plan should the nurse manager make?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach all staff the two-challenge rule and safety words, backed by managers and the chain of command"
+    },
+    {
+     "key": "B",
+     "text": "Allow only the senior doctors on the ward to raise safety concerns"
+    },
+    {
+     "key": "C",
+     "text": "Ask staff to send their safety concerns in writing to the office at the end of each month"
+    },
+    {
+     "key": "D",
+     "text": "Tell staff to follow every order first and question it later on"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The two-challenge rule and recognised assertive statements empower all staff to pause care for safety, the chain of command is used if a concern is still not addressed, and administrators must support a culture of safety.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the rule applies to all team members"
+    },
+    {
+     "key": "C",
+     "rationale": "safety concerns need action at the time"
+    },
+    {
+     "key": "D",
+     "rationale": "care can be paused when a safety breach is seen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.170",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0197",
+   "lesson_title": "Resolving disagreement in the team or with parents",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0929",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which agreed set of assertive statements on a ward stands for I am Concerned, I am Uncomfortable, This is a Safety issue?",
+   "options": [
+    {
+     "key": "A",
+     "text": "SBAR"
+    },
+    {
+     "key": "B",
+     "text": "STEP"
+    },
+    {
+     "key": "C",
+     "text": "CUS"
+    },
+    {
+     "key": "D",
+     "text": "DESC"
+    }
+   ],
+   "answer": "C",
+   "rationale": "CUS is the mnemonic for well-recognised assertive statements used with the two-challenge rule: I am Concerned, I am Uncomfortable, This is a Safety issue.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it structures a report to another clinician"
+    },
+    {
+     "key": "B",
+     "rationale": "it is a situation monitoring tool"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a different conflict script"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.170",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0197",
+   "lesson_title": "Resolving disagreement in the team or with parents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0930",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "After an emergency on a children's ward, Nurse Sue finds that several of her other patients' medicines are now overdue. Nurse Sam has a light load. What best shows team task assistance?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sue asks Sam to give one stable child's scheduled medicine while she gives the rest"
+    },
+    {
+     "key": "B",
+     "text": "Sue gives all of the medicines late and documents the reason for each of the delays"
+    },
+    {
+     "key": "C",
+     "text": "Sam waits for the charge nurse to tell him to help before doing anything"
+    },
+    {
+     "key": "D",
+     "text": "Sue skips the less important medicines so that she can catch up quickly"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Team members protect each other from work overload, and assistance is actively sought and offered in the context of patient safety.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "help is available and delays are avoidable"
+    },
+    {
+     "key": "C",
+     "rationale": "assistance should be sought and offered"
+    },
+    {
+     "key": "D",
+     "rationale": "skipping doses is unsafe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.169",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0193",
+   "lesson_title": "The child health team: who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0934",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At the start of her shift, Nurse Pia reviews the chart of Toto, 7. His heart rate has stayed low and steady since admission, but this morning it is much faster. Toto says he feels fine. How should she interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is normal because he feels fine"
+    },
+    {
+     "key": "B",
+     "text": "It matters only if his parents are also worried about how he looks"
+    },
+    {
+     "key": "C",
+     "text": "It is a charting error to ignore"
+    },
+    {
+     "key": "D",
+     "text": "It is a change from his baseline that needs prompt assessment"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Reviewing the chart shows trends and baselines; a new departure from a steady baseline is a cue that needs prioritised assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "how he feels does not cancel a change from baseline"
+    },
+    {
+     "key": "B",
+     "rationale": "the finding matters on its own"
+    },
+    {
+     "key": "C",
+     "rationale": "an unexplained change is not assumed to be an error"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.31",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0195",
+   "lesson_title": "Hand-offs and communication in a children's ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0966",
+   "subject": "NP2",
+   "tos_line": "NP2-B-IV-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "On a children's ward, which team member uses therapeutic play to help children express their feelings and understand their diagnoses and procedures?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The respiratory therapist on the ward"
+    },
+    {
+     "key": "B",
+     "text": "The child life specialist"
+    },
+    {
+     "key": "C",
+     "text": "The ward dietitian"
+    },
+    {
+     "key": "D",
+     "text": "The medical technologist"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A child life specialist employs therapeutic play to help children express feelings, reduce trauma and learn about their diagnoses and procedures.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this member gives breathing treatments"
+    },
+    {
+     "key": "C",
+     "rationale": "this member plans nutrition"
+    },
+    {
+     "key": "D",
+     "rationale": "this member runs laboratory tests"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1903",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0193",
+   "lesson_title": "The child health team: who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

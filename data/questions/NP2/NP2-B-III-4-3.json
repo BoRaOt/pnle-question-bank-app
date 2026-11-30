@@ -1,0 +1,116 @@
+{
+ "subject": "NP2",
+ "tos_line": "NP2-B-III-4-3",
+ "questions": [
+  {
+   "id": "Q-NP2-0896",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the DOH primary care guidelines for children, where is a child with Wilms tumour sent for chemotherapy or surgery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Back home with the barangay health worker"
+    },
+    {
+     "key": "B",
+     "text": "To a higher-level facility"
+    },
+    {
+     "key": "C",
+     "text": "To the rural health unit for treatment there"
+    },
+    {
+     "key": "D",
+     "text": "To the school clinic for follow-up"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The DOH primary care guidelines list referral to a higher level of care facility for chemotherapy and/or surgery for Wilms tumour.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "home care cannot give this treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "primary care refers these children on"
+    },
+    {
+     "key": "D",
+     "rationale": "a school clinic does not give this treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.142",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0115",
+   "lesson_title": "Wilms tumor",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0901",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-4-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lito, 3, is brought to a rural health unit with a firm mass in his abdomen, and Wilms tumour is suspected. The doctor has started the history. Under the DOH primary care guidelines, what should the nurse prepare for next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chemotherapy started right away here at the rural health unit"
+    },
+    {
+     "key": "B",
+     "text": "A lumbar puncture to collect a sample of his spinal fluid for laboratory testing"
+    },
+    {
+     "key": "C",
+     "text": "A physical exam that includes his blood pressure and a check for genitourinary malformations"
+    },
+    {
+     "key": "D",
+     "text": "Deep pressing of his abdomen several times to feel the mass"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The primary care work-up for Wilms tumour is history and physical examination including blood pressure, assessment for genitourinary malformations and blood tests, with referral for imaging and treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "chemotherapy is given at a higher-level facility"
+    },
+    {
+     "key": "B",
+     "rationale": "the guideline does not list this test"
+    },
+    {
+     "key": "D",
+     "rationale": "repeated deep pressing is not part of the listed work-up"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Omnibus Health Guidelines for Children, 3rd ed., DOH, 2025",
+     "page": "p.109",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0115",
+   "lesson_title": "Wilms tumor",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

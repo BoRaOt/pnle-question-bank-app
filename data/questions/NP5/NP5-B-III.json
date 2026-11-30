@@ -168,6 +168,66 @@
    "version": 1
   },
   {
+   "id": "Q-NP5-0094",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Andres, 55, is discharged from a psychiatric hospital to his barangay in Bohol. The nurse has given his medicines. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Link him with local mental health services"
+    },
+    {
+     "key": "B",
+     "text": "Tell him to come back to the hospital only"
+    },
+    {
+     "key": "C",
+     "text": "Leave follow-up to him alone"
+    },
+    {
+     "key": "D",
+     "text": "Give him a year of medicine at once"
+    }
+   ],
+   "answer": "A",
+   "rationale": "RA 11036 integrates mental health services into basic health services down to the barangay level, and follow-up after hospitalisation is critical.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "community care is closer"
+    },
+    {
+     "key": "C",
+     "rationale": "linkage supports recovery"
+    },
+    {
+     "key": "D",
+     "rationale": "supervision and follow-up are needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.7",
+     "origin": "philippine"
+    },
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.218",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0258",
+   "lesson_title": "Linking hospital, health centre and community support",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP5-0095",
    "subject": "NP5",
    "tos_line": "NP5-B-III",
@@ -1268,6 +1328,61 @@
    "version": 1
   },
   {
+   "id": "Q-NP5-0837",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 11036, besides mental health professionals, who must be part of the staff of a community-based mental health care facility?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The service users' employers"
+    },
+    {
+     "key": "B",
+     "text": "Only psychiatrists from abroad"
+    },
+    {
+     "key": "C",
+     "text": "Trained BHWs and support staff"
+    },
+    {
+     "key": "D",
+     "text": "Police officers assigned to the area"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Under RA 11036 the staff of each community-based facility include mental health and allied professionals, support staff, BHWs trained for the work, volunteers and family members.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are not staff"
+    },
+    {
+     "key": "B",
+     "rationale": "the Act lists local staff"
+    },
+    {
+     "key": "D",
+     "rationale": "they are not listed staff"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.7",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP5-0258",
+   "lesson_title": "Linking hospital, health centre and community support",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP5-0838",
    "subject": "NP5",
    "tos_line": "NP5-B-III",
@@ -1319,6 +1434,886 @@
    "lesson_id": "NP5-0260",
    "lesson_title": "Working with police, social welfare and the courts",
    "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0903",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do health teams use structured formats such as ISBARR, I-PASS and closed-loop communication?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They replace the need for any spoken report"
+    },
+    {
+     "key": "B",
+     "text": "They are used only by doctors"
+    },
+    {
+     "key": "C",
+     "text": "They lower barriers between team members"
+    },
+    {
+     "key": "D",
+     "text": "They shorten the client's hospital stay by law"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An open management text lists teaching structured strategies such as ISBARR, hand-off reports, I-PASS and closed-loop communication to all health professionals as a way to overcome barriers to team communication.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they structure spoken reports"
+    },
+    {
+     "key": "B",
+     "rationale": "all health professionals are taught them"
+    },
+    {
+     "key": "D",
+     "rationale": "no law sets this"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.156",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0257",
+   "lesson_title": "Team meetings, hand-offs and one consistent approach",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0904",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy calls the provider about Mang Celso, 66, whose oxygen level has dropped. Using ISBARR, she has given her name and unit and stated the situation. What should she give next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The relevant background"
+    },
+    {
+     "key": "B",
+     "text": "Her request for orders"
+    },
+    {
+     "key": "C",
+     "text": "A repeat-back of orders"
+    },
+    {
+     "key": "D",
+     "text": "Her own assessment"
+    }
+   ],
+   "answer": "A",
+   "rationale": "ISBARR stands for introduction, situation, background, assessment, request or recommendation, and repeat back, so after the situation she gives the background before her assessment and request.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the request comes after the assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "repeat-back confirms orders at the end"
+    },
+    {
+     "key": "D",
+     "rationale": "the assessment follows the background"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.44",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0261",
+   "lesson_title": "Collaboration in an emergency department or critical care unit",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0905",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The manager of an emergency department in Davao wants fewer communication errors between nurses and doctors. Which plan would NOT help overcome these barriers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Training the teams together with simulation"
+    },
+    {
+     "key": "B",
+     "text": "Training each profession only on its own"
+    },
+    {
+     "key": "C",
+     "text": "Teaching all staff a structured hand-off format"
+    },
+    {
+     "key": "D",
+     "text": "Teaching closed-loop communication to everyone"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An open management text advises training interprofessional teams together, using simulation, and teaching structured strategies such as ISBARR, hand-offs and closed-loop communication to all health professionals.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "joint simulation training is advised"
+    },
+    {
+     "key": "C",
+     "rationale": "structured hand-offs are advised"
+    },
+    {
+     "key": "D",
+     "rationale": "closed-loop communication is advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.156",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0261",
+   "lesson_title": "Collaboration in an emergency department or critical care unit",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0923",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which team member develops the plan of care for a client with a swallowing disorder?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The occupational therapist"
+    },
+    {
+     "key": "B",
+     "text": "The respiratory therapist"
+    },
+    {
+     "key": "C",
+     "text": "The social worker"
+    },
+    {
+     "key": "D",
+     "text": "The speech therapist"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Speech therapists plan care for clients with communication and swallowing disorders; dieticians plan diets for dysphagia, occupational therapists support daily living, and respiratory therapists treat breathing problems.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "occupational therapy focuses on daily activities"
+    },
+    {
+     "key": "B",
+     "rationale": "respiratory therapy treats breathing disorders"
+    },
+    {
+     "key": "C",
+     "rationale": "social workers link clients with community resources"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0254",
+   "lesson_title": "The mental health team: who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0924",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which team member formulates diets for clients who have trouble swallowing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The dietician"
+    },
+    {
+     "key": "B",
+     "text": "The pharmacist"
+    },
+    {
+     "key": "C",
+     "text": "The physical therapist"
+    },
+    {
+     "key": "D",
+     "text": "The case manager"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Dieticians assess, plan and evaluate diets, including therapeutic diets, plan diets for people with swallowing problems and give dietary teaching such as diabetes education.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pharmacists manage medicines"
+    },
+    {
+     "key": "C",
+     "rationale": "physical therapists work on movement and strength"
+    },
+    {
+     "key": "D",
+     "rationale": "case managers coordinate services and cost"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.152",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0254",
+   "lesson_title": "The mental health team: who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0925",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the Joint Commission urge a standard set of content in every hand-off report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Poor hand-offs have caused delays and medication errors"
+    },
+    {
+     "key": "B",
+     "text": "Standard reports let nurses skip the written record"
+    },
+    {
+     "key": "C",
+     "text": "Hand-offs are needed only for surgical clients"
+    },
+    {
+     "key": "D",
+     "text": "Standard content makes hand-offs optional"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A hand-off transfers responsibility for care; the Joint Commission warned that poor hand-off communication caused harm such as wrong-site surgery, treatment delays, falls and medication errors, and urged standard content given verbally and in writing.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "content is given both verbally and in writing"
+    },
+    {
+     "key": "C",
+     "rationale": "every transfer of care needs a hand-off"
+    },
+    {
+     "key": "D",
+     "rationale": "standard content makes hand-offs safer, not optional"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.158",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0257",
+   "lesson_title": "Team meetings, hand-offs and one consistent approach",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0926",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does nursing stress teamwork across hospitals, health centres and other settings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Each setting can then work without the others"
+    },
+    {
+     "key": "B",
+     "text": "Teamwork is needed only during emergencies"
+    },
+    {
+     "key": "C",
+     "text": "It lets one provider handle every visit alone"
+    },
+    {
+     "key": "D",
+     "text": "Failed communication is the top cause of patient harm"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients often see many providers in different organisations, and communication failures between settings, departments and team members are the leading cause of patient harm, so reliable teamwork across boundaries is needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the aim is to join settings, not separate them"
+    },
+    {
+     "key": "B",
+     "rationale": "teamwork is needed in all care"
+    },
+    {
+     "key": "C",
+     "rationale": "care involves many providers working together"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0258",
+   "lesson_title": "Linking hospital, health centre and community support",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0927",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Kat is about to phone the provider because Mang Ador, 70, has become restless and confused. What should she do first before she calls?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Call at once without checking anything"
+    },
+    {
+     "key": "B",
+     "text": "Wait for the provider's next round"
+    },
+    {
+     "key": "C",
+     "text": "Assess him and review his current orders"
+    },
+    {
+     "key": "D",
+     "text": "Ask a family member to make the call"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Before calling a provider about a change, the nurse prepares: she assesses the client, reviews current orders and protocols, reads the latest notes and has key data such as vital signs, allergies and code status ready.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "calling unprepared gives the provider too little"
+    },
+    {
+     "key": "B",
+     "rationale": "waiting delays care for a change in condition"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse makes the professional report"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.157",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0261",
+   "lesson_title": "Collaboration in an emergency department or critical care unit",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0928",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nursing assistant tells Nurse Gil that Lolo Pedring, 84, is unusually sleepy today and keeps dozing off while talking. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell the assistant he is just tired"
+    },
+    {
+     "key": "B",
+     "text": "Assess him and check his chart"
+    },
+    {
+     "key": "C",
+     "text": "Note it to discuss at tomorrow's meeting"
+    },
+    {
+     "key": "D",
+     "text": "Ask the assistant to wake him every hour"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Assistive staff know residents' usual state well; when one reports a change, the nurse assesses the client at once and reviews the chart, as in the example where a new medicine had caused low potassium.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a change from his usual state needs assessment"
+    },
+    {
+     "key": "C",
+     "rationale": "a delay can let a problem worsen"
+    },
+    {
+     "key": "D",
+     "rationale": "assessment is the nurse's role, not the assistant's"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.149",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0254",
+   "lesson_title": "The mental health team: who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0929",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Faye orients new staff to team-based care on a psychiatric ward in Iloilo. Which teaching point fits the interprofessional values competency?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Respect clients' dignity and privacy and keep their confidences"
+    },
+    {
+     "key": "B",
+     "text": "Share client details freely with any staff on the ward"
+    },
+    {
+     "key": "C",
+     "text": "Let each profession set its own goals apart"
+    },
+    {
+     "key": "D",
+     "text": "Keep the team's values separate from the client's"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The interprofessional values and ethics competency asks teams to put clients at the centre, respect their dignity and privacy while keeping confidentiality in team care, and build trust with clients, families and colleagues.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "details are shared only with those involved in care"
+    },
+    {
+     "key": "C",
+     "rationale": "teams work toward shared goals"
+    },
+    {
+     "key": "D",
+     "rationale": "client interests are placed at the centre"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.148",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0254",
+   "lesson_title": "The mental health team: who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0930",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jon, new to the ICU, is told to adjust a ventilator setting he has never managed. He has checked the client. What should he do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Change the setting by guessing from the manual"
+    },
+    {
+     "key": "B",
+     "text": "Leave the setting and say nothing"
+    },
+    {
+     "key": "C",
+     "text": "Ask the nursing assistant to do it"
+    },
+    {
+     "key": "D",
+     "text": "Ask the respiratory therapist for help with the setting"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Team members should recognise the limits of their skills and ask for help; respiratory therapists manage mechanical ventilation, so the nurse works with them rather than guessing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "guessing risks harm to the client"
+    },
+    {
+     "key": "B",
+     "rationale": "the order still needs to be carried out safely"
+    },
+    {
+     "key": "C",
+     "rationale": "this is outside the assistant's role"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.150, p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0261",
+   "lesson_title": "Collaboration in an emergency department or critical care unit",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0931",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lea will lead a family meeting about Ben, 23, who was just diagnosed with schizophrenia. Which teaching point should she give the student nurse helping her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Use full medical terms so the family trusts us"
+    },
+    {
+     "key": "B",
+     "text": "Use plain words, not medical jargon"
+    },
+    {
+     "key": "C",
+     "text": "Let the doctor do all the talking"
+    },
+    {
+     "key": "D",
+     "text": "Keep the meeting short so no questions come up"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Interprofessional communication asks team members to share information in a form clients and families can understand, avoiding discipline-specific terms, and to listen and encourage their ideas.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "jargon makes the message harder to follow"
+    },
+    {
+     "key": "C",
+     "rationale": "nurses share information too"
+    },
+    {
+     "key": "D",
+     "rationale": "questions help families understand"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.155",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0256",
+   "lesson_title": "Working with the family as partners",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0932",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The wife of Mang Rey, 45, admitted for depression, asks Nurse Ivy whether the psychologist or the psychiatrist will prescribe his medicine. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The psychologist prescribes; the psychiatrist gives counselling"
+    },
+    {
+     "key": "B",
+     "text": "They prescribe the same medicines"
+    },
+    {
+     "key": "C",
+     "text": "The psychiatrist prescribes; the psychologist focuses on counselling"
+    },
+    {
+     "key": "D",
+     "text": "Neither one is part of his care"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Psychiatrists and psychologists both provide mental health services; psychiatrists, as physician specialists, prescribe medicines and other medical treatments, while psychologists focus on counselling.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the roles are reversed"
+    },
+    {
+     "key": "B",
+     "rationale": "only the psychiatrist prescribes"
+    },
+    {
+     "key": "D",
+     "rationale": "both serve clients with mental illness"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0254",
+   "lesson_title": "The mental health team: who does what",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0933",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Pia, newly hired, hesitates to tell a senior doctor about her worry over a client because of his rank. How should her charge nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pia's worry is too minor to raise"
+    },
+    {
+     "key": "B",
+     "text": "It is proper for junior staff to stay silent"
+    },
+    {
+     "key": "C",
+     "text": "The doctor is at fault for the client's condition"
+    },
+    {
+     "key": "D",
+     "text": "Hierarchy is acting as a barrier to team communication"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Barriers to interprofessional communication include organisational hierarchy, personality differences, jargon and differing status; democratic teams in which every member feels valued encourage open communication.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "her concern should be heard"
+    },
+    {
+     "key": "B",
+     "rationale": "every member should speak up"
+    },
+    {
+     "key": "C",
+     "rationale": "no blame is shown here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.156",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0257",
+   "lesson_title": "Team meetings, hand-offs and one consistent approach",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0934",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During shift hand-off for Aling Fe, 62, the outgoing nurse gives her history and plan but leaves out her allergy list. How should the receiving nurse interpret this report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is complete, since allergies are in the chart"
+    },
+    {
+     "key": "B",
+     "text": "It is complete if the plan was given"
+    },
+    {
+     "key": "C",
+     "text": "Incomplete; allergies are key content"
+    },
+    {
+     "key": "D",
+     "text": "It is incomplete only if she is on medicines"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Critical hand-off content includes the illness assessment, a client summary, a to-do list, contingency plans, the allergy list and code status, so a report without allergies is incomplete.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "allergies are part of the spoken report too"
+    },
+    {
+     "key": "B",
+     "rationale": "the plan alone is not the full content"
+    },
+    {
+     "key": "D",
+     "rationale": "allergies are reported for every client"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.158",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0257",
+   "lesson_title": "Team meetings, hand-offs and one consistent approach",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0935",
+   "subject": "NP5",
+   "tos_line": "NP5-B-III",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On one psychiatric ward, the doctor, nurse, social worker and occupational therapist each set separate goals for the same client and rarely compare them. How should the nurse manager interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "This is the best way to respect each profession"
+    },
+    {
+     "key": "B",
+     "text": "They are a set of disciplines, not one team"
+    },
+    {
+     "key": "C",
+     "text": "It shows a democratic team at work"
+    },
+    {
+     "key": "D",
+     "text": "It is fine as long as each goal is written"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Interprofessional teams should be a cohesive whole with common goals, not just a collection of disciplines; separate, uncompared goals show this is missing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "respect for roles still needs shared goals"
+    },
+    {
+     "key": "C",
+     "rationale": "democratic teams communicate openly"
+    },
+    {
+     "key": "D",
+     "rationale": "written goals still need to be shared"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.156",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0257",
+   "lesson_title": "Team meetings, hand-offs and one consistent approach",
+   "exam_set": "none",
    "picture": null,
    "version": 1
   }

@@ -1106,6 +1106,446 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0806",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does sinusitis cause pain and pressure in the face?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The bones around the sinuses become infected and soften"
+    },
+    {
+     "key": "B",
+     "text": "Mucus dripping down the throat irritates the facial nerves"
+    },
+    {
+     "key": "C",
+     "text": "Swollen lining blocks mucus from draining out of the sinuses"
+    },
+    {
+     "key": "D",
+     "text": "The fever of the infection makes the face muscles ache"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In sinusitis the nasal and sinus lining swells, mucus cannot drain, and the blocked sinus causes pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the lining swells; the bones do not soften"
+    },
+    {
+     "key": "B",
+     "rationale": "postnasal drip is a symptom, not the cause of the pain"
+    },
+    {
+     "key": "D",
+     "rationale": "fever can come with it, but the pain comes from blocked drainage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.814",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0005",
+   "lesson_title": "The common cold, sinusitis and allergic rhinitis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0807",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bea, 20, has a viral sore throat. Her physician said she does not need antibiotics. She asks what she can do at home to ease the pain. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Take the antibiotics left over from a past illness"
+    },
+    {
+     "key": "B",
+     "text": "Avoid drinking until the throat pain settles"
+    },
+    {
+     "key": "C",
+     "text": "Keep the air in her room dry with an electric fan"
+    },
+    {
+     "key": "D",
+     "text": "Gargle with warm salt water several times a day"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A viral sore throat is treated for comfort: warm salt-water gargles, soothing drinks, lozenges, moist air and simple pain relievers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "antibiotics do not treat a viral sore throat"
+    },
+    {
+     "key": "B",
+     "rationale": "soothing drinks help; avoiding fluids does not"
+    },
+    {
+     "key": "C",
+     "rationale": "moist air from a humidifier helps a sore throat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.815",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0006",
+   "lesson_title": "Sore throat, tonsillitis and care after tonsil removal",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0808",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jomar, 22, comes to the clinic with a sore throat. The nurse finds no fever, no white patches on his tonsils and no swollen neck nodes. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A sore throat most likely from a virus, treated for comfort"
+    },
+    {
+     "key": "B",
+     "text": "Strep throat that must be treated with a course of antibiotics"
+    },
+    {
+     "key": "C",
+     "text": "Tonsillitis that needs the tonsils taken out"
+    },
+    {
+     "key": "D",
+     "text": "Sinusitis with mucus dripping down the throat"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Strep throat usually brings white patches on the tonsils, fever and swollen nodes; without these, most sore throats are viral and are managed for comfort.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "strep usually shows white patches, fever and swollen nodes"
+    },
+    {
+     "key": "C",
+     "rationale": "nothing here points to surgery"
+    },
+    {
+     "key": "D",
+     "rationale": "postnasal drip is one cause, but nothing here points to the sinuses"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.814, p.815",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0006",
+   "lesson_title": "Sore throat, tonsillitis and care after tonsil removal",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0938",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which virus is the most common cause of the common cold?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Influenza virus"
+    },
+    {
+     "key": "B",
+     "text": "Respiratory syncytial virus"
+    },
+    {
+     "key": "C",
+     "text": "The virus that causes COVID-19"
+    },
+    {
+     "key": "D",
+     "text": "Rhinovirus"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Rhinoviruses are the most common cause of the common cold and of a large share of upper respiratory infections worldwide.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "influenza causes the flu, a more severe illness"
+    },
+    {
+     "key": "B",
+     "rationale": "RSV mostly affects infants and young children"
+    },
+    {
+     "key": "C",
+     "rationale": "it can cause cold-like illness but is not the most common cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.803",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0005",
+   "lesson_title": "The common cold, sinusitis and allergic rhinitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0939",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does the influenza virus usually enter the body?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Through the bite of a mosquito"
+    },
+    {
+     "key": "B",
+     "text": "Through contaminated drinking water"
+    },
+    {
+     "key": "C",
+     "text": "By breathing in droplets or touching contaminated surfaces"
+    },
+    {
+     "key": "D",
+     "text": "Through unbroken skin on the hands"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Influenza viruses enter through inhalation of respiratory droplets or contact with contaminated surfaces and then infect the cells lining the airway.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "influenza is not spread by insects"
+    },
+    {
+     "key": "B",
+     "rationale": "influenza spreads through the airway, not water"
+    },
+    {
+     "key": "D",
+     "rationale": "the virus enters through the airway after contact"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.801",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0005",
+   "lesson_title": "The common cold, sinusitis and allergic rhinitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0940",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which influenza test is the most reliable, because it detects the genetic material of the virus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RT-PCR on a respiratory sample"
+    },
+    {
+     "key": "B",
+     "text": "A rapid antigen test of a nasal swab"
+    },
+    {
+     "key": "C",
+     "text": "A viral culture of a throat swab"
+    },
+    {
+     "key": "D",
+     "text": "A chest X-ray"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Reverse transcription polymerase chain reaction (RT-PCR) detects viral RNA and is the gold standard for diagnosing influenza.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "rapid tests are quick but less sensitive"
+    },
+    {
+     "key": "C",
+     "rationale": "culture is slow and less commonly used"
+    },
+    {
+     "key": "D",
+     "rationale": "an X-ray does not identify the virus"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.805",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0005",
+   "lesson_title": "The common cold, sinusitis and allergic rhinitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0941",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Tan, 40, has a high fever, body aches, cough and sore throat during flu season. His rapid influenza test is negative. How should the nurse read this result?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The negative result rules out influenza"
+    },
+    {
+     "key": "B",
+     "text": "Rapid tests can miss the flu"
+    },
+    {
+     "key": "C",
+     "text": "He must have a bacterial throat infection"
+    },
+    {
+     "key": "D",
+     "text": "His symptoms are from allergies, not infection"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Rapid influenza diagnostic tests detect viral antigens within minutes but may have lower sensitivity than RT-PCR, the gold standard.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rapid tests have lower sensitivity and can miss it"
+    },
+    {
+     "key": "C",
+     "rationale": "nothing here proves a bacterial cause"
+    },
+    {
+     "key": "D",
+     "rationale": "fever and aches point to infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.805",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0005",
+   "lesson_title": "The common cold, sinusitis and allergic rhinitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0942",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ana, 30, has influenza with a fever and a lot of nasal secretions. She is resting at home. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drink plenty of fluids to prevent dehydration"
+    },
+    {
+     "key": "B",
+     "text": "Take antibiotics left over from a past illness"
+    },
+    {
+     "key": "C",
+     "text": "Drink less to dry up the secretions"
+    },
+    {
+     "key": "D",
+     "text": "Go back to work to keep active"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Supportive care in respiratory viral infections includes fluid intake to prevent dehydration, especially with fever and increased secretions.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "antibiotics are for a bacterial co-infection, not the flu itself"
+    },
+    {
+     "key": "C",
+     "rationale": "fluids help prevent dehydration with fever"
+    },
+    {
+     "key": "D",
+     "rationale": "she is infectious and needs rest"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.809",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0005",
+   "lesson_title": "The common cold, sinusitis and allergic rhinitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -223,6 +223,61 @@
    "version": 1
   },
   {
+   "id": "Q-NP5-0406",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lando, 41, is agitated in a psychiatric emergency and the psychiatrist orders a chemical restraint. Under RA 11036, which safeguard must the nurse know?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only as needed and only while it lasts"
+    },
+    {
+     "key": "B",
+     "text": "It may be given on the nurse's own decision when the ward is busy"
+    },
+    {
+     "key": "C",
+     "text": "It may continue for as long as staff find it convenient"
+    },
+    {
+     "key": "D",
+     "text": "It needs no review once ordered"
+    }
+   ],
+   "answer": "A",
+   "rationale": "RA 11036 allows treatment or restraint during emergencies only as far as necessary and while the emergency lasts, on the attending professional's order, with review by the internal review board.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it needs the attending professional's order"
+    },
+    {
+     "key": "C",
+     "rationale": "it is limited to need and duration"
+    },
+    {
+     "key": "D",
+     "rationale": "the internal review board reviews such orders"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP5-0082",
+   "lesson_title": "Mental health and mental illness: a continuum",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP5-0413",
    "subject": "NP5",
    "tos_line": "NP5-A-I-B-2",

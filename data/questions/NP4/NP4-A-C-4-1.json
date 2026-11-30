@@ -956,6 +956,831 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0772",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a Romberg test at a clinic in Baguio, Mrs. Galang, 66, stands steadily with her eyes open but sways and has to step to keep from falling when she closes her eyes. How should the nurse read this result?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A positive result that may mean an ear or nerve problem"
+    },
+    {
+     "key": "B",
+     "text": "A normal result, since she stood steady when her eyes were open"
+    },
+    {
+     "key": "C",
+     "text": "A test that shows a problem with her eyesight"
+    },
+    {
+     "key": "D",
+     "text": "A test that shows she has a weak heart"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Swaying with the eyes shut after standing steady with them open makes the Romberg result positive; the cause may lie in the inner ear, the peripheral nerves or another balance problem.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "swaying with eyes closed makes the test positive"
+    },
+    {
+     "key": "C",
+     "rationale": "the test checks balance, not vision"
+    },
+    {
+     "key": "D",
+     "rationale": "the Romberg test does not assess the heart"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.1038",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0106",
+   "lesson_title": "Other causes of dizziness and inner ear disease",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0898",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse teach clients that some earwax is normal and helpful?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It improves hearing by making sound louder"
+    },
+    {
+     "key": "B",
+     "text": "It is made only when the ear is infected"
+    },
+    {
+     "key": "C",
+     "text": "It coats the canal and traps dust and germs"
+    },
+    {
+     "key": "D",
+     "text": "It keeps the eardrum from moving too much when sounds are loud"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Cerumen is a natural substance from glands in the ear canal that lubricates the canal and traps dust, debris and microorganisms before they reach the eardrum.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "wax does not amplify sound; too much blocks it"
+    },
+    {
+     "key": "B",
+     "rationale": "the canal makes wax normally"
+    },
+    {
+     "key": "D",
+     "rationale": "wax does not control eardrum movement"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.762",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0101",
+   "lesson_title": "Outer ear problems: wax, foreign bodies and infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0899",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does an infection of the outer ear canal develop after the canal's lining is damaged, as by scratching?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The canal becomes too acidic for healing"
+    },
+    {
+     "key": "B",
+     "text": "Germs can then enter the skin of the canal"
+    },
+    {
+     "key": "C",
+     "text": "The eardrum tears and lets germs into the brain"
+    },
+    {
+     "key": "D",
+     "text": "Scratching makes the ear produce far too little wax to keep it moist"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The ear canal normally keeps an acidic pH that holds back bacteria and fungi; when this protective barrier is broken, microorganisms invade the skin of the canal and cause inflammation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the normal acid helps prevent infection"
+    },
+    {
+     "key": "C",
+     "rationale": "outer ear infection affects the canal skin"
+    },
+    {
+     "key": "D",
+     "rationale": "the problem is a broken barrier letting germs in"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.763",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0101",
+   "lesson_title": "Outer ear problems: wax, foreign bodies and infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0900",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Galvez, 24, has an outer ear infection and is going home from a clinic in Laguna with ear drops. She cleans her ears with cotton buds every day. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the ear dry and stop using cotton buds"
+    },
+    {
+     "key": "B",
+     "text": "Clean deeper with cotton buds to remove the pus"
+    },
+    {
+     "key": "C",
+     "text": "Swim daily to wash out the canal"
+    },
+    {
+     "key": "D",
+     "text": "Stop the drops once the itching eases on the first day"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For an outer ear infection the canal is kept dry and cotton buds are put away, since they rub the inflamed skin; the drops are used exactly as prescribed.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cotton buds irritate the canal further"
+    },
+    {
+     "key": "C",
+     "rationale": "the ear is kept dry during treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "drops are used as prescribed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.764",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0101",
+   "lesson_title": "Outer ear problems: wax, foreign bodies and infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0901",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 40, has been treated for an outer ear infection for three days. Today the redness has spread to the skin around his ear, the pain is worse and he has a fever. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Apply more drops and review him next week"
+    },
+    {
+     "key": "B",
+     "text": "Tell him this is expected on day three"
+    },
+    {
+     "key": "C",
+     "text": "Clean the ear canal with a cotton bud"
+    },
+    {
+     "key": "D",
+     "text": "Notify the provider promptly"
+    }
+   ],
+   "answer": "D",
+   "rationale": "During care for external otitis the nurse watches for cellulitis spreading beyond the ear canal and for worsening pain, swelling or fever, and notifies the provider promptly if they occur.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "spreading redness with fever needs prompt review"
+    },
+    {
+     "key": "B",
+     "rationale": "worsening signs are not expected"
+    },
+    {
+     "key": "C",
+     "rationale": "cotton buds irritate the canal and do not treat spread"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.764",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0101",
+   "lesson_title": "Outer ear problems: wax, foreign bodies and infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0902",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother brings her son Paolo, 7, to a health centre in Bulacan because a small insect crawled into his ear. After checking the ear, what should the nurse expect to be done?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pushing a cotton bud in to pull it out"
+    },
+    {
+     "key": "B",
+     "text": "Leaving it, since it will come out alone"
+    },
+    {
+     "key": "C",
+     "text": "Gentle removal, such as rinsing with warm water or saline"
+    },
+    {
+     "key": "D",
+     "text": "Pouring hot oil into the ear to kill the insect quickly"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Foreign bodies in the ear are removed safely and gently by a health professional; an insect or small non-irritating object may be dislodged by irrigation with warm water or saline.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this can push it deeper or hurt the canal"
+    },
+    {
+     "key": "B",
+     "rationale": "a foreign body needs safe removal"
+    },
+    {
+     "key": "D",
+     "rationale": "hot oil can burn the canal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.765",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0101",
+   "lesson_title": "Outer ear problems: wax, foreign bodies and infection",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0903",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dumalo, 52, has had ear discharge on and off for many months, with poor hearing and ringing in that ear. The doctor sees a hole in his eardrum. Which condition do these findings fit best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Earwax blockage"
+    },
+    {
+     "key": "B",
+     "text": "Chronic middle ear infection"
+    },
+    {
+     "key": "C",
+     "text": "Outer ear infection"
+    },
+    {
+     "key": "D",
+     "text": "Hearing loss from ageing"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A long-running middle ear infection looks like the acute form but persists, and it brings discharge, a hole in the eardrum, poorer hearing, pain, ringing and unsteadiness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "wax does not cause months of discharge and a perforation"
+    },
+    {
+     "key": "C",
+     "rationale": "it affects the canal skin, not the eardrum over months"
+    },
+    {
+     "key": "D",
+     "rationale": "ageing does not cause discharge or a perforated eardrum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.768",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0102",
+   "lesson_title": "Middle ear infection, and its complications",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0904",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is tinnitus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hearing ringing or buzzing when no outside sound is present"
+    },
+    {
+     "key": "B",
+     "text": "A spinning feeling when the head moves"
+    },
+    {
+     "key": "C",
+     "text": "A full feeling in the ear from wax"
+    },
+    {
+     "key": "D",
+     "text": "Pain deep in the ear"
+    }
+   ],
+   "answer": "A",
+   "rationale": "With tinnitus a person hears ringing, buzzing or hissing that has no outside source; causes include hearing loss, wax or other blockage, infection and Meniere's disease.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is vertigo"
+    },
+    {
+     "key": "C",
+     "rationale": "that is a sign of wax blockage"
+    },
+    {
+     "key": "D",
+     "rationale": "ear pain is otalgia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.771",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0106",
+   "lesson_title": "Other causes of dizziness and inner ear disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0905",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Agoncillo, 45, is recovering from a perforated eardrum. At her follow-up visit in Naga, which step best shows whether her ear is recovering?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask her whether the ear still feels blocked"
+    },
+    {
+     "key": "B",
+     "text": "Look only at the colour of the ear discharge"
+    },
+    {
+     "key": "C",
+     "text": "Check her pulse and blood pressure"
+    },
+    {
+     "key": "D",
+     "text": "Repeat the hearing test and compare it with her baseline"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Evaluation of a tympanic membrane perforation compares current findings with baseline assessments and may need repeated audiometry or other hearing tests to see change.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "her report helps but does not measure hearing"
+    },
+    {
+     "key": "B",
+     "rationale": "this does not measure hearing"
+    },
+    {
+     "key": "C",
+     "rationale": "vital signs do not show hearing change"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.770",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0102",
+   "lesson_title": "Middle ear infection, and its complications",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0906",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa's son, 10, has acute otitis media and is on an antibiotic. He still has ear pain and a fever tonight at home in Pampanga. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the antibiotic because it is not working"
+    },
+    {
+     "key": "B",
+     "text": "Put warm oil in his ear"
+    },
+    {
+     "key": "C",
+     "text": "Give the pain and fever medicine the provider ordered"
+    },
+    {
+     "key": "D",
+     "text": "Give an extra dose of the antibiotic tonight to clear the infection faster"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Treatment of acute otitis media includes antibiotics for the infection and analgesics such as ibuprofen or acetaminophen to relieve pain and reduce fever.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the full antibiotic course is continued"
+    },
+    {
+     "key": "B",
+     "rationale": "nothing should be put in the ear unless ordered"
+    },
+    {
+     "key": "D",
+     "rationale": "doses are not changed without the provider"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.767",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0102",
+   "lesson_title": "Middle ear infection, and its complications",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0987",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group of symptoms is typical of Meniere's disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ear pain, fever and discharge"
+    },
+    {
+     "key": "B",
+     "text": "Vertigo, ringing in the ear, hearing loss and ear fullness"
+    },
+    {
+     "key": "C",
+     "text": "Itching, redness and swelling of the canal"
+    },
+    {
+     "key": "D",
+     "text": "Blurred vision and halos around lights at night"
+    }
+   ],
+   "answer": "B",
+   "rationale": "This inner ear condition brings attacks of spinning dizziness together with ringing, poorer hearing and a blocked, full feeling in the ear.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these suggest an ear infection"
+    },
+    {
+     "key": "C",
+     "rationale": "these suggest outer ear infection"
+    },
+    {
+     "key": "D",
+     "rationale": "these are eye symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.1",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0105",
+   "lesson_title": "Meniere's disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0988",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is thought to cause the symptoms of Meniere's disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A build-up of fluid in the inner ear"
+    },
+    {
+     "key": "B",
+     "text": "Wax blocking the outer ear canal"
+    },
+    {
+     "key": "C",
+     "text": "An infection of the middle ear"
+    },
+    {
+     "key": "D",
+     "text": "A torn eardrum that does not heal over time"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Meniere's symptoms are linked with a build-up of endolymph in the labyrinth of the inner ear, called endolymphatic hydrops, which disrupts balance and hearing signals.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "wax does not cause these inner ear attacks"
+    },
+    {
+     "key": "C",
+     "rationale": "the problem is inner ear fluid"
+    },
+    {
+     "key": "D",
+     "rationale": "the eardrum is not the cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.2",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0105",
+   "lesson_title": "Meniere's disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0989",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santos, 52, with Meniere's disease, says that twice this month he suddenly fell to the floor from extreme dizziness without passing out. How should the nurse read these events?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Seizures that need anti-seizure medicine"
+    },
+    {
+     "key": "B",
+     "text": "Fainting from low blood sugar"
+    },
+    {
+     "key": "C",
+     "text": "Normal tiredness from his work at a construction site"
+    },
+    {
+     "key": "D",
+     "text": "Drop attacks from severe vertigo"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In some clients the spinning is so severe that balance is lost all at once and they fall while awake; such falls are called drop attacks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he stayed conscious; this fits drop attacks"
+    },
+    {
+     "key": "B",
+     "rationale": "the falls came from vertigo"
+    },
+    {
+     "key": "C",
+     "rationale": "falls from vertigo are not normal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.1",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0105",
+   "lesson_title": "Meniere's disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0990",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ocampo, 52, has Meniere's disease and eats salty dried fish daily. She also smokes. What should the nurse teach to help control her symptoms?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Add more salt to keep her ear fluid balanced"
+    },
+    {
+     "key": "B",
+     "text": "Drink large amounts of coffee to stay alert"
+    },
+    {
+     "key": "C",
+     "text": "Cut down on salt and stop smoking"
+    },
+    {
+     "key": "D",
+     "text": "Keep smoking, since it calms her during attacks of dizziness"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Limiting dietary salt and taking a diuretic may help control Meniere's symptoms, and quitting smoking may also reduce them.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "limiting salt may help control symptoms"
+    },
+    {
+     "key": "B",
+     "rationale": "this does not help her symptoms"
+    },
+    {
+     "key": "D",
+     "rationale": "quitting smoking may reduce symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.3",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0105",
+   "lesson_title": "Meniere's disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0991",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-4-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why may a corticosteroid injection be chosen over a gentamicin injection for Meniere's disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It cures the disease for good"
+    },
+    {
+     "key": "B",
+     "text": "It eases dizziness with little risk to hearing"
+    },
+    {
+     "key": "C",
+     "text": "It works only on the outer ear"
+    },
+    {
+     "key": "D",
+     "text": "It removes the need for any other care such as diet"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Gentamicin injected into the middle ear helps control vertigo but raises the risk of hearing loss; corticosteroid injections often reduce dizziness with little to no risk of hearing loss.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "there is no cure for Meniere's disease"
+    },
+    {
+     "key": "C",
+     "rationale": "both are injected into the middle ear"
+    },
+    {
+     "key": "D",
+     "rationale": "other measures may still help"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.3",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0105",
+   "lesson_title": "Meniere's disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -386,6 +386,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0937",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Bandura's terms, what is it called when a child learns a behaviour by watching someone demonstrate it on a video?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shaping"
+    },
+    {
+     "key": "B",
+     "text": "Symbolic modeling"
+    },
+    {
+     "key": "C",
+     "text": "Classical conditioning"
+    },
+    {
+     "key": "D",
+     "text": "Conservation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Models do not have to be present: through symbolic modeling a child learns a behaviour by watching it demonstrated on video.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "shaping rewards steps closer to a goal"
+    },
+    {
+     "key": "C",
+     "rationale": "this pairs a stimulus with a response"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a Piaget thinking skill"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.40",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0172",
+   "lesson_title": "Bandura: learning by watching others",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0938",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bea, 5, needs a nebuliser treatment at the health centre and is frightened. The nurse has a short video of another child calmly using a nebuliser and then playing. How can the nurse best use Bandura's theory?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Show Bea the video before her treatment so she can watch another child cope"
+    },
+    {
+     "key": "B",
+     "text": "Promise Bea a reward only if she does not cry during the treatment"
+    },
+    {
+     "key": "C",
+     "text": "Give the treatment quickly without explaining, to get it over with"
+    },
+    {
+     "key": "D",
+     "text": "Tell Bea that big girls are never afraid of a simple treatment"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Bandura showed that people learn by observing others and the results of their actions, including models shown on screens.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a reward, not learning by watching"
+    },
+    {
+     "key": "C",
+     "rationale": "no learning or preparation takes place"
+    },
+    {
+     "key": "D",
+     "rationale": "shaming does not model coping"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.40",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0172",
+   "lesson_title": "Bandura: learning by watching others",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

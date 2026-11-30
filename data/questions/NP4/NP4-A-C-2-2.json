@@ -336,6 +336,286 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0766",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse encourage weight-bearing exercise such as walking for a client at risk of osteoporosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It mainly helps the client lose weight"
+    },
+    {
+     "key": "B",
+     "text": "It removes extra calcium from the blood"
+    },
+    {
+     "key": "C",
+     "text": "It helps keep the bones strong"
+    },
+    {
+     "key": "D",
+     "text": "It replaces the need for calcium and vitamin D"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clients at risk of osteoporosis are taught to eat calcium and vitamin D, do weight-bearing exercise and avoid smoking to keep bones strong; lack of weight-bearing exercise is a risk factor for fracture.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the bone benefit is the reason, not weight loss"
+    },
+    {
+     "key": "B",
+     "rationale": "exercise does not remove calcium from blood"
+    },
+    {
+     "key": "D",
+     "rationale": "diet and exercise work together"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Skills 2e, Open RN, 2023",
+     "page": "p.375",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1357",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0064",
+   "lesson_title": "Osteoporosis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0963",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is osteoporosis called a silent disease?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It causes severe pain from the start"
+    },
+    {
+     "key": "B",
+     "text": "It often causes no symptoms until a bone breaks"
+    },
+    {
+     "key": "C",
+     "text": "It affects only the bones of the ear"
+    },
+    {
+     "key": "D",
+     "text": "It can be heard on a stethoscope over the spine"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Osteoporosis usually progresses without noticeable symptoms early on, so people may not know they have it until a fracture occurs after a simple fall or daily activity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "early osteoporosis usually has no symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "it affects bones such as the hip, spine and wrist"
+    },
+    {
+     "key": "D",
+     "rationale": "it is found by bone density scans, not sound"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1396",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0064",
+   "lesson_title": "Osteoporosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0964",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Teresita, 78, comes to a health centre in Ilocos Sur. She has become shorter over the years and her upper back is now rounded. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Possible signs of osteoporosis with spinal fractures"
+    },
+    {
+     "key": "B",
+     "text": "Normal posture changes that need no follow-up"
+    },
+    {
+     "key": "C",
+     "text": "Signs of an overactive thyroid"
+    },
+    {
+     "key": "D",
+     "text": "Signs of a muscle strain from carrying water at home every day"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Manifestations of osteoporosis include decreased height, vertebral compression fractures, fractures from minor falls and kyphosis, a rounded upper back.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "height loss and a rounded back can come from spinal fractures"
+    },
+    {
+     "key": "C",
+     "rationale": "these are bone findings, not thyroid signs"
+    },
+    {
+     "key": "D",
+     "rationale": "a strain does not cause years of height loss"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1396",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0064",
+   "lesson_title": "Osteoporosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0965",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Santiago, 70, has osteoporosis. He smokes and drinks several bottles of beer every evening in Pampanga. What should the nurse teach about these habits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Beer helps the bones because it contains grain"
+    },
+    {
+     "key": "B",
+     "text": "Smoking has no effect on the bones"
+    },
+    {
+     "key": "C",
+     "text": "He may keep both habits if he takes calcium tablets every day"
+    },
+    {
+     "key": "D",
+     "text": "Stop smoking and avoid heavy drinking, as both weaken bone"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Lifestyle advice for osteoporosis includes weight-bearing and resistance exercise, a diet rich in calcium and vitamin D, stopping smoking and avoiding excessive alcohol, which weakens bones.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "excessive alcohol weakens bones"
+    },
+    {
+     "key": "B",
+     "rationale": "smoking is a risk factor for osteoporosis"
+    },
+    {
+     "key": "C",
+     "rationale": "supplements do not cancel the harm of these habits"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1399",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0064",
+   "lesson_title": "Osteoporosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0966",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Quiambao, 74, has osteoporosis and was taught about fall prevention at a clinic in Bulacan. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will walk in the dark at night so I do not wake anyone"
+    },
+    {
+     "key": "B",
+     "text": "I will use loose mats so the floor is not cold"
+    },
+    {
+     "key": "C",
+     "text": "I will clear the floor of clutter and add a light near my bed"
+    },
+    {
+     "key": "D",
+     "text": "I will stand on a chair to reach the high cabinets in my kitchen"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An expected outcome for clients with osteoporosis is to name changes to the home environment that prevent falls, since fractures follow minor falls.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "poor lighting raises fall risk"
+    },
+    {
+     "key": "B",
+     "rationale": "loose mats can cause falls"
+    },
+    {
+     "key": "D",
+     "rationale": "climbing on chairs risks a fall"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1398",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0064",
+   "lesson_title": "Osteoporosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -276,6 +276,391 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0888",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rodel, 30, has had a spinal cord injury in his upper chest for a year. He suddenly has a severe headache, flushing and sweating, and his blood pressure is high while his pulse is slow. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lay him flat with his legs raised"
+    },
+    {
+     "key": "B",
+     "text": "Raise his head and remove the trigger"
+    },
+    {
+     "key": "C",
+     "text": "Give a sleeping medicine and recheck in an hour"
+    },
+    {
+     "key": "D",
+     "text": "Restrict his fluids for the rest of the day"
+    }
+   ],
+   "answer": "B",
+   "rationale": "These signs fit autonomic dysreflexia, an emergency in injuries above T6 often set off by a full bladder or bowel; care removes the trigger, loosens tight clothing, empties the bladder or bowel and raises the head of the bed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat worsens the rise in pressure"
+    },
+    {
+     "key": "C",
+     "rationale": "delay is unsafe in this emergency"
+    },
+    {
+     "key": "D",
+     "rationale": "fluid restriction does not remove the trigger"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1258, p.1260",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0331",
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0909",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Injury to which part of the spinal cord can stop a person's breathing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The lower back, at the lumbar level"
+    },
+    {
+     "key": "B",
+     "text": "The tailbone area"
+    },
+    {
+     "key": "C",
+     "text": "The mid-chest, at T6"
+    },
+    {
+     "key": "D",
+     "text": "The upper neck, from C1 to C4"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Nerves from the upper neck, C1 to C4, move the diaphragm and expand the lungs, so an injury there can stop breathing; about a third of people with a cord injury need some help to breathe.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lumbar injuries affect the legs, not the diaphragm"
+    },
+    {
+     "key": "B",
+     "rationale": "the lowest cord does not control breathing"
+    },
+    {
+     "key": "C",
+     "rationale": "T6 matters for autonomic dysreflexia, not diaphragm control"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0331",
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0910",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a person with an incomplete spinal cord injury still have some feeling below the injury?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The cord can still carry some messages past the injury"
+    },
+    {
+     "key": "B",
+     "text": "The nerves below the injury grow back within days"
+    },
+    {
+     "key": "C",
+     "text": "Feeling below an injury comes from the skin alone"
+    },
+    {
+     "key": "D",
+     "text": "Incomplete injuries affect only the arms"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In an incomplete injury the spinal cord can still send some messages to and from the brain, so some feeling, function and muscle control remain below it; in a complete injury no messages pass.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "cord nerves do not regrow this way"
+    },
+    {
+     "key": "C",
+     "rationale": "feeling depends on signals reaching the brain"
+    },
+    {
+     "key": "D",
+     "rationale": "the level of injury decides which parts are affected"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1269",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0331",
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0911",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Rhea teaches the family of Joel, 22, who has a high spinal cord injury and is on a ventilator, about his biggest health risk. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Broken bones are the main danger in the months ahead"
+    },
+    {
+     "key": "B",
+     "text": "Pneumonia is rare once a ventilator is in use"
+    },
+    {
+     "key": "C",
+     "text": "Lung problems such as pneumonia cause most deaths"
+    },
+    {
+     "key": "D",
+     "text": "Skin care matters more than his breathing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Respiratory complications, usually pneumonia, are the leading cause of death after a spinal cord injury; people on a ventilator are at higher risk, and aspiration precautions help prevent it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fractures are not the leading cause of death"
+    },
+    {
+     "key": "B",
+     "rationale": "ventilated clients are at higher, not lower, risk"
+    },
+    {
+     "key": "D",
+     "rationale": "skin matters too, but breathing problems are the main threat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0331",
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0912",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Edwin, 35, has been in bed for two weeks after a spinal cord injury. His right calf is now swollen and warm. How should the nurse interpret this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal swelling expected in every bed-bound client"
+    },
+    {
+     "key": "B",
+     "text": "A possible clot from slowed blood flow"
+    },
+    {
+     "key": "C",
+     "text": "Spasticity from his rising muscle tone"
+    },
+    {
+     "key": "D",
+     "text": "A pressure injury forming on his heel"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Spinal cord injury changes circulation, and blood pooling in the large leg veins can form clots; anticoagulants and compression stockings lower the risk, so a swollen, warm calf is reported as a possible clot.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "one-sided warm swelling is not an expected finding"
+    },
+    {
+     "key": "C",
+     "rationale": "spasticity causes stiffness, not a warm swollen calf"
+    },
+    {
+     "key": "D",
+     "rationale": "a pressure injury affects skin over bone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1270",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0331",
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0913",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Ely's plan for Ramil, 41, who has tetraplegia, includes turning him every one to two hours. After two weeks, which finding best shows the plan is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His skin over bony areas stays intact"
+    },
+    {
+     "key": "B",
+     "text": "He sleeps through the night without waking"
+    },
+    {
+     "key": "C",
+     "text": "He no longer feels his legs"
+    },
+    {
+     "key": "D",
+     "text": "His family visits more often"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Pressure injuries form from steady pressure and poor blood flow, especially with paralysis; turning the client every one to two hours prevents them, so intact skin shows the plan is working.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "sleep is not the outcome of turning"
+    },
+    {
+     "key": "C",
+     "rationale": "loss of feeling comes from the injury itself"
+    },
+    {
+     "key": "D",
+     "rationale": "visits do not measure skin protection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1271",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0331",
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0914",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bong, 27, has paraplegia after a fall from scaffolding. He tells Nurse Lyn he feels hopeless about the changes to his life. She has listened and checked his safety. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him the feeling will pass on its own"
+    },
+    {
+     "key": "B",
+     "text": "Avoid the subject so he does not dwell on it"
+    },
+    {
+     "key": "C",
+     "text": "Wait until discharge before raising it"
+    },
+    {
+     "key": "D",
+     "text": "Link him with therapy and the rehabilitation team"
+    }
+   ],
+   "answer": "D",
+   "rationale": "People with spinal cord injury may develop depression from the changes in their lives; therapy and medicine help, and rehabilitation joins physical therapies with counselling for social and emotional support.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "his low mood may need treatment"
+    },
+    {
+     "key": "B",
+     "rationale": "avoiding the topic leaves the problem untreated"
+    },
+    {
+     "key": "C",
+     "rationale": "support should start while he is in care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1271",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0331",
+   "lesson_title": "Traumatic spinal cord injury: the emergency phase",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -1323,6 +1323,61 @@
    "version": 1
   },
   {
+   "id": "Q-NP1-0145",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Kat of Davao wants to start mental health services in her barangay. What does RA 11036 provide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mental health care in the big city hospitals alone"
+    },
+    {
+     "key": "B",
+     "text": "Services for people with violent behaviour"
+    },
+    {
+     "key": "C",
+     "text": "Care after a court order"
+    },
+    {
+     "key": "D",
+     "text": "Primary mental health services in basic health care"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Responsive primary mental health services are developed and integrated into the basic health services.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "services reach the community, not only hospitals"
+    },
+    {
+     "key": "B",
+     "rationale": "services are for all who need them"
+    },
+    {
+     "key": "C",
+     "rationale": "no court order is needed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.7",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0029",
+   "lesson_title": "Community mental health: promotion, early detection and referral",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP1-0146",
    "subject": "NP1",
    "tos_line": "NP1-A-III-A",
@@ -2638,6 +2693,61 @@
    ],
    "lesson_id": "NP1-0015",
    "lesson_title": "Child nutrition in the community: growth monitoring and feeding counselling",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP1-0250",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A father in Cebu asks whether mental health care is a right in the Philippines. What does RA 11036 say?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mental health care is a service for those who can pay privately"
+    },
+    {
+     "key": "B",
+     "text": "Care is given in prisons"
+    },
+    {
+     "key": "C",
+     "text": "There is no such right"
+    },
+    {
+     "key": "D",
+     "text": "Every Filipino has a right to mental health"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Mental Health Act affirms the basic right of all Filipinos to mental health.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the right is for all"
+    },
+    {
+     "key": "B",
+     "rationale": "care is not limited to prisons"
+    },
+    {
+     "key": "C",
+     "rationale": "the law states the right"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.1",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0029",
+   "lesson_title": "Community mental health: promotion, early detection and referral",
    "exam_set": "mock3",
    "picture": null,
    "version": 1
@@ -4868,6 +4978,76 @@
    "version": 2
   },
   {
+   "id": "Q-NP1-0331",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which Philippine law is the Responsible Parenthood and Reproductive Health Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Republic Act 11036"
+    },
+    {
+     "key": "B",
+     "text": "Republic Act 7432"
+    },
+    {
+     "key": "C",
+     "text": "Republic Act 10354"
+    },
+    {
+     "key": "D",
+     "text": "Republic Act 9173"
+    }
+   ],
+   "answer": "C",
+   "rationale": "RA 10354 is the Responsible Parenthood and Reproductive Health Act of 2012.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the Mental Health Act"
+    },
+    {
+     "key": "B",
+     "rationale": "a senior citizens law"
+    },
+    {
+     "key": "D",
+     "rationale": "the Philippine Nursing Act"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 9173, Philippine Nursing Act of 2002",
+     "page": "p.1",
+     "origin": "philippine"
+    },
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.1",
+     "origin": "philippine"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Older Persons, 3rd ed., DOH, 2025",
+     "page": "p.32",
+     "origin": "philippine"
+    },
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0023",
+   "lesson_title": "Reproductive health and family planning as a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
    "id": "Q-NP1-0332",
    "subject": "NP1",
    "tos_line": "NP1-A-III-A",
@@ -5868,6 +6048,176 @@
    ],
    "lesson_id": "NP1-0025",
    "lesson_title": "Older persons in the community: staying able and independent",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-0350",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Barangay Bagong Buhay has many poor senior citizens and funds for one project. Which plan best uses what the law and the DOH provide?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A blood pressure monitor for each senior"
+    },
+    {
+     "key": "B",
+     "text": "Free flu and pneumococcal days, priority lane"
+    },
+    {
+     "key": "C",
+     "text": "A yearly party for all senior citizens"
+    },
+    {
+     "key": "D",
+     "text": "Free transport to a private hospital"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Indigent seniors get free influenza and pneumococcal vaccines, and facilities keep a priority lane.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not a provision in the cited sources; BP is checked at visits"
+    },
+    {
+     "key": "C",
+     "rationale": "not a health service"
+    },
+    {
+     "key": "D",
+     "rationale": "bypasses primary care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DOH CHD Cordillera Program Briefer, DOH, 2020",
+     "page": "p.44",
+     "origin": "philippine"
+    },
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.49",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0027",
+   "lesson_title": "What the law gives senior citizens",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-0351",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which service does the DOH primary care package include for persons with disability?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Free surgery in a private hospital"
+    },
+    {
+     "key": "B",
+     "text": "A cash allowance from the health center"
+    },
+    {
+     "key": "C",
+     "text": "Outsourced community-based rehabilitation"
+    },
+    {
+     "key": "D",
+     "text": "Admission to a long-stay hospital"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The primary care package includes community-based rehabilitation and referral for formal assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "not in the package"
+    },
+    {
+     "key": "B",
+     "rationale": "not a health centre service in the cited sources"
+    },
+    {
+     "key": "D",
+     "rationale": "not in the package"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manual of Standards for Primary Care Facilities, DOH",
+     "page": "p.12",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0028",
+   "lesson_title": "Persons with disability: rights and community-based rehabilitation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 2
+  },
+  {
+   "id": "Q-NP1-0352",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse of Barangay Sta. Cruz supervises trained barangay health workers. Under the Mental Health Act's community approach, which task can she assign them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Promote wellbeing and refer people in need"
+    },
+    {
+     "key": "B",
+     "text": "Order involuntary treatment for a resident"
+    },
+    {
+     "key": "C",
+     "text": "Decide on medicines for a person with psychosis"
+    },
+    {
+     "key": "D",
+     "text": "Consent to treatment on a person's behalf"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The law has LGUs train BHWs and volunteers to promote mental health; referral links them to care.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "needs a mental health professional's order and review"
+    },
+    {
+     "key": "C",
+     "rationale": "a prescriber's decision"
+    },
+    {
+     "key": "D",
+     "rationale": "consent belongs to the person or their legal representative"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.8, p.6, p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0029",
+   "lesson_title": "Community mental health: promotion, early detection and referral",
    "exam_set": "none",
    "picture": null,
    "version": 2
@@ -16596,6 +16946,71 @@
    "version": 2
   },
   {
+   "id": "Q-NP1-1009",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which law is the Responsible Parenthood and Reproductive Health Act of 2012?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RA 11036"
+    },
+    {
+     "key": "B",
+     "text": "RA 9994"
+    },
+    {
+     "key": "C",
+     "text": "RA 10354"
+    },
+    {
+     "key": "D",
+     "text": "RA 7432"
+    }
+   ],
+   "answer": "C",
+   "rationale": "RA 10354 is the Responsible Parenthood and Reproductive Health Act of 2012.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "RA 11036 is the Mental Health Act"
+    },
+    {
+     "key": "B",
+     "rationale": "RA 9994 is the Expanded Senior Citizens Act"
+    },
+    {
+     "key": "D",
+     "rationale": "RA 7432 is the senior citizens benefits law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.1",
+     "origin": "philippine"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Older Persons, 3rd ed., DOH, 2025",
+     "page": "p.32",
+     "origin": "philippine"
+    },
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0023",
+   "lesson_title": "Reproductive health and family planning as a community program",
+   "exam_set": "none",
+   "picture": null,
+   "version": 3
+  },
+  {
    "id": "Q-NP1-1010",
    "subject": "NP1",
    "tos_line": "NP1-A-III-A",
@@ -17361,6 +17776,71 @@
    ],
    "lesson_id": "NP1-0031",
    "lesson_title": "Groups that are hard to reach: the urban poor, remote villages and indigenous peoples",
+   "exam_set": "none",
+   "picture": null,
+   "version": 3
+  },
+  {
+   "id": "Q-NP1-1024",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which law is the Mental Health Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "RA 10354"
+    },
+    {
+     "key": "B",
+     "text": "RA 9994"
+    },
+    {
+     "key": "C",
+     "text": "RA 7432"
+    },
+    {
+     "key": "D",
+     "text": "RA 11036"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Republic Act 11036 is the Philippine Mental Health Act.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the reproductive health law"
+    },
+    {
+     "key": "B",
+     "rationale": "the Expanded Senior Citizens Act"
+    },
+    {
+     "key": "C",
+     "rationale": "the senior citizens benefits law"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.1",
+     "origin": "philippine"
+    },
+    {
+     "name": "Omnibus Health Guidelines for Older Persons, 3rd ed., DOH, 2025",
+     "page": "p.32",
+     "origin": "philippine"
+    },
+    {
+     "name": "The Philippine Handbook: Family Planning, DOH, 2023",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0029",
+   "lesson_title": "Community mental health: promotion, early detection and referral",
    "exam_set": "none",
    "picture": null,
    "version": 3
@@ -19641,6 +20121,61 @@
    "version": 3
   },
   {
+   "id": "Q-NP1-1066",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A local official asks the nurse at the town health office where the Mental Health Act places primary mental health services. What should the nurse answer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "In basic services down to the barangay level"
+    },
+    {
+     "key": "B",
+     "text": "Only in mental hospitals and psychiatric wards"
+    },
+    {
+     "key": "C",
+     "text": "Only in provincial hospitals with psychiatrists"
+    },
+    {
+     "key": "D",
+     "text": "In private clinics paid by PhilHealth"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The Act places primary mental health services at city, municipal and barangay level.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the Act moves care into the community"
+    },
+    {
+     "key": "C",
+     "rationale": "the Act starts at the barangay"
+    },
+    {
+     "key": "D",
+     "rationale": "the Act names public basic services"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.7",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP1-0029",
+   "lesson_title": "Community mental health: promotion, early detection and referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 3
+  },
+  {
    "id": "Q-NP1-1067",
    "subject": "NP1",
    "tos_line": "NP1-A-III-A",
@@ -20876,6 +21411,66 @@
    "version": 3
   },
   {
+   "id": "Q-NP1-1089",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Barangay Maligaya can fund one action on mental wellbeing this year. Which plan fits the population level?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer each person with a problem to the city hospital"
+    },
+    {
+     "key": "B",
+     "text": "Train health workers in promotion and referral"
+    },
+    {
+     "key": "C",
+     "text": "Build a counselling room at the RHU"
+    },
+    {
+     "key": "D",
+     "text": "Pay for one patient's private therapy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Training workers reaches the whole barangay, as the Mental Health Act asks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "individual referrals miss the population"
+    },
+    {
+     "key": "C",
+     "rationale": "a room without trained workers reaches few"
+    },
+    {
+     "key": "D",
+     "rationale": "helps one person"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.8",
+     "origin": "philippine"
+    },
+    {
+     "name": "Population Health for Nurses, OpenStax, 2024",
+     "page": "p.477",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP1-0040",
+   "lesson_title": "Traps: individual care or group program? Choosing the population-level answer",
+   "exam_set": "none",
+   "picture": null,
+   "version": 3
+  },
+  {
    "id": "Q-NP1-1090",
    "subject": "NP1",
    "tos_line": "NP1-A-III-A",
@@ -21032,6 +21627,61 @@
      "name": "mhGAP Intervention Guide, Version 2.0, WHO, 2019",
      "page": "p.24",
      "origin": "who"
+    }
+   ],
+   "lesson_id": "NP1-0029",
+   "lesson_title": "Community mental health: promotion, early detection and referral",
+   "exam_set": "none",
+   "picture": null,
+   "version": 3
+  },
+  {
+   "id": "Q-NP1-1093",
+   "subject": "NP1",
+   "tos_line": "NP1-A-III-A",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The barangay council wants one mental health plan for the year. Which plan fits the Mental Health Act?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Refer every person with a problem to the city mental hospital"
+    },
+    {
+     "key": "B",
+     "text": "Wait for families to bring their relatives to the RHU"
+    },
+    {
+     "key": "C",
+     "text": "Train health workers, link to the RHU, post the 24/7 hotline"
+    },
+    {
+     "key": "D",
+     "text": "Hold a yearly lecture on mental illness at the hall"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The Act trains barangay workers in promotion, links services and keeps 24/7 hotlines.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "care starts in the community"
+    },
+    {
+     "key": "B",
+     "rationale": "case-finding must reach out"
+    },
+    {
+     "key": "D",
+     "rationale": "a talk is not a service"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.8, p.7",
+     "origin": "philippine"
     }
    ],
    "lesson_id": "NP1-0029",

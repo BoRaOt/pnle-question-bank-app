@@ -1856,6 +1856,171 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0740",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does safe water and good toilet sanitation help prevent hepatitis A in a community?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The virus spreads when stool contaminates food or water"
+    },
+    {
+     "key": "B",
+     "text": "The virus spreads through shared needles"
+    },
+    {
+     "key": "C",
+     "text": "The virus spreads through mosquito bites"
+    },
+    {
+     "key": "D",
+     "text": "The virus spreads only through blood transfusion"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Hepatitis A passes by the faecal-oral route and is common where sanitation is poor, so clean water, safe food and toilets break its spread.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "needles spread hepatitis B and C"
+    },
+    {
+     "key": "C",
+     "rationale": "mosquitoes do not carry hepatitis A"
+    },
+    {
+     "key": "D",
+     "rationale": "blood is a route for hepatitis B and C, not A"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0177",
+   "lesson_title": "What the liver does, and what fails when it is sick",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0741",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Kristine, 23, has just started work on a hospital ward in Cebu. She was never vaccinated against hepatitis B as a baby. What should the occupational health nurse advise her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Get only the hepatitis A vaccine for her work"
+    },
+    {
+     "key": "B",
+     "text": "Wait until she has a needle-stick injury"
+    },
+    {
+     "key": "C",
+     "text": "Avoid caring for any clients with jaundice"
+    },
+    {
+     "key": "D",
+     "text": "Get the hepatitis B vaccine before she handles blood"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Hepatitis B vaccine is given to newborns and should also be taken by people who missed it as infants and are at risk of blood exposure, such as health care workers.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "hepatitis A spreads through stool, not the blood she may handle"
+    },
+    {
+     "key": "B",
+     "rationale": "vaccination prevents infection before any exposure"
+    },
+    {
+     "key": "C",
+     "rationale": "avoiding clients does not protect her and is not possible"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1643, p.1638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0177",
+   "lesson_title": "What the liver does, and what fails when it is sick",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0742",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four adults with new jaundice are seen at a social hygiene clinic in Manila. Which client's history most points to hepatitis B or C rather than hepatitis A?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ms. Diaz, 24, who ate street food during a flood"
+    },
+    {
+     "key": "B",
+     "text": "Mr. Lim, 35, whose village has no safe water supply"
+    },
+    {
+     "key": "C",
+     "text": "Mr. Ramos, 30, who shared needles with friends"
+    },
+    {
+     "key": "D",
+     "text": "Mrs. Cruz, 40, whose child had hepatitis A last month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hepatitis B and C spread through infected blood and body fluids, such as shared needles, while hepatitis A spreads from stool to mouth through food and water.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "contaminated food points to hepatitis A"
+    },
+    {
+     "key": "B",
+     "rationale": "unsafe water points to hepatitis A"
+    },
+    {
+     "key": "D",
+     "rationale": "household contact with hepatitis A points to that virus"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0177",
+   "lesson_title": "What the liver does, and what fails when it is sick",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

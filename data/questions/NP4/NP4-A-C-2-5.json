@@ -851,6 +851,116 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0769",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dumalagan, 25, has a leg cast and uses underarm crutches. He says his arms tingle and his armpits ache after walking around the house. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His leg cast has become too tight on the leg"
+    },
+    {
+     "key": "B",
+     "text": "He is walking too little to build strength"
+    },
+    {
+     "key": "C",
+     "text": "These are expected effects of any kind of crutch use"
+    },
+    {
+     "key": "D",
+     "text": "He is resting his weight on the armpit pads"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Weight on axillary crutches should rest on the hand grips, not under the armpits, to prevent damage to the nerves there; tingling arms suggest he is leaning on the pads.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a tight leg cast affects the leg, not the arms"
+    },
+    {
+     "key": "B",
+     "rationale": "the problem is pressure from the pads, not too little walking"
+    },
+    {
+     "key": "C",
+     "rationale": "correct use puts weight on the hands, not the armpits"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Clinical Nursing Skills, OpenStax, 2024",
+     "page": "p.349",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0074",
+   "lesson_title": "Casts 2: living with a cast, and removal",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0974",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why may a fasciotomy be needed for compartment syndrome under a cast?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To set the broken bone in a better position"
+    },
+    {
+     "key": "B",
+     "text": "To remove an infection from the bone"
+    },
+    {
+     "key": "C",
+     "text": "To release the trapped pressure and restore blood flow"
+    },
+    {
+     "key": "D",
+     "text": "To make the cast fit more tightly"
+    }
+   ],
+   "answer": "C",
+   "rationale": "If removing a tight cast does not relieve compartment syndrome, an emergency fasciotomy cuts through the fascia to release the built-up pressure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a fasciotomy releases pressure; it does not set bone"
+    },
+    {
+     "key": "B",
+     "rationale": "it is done for pressure, not infection"
+    },
+    {
+     "key": "D",
+     "rationale": "a tight cast can cause the problem"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1362",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0073",
+   "lesson_title": "Casts 1: application and the first 48 hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }
