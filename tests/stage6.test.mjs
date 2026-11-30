@@ -8,7 +8,7 @@ import { buildTos, SUBJECTS } from '../app/js/engine/tos.js';
 import { createLoader } from '../app/js/engine/data.js';
 import { schedule, isDue, dueIds, noteMiss, LADDER, RETIRE_AFTER } from '../app/js/engine/review.js';
 import { recordAnswer, newProgress, migrateProgress, createStore, memoryStorage, markDone, isDone, toggleBookmark } from '../app/js/engine/store.js';
-import { smartScore, smartReviewIds, interleave, interleavedMix, mixWeights, MAX_RUN, CONFUSABLE_SETS, quickQuiz, buildOrder, newInOrder, mistakeIds } from '../app/js/engine/select.js';
+import { examSetCounts, EXAM_SETS, smartScore, smartReviewIds, interleave, interleavedMix, mixWeights, MAX_RUN, CONFUSABLE_SETS, quickQuiz, buildOrder, newInOrder, mistakeIds } from '../app/js/engine/select.js';
 import { RAPID_SECONDS, rapidTimeLeft, rapidOver, timeLimit, SECONDS_PER_ITEM, isQuick } from '../app/js/engine/session.js';
 import * as X from '../app/js/engine/exam.js';
 import { buildDayPlan, todayPlan, phaseOf, studyDays, isRest, streak, finalWeekSlot } from '../app/js/engine/plan.js';
@@ -230,17 +230,26 @@ test('timed part exam: TOS-weighted, or the official-style set only when exactly
   assert.equal(p25.ids.length, 25);
   assert.equal(p25.source, 'tos');
   assert.equal(p25.limit, 25 * 72);
-  // NP3 has exactly 100 mock1 questions: kept in data order, options not shuffled.
-  const off = await X.buildPart({ tos, loader, answers: {}, rng: makeRng(4), subject: 'NP3', size: 100, official: 'mock1' });
-  assert.equal(off.source, 'mock1');
-  assert.equal(off.ids.length, 100);
-  assert.ok(Object.values(off.order).every((o) => o === 'ABCD'));
-  // NP5 has 95 mock1 questions: falls back to TOS weights.
-  const fb = await X.buildPart({ tos, loader, answers: {}, rng: makeRng(4), subject: 'NP5', size: 100, official: 'mock1' });
-  assert.equal(fb.source, 'tos');
-  assert.equal(fb.ids.length, 100);
-  const lines = await loader.loadSubject('NP1');
-  assert.deepEqual(X.officialSets(lines, 100), ['diagnostic', 'mock1']);
+  // Every subject and every exam set, counted from the data: exactly 100 gives the set itself, kept in data
+  // order with options not shuffled; any other count falls back to TOS weights.
+  for (const subject of SUBJECTS) {
+    const lines = await loader.loadSubject(subject);
+    const counts = examSetCounts(lines);
+    assert.deepEqual(X.officialSets(lines, 100), EXAM_SETS.filter((s) => counts[s] === 100), subject);
+    for (const set of EXAM_SETS) {
+      const part = await X.buildPart({ tos, loader, answers: {}, rng: makeRng(4), subject, size: 100, official: set });
+      assert.equal(part.ids.length, 100, `${subject} ${set}`);
+      if (counts[set] === 100) {
+        assert.equal(part.source, set, `${subject} ${set}`);
+        assert.ok(Object.values(part.order).every((o) => o === 'ABCD'), `${subject} ${set}`);
+      } else {
+        assert.equal(part.source, 'tos', `${subject} ${set} has ${counts[set]}`);
+      }
+    }
+  }
+  // A set of 99 is not offered.
+  const ninetyNine = { L: Array.from({ length: 99 }, (_, i) => q(`N${i}`, { exam_set: 'mock1' })) };
+  assert.deepEqual(X.officialSets(ninetyNine, 100), []);
 });
 
 test('exam save and resume: plain data, the same questions, answers, place and time', async () => {

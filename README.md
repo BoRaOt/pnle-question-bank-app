@@ -10,6 +10,18 @@ practice questions.
   sources and licences is in [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md).
 - **Works offline** once opened, and can be installed on a phone like an app.
 
+<!-- counts: written by tools/readme-counts.mjs from PUBLISHED-FROM.json and data/questions/index.json -->
+This version: 6,671 questions, 764 flashcards and 43 diagrams, published on 2026-11-30.
+
+| Subject | Questions | Flashcards | Diagrams |
+|---|---|---|---|
+| NP1 | 2,767 | 764 | 39 |
+| NP2 | 987 | 0 | 1 |
+| NP3 | 957 | 0 | 2 |
+| NP4 | 991 | 0 | 1 |
+| NP5 | 969 | 0 | 0 |
+<!-- end of counts -->
+
 ## What is in it
 
 Five tabs at the bottom of the screen:
@@ -65,7 +77,8 @@ If Playwright and Chromium are on the machine, `node tests/smoke.mjs` also opens
 ## Update the questions
 
 The `data/` and `images/` folders, `docs/ATTRIBUTION.md`, `docs/NOT-OFFICIAL.md` and `PUBLISHED-FROM.json` come
-from the publish tool. To update the questions, replace them with a new export and change nothing else. The app
+from the publish tool. To update the questions, replace them with a new export, change nothing else in them, and run
+`node tools/readme-counts.mjs` to rewrite the counts at the top of this file (a test fails when they are out of date). The app
 sees the new `PUBLISHED-FROM.json`, refreshes its offline copy, and keeps every learner's progress.
 
 If you change the app's own files (`index.html`, `app/`, `sw.js`), raise `APP_VERSION` in both `sw.js` and
