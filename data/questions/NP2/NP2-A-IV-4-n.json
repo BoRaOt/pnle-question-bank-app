@@ -221,6 +221,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0947",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-n",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "On the preoperative checklist for a scheduled caesarean, which step is done by the whole team just before the procedure begins?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A time-out"
+    },
+    {
+     "key": "B",
+     "text": "Shaving the operative site"
+    },
+    {
+     "key": "C",
+     "text": "Starting the IV fluids"
+    },
+    {
+     "key": "D",
+     "text": "Applying the grounding pad"
+    }
+   ],
+   "answer": "A",
+   "rationale": "After the abdomen is prepped, the team takes a time-out before the procedure, then supports the woman and her partner.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is an earlier preparation step"
+    },
+    {
+     "key": "C",
+     "rationale": "this is done before regional anaesthesia"
+    },
+    {
+     "key": "D",
+     "rationale": "this is an earlier equipment step"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.862",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0358",
+   "lesson_title": "Operative birth 1: caesarean section",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0948",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-n",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four pregnant women with one earlier caesarean each ask about trying a vaginal birth next time. The nurse reviews their records. Which woman is the poorest candidate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A woman whose earlier caesarean used a classical incision"
+    },
+    {
+     "key": "B",
+     "text": "A woman at 38 weeks with one low transverse incision"
+    },
+    {
+     "key": "C",
+     "text": "A woman with a low transverse incision and no other problems"
+    },
+    {
+     "key": "D",
+     "text": "A woman whose only earlier caesarean was for a breech baby"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A previous classical or T-incision caesarean marks a poor VBAC candidate, while one previous low transverse incision is a good candidate.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is a good-candidate profile"
+    },
+    {
+     "key": "C",
+     "rationale": "a low transverse incision suits a trial"
+    },
+    {
+     "key": "D",
+     "rationale": "the reason for the caesarean is not a listed bar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.862",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0358",
+   "lesson_title": "Operative birth 1: caesarean section",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -276,6 +276,336 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0886",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Myrna, 49, is admitted with acute pancreatitis and is receiving IV fluids. Besides her vital signs and intake and output, which check should Nurse Ella plan first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her urine for ketones only once at discharge"
+    },
+    {
+     "key": "B",
+     "text": "Her hearing, as pancreatitis affects the ears"
+    },
+    {
+     "key": "C",
+     "text": "Her blood glucose, as the pancreas may be injured"
+    },
+    {
+     "key": "D",
+     "text": "Her reflexes, as the condition attacks the nerves"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Pancreatitis can injure the insulin-making beta cells and raise blood sugar, so blood glucose is monitored along with fluid resuscitation, pain relief, strict intake and output and checks of breathing and electrolytes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sugar needs checking during the illness, not just at the end"
+    },
+    {
+     "key": "B",
+     "rationale": "the ears are not involved"
+    },
+    {
+     "key": "D",
+     "rationale": "nerve damage is not a feature described"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829, p.830",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0318",
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0982",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In acute pancreatitis, which sign is bruising over the flank that points to bleeding behind the peritoneum?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Grey-Turner's sign"
+    },
+    {
+     "key": "B",
+     "text": "Cullen's sign"
+    },
+    {
+     "key": "C",
+     "text": "Fox's sign"
+    },
+    {
+     "key": "D",
+     "text": "Murphy's sign"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Grey-Turner's sign is flank bruising from bleeding behind the peritoneum; Cullen's sign is bruising around the navel, and Fox's sign is bruising over the inguinal ligament.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "Cullen's sign is around the navel"
+    },
+    {
+     "key": "C",
+     "rationale": "Fox's sign is over the inguinal ligament"
+    },
+    {
+     "key": "D",
+     "rationale": "Murphy's sign is not a bleeding sign"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0318",
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0983",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which blood test result is expected in pancreatitis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A low white cell count"
+    },
+    {
+     "key": "B",
+     "text": "A low blood glucose"
+    },
+    {
+     "key": "C",
+     "text": "A low triglyceride level"
+    },
+    {
+     "key": "D",
+     "text": "A raised lipase or amylase level"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Pancreatitis raises lipase or amylase; glucose may rise from beta-cell injury, the white count may rise with infection, and triglycerides are checked as a possible cause.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "infection raises, not lowers, the white count"
+    },
+    {
+     "key": "B",
+     "rationale": "glucose tends to rise"
+    },
+    {
+     "key": "C",
+     "rationale": "high triglycerides are a risk factor"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0318",
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0984",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rodel, 55, has chronic pancreatitis and is going home with pancreatic enzymes. Which teaching point about the enzymes is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They cure the inflammation in the pancreas"
+    },
+    {
+     "key": "B",
+     "text": "They are taken only when the pain is severe"
+    },
+    {
+     "key": "C",
+     "text": "They help his body absorb the food he eats"
+    },
+    {
+     "key": "D",
+     "text": "They replace the need for a healthy diet"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In chronic pancreatitis the goals are less pain and better absorption of nutrients; pancreatic enzymes are prescribed to aid absorption, with a high-protein, high-calorie diet planned with a dietitian.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they support digestion; they do not cure"
+    },
+    {
+     "key": "B",
+     "rationale": "they help with meals, not as pain relief"
+    },
+    {
+     "key": "D",
+     "rationale": "the diet is still part of care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.830",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0318",
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0985",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Gloria, 47, has acute pancreatitis. Her liver enzymes and bilirubin are also raised. How should the nurse interpret these results?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They rule out pancreatitis"
+    },
+    {
+     "key": "B",
+     "text": "They show her diabetes is uncontrolled"
+    },
+    {
+     "key": "C",
+     "text": "They are unrelated to her condition"
+    },
+    {
+     "key": "D",
+     "text": "Gallstones may be the cause of her pancreatitis"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Raised liver enzymes such as AST, ALT and total bilirubin may point to gallstones as the cause of pancreatitis; ultrasound can then detect the stones.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they help find the cause, not rule it out"
+    },
+    {
+     "key": "B",
+     "rationale": "these are liver tests, not sugar tests"
+    },
+    {
+     "key": "C",
+     "rationale": "they are linked to a common cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0318",
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0986",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-C-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse ask a person admitted with pancreatitis about alcohol use?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Alcohol is used to treat the pain"
+    },
+    {
+     "key": "B",
+     "text": "Alcohol use disorder is a common risk factor"
+    },
+    {
+     "key": "C",
+     "text": "Alcohol use rules out gallstones"
+    },
+    {
+     "key": "D",
+     "text": "The answer decides which ward he goes to"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Common risk factors for pancreatitis include alcohol use disorder, recent invasive procedures, a family history of high triglycerides, and gallstones.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "alcohol is not a treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "both causes can occur"
+    },
+    {
+     "key": "D",
+     "rationale": "the history guides care, not ward choice"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.829",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0318",
+   "lesson_title": "Severe acute pancreatitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

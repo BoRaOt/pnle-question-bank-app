@@ -451,6 +451,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0846",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Marites phones the barangay health station. Her 2-year-old son has just been found chewing some of his grandfather's tablets, and pieces are still in his mouth. What should the nurse tell her to do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give him a glass of salt water so that he vomits the tablets"
+    },
+    {
+     "key": "B",
+     "text": "Wait at home and watch him for a few hours before seeking help"
+    },
+    {
+     "key": "C",
+     "text": "Have him spit out what is left in his mouth, without making him vomit"
+    },
+    {
+     "key": "D",
+     "text": "Put a finger at the back of his throat to bring the tablets up"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For a poison taken by mouth, whatever has not been swallowed is spat out, vomiting is not induced, and the family calls for emergency poison advice.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vomiting should not be induced after a swallowed poison"
+    },
+    {
+     "key": "B",
+     "rationale": "a suspected poisoning needs emergency advice at once"
+    },
+    {
+     "key": "D",
+     "rationale": "this is another way of making him vomit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.2329, p.2328",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0103",
+   "lesson_title": "Poisoning in toddlers 1: prevention and first response",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
   }
  ]
 }

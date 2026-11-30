@@ -496,6 +496,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0859",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Remy, 81, develops delirium on the medical ward. Her daughter says she cannot see or hear well without her aids, which are still packed in her bag. Which action should the nurse take first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the room dim all day so she can rest"
+    },
+    {
+     "key": "B",
+     "text": "Help her put on her glasses and hearing aid"
+    },
+    {
+     "key": "C",
+     "text": "Keep her in bed so she does not wander"
+    },
+    {
+     "key": "D",
+     "text": "Limit family visits to lessen stimulation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Delirium care includes making sure the client wears her glasses and hearing aids, a quiet and well-lit room, clocks and calendars in view, family visits, undisturbed sleep and getting her out of bed when possible.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the room should be quiet and well lit"
+    },
+    {
+     "key": "C",
+     "rationale": "getting clients out of bed is advised"
+    },
+    {
+     "key": "D",
+     "rationale": "family members are invited to spend time with her"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.443",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0038",
+   "lesson_title": "Nursing care for confusion: safety, orientation, routine",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

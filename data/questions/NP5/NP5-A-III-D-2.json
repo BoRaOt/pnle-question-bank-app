@@ -276,6 +276,226 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0915",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the most common source of the emboli that cause embolic ischaemic stroke?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The leg veins"
+    },
+    {
+     "key": "B",
+     "text": "The lungs"
+    },
+    {
+     "key": "C",
+     "text": "The heart"
+    },
+    {
+     "key": "D",
+     "text": "The kidneys"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In embolic stroke a clot travels to the brain, most often from the heart; for example, small clots form in the atria in atrial fibrillation and break away into the brain's circulation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "leg-vein clots usually go to the lungs"
+    },
+    {
+     "key": "B",
+     "rationale": "the lungs are not the usual source"
+    },
+    {
+     "key": "D",
+     "rationale": "the kidneys are not the usual source"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1215",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0329",
+   "lesson_title": "Acute ischemic stroke: the first hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0916",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Tasing, 74, has trouble swallowing after an ischaemic stroke. Her swallow screen allows soft food, and her lunch tray has arrived. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave the tray so she can eat at her own pace"
+    },
+    {
+     "key": "B",
+     "text": "Sit her well upright and stay while she eats"
+    },
+    {
+     "key": "C",
+     "text": "Turn on the television to keep her relaxed"
+    },
+    {
+     "key": "D",
+     "text": "Lay her flat to rest before she eats"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Aspiration precautions after a stroke with dysphagia include raising the head of the bed well up, supervising meals, reducing distractions and working with speech therapy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "unsupervised meals raise the risk of choking"
+    },
+    {
+     "key": "C",
+     "rationale": "distraction raises the risk of aspiration"
+    },
+    {
+     "key": "D",
+     "rationale": "lying flat makes aspiration more likely"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1229",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0329",
+   "lesson_title": "Acute ischemic stroke: the first hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0917",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruben, 66, is on day three after an ischaemic stroke. His urine output has fallen and his serum sodium is now low. How should the nurse interpret these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They show his fluid intake is too low"
+    },
+    {
+     "key": "B",
+     "text": "They are normal in the days after a stroke"
+    },
+    {
+     "key": "C",
+     "text": "They may point to SIADH, a known stroke complication"
+    },
+    {
+     "key": "D",
+     "text": "They mean his kidneys have failed for good"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nursing care in acute stroke includes watching sodium and intake and output for signs of SIADH, in which water is held back so urine falls and sodium is diluted.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "low intake would not by itself dilute the sodium"
+    },
+    {
+     "key": "B",
+     "rationale": "these are changes to report, not normal findings"
+    },
+    {
+     "key": "D",
+     "rationale": "the findings do not prove lasting kidney failure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1229",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0329",
+   "lesson_title": "Acute ischemic stroke: the first hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0918",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-D-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Remy, 55, collapses at home after a sudden, severe headache she calls the worst of her life. In the emergency room, a stroke is suspected. How should the nurse interpret her headache?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It suggests bleeding into the brain rather than a clot"
+    },
+    {
+     "key": "B",
+     "text": "It is typical of a clot blocking a small artery"
+    },
+    {
+     "key": "C",
+     "text": "It shows a migraine, so a stroke is unlikely"
+    },
+    {
+     "key": "D",
+     "text": "It means the stroke has already resolved"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A sudden, severe headache, often called the worst ever felt, is the main symptom of a subarachnoid haemorrhage, usually from a ruptured aneurysm, so a bleeding stroke must be ruled out before any clot treatment.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "clot strokes do not usually begin this way"
+    },
+    {
+     "key": "C",
+     "rationale": "a migraine does not explain collapse"
+    },
+    {
+     "key": "D",
+     "rationale": "a headache does not show resolution"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1215",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0329",
+   "lesson_title": "Acute ischemic stroke: the first hours",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

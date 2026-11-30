@@ -2456,6 +2456,1656 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0725",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Lack of which vitamin causes pellagra, with skin rash, diarrhoea and confusion?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Thiamine (vitamin B1)"
+    },
+    {
+     "key": "B",
+     "text": "Vitamin C"
+    },
+    {
+     "key": "C",
+     "text": "Vitamin D"
+    },
+    {
+     "key": "D",
+     "text": "Niacin (vitamin B3)"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Pellagra is the deficiency disease of niacin, vitamin B3; its signs are a skin rash, diarrhoea and mental changes such as confusion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "thiamine lack causes beriberi and nerve damage, not pellagra"
+    },
+    {
+     "key": "B",
+     "rationale": "vitamin C lack causes scurvy with bleeding gums"
+    },
+    {
+     "key": "C",
+     "rationale": "vitamin D lack softens bones"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.97",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0120",
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0726",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Aurora, 78, lives in a home for the aged in Pampanga. She says her food has lost its taste and smell, and a small cut on her leg is slow to heal. After checking the wound, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Add extra salt to her meals to bring back the taste"
+    },
+    {
+     "key": "B",
+     "text": "Tell her these changes are normal with age and need no action"
+    },
+    {
+     "key": "C",
+     "text": "Report the findings so her zinc status can be checked"
+    },
+    {
+     "key": "D",
+     "text": "Cover the cut with a heating pad to speed healing"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Zinc is needed for wound healing, and a lack of zinc dulls taste and smell; together these findings in an older adult should be reported so her zinc can be checked.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "salt does not treat the cause and adds a heart and kidney risk"
+    },
+    {
+     "key": "B",
+     "rationale": "slow healing with loss of taste is a cue to look for a deficiency"
+    },
+    {
+     "key": "D",
+     "rationale": "heat does not fix a nutrient lack and can burn thin skin"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.104",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0120",
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0727",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Robles, 34, has iron deficiency and takes her iron tablet every morning with a bowl of whole-grain cereal and coffee. After two months her tiredness has not improved. Which factor most likely limits her iron absorption?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Taking the tablet in the morning instead of at night"
+    },
+    {
+     "key": "B",
+     "text": "Phytates in the whole-grain cereal taken with the tablet"
+    },
+    {
+     "key": "C",
+     "text": "Too much vitamin C in her breakfast"
+    },
+    {
+     "key": "D",
+     "text": "Not enough fat in her breakfast to carry the iron"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Phytates in whole grains bind iron, calcium, magnesium and zinc and lower their absorption, so taking iron with whole-grain cereal can explain why her iron level is not rising.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the time of day matters far less than what is eaten with it"
+    },
+    {
+     "key": "C",
+     "rationale": "vitamin C helps the body absorb iron; it does not block it"
+    },
+    {
+     "key": "D",
+     "rationale": "iron is a mineral, not a fat-soluble vitamin"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.65",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0120",
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0728",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ms. Abad, 29, a teacher in Iloilo, was started on iron tablets for low iron. The nurse taught her how to take them. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "I will take my iron tablet with a glass of orange juice"
+    },
+    {
+     "key": "B",
+     "text": "I will take my iron tablet with a cup of milk"
+    },
+    {
+     "key": "C",
+     "text": "I will take my iron tablet with my whole-grain bread"
+    },
+    {
+     "key": "D",
+     "text": "I will take my iron tablet only when I feel tired"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Iron is absorbed best in an acid setting, and vitamin C raises the absorption of non-heme iron, so taking the tablet with orange juice shows she understood.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "calcium-rich drinks do not help, and other minerals can compete with iron"
+    },
+    {
+     "key": "C",
+     "rationale": "phytates in whole grains block iron absorption"
+    },
+    {
+     "key": "D",
+     "rationale": "iron must be taken regularly to rebuild the body's stores"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.65, p.60",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0120",
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0785",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which group lists only fat-soluble vitamins?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vitamins B1, B2, B6 and B12"
+    },
+    {
+     "key": "B",
+     "text": "Vitamin C and folate"
+    },
+    {
+     "key": "C",
+     "text": "Vitamins A, C, D and niacin"
+    },
+    {
+     "key": "D",
+     "text": "Vitamins A, D, E and K"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Vitamins A, D, E and K are fat-soluble: they are absorbed with dietary fat and stored in fatty tissue and the liver, while all other vitamins dissolve in water.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the B vitamins dissolve in water"
+    },
+    {
+     "key": "B",
+     "rationale": "both are water-soluble"
+    },
+    {
+     "key": "C",
+     "rationale": "vitamin C and niacin are water-soluble"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0120",
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0786",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is an extra intake of a water-soluble vitamin less likely to build up in the body than an extra intake of vitamin A?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Water-soluble vitamins are never absorbed from food"
+    },
+    {
+     "key": "B",
+     "text": "Vitamin A is passed out in the stool each day"
+    },
+    {
+     "key": "C",
+     "text": "The extra amount of a water-soluble vitamin leaves in the urine"
+    },
+    {
+     "key": "D",
+     "text": "Water-soluble vitamins are stored only in muscle"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Vitamin A is kept in the liver and body fat, but any surplus of a water-soluble vitamin is passed out in urine, so it builds up less.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are absorbed; the excess is passed out"
+    },
+    {
+     "key": "B",
+     "rationale": "vitamin A is stored in the liver and fat"
+    },
+    {
+     "key": "D",
+     "rationale": "they are not stored in muscle"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.56",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0120",
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0787",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Gonzaga, 50, a busy vendor in Divisoria, often skips lunch and takes a B-complex tablet instead because she thinks it gives her energy. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The tablet fully replaces the energy of a meal"
+    },
+    {
+     "key": "B",
+     "text": "B vitamins help make energy only from food, so she still needs meals"
+    },
+    {
+     "key": "C",
+     "text": "She should double the tablet when she skips meals"
+    },
+    {
+     "key": "D",
+     "text": "One B vitamin can make up for a lack of another"
+    }
+   ],
+   "answer": "B",
+   "rationale": "B vitamins act as helpers in turning carbohydrate, fat and protein into energy, so a supplement taken instead of a meal gives them nothing to work on; vitamins from foods are preferred.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "B vitamins carry no energy without food to act on"
+    },
+    {
+     "key": "C",
+     "rationale": "more tablets do not supply energy"
+    },
+    {
+     "key": "D",
+     "rationale": "one B vitamin cannot cover for another"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.59",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0788",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a health centre in Quezon City reviews four adults. Which client is most likely to need a vitamin B12 supplement?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mr. Sison, 45, who had weight-loss surgery on his gut"
+    },
+    {
+     "key": "B",
+     "text": "Ms. Ocampo, 30, who eats fish and eggs daily"
+    },
+    {
+     "key": "C",
+     "text": "Mr. Pineda, 28, who drinks milk every day"
+    },
+    {
+     "key": "D",
+     "text": "Mrs. Robles, 40, who takes a daily vitamin C tablet"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Vitamin B12 supplements may be needed by vegetarians, older adults, people with pernicious anaemia and people who had gastrointestinal surgery such as weight-loss surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "fish and eggs supply vitamin B12"
+    },
+    {
+     "key": "C",
+     "rationale": "milk supplies vitamin B12"
+    },
+    {
+     "key": "D",
+     "rationale": "vitamin C does not affect B12 need"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0789",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacsamana, 52, a tricycle driver in Pasay, smokes a pack of cigarettes a day. He asks whether smoking changes what he should eat. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat fewer fruits to protect his stomach"
+    },
+    {
+     "key": "B",
+     "text": "Take extra vitamin A to protect his lungs"
+    },
+    {
+     "key": "C",
+     "text": "Smoking does not change any nutrient need"
+    },
+    {
+     "key": "D",
+     "text": "Eat more foods rich in vitamin C"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Smokers have lower blood levels of vitamin C because smoking raises free radicals, so they are advised to increase their vitamin C intake.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fruit is a main source of vitamin C that he needs more of"
+    },
+    {
+     "key": "B",
+     "rationale": "the listed added need for smokers is vitamin C"
+    },
+    {
+     "key": "C",
+     "rationale": "smoking lowers vitamin C levels"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.61",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0120",
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0790",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tolentino, 58, has taken a high-dose vitamin D supplement for months on her own. She now reports great thirst, passing urine often, belly cramps and back pain. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Expected effects of healthy strong bones"
+    },
+    {
+     "key": "B",
+     "text": "Signs of vitamin D deficiency"
+    },
+    {
+     "key": "C",
+     "text": "Possible vitamin D toxicity from the supplement"
+    },
+    {
+     "key": "D",
+     "text": "A urinary infection alone"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Chronic vitamin D toxicity can cause excessive thirst, frequent urination, abdominal cramping and back pain, so these signs in a client on high doses point to toxicity.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are signs of too much vitamin D, not a benefit"
+    },
+    {
+     "key": "B",
+     "rationale": "she is taking a high dose, and these are toxicity signs"
+    },
+    {
+     "key": "D",
+     "rationale": "the full set of signs fits vitamin D toxicity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.58",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0791",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Bautista, 60, has taken large vitamin A capsules for his eyesight for a year. He now has hair loss, dry lips and mouth, bone and joint pain and nosebleeds. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Add vitamin C to help the nosebleeds"
+    },
+    {
+     "key": "B",
+     "text": "Report the findings as possible vitamin A toxicity"
+    },
+    {
+     "key": "C",
+     "text": "Tell him these are signs of ageing"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to double the capsule for better eyes"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Chronic vitamin A toxicity can cause hair loss, dry mucous membranes, bone and joint pain and nosebleeds, so these findings in a client on large doses are reported.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more supplements do not treat toxicity"
+    },
+    {
+     "key": "C",
+     "rationale": "these findings match vitamin A toxicity"
+    },
+    {
+     "key": "D",
+     "rationale": "more vitamin A worsens toxicity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.58",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0792",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 71, takes an oral anticoagulant after a clot in her leg. Her friend gave her a high-dose vitamin K supplement for her bones. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell her to check with her provider before taking it"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to take it with her anticoagulant"
+    },
+    {
+     "key": "C",
+     "text": "Tell her vitamin K has no effect on clotting"
+    },
+    {
+     "key": "D",
+     "text": "Tell her to stop her anticoagulant tablets while she takes the vitamin"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Vitamin K is needed for blood clotting and too much of it inhibits the effects of oral anticoagulants, so a client on an anticoagulant checks with the provider before taking it.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "vitamin K can block the effect of her anticoagulant"
+    },
+    {
+     "key": "C",
+     "rationale": "vitamin K is needed for blood clotting"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping the anticoagulant risks a new clot"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.58, p.57",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0793",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which vitamin can the body make in the skin with the help of sunlight?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vitamin C"
+    },
+    {
+     "key": "B",
+     "text": "Vitamin B12"
+    },
+    {
+     "key": "C",
+     "text": "Vitamin K"
+    },
+    {
+     "key": "D",
+     "text": "Vitamin D"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Unlike most vitamins, vitamin D can be made in the skin from a cholesterol-based starting substance when ultraviolet light strikes it; fatty fish, egg yolks and fortified foods also supply it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vitamin C must come from food"
+    },
+    {
+     "key": "B",
+     "rationale": "vitamin B12 comes from animal foods"
+    },
+    {
+     "key": "C",
+     "rationale": "vitamin K comes from food and gut bacteria, not sunlight"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.57",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0120",
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0794",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse visits four older adults in a barangay in Rizal. Which person is most likely to need a vitamin D supplement?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lolo Jun, 66, who farms outdoors each day"
+    },
+    {
+     "key": "B",
+     "text": "Lola Nena, 70, who eats fatty fish and eggs often"
+    },
+    {
+     "key": "C",
+     "text": "Lola Remy, 84, who stays indoors and rarely goes out in the sun"
+    },
+    {
+     "key": "D",
+     "text": "Lolo Ben, 68, who walks to the market under the morning sun every day"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Older adults and people with reduced sunlight exposure are among those who may need vitamin D supplements, so a housebound older adult has the greatest need.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "daily sun lets the skin make vitamin D"
+    },
+    {
+     "key": "B",
+     "rationale": "these foods supply vitamin D"
+    },
+    {
+     "key": "D",
+     "rationale": "morning walks give sun exposure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0795",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Mariano, 49, is admitted to a medical ward in Tarlac. He has drunk heavily for many years and eats poorly. After the admission assessment, what should the nurse expect to be ordered?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A vitamin K injection only"
+    },
+    {
+     "key": "B",
+     "text": "A thiamine (vitamin B1) supplement"
+    },
+    {
+     "key": "C",
+     "text": "A high-dose vitamin A capsule"
+    },
+    {
+     "key": "D",
+     "text": "No vitamins until he stops drinking"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Chronic alcohol use is among the conditions that raise the need for thiamine, vitamin B1, so a supplement is expected for a client who drinks heavily and eats poorly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vitamin K is not the main added need with heavy drinking"
+    },
+    {
+     "key": "C",
+     "rationale": "vitamin A is not the listed need, and high doses can be toxic"
+    },
+    {
+     "key": "D",
+     "rationale": "his need for thiamine is present now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.61",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0120",
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0796",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is vitamin E described as an antioxidant?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It stops free radicals forming as fats break down"
+    },
+    {
+     "key": "B",
+     "text": "It helps the blood to clot after an injury to a vessel"
+    },
+    {
+     "key": "C",
+     "text": "It helps the gut absorb calcium"
+    },
+    {
+     "key": "D",
+     "text": "It adds more oxygen to the blood"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Vitamin E acts as an antioxidant: it stops free radicals from developing during fat oxidation and protects cells from damage.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "clotting is the role of vitamin K"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the role of vitamin D"
+    },
+    {
+     "key": "D",
+     "rationale": "an antioxidant does not add oxygen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.57",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0120",
+   "lesson_title": "Vitamin and mineral deficiency diseases",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0797",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Aquino, 62, was taught about her vitamin supplements at a clinic in Cavite. Which statement shows she understood the teaching about vitamins A and D?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Extra amounts of these vitamins leave in my urine"
+    },
+    {
+     "key": "B",
+     "text": "I can take as many as I like because they are natural"
+    },
+    {
+     "key": "C",
+     "text": "They work best if I take them on days when I skip meals with fat"
+    },
+    {
+     "key": "D",
+     "text": "These vitamins are stored in my body, so I will not take more than advised"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Fat-soluble vitamins such as A and D are stored in tissue, so higher amounts can build up and cause toxicity; keeping to the advised amount shows understanding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vitamins A and D are stored, not passed out"
+    },
+    {
+     "key": "B",
+     "rationale": "high amounts can cause toxicity"
+    },
+    {
+     "key": "C",
+     "rationale": "they are absorbed together with fat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.57",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0798",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Delos Reyes, 35, follows a strict vegan diet and lives in Makati. He asks the nurse whether his diet puts him at risk of any vitamin shortage. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A vegan diet supplies every vitamin he needs"
+    },
+    {
+     "key": "B",
+     "text": "He should take extra vitamin C only"
+    },
+    {
+     "key": "C",
+     "text": "Discuss vitamin B12 with his provider"
+    },
+    {
+     "key": "D",
+     "text": "He should add more iodized salt to his meals"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Vegetarians and vegans are among the groups that may need more vitamin B12, so the nurse advises him to discuss it with his provider.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "plant foods do not supply vitamin B12"
+    },
+    {
+     "key": "B",
+     "rationale": "vitamin C is plentiful in plant foods"
+    },
+    {
+     "key": "D",
+     "rationale": "salt is not a vitamin source"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.62",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0799",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does eating far more protein than the body needs not build bigger muscles?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Extra protein is stored in muscles until exercise uses it"
+    },
+    {
+     "key": "B",
+     "text": "Extra protein is not stored but is used for energy or fat"
+    },
+    {
+     "key": "C",
+     "text": "Extra protein is lost unchanged in the stool every day"
+    },
+    {
+     "key": "D",
+     "text": "Extra protein turns into vitamins"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Protein is not stockpiled: unneeded protein loses its nitrogen, which is passed in urine, and the rest is turned into glucose or fat for energy, so extra protein can add weight rather than muscle.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "protein is not stockpiled in the body"
+    },
+    {
+     "key": "C",
+     "rationale": "the extra is broken down, and its nitrogen leaves in urine"
+    },
+    {
+     "key": "D",
+     "rationale": "protein is not turned into vitamins"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0332",
+   "lesson_title": "Therapeutic diets: high-protein, low-sodium and other changes to the meal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0800",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which foods supply complete proteins that contain all the essential amino acids?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Meat, fish, poultry and eggs"
+    },
+    {
+     "key": "B",
+     "text": "Rice, corn and bread"
+    },
+    {
+     "key": "C",
+     "text": "Fruits and leafy vegetables"
+    },
+    {
+     "key": "D",
+     "text": "Cooking oil, butter and margarine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Animal foods such as meat, fish, poultry and eggs give complete protein, meaning every essential amino acid the body cannot make is present.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "grains alone lack some essential amino acids"
+    },
+    {
+     "key": "C",
+     "rationale": "these are low in protein"
+    },
+    {
+     "key": "D",
+     "rationale": "these are fats, not protein sources, and lack amino acids"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.48",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0332",
+   "lesson_title": "Therapeutic diets: high-protein, low-sodium and other changes to the meal",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0801",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Rodel, 70, has had a poor appetite for a week and is seen at a health centre in Nueva Ecija. He says he drinks little water because he does not feel thirsty. After asking about his intake, what should the nurse check next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His height, to work out his body mass index again"
+    },
+    {
+     "key": "B",
+     "text": "His hearing, before talking about fluids with him"
+    },
+    {
+     "key": "C",
+     "text": "His grip strength"
+    },
+    {
+     "key": "D",
+     "text": "His skin tenting and the colour of his urine"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Skin that tents when pinched and urine colour are quick bedside checks of fluid status; darker urine means he needs more to drink.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "height does not show hydration"
+    },
+    {
+     "key": "B",
+     "rationale": "hearing does not show hydration"
+    },
+    {
+     "key": "C",
+     "rationale": "grip strength does not show his fluid status"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.51",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0116",
+   "lesson_title": "Assessing nutritional status in a sick adult",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0802",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Arcega, 45, a fish vendor in Navotas, works long hours in the heat. She tells the nurse her urine has been dark yellow for several days. How should the nurse read this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She is drinking too much water"
+    },
+    {
+     "key": "B",
+     "text": "Her diet is too high in vitamin C"
+    },
+    {
+     "key": "C",
+     "text": "She is likely not drinking enough fluid"
+    },
+    {
+     "key": "D",
+     "text": "It is a normal finding that needs no change in her habits"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Urine colour is used to judge hydration: very pale urine suggests overhydration and darker urine suggests underhydration, so dark urine shows she needs more fluid.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "very pale urine, not dark, suggests too much water"
+    },
+    {
+     "key": "B",
+     "rationale": "dark urine points to fluid need here"
+    },
+    {
+     "key": "D",
+     "rationale": "dark urine shows a need for more fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.51, p.50",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0116",
+   "lesson_title": "Assessing nutritional status in a sick adult",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0803",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Merly cooks for her family in Laguna and boils vegetables for a long time in a big pot of water. She asks how to keep more vitamins in them. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Boil them longer so they are softer and easier to digest"
+    },
+    {
+     "key": "B",
+     "text": "Steam or stir-fry them for a shorter time"
+    },
+    {
+     "key": "C",
+     "text": "Soak them in water overnight before cooking"
+    },
+    {
+     "key": "D",
+     "text": "Add baking soda to the water"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Stir-frying, microwaving and steaming use little water and a short cooking time, so they lose fewer water-soluble vitamins than long boiling.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "longer cooking in water loses more water-soluble vitamins"
+    },
+    {
+     "key": "C",
+     "rationale": "soaking draws water-soluble vitamins out"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not a method the source gives for keeping vitamins"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.64",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0804",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught Mrs. Arcega, 45, how to judge whether she drinks enough while working in the heat. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "If my urine turns dark, I need to drink more"
+    },
+    {
+     "key": "B",
+     "text": "If my urine turns dark, I am drinking enough"
+    },
+    {
+     "key": "C",
+     "text": "I only need to drink when I feel faint"
+    },
+    {
+     "key": "D",
+     "text": "Sweet sodas are the best way to stay hydrated at work"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Dark urine signals a need for more fluid, and plain water is the best choice, so linking darker urine with drinking more shows she understood.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dark urine shows a need for more fluid"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting until faint is too late; thirst and urine guide intake"
+    },
+    {
+     "key": "D",
+     "rationale": "plain water is best"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.51, p.50",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0116",
+   "lesson_title": "Assessing nutritional status in a sick adult",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0805",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother at a health centre in Iloilo says her 8-year-old son plays outside for an hour each afternoon and she buys him a sports drink every day. He is well and not vomiting. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He needs a sports drink after any play"
+    },
+    {
+     "key": "B",
+     "text": "He should drink soda instead for energy"
+    },
+    {
+     "key": "C",
+     "text": "He should avoid fluids during play to prevent cramps"
+    },
+    {
+     "key": "D",
+     "text": "Water is enough for him on most days"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Plain water is best for hydration; sports drinks may help adults after intense exercise but are not usually needed for children unless they have nausea and vomiting and need electrolyte replacement.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "children rarely need these unless they are vomiting"
+    },
+    {
+     "key": "B",
+     "rationale": "sodas add sugar and are not the best fluid"
+    },
+    {
+     "key": "C",
+     "rationale": "children need fluid during activity in the heat"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.51",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0806",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse at a barangay health station in Bohol plans a cooking class for mothers whose families eat few vegetables. Which plan best helps families get more vitamins from their meals?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give out vitamin tablets so vegetables are not needed"
+    },
+    {
+     "key": "B",
+     "text": "Teach long boiling of vegetables to make them soft for children"
+    },
+    {
+     "key": "C",
+     "text": "Show how to add vegetables to daily dishes and steam or stir-fry them briefly"
+    },
+    {
+     "key": "D",
+     "text": "Advise fried snacks to make meals more filling"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Vitamins are best obtained from foods, and steaming or stir-frying vegetables for a short time keeps more water-soluble vitamins, so a class that adds vegetables and teaches these methods is best.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "food sources of vitamins are preferred over tablets"
+    },
+    {
+     "key": "B",
+     "rationale": "long boiling in water loses water-soluble vitamins from the food"
+    },
+    {
+     "key": "D",
+     "rationale": "fried snacks do not add vitamins"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nutrition for Nurses, OpenStax, 2024",
+     "page": "p.64, p.59",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0124",
+   "lesson_title": "Helping people eat: appetite, assistance and supplements",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0983",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Yap, 76, receives feedings through a nasogastric tube on a ward in Cebu. The nurse finds the tube clogged. After checking the tube's position, what should the nurse try first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Push a wire through the tube to clear it"
+    },
+    {
+     "key": "B",
+     "text": "Flush the tube with water"
+    },
+    {
+     "key": "C",
+     "text": "Flush the tube with a cola drink"
+    },
+    {
+     "key": "D",
+     "text": "Pull the tube out and replace it at once without trying to clear it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Water is the best first choice to clear a clogged feeding tube; if water fails, an enzyme solution, a declogging kit or a mechanical device is used next.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "mechanical devices are a second-line option"
+    },
+    {
+     "key": "C",
+     "rationale": "water is the best first choice"
+    },
+    {
+     "key": "D",
+     "rationale": "unclogging is tried first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.799",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0125",
+   "lesson_title": "Tube feeding in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0984",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Tan's son will give her medicines through her feeding tube at home in Marikina. What should the nurse teach him to prevent the tube from clogging?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Flush the tube before and after each medicine"
+    },
+    {
+     "key": "B",
+     "text": "Mix all the medicines into the formula bag"
+    },
+    {
+     "key": "C",
+     "text": "Flush the tube once a week"
+    },
+    {
+     "key": "D",
+     "text": "Use the thickest liquid medicines he can find at the pharmacy"
+    }
+   ],
+   "answer": "A",
+   "rationale": "To prevent clogging, feeding tubes are flushed at least once a shift, before and after intermittent feedings and before and after each medicine.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "medicines are given separately with flushes"
+    },
+    {
+     "key": "C",
+     "rationale": "flushes are needed at least once a shift and with each medicine"
+    },
+    {
+     "key": "D",
+     "rationale": "thick medicines can clog the tube"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.799",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0125",
+   "lesson_title": "Tube feeding in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0985",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are checks of gastric residual volume kept to a minimum in a client on tube feeding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They always cause the tube to fall out"
+    },
+    {
+     "key": "B",
+     "text": "They give the client too much fluid"
+    },
+    {
+     "key": "C",
+     "text": "They are no longer used in any care setting today"
+    },
+    {
+     "key": "D",
+     "text": "Drawn-back stomach acid can clump formula in the tube"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Checking gastric residual volume draws acidic stomach contents into the tube, which can make protein in the formula precipitate and clog it, so these checks are limited.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the concern is clogging, not falling out"
+    },
+    {
+     "key": "B",
+     "rationale": "checking residual does not add fluid"
+    },
+    {
+     "key": "C",
+     "rationale": "they are limited, not banned"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.799",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0125",
+   "lesson_title": "Tube feeding in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0986",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 69, on continuous tube feeding, is restless at night on a ward in Davao, and a sedative is ordered as needed. Which safety point should guide the nurse?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give the sedative every night so he sleeps through the feeding"
+    },
+    {
+     "key": "B",
+     "text": "Lower the head of the bed flat after giving it"
+    },
+    {
+     "key": "C",
+     "text": "Use the sedative as sparingly as possible to lower aspiration risk"
+    },
+    {
+     "key": "D",
+     "text": "Stop checking the tube's position at night"
+    }
+   ],
+   "answer": "C",
+   "rationale": "To reduce aspiration risk during tube feeding, sedatives are used as sparingly as possible, the head of the bed is kept raised and tube position is checked regularly.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sedatives are used sparingly in tube feeding"
+    },
+    {
+     "key": "B",
+     "rationale": "the head is kept at 30 to 45 degrees"
+    },
+    {
+     "key": "D",
+     "rationale": "placement checks continue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.799",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0125",
+   "lesson_title": "Tube feeding in practice",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -1,0 +1,171 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-F-3-6",
+ "questions": [
+  {
+   "id": "Q-NP5-0896",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A farm worker in Nueva Ecija is struck by lightning and lies still in the field. His coworkers will not touch him because they fear an electric shock. How should the nurse who arrives interpret their fear?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is correct; he must not be touched for an hour"
+    },
+    {
+     "key": "B",
+     "text": "It is correct until he is dried with a towel"
+    },
+    {
+     "key": "C",
+     "text": "It is unfounded; he carries no charge and can be handled"
+    },
+    {
+     "key": "D",
+     "text": "It is correct unless rubber gloves are worn"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A US public health agency (CDC) states that lightning victims hold no electrical charge and are safe to touch, so help, first aid and resuscitation should start at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no waiting period is needed"
+    },
+    {
+     "key": "B",
+     "rationale": "drying is not needed before touching him"
+    },
+    {
+     "key": "D",
+     "rationale": "no gloves are needed against a charge"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CDC Lightning Pages: Safety Guidelines and First Aid…, 2026",
+     "page": "p.3",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0380",
+   "lesson_title": "Lightning injury",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0997",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-6",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lito teaches rice farmers in Pampanga about lightning safety. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stand under the tallest tree in the field"
+    },
+    {
+     "key": "B",
+     "text": "Keep working until the storm is overhead"
+    },
+    {
+     "key": "C",
+     "text": "Shelter in a building or hard-top vehicle"
+    },
+    {
+     "key": "D",
+     "text": "Hold a metal tool high to stay safe"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A US public health agency (CDC) advises outdoor workers to seek safety in a building or a hard-top vehicle with the windows closed as soon as thunder is heard, and to avoid tall objects and metal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tall objects such as trees attract strikes"
+    },
+    {
+     "key": "B",
+     "rationale": "if thunder is heard, lightning is already close"
+    },
+    {
+     "key": "D",
+     "rationale": "metal conducts electricity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CDC Lightning Pages: Safety Guidelines and First Aid…, 2026",
+     "page": "p.3",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0380",
+   "lesson_title": "Lightning injury",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0998",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-6",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A storm catches a road crew in Bukidnon in the open. Nurse Mia hears four plans from the workers. Which plan is NOT safe?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Getting into the hard-top truck with the windows up"
+    },
+    {
+     "key": "B",
+     "text": "Moving away from metal scaffolding"
+    },
+    {
+     "key": "C",
+     "text": "Staying clear of water and pipes"
+    },
+    {
+     "key": "D",
+     "text": "Sheltering under a tall utility pole"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Workers should avoid tall objects such as poles, trees and ladders, keep away from materials that conduct electricity such as metal and water, and shelter in a building or hard-top vehicle.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a hard-top vehicle is a safe shelter"
+    },
+    {
+     "key": "B",
+     "rationale": "avoiding metal is advised"
+    },
+    {
+     "key": "C",
+     "rationale": "avoiding water and pipes is advised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CDC Lightning Pages: Safety Guidelines and First Aid…, 2026",
+     "page": "p.3",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0380",
+   "lesson_title": "Lightning injury",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

@@ -25,6 +25,7 @@ A link is given only where the source has a public official page (government or 
 - **The Philippine Handbook: Family Planning, DOH, 2023**. publisher not listed. edition not listed. Licence: licence not stated.
 - **Guidelines of WASH FIT, Philippines, DOH, 2021**. publisher not listed. edition not listed. Licence: DOH copyright 2021, non-commercial reuse; also a "CC BY-NC-SA 3.0 IGO" line.
 - **Intrapartum and Immediate Postpartum Care Guidelines, DOH and POGS, 2012**. publisher not listed. edition not listed. Licence: licence not stated.
+- **Philippines: WHO Special Initiative for Mental Health…, 2020**. WHO. January 2020. Licence: licence not stated.
 - **National Nursing Core Competency Standards, PRC, 2012**. PRC Professional Regulatory Board of Nursing. 2012. Licence: licence not stated. Official page: https://www.prc.gov.ph/uploaded/documents/Nursing%20Core%20Competency%20Standards%202012.pdf
 - **PhilHealth Circular No. 20, s. 2013 (PhilPEN)**. PhilHealth. 2013. Licence: licence not stated. Official page: https://www.philhealth.gov.ph/circulars/2013/circ20_2013.pdf
 - **DOH AO 2012-0029, PhilPEN Guidelines, 2012**. Department of Health. 4 December 2012. Licence: Government issuance (no copyright, RA 8293 sec. 176).
@@ -172,6 +173,8 @@ A link is given only where the source has a public official page (government or 
 - **Principles of Community Engagement, 2nd ed., CTSA Consortium, 2011**. CTSA Consortium, NIH, CDC and ATSDR. 2nd ed., June 2011. Licence: US federal work, public domain.
 - **Surviving Sepsis Campaign Guidelines, SCCM and ESICM, 2021**. SCCM and ESICM. 2021. Licence: SCCM/ESICM copyright; PMC open-access subset terms.
 - **ERC Guidelines 2025: Layperson Book, European Resuscitation Council**. European Resuscitation Council. 2025. Licence: © ERC 2025, all rights reserved (free download).
+- **CDC Yellow Book 2026: Scuba Diving: Decompression Illness…**. US CDC. 2026 edition web page. Licence: US federal work, public domain. Official page: https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html
+- **CDC Lightning Pages: Safety Guidelines and First Aid…, 2026**. US CDC. Web pages, printed 14 Nov 2026. Licence: US federal work, public domain. Official page: https://www.cdc.gov/lightning/safety/index.html
 - **SDG Goal 3 targets and indicators, United Nations**. United Nations, Department of Economic and Social Affairs. Web page as served 20 Nov 2026. Licence: licence not stated.
 - **UN Demographic Yearbook 2001, technical notes, table 11**. United Nations Statistics Division. 2001 edition. Licence: UN publication; cite and paraphrase.
 - **UNCTAD Handbook of Statistics 2022, age structure fact sheet**. United Nations Conference on Trade and Development. 2022. Licence: UN publication; cite and paraphrase.

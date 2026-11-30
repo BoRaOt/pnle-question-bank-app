@@ -166,6 +166,391 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0827",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Reyes, 32, has multiple sclerosis. She tells the nurse she plans to spend her afternoons soaking in a hot spring to relax. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Avoid very hot water, which can bring on symptoms"
+    },
+    {
+     "key": "B",
+     "text": "Go in the afternoon, when her energy is usually best"
+    },
+    {
+     "key": "C",
+     "text": "Exercise hard in the water to build her strength"
+    },
+    {
+     "key": "D",
+     "text": "Stop her MS medicines while she is on holiday"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Fatigue, stress and temperature extremes can trigger MS symptoms, so very hot baths and springs are avoided.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "MS fatigue is often worse in the afternoon"
+    },
+    {
+     "key": "C",
+     "rationale": "overtiring is a trigger of MS symptoms"
+    },
+    {
+     "key": "D",
+     "rationale": "medicines are not stopped without her provider"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1236",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0217",
+   "lesson_title": "Multiple sclerosis as an immune disease",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0828",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lim, 40, has multiple sclerosis. He tells the nurse that after lunch he is often too tired to finish his errands and household tasks. What should the nurse suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do all the errands in one long trip after lunch"
+    },
+    {
+     "key": "B",
+     "text": "Plan the errands and heavier tasks for the morning"
+    },
+    {
+     "key": "C",
+     "text": "Take a hot bath before going out to relax his muscles"
+    },
+    {
+     "key": "D",
+     "text": "Stop doing household tasks to save his energy"
+    }
+   ],
+   "answer": "B",
+   "rationale": "MS fatigue is often worse in the afternoon, so heavier activities are planned for the morning.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "afternoon is when MS fatigue is often worst"
+    },
+    {
+     "key": "C",
+     "rationale": "heat can bring on MS symptoms"
+    },
+    {
+     "key": "D",
+     "rationale": "staying active within limits is better than stopping"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1238",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0217",
+   "lesson_title": "Multiple sclerosis as an immune disease",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0877",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a common early sign of multiple sclerosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Loss of vision in one eye"
+    },
+    {
+     "key": "B",
+     "text": "A tremor of the hands at rest"
+    },
+    {
+     "key": "C",
+     "text": "Painless swelling of the neck nodes"
+    },
+    {
+     "key": "D",
+     "text": "A butterfly-shaped rash on the face"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Common first symptoms of MS are visual: loss of vision in one eye, blurred vision, double vision, nystagmus and sometimes patchy blindness.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a resting tremor is typical of Parkinson's disease"
+    },
+    {
+     "key": "C",
+     "rationale": "swollen nodes are not an MS sign"
+    },
+    {
+     "key": "D",
+     "rationale": "a face rash points to lupus"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1236",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0217",
+   "lesson_title": "Multiple sclerosis as an immune disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0878",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Javier, 37, has multiple sclerosis and now sees double when he reads. He wants to keep working at his desk job. What should the nurse arrange?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Teach him to read with one eye closed by squinting"
+    },
+    {
+     "key": "B",
+     "text": "Occupational therapy, which may use an eye patch"
+    },
+    {
+     "key": "C",
+     "text": "Tell him he must stop his MS medicines at once"
+    },
+    {
+     "key": "D",
+     "text": "Advise him to give up reading and desk work"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Occupational therapy helps clients with MS who have visual deficits through scanning techniques, changes to the environment and an eye patch if diplopia is present.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "squinting is tiring and is not the therapy approach"
+    },
+    {
+     "key": "C",
+     "rationale": "double vision is not a reason to stop medicines on his own"
+    },
+    {
+     "key": "D",
+     "rationale": "therapy aims to keep him working"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1242",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0217",
+   "lesson_title": "Multiple sclerosis as an immune disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0879",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Rosales, 29, has heat-sensitive multiple sclerosis. She says her weakness gets worse after she exercises on hot afternoons. What should the nurse suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stopping all forms of exercise for good"
+    },
+    {
+     "key": "B",
+     "text": "Exercising harder so her body gets used to heat"
+    },
+    {
+     "key": "C",
+     "text": "A hot shower right after exercise to relax"
+    },
+    {
+     "key": "D",
+     "text": "A cooling vest and exercise at a cooler time"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In heat-sensitive MS a rise in body temperature from fever, warm surroundings or vigorous exercise can bring a temporary increase in symptoms; cooling vests can help.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "daily exercise is encouraged in MS"
+    },
+    {
+     "key": "B",
+     "rationale": "a rise in body temperature worsens symptoms"
+    },
+    {
+     "key": "C",
+     "rationale": "a warm environment worsens heat-sensitive MS"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1243",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0217",
+   "lesson_title": "Multiple sclerosis as an immune disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0880",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a client taking immune-modifying medicines for multiple sclerosis need to watch for infection?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The medicines cure MS, so the immune system stops working"
+    },
+    {
+     "key": "B",
+     "text": "The medicines make the nerve coverings attract bacteria"
+    },
+    {
+     "key": "C",
+     "text": "The medicines can raise the risk of secondary infections"
+    },
+    {
+     "key": "D",
+     "text": "The medicines lower body temperature so fever is hidden"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Most MS medicines are immunomodulators or anti-inflammatory drugs; both affect the immune system and increase the risk of secondary infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "there is no cure for MS; the medicines change immune activity"
+    },
+    {
+     "key": "B",
+     "rationale": "the risk is a weaker immune response, not the nerves"
+    },
+    {
+     "key": "D",
+     "rationale": "the medicines do not hide a fever"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1241",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0217",
+   "lesson_title": "Multiple sclerosis as an immune disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0881",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Agustin, 46, has multiple sclerosis with poor coordination when walking. She is going home after a relapse. What should the nurse teach about her home?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep a heating pad on her legs at night"
+    },
+    {
+     "key": "B",
+     "text": "Keep the room dim so she can rest her eyes"
+    },
+    {
+     "key": "C",
+     "text": "Remove loose rugs and clutter from the floors"
+    },
+    {
+     "key": "D",
+     "text": "Stay in bed until the next clinic visit"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nursing care in MS includes fall precautions at home, such as removing rugs and clutter, and checking the heat of bath water and heating pads.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "numb legs may not feel a burn, so heat is checked"
+    },
+    {
+     "key": "B",
+     "rationale": "dim light raises the risk of a fall"
+    },
+    {
+     "key": "D",
+     "rationale": "staying active keeps strength"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1243",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0217",
+   "lesson_title": "Multiple sclerosis as an immune disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -331,6 +331,446 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0839",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which eating plan was designed to lower blood pressure by limiting salt and saturated fat and adding foods rich in potassium, calcium and fibre?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The clear liquid diet"
+    },
+    {
+     "key": "B",
+     "text": "The low-residue diet"
+    },
+    {
+     "key": "C",
+     "text": "The ketogenic diet"
+    },
+    {
+     "key": "D",
+     "text": "The DASH diet"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Dietary Approaches to Stop Hypertension (DASH) diet limits saturated and trans fats and sodium and adds foods rich in potassium, calcium, magnesium, fibre and protein.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a clear liquid diet is used before some tests and after some surgery"
+    },
+    {
+     "key": "B",
+     "rationale": "a low-residue diet limits fibre"
+    },
+    {
+     "key": "C",
+     "rationale": "a ketogenic diet is very low in carbohydrate and is not the blood pressure plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.257",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0329",
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0841",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Celso, 55, is scheduled for an outpatient colonoscopy next week. He asks what he should eat in the days before the test. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat extra raw vegetables to help clean out the bowel"
+    },
+    {
+     "key": "B",
+     "text": "Eat rice, eggs and chicken soup, and avoid nuts and raw vegetables"
+    },
+    {
+     "key": "C",
+     "text": "Snack on popcorn and peanuts while waiting for the test"
+    },
+    {
+     "key": "D",
+     "text": "Eat nothing at all for the whole week before"
+    }
+   ],
+   "answer": "B",
+   "rationale": "For several days before a colonoscopy the client eats low-fibre foods such as soups, eggs, rice and chicken and avoids high-fibre foods such as nuts, seeds, popcorn and raw vegetables; clear liquids follow the day before.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "raw vegetables are high in fibre and are avoided before the test"
+    },
+    {
+     "key": "C",
+     "rationale": "popcorn and nuts are high-fibre foods to avoid"
+    },
+    {
+     "key": "D",
+     "rationale": "a low-fibre diet, then clear liquids the day before, is the usual plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.142",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0329",
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0844",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Dela Paz, 57, has high blood pressure and was taught the DASH diet. He shows the nurse four meals he wrote down. Which meal fits the diet best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Instant noodles with the full seasoning packet"
+    },
+    {
+     "key": "B",
+     "text": "Fried pork belly with a salted duck egg"
+    },
+    {
+     "key": "C",
+     "text": "White bread with processed ham and a soft drink"
+    },
+    {
+     "key": "D",
+     "text": "Brown rice, steamed fish, leafy vegetables and a banana"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The DASH diet limits sodium and saturated fat and favours foods rich in potassium, calcium, magnesium, fibre and protein, such as fish, vegetables, fruit and whole grains.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the seasoning packet is very high in sodium"
+    },
+    {
+     "key": "B",
+     "rationale": "it is high in saturated fat and salt"
+    },
+    {
+     "key": "C",
+     "rationale": "processed meat adds salt and the drink adds sugar"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.257",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0329",
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0943",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Remy, 58, has type 2 diabetes and is learning the plate method. Which plate fits the method?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Half white rice, a quarter fried chicken, a quarter vegetables"
+    },
+    {
+     "key": "B",
+     "text": "A whole plate of vegetables with no protein or rice"
+    },
+    {
+     "key": "C",
+     "text": "Half fruit and half bread"
+    },
+    {
+     "key": "D",
+     "text": "Half vegetables, a quarter fish, a quarter brown rice"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In the plate method, half the plate is non-starchy vegetables and the rest is split equally between lean protein and carbohydrate foods such as brown rice.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "half the plate is meant for non-starchy vegetables"
+    },
+    {
+     "key": "B",
+     "rationale": "the plate includes lean protein and some carbohydrate"
+    },
+    {
+     "key": "C",
+     "rationale": "fruit and bread are both carbohydrate foods"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.260",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0329",
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0944",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which minerals does a diet for chronic kidney disease usually limit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Iron, zinc and iodine"
+    },
+    {
+     "key": "B",
+     "text": "Calcium and vitamin D only"
+    },
+    {
+     "key": "C",
+     "text": "Sodium, potassium and phosphorus"
+    },
+    {
+     "key": "D",
+     "text": "Magnesium and fluoride only"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Chronic kidney disease impairs filtration, so diets typically limit sodium, potassium and phosphorus, and sometimes protein, to prevent build-up in the blood.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "these are not the usual limits in kidney disease"
+    },
+    {
+     "key": "B",
+     "rationale": "these are not the minerals named for limits"
+    },
+    {
+     "key": "D",
+     "rationale": "these are not the main limits named"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.260",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0329",
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0945",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Rivera, 62, has heart disease. He asks which fat he should cook with at home. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Margarine, because it is not butter"
+    },
+    {
+     "key": "B",
+     "text": "Olive or canola oil instead of lard"
+    },
+    {
+     "key": "C",
+     "text": "Lard, because it is natural"
+    },
+    {
+     "key": "D",
+     "text": "Butter, as long as it is fresh"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Saturated and trans fats are limited in a heart-healthy diet; unsaturated fats such as olive, canola and other plant oils are healthier choices.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "margarine can contain trans fats, which are unhealthy"
+    },
+    {
+     "key": "C",
+     "rationale": "lard is a saturated fat to limit"
+    },
+    {
+     "key": "D",
+     "rationale": "butter is a saturated fat to limit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.254",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0329",
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0946",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are trans fats limited in a heart-healthy diet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They make food spoil faster"
+    },
+    {
+     "key": "B",
+     "text": "They contain too much salt"
+    },
+    {
+     "key": "C",
+     "text": "They raise bad and lower good cholesterol"
+    },
+    {
+     "key": "D",
+     "text": "They block the absorption of vitamins"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Trans fats raise low-density lipoproteins (LDL) and lower high-density lipoproteins (HDL), which both contribute to atherosclerosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "trans fats are limited for heart health, not spoilage"
+    },
+    {
+     "key": "B",
+     "rationale": "fat and salt are different nutrients"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not the reason given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.254, p.255",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0329",
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0947",
+   "subject": "NP3",
+   "tos_line": "NP3-B-I-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ernie, 56, has heart disease and wants to eat less meat but still get enough protein. What should the nurse suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Processed meats such as hotdogs, since they are small"
+    },
+    {
+     "key": "B",
+     "text": "Fatty cuts of pork, but only once a week"
+    },
+    {
+     "key": "C",
+     "text": "Skip protein foods for a few weeks"
+    },
+    {
+     "key": "D",
+     "text": "Beans, lentils and nuts in place of some meat"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Clients can use plant-based protein such as beans, legumes, nuts, seeds and whole grains instead of meat, and choose lean meat without visible fat.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "processed meats are limited in heart disease"
+    },
+    {
+     "key": "B",
+     "rationale": "fatty meat is limited; lean meat is the choice"
+    },
+    {
+     "key": "C",
+     "rationale": "protein is still needed every day"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.255",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0329",
+   "lesson_title": "Teaching a therapeutic diet",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

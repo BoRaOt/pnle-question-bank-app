@@ -561,6 +561,226 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0743",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Navarro, 46, has cholecystitis and is waiting at home in Laguna for her gallbladder surgery next week. She asks what she should eat until then. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat a high-fat diet to empty the gallbladder"
+    },
+    {
+     "key": "B",
+     "text": "Keep to low-fat meals until the surgery"
+    },
+    {
+     "key": "C",
+     "text": "Eat nothing until the surgery"
+    },
+    {
+     "key": "D",
+     "text": "Eat whatever she likes since surgery will fix it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clients with cholecystitis are taught to stay on a low-fat diet before surgery and in the early period after it, because fatty food triggers the gallbladder to release bile.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fat makes the gallbladder squeeze against the stone and causes pain"
+    },
+    {
+     "key": "C",
+     "rationale": "a week without food is unsafe and not needed"
+    },
+    {
+     "key": "D",
+     "rationale": "fatty meals can bring on attacks before surgery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1536, p.1531",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0187",
+   "lesson_title": "Gallstones and inflammation of the gallbladder",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0744",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a clinic in Bacolod reviews four adults with indigestion. Which client has the most risk factors for gallstones?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mrs. Tan, 44, who lost weight fast and whose mother had the same stones"
+    },
+    {
+     "key": "B",
+     "text": "Mr. Lopez, 25, a young athlete whose weight has stayed steady"
+    },
+    {
+     "key": "C",
+     "text": "Ms. Ramos, 19, a student who eats three regular meals"
+    },
+    {
+     "key": "D",
+     "text": "Mr. Uy, 30, whose father once had a bleeding stomach ulcer"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Being in one's forties, rapid or drastic weight loss and a family history of gallstones are all risk factors, so Mrs. Tan has the most.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "young, steady-weight men have few of the listed risks"
+    },
+    {
+     "key": "C",
+     "rationale": "regular meals are not a listed risk"
+    },
+    {
+     "key": "D",
+     "rationale": "a family history of ulcers is not a gallstone risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1531",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0187",
+   "lesson_title": "Gallstones and inflammation of the gallbladder",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0745",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Robles, 52, is on a ward in Pampanga with cholecystitis and receives IV fluids and pain medicine while awaiting surgery. Which finding tells the nurse the plan needs to be reviewed at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His pain score is lower after the medicine"
+    },
+    {
+     "key": "B",
+     "text": "He is passing urine steadily"
+    },
+    {
+     "key": "C",
+     "text": "He has had no vomiting today"
+    },
+    {
+     "key": "D",
+     "text": "His pulse and temperature have risen since this morning"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Changes in vital signs can show that a complication of cholecystitis is developing, so a rising pulse and temperature mean the plan must be reviewed and the provider told.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "less pain shows the pain plan is working"
+    },
+    {
+     "key": "B",
+     "rationale": "steady urine shows the IV fluids are helping"
+    },
+    {
+     "key": "C",
+     "rationale": "no vomiting shows his symptoms are settling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1536",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0187",
+   "lesson_title": "Gallstones and inflammation of the gallbladder",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0972",
+   "subject": "NP4",
+   "tos_line": "NP4-A-B-1-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "From which substances can gallstones form?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Excess bilirubin, cholesterol or calcium"
+    },
+    {
+     "key": "B",
+     "text": "Excess sodium, potassium or chloride"
+    },
+    {
+     "key": "C",
+     "text": "Excess glucose, insulin or glucagon"
+    },
+    {
+     "key": "D",
+     "text": "Excess stomach acid or pepsin"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Too much bilirubin, cholesterol or calcium in bile can harden into stones, and one often lodges in the cystic duct.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "these are body salts that do not form gallstones"
+    },
+    {
+     "key": "C",
+     "rationale": "these relate to blood sugar"
+    },
+    {
+     "key": "D",
+     "rationale": "these are stomach secretions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1531",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0187",
+   "lesson_title": "Gallstones and inflammation of the gallbladder",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -346,6 +346,501 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0886",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which kitchen habit helps prevent a toddler from pulling a pot of hot food off the stove?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Letting the toddler watch from a chair beside the stove"
+    },
+    {
+     "key": "B",
+     "text": "Cooking on the back burners with the handles turned toward the back"
+    },
+    {
+     "key": "C",
+     "text": "Cooking only when the toddler is asleep"
+    },
+    {
+     "key": "D",
+     "text": "Placing the pot on the front burner where the cook can reach it"
+    }
+   ],
+   "answer": "B",
+   "rationale": "To prevent burns, cook on the back burners and turn pot handles toward the back of the stove, and keep children away from the stove.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a chair puts him within reach of the stove"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not practical and is not the advised measure"
+    },
+    {
+     "key": "D",
+     "rationale": "front burners put pots within the child's reach"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1843",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0015",
+   "lesson_title": "Keeping infants and toddlers safe: choking, falls, burns, drowning, poisoning",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0888",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must button batteries be stored well out of a baby's reach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They can explode when a baby bites them"
+    },
+    {
+     "key": "B",
+     "text": "They are too large to swallow but block the nose"
+    },
+    {
+     "key": "C",
+     "text": "They contain lead that causes anaemia"
+    },
+    {
+     "key": "D",
+     "text": "A swallowed battery can burn the inside of the body"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If a button battery is swallowed, saliva creates an electric current that causes burns, so batteries are stored out of reach.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the danger named is a burn after swallowing"
+    },
+    {
+     "key": "B",
+     "rationale": "they are small enough to be swallowed"
+    },
+    {
+     "key": "C",
+     "rationale": "the source names burns, not lead"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1843",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0015",
+   "lesson_title": "Keeping infants and toddlers safe: choking, falls, burns, drowning, poisoning",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0890",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Tonyo is about to back his tricycle out of the yard while his 2-year-old daughter plays outside. His wife asks the visiting nurse what they should do. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Honk the horn so the child moves away on her own"
+    },
+    {
+     "key": "B",
+     "text": "Back out slowly, since a toddler will see the tricycle coming"
+    },
+    {
+     "key": "C",
+     "text": "Let the child sit at the edge of the yard and watch the tricycle move out"
+    },
+    {
+     "key": "D",
+     "text": "Have another adult hold the child at a safe distance until he is out"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Toddlers can move quickly into the path of a vehicle, so another adult holds the child a safe distance away while it backs out.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a toddler may move into the path instead"
+    },
+    {
+     "key": "B",
+     "rationale": "toddlers move quickly and are hard to see"
+    },
+    {
+     "key": "C",
+     "rationale": "she may run toward the vehicle"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1856",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0033",
+   "lesson_title": "Safety from three to nineteen: roads, water, sports, online life",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0891",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "On a home visit in Bulacan, the nurse looks around the house where 10-month-old Rico has begun to crawl. Which finding needs the family's action first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A rubber mat beside the front door"
+    },
+    {
+     "key": "B",
+     "text": "A sofa with soft cushions in the sala"
+    },
+    {
+     "key": "C",
+     "text": "A bookshelf of large picture books"
+    },
+    {
+     "key": "D",
+     "text": "A wide bucket holding a little water on the bathroom floor"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Infants can drown in very little water, so buckets and small pools are emptied when not in use and infants are watched near water.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a mat does not threaten his life"
+    },
+    {
+     "key": "B",
+     "rationale": "cushions are not a stated hazard here"
+    },
+    {
+     "key": "C",
+     "rationale": "large books are not a choking or drowning risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1843",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0015",
+   "lesson_title": "Keeping infants and toddlers safe: choking, falls, burns, drowning, poisoning",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0939",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "When a toddler starts to ride a tricycle or bicycle, what safety item should the child wear?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A properly fitting helmet"
+    },
+    {
+     "key": "B",
+     "text": "Knee socks"
+    },
+    {
+     "key": "C",
+     "text": "Rubber slippers"
+    },
+    {
+     "key": "D",
+     "text": "A life vest that fits"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When toddlers begin to ride tricycles or bicycles, they should wear properly fitting helmets.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "socks do not protect the head"
+    },
+    {
+     "key": "C",
+     "rationale": "slippers give no protection"
+    },
+    {
+     "key": "D",
+     "rationale": "a life vest is for water"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1856",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0033",
+   "lesson_title": "Safety from three to nineteen: roads, water, sports, online life",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0940",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A mother in Batangas asks the nurse which small objects are safe for her 1-year-old to handle. The nurse uses a simple test from the source. Which object should be kept away from him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A marble that fits through a toilet paper tube"
+    },
+    {
+     "key": "B",
+     "text": "A wooden block bigger than his whole fist"
+    },
+    {
+     "key": "C",
+     "text": "A large rubber ball that he can roll on the floor"
+    },
+    {
+     "key": "D",
+     "text": "A soft cloth doll made by his grandmother"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Objects small enough to fit through a toilet paper tube are choking hazards and are kept away from children until about age three.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "too big to choke on"
+    },
+    {
+     "key": "C",
+     "rationale": "a large ball cannot be swallowed"
+    },
+    {
+     "key": "D",
+     "rationale": "a cloth doll is not a choking-size object"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1843",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0015",
+   "lesson_title": "Keeping infants and toddlers safe: choking, falls, burns, drowning, poisoning",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0941",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lito, 18 months, has started climbing over the side of his crib at night. His father asks the nurse at the well-child visit what to do. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tie him into the crib at night"
+    },
+    {
+     "key": "B",
+     "text": "Put a pillow in the crib so he can climb on it"
+    },
+    {
+     "key": "C",
+     "text": "Lower the crib mattress to its lowest setting"
+    },
+    {
+     "key": "D",
+     "text": "Raise the mattress so the sides feel shorter"
+    }
+   ],
+   "answer": "C",
+   "rationale": "For a climbing toddler, the crib mattress is adjusted to the lowest setting to prevent injury if he climbs out.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "restraining a child is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "a pillow helps him climb higher"
+    },
+    {
+     "key": "D",
+     "rationale": "a higher mattress makes falls easier"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1855",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0015",
+   "lesson_title": "Keeping infants and toddlers safe: choking, falls, burns, drowning, poisoning",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0990",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The parents of two school-age children in a crowded town in Rizal ask the nurse how to prepare the family for a possible house fire. What should the nurse advise?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Keep the doors locked from the inside at all times, day and night"
+    },
+    {
+     "key": "B",
+     "text": "Teach the children to hide in a closet until help comes to them"
+    },
+    {
+     "key": "C",
+     "text": "Plan how the family will get out and where to meet outside"
+    },
+    {
+     "key": "D",
+     "text": "Store a bucket of water in each bedroom for putting out a fire"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Families should develop a plan for exiting the home in a fire and set a meeting place after leaving.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "locked doors slow escape"
+    },
+    {
+     "key": "B",
+     "rationale": "hiding delays escape"
+    },
+    {
+     "key": "D",
+     "rationale": "buckets are not the advised plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1862",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0033",
+   "lesson_title": "Safety from three to nineteen: roads, water, sports, online life",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0991",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse teach parents to watch a child for days and weeks after a head knock during sports, even if the child seemed fine at first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The child will need surgery if he becomes tired"
+    },
+    {
+     "key": "B",
+     "text": "Head knocks always cause a fracture that appears later"
+    },
+    {
+     "key": "C",
+     "text": "Concussion symptoms may show up right away or only weeks after the injury"
+    },
+    {
+     "key": "D",
+     "text": "Children never show symptoms on the day of the injury"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Concussion symptoms, such as confusion, headache, vision changes or behaviour changes, may show up immediately or weeks after an injury.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "tiredness alone does not mean surgery"
+    },
+    {
+     "key": "B",
+     "rationale": "fracture is not the stated delayed problem"
+    },
+    {
+     "key": "D",
+     "rationale": "symptoms may also appear immediately"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Health Promotion, Open RN, 2025",
+     "page": "p.1866",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0033",
+   "lesson_title": "Safety from three to nineteen: roads, water, sports, online life",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

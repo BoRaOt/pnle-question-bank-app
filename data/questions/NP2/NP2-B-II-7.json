@@ -996,6 +996,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0887",
+   "subject": "NP2",
+   "tos_line": "NP2-B-II-7",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Before reconstituting a vaccine, what does the nurse check on the vial to make sure the vaccine has not passed its discard point?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The vaccine vial monitor"
+    },
+    {
+     "key": "B",
+     "text": "The vaccine's batch number"
+    },
+    {
+     "key": "C",
+     "text": "The colour of the rubber stopper"
+    },
+    {
+     "key": "D",
+     "text": "The diluent's label"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The vaccine vial monitor, when present, is checked to make sure the vaccine has not passed the discard point; the expiry date is also read.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this identifies the lot, not heat exposure"
+    },
+    {
+     "key": "C",
+     "rationale": "the stopper colour does not show heat damage"
+    },
+    {
+     "key": "D",
+     "rationale": "the diluent label is read for the right diluent and expiry"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Immunization Program Manual of Operations…, DOH",
+     "page": "p.122",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0046",
+   "lesson_title": "Immunization 4: storing vaccines and running a session",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

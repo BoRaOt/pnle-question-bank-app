@@ -276,6 +276,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0861",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Elsa at a health centre in Tarlac wants a quick screening tool for Aling Puring, 47, who reports low mood and poor sleep for a month. Which tool fits this purpose?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The Abnormal Involuntary Movement Scale"
+    },
+    {
+     "key": "B",
+     "text": "The Columbia suicide severity scale"
+    },
+    {
+     "key": "C",
+     "text": "The Patient Health Questionnaire-9"
+    },
+    {
+     "key": "D",
+     "text": "The Beck inventory, to grade severity"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An open mental health nursing text describes the PHQ-9 as a quick nine-item screen for depression risk; the Beck inventory is a longer self-rating of severity, and the other scales rate suicide risk or abnormal movements.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it records involuntary movements from medicines"
+    },
+    {
+     "key": "B",
+     "rationale": "it rates suicidal thoughts and behaviour"
+    },
+    {
+     "key": "D",
+     "rationale": "it is a longer self-rating of severity, not a quick screen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.183",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0131",
+   "lesson_title": "The psychiatric interview and history",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -391,6 +391,171 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0849",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-A",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to the 2020 WHO situational assessment of the Philippines, why do health centres sometimes run out of mental health medicines?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mental health medicines are not allowed in health centres"
+    },
+    {
+     "key": "B",
+     "text": "No province has a trained worker who can give them"
+    },
+    {
+     "key": "C",
+     "text": "The Mental Health Act bans giving medicines for free"
+    },
+    {
+     "key": "D",
+     "text": "Limited IT systems and manual stock reports in many RHUs"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The 2020 WHO situational assessment of the Philippines links stock-outs of mental health medicines in health centres to the DOH's present IT capacity and to stock being reported by hand in many RHUs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "health centres are access sites for these medicines"
+    },
+    {
+     "key": "B",
+     "rationale": "the assessment found at least one trained worker in every province"
+    },
+    {
+     "key": "C",
+     "rationale": "free medicines are offered through trained workers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Philippines: WHO Special Initiative for Mental Health…, 2020",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP5-0087",
+   "lesson_title": "The state of mental health in the Philippines",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0850",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Liza works at a rural health unit in Antique. Mang Ador, 45, who has psychosis, tells her he can no longer afford his medicines. Which referral fits the system described in the 2020 WHO situational assessment?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To a private psychiatrist in Metro Manila"
+    },
+    {
+     "key": "B",
+     "text": "To a provincial mhGAP-trained worker for free medicines"
+    },
+    {
+     "key": "C",
+     "text": "To the barangay captain for cash to buy them"
+    },
+    {
+     "key": "D",
+     "text": "To a pharmacy that sells cheaper brands"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The assessment reports that by December 2019 every province had at least one mhGAP-trained health worker who could be consulted for free medicines, so the nurse links him to that service near his home.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is far, costly and not the free service"
+    },
+    {
+     "key": "C",
+     "rationale": "a barangay official is not the route to free medicines"
+    },
+    {
+     "key": "D",
+     "rationale": "he still has to pay and gets no review of his care"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Philippines: WHO Special Initiative for Mental Health…, 2020",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP5-0087",
+   "lesson_title": "The state of mental health in the Philippines",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0851",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-A",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joel is training barangay health workers in Leyte on their part in preventing mental illness. Which teaching point matches the roles listed in the 2020 WHO assessment of the Philippines?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Screen people for warning signs and refer them"
+    },
+    {
+     "key": "B",
+     "text": "Prescribe medicines to people in distress"
+    },
+    {
+     "key": "C",
+     "text": "Give brief therapy in place of the doctor"
+    },
+    {
+     "key": "D",
+     "text": "Wait for families to bring cases to the RHU"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The assessment lists prevention work for nurses, midwives and barangay health workers as screening and referral; promotion is health education, and treatment is given by trained health workers and physicians.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "prescribing is not a barangay health worker role"
+    },
+    {
+     "key": "C",
+     "rationale": "brief interventions are listed for trained providers"
+    },
+    {
+     "key": "D",
+     "rationale": "screening means finding cases early, not waiting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Philippines: WHO Special Initiative for Mental Health…, 2020",
+     "page": "p.2",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP5-0087",
+   "lesson_title": "The state of mental health in the Philippines",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -221,6 +221,281 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0854",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-9",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which childbirth pioneer, author of Childbirth Without Fear, taught that fear tenses the muscles and makes labour more painful?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Marie Mongan"
+    },
+    {
+     "key": "B",
+     "text": "Grantly Dick-Read"
+    },
+    {
+     "key": "C",
+     "text": "Robert Bradley"
+    },
+    {
+     "key": "D",
+     "text": "Reva Rubin"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Dr. Dick-Read, author of Childbirth Without Fear, proposed that fear causes muscle tension and more pain, and that relaxation reverses it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she founded HypnoBirthing, which borrowed his idea"
+    },
+    {
+     "key": "C",
+     "rationale": "his method centres on the partner as coach"
+    },
+    {
+     "key": "D",
+     "rationale": "she described the tasks of becoming a mother"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.654",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0257",
+   "lesson_title": "Natural childbirth and psychoprophylaxis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0855",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-9",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does Lamaze teaching encourage a woman in labour to change position often, mixing upright and restful positions?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It keeps the fetal heart rate exactly the same throughout labour"
+    },
+    {
+     "key": "B",
+     "text": "It replaces the need for any support person in the room"
+    },
+    {
+     "key": "C",
+     "text": "It encourages labour to progress and helps prevent fatigue"
+    },
+    {
+     "key": "D",
+     "text": "It allows the staff to examine her cervix more easily"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Frequent position changes, balancing upright and restful positions, can encourage labour progression and prevent fatigue.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "position changes are not taught for that reason"
+    },
+    {
+     "key": "B",
+     "rationale": "Lamaze also stresses continuous labour support"
+    },
+    {
+     "key": "D",
+     "rationale": "the aim is her labour and comfort, not staff convenience"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.647",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0255",
+   "lesson_title": "Comfort without medicine: breathing, position, touch, companion",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0856",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-9",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, who attended Lamaze-based classes, is fully dilated in a low-risk labour. She wants to push in a squatting position, but a staff member starts to lay her flat on her back. How should the nurse judge the situation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her choice of an upright position should be supported, since gravity helps descent"
+    },
+    {
+     "key": "B",
+     "text": "Lying flat is needed so that the fetus can descend"
+    },
+    {
+     "key": "C",
+     "text": "Her wish should wait until the doctor arrives and decides how she will push"
+    },
+    {
+     "key": "D",
+     "text": "Squatting is unsafe for every woman in the second stage of labour"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Most women prefer to push upright when allowed to choose; gravity helps the fetus descend, while the supine position does not encourage spontaneous pushing.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the supine position does not encourage spontaneous pushing"
+    },
+    {
+     "key": "C",
+     "rationale": "in a low-risk labour her own choice of position is supported"
+    },
+    {
+     "key": "D",
+     "rationale": "the source supports an upright position she chooses"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.647",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0257",
+   "lesson_title": "Natural childbirth and psychoprophylaxis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0858",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-9",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A lying-in clinic in Iloilo has one nurse on duty for three women in labour tonight. Each woman has a relative with her. Which plan best gives each woman continuous labour support?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The nurse moves between rooms and the relatives wait outside until the births"
+    },
+    {
+     "key": "B",
+     "text": "The nurse stays with one woman, and the other two wait alone until she is free"
+    },
+    {
+     "key": "C",
+     "text": "The women are moved into one room so that the nurse can watch them together"
+    },
+    {
+     "key": "D",
+     "text": "The nurse coaches each relative to give comfort and encouragement, and checks each woman often"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A loved one or doula can give excellent labour support, especially when the nurse is caring for more than one patient; the nurse still checks each woman.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no one gives support between the nurse's visits"
+    },
+    {
+     "key": "B",
+     "rationale": "two women are left without support"
+    },
+    {
+     "key": "C",
+     "rationale": "sharing a room does not give each woman support"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.647, p.652",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0255",
+   "lesson_title": "Comfort without medicine: breathing, position, touch, companion",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0980",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-9",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which natural childbirth option has labour or birth take place in clean, warm water to soothe the mother and relieve pain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hypnosis"
+    },
+    {
+     "key": "B",
+     "text": "Water birth"
+    },
+    {
+     "key": "C",
+     "text": "Acupuncture"
+    },
+    {
+     "key": "D",
+     "text": "The Bradley method"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In a water birth, labour or birth occurs in clean warm water, which may soothe mother and newborn and relieve pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this uses suggestion in a relaxed state"
+    },
+    {
+     "key": "C",
+     "rationale": "this uses needles at points on the body"
+    },
+    {
+     "key": "D",
+     "rationale": "this uses a partner as coach"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.116",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0257",
+   "lesson_title": "Natural childbirth and psychoprophylaxis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

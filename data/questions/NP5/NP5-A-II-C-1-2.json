@@ -941,6 +941,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0980",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-C-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the working phase, which role does the nurse take when helping a client gather more information about the illness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Surrogate"
+    },
+    {
+     "key": "B",
+     "text": "Stranger"
+    },
+    {
+     "key": "C",
+     "text": "Resource person"
+    },
+    {
+     "key": "D",
+     "text": "Leader"
+    }
+   ],
+   "answer": "C",
+   "rationale": "During the working phase clients accept nurses as health educators, counsellors and care providers, and the nurse acts as a resource person who helps the client find more information about the illness.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this role stands in for another person"
+    },
+    {
+     "key": "B",
+     "rationale": "this describes the first meeting"
+    },
+    {
+     "key": "D",
+     "rationale": "this role guides group decisions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.185",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0159",
+   "lesson_title": "The working stage",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

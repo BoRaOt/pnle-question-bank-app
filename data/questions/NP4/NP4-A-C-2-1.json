@@ -1341,6 +1341,501 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0932",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is a pathologic fracture?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A break caused by a disease that has weakened the bone"
+    },
+    {
+     "key": "B",
+     "text": "A break in which the bone pierces the skin"
+    },
+    {
+     "key": "C",
+     "text": "A break in which the bone cracks but does not separate"
+    },
+    {
+     "key": "D",
+     "text": "A break from a single heavy blow in a young adult"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A pathologic fracture is one that occurs because of a disease process that has weakened the bone, rather than from force on healthy bone.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is an open fracture"
+    },
+    {
+     "key": "C",
+     "rationale": "that is an incomplete fracture"
+    },
+    {
+     "key": "D",
+     "rationale": "pathologic breaks come from disease, not normal bone under force"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1354",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0053",
+   "lesson_title": "Fractures 1: types and how bone heals",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0933",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "A greenstick fracture is an example of which kind of fracture?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A compression fracture"
+    },
+    {
+     "key": "B",
+     "text": "An open fracture"
+    },
+    {
+     "key": "C",
+     "text": "A comminuted fracture"
+    },
+    {
+     "key": "D",
+     "text": "An incomplete fracture"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In an incomplete fracture the bone cracks but does not break into separate pieces; stress fractures and greenstick fractures are examples.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "compression fractures crush bone, often in the spine"
+    },
+    {
+     "key": "B",
+     "rationale": "an open fracture breaks the skin"
+    },
+    {
+     "key": "C",
+     "rationale": "a comminuted fracture breaks into several pieces"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1354",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0053",
+   "lesson_title": "Fractures 1: types and how bone heals",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0934",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Corazon, 79, has osteoporosis and felt sudden back pain after lifting a pail of water at home in Leyte. Which type of fracture is most likely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A greenstick fracture of the arm"
+    },
+    {
+     "key": "B",
+     "text": "An open fracture of the thigh"
+    },
+    {
+     "key": "C",
+     "text": "A compression fracture of a vertebra"
+    },
+    {
+     "key": "D",
+     "text": "A spiral fracture of the leg from twisting"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Compression fractures typically occur in the vertebrae, where bone is crushed or collapses, and are often seen in conditions such as osteoporosis.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "greenstick fractures are incomplete breaks, usually in children"
+    },
+    {
+     "key": "B",
+     "rationale": "nothing shows a bone through the skin"
+    },
+    {
+     "key": "D",
+     "rationale": "her pain is in the back after lifting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1354",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0053",
+   "lesson_title": "Fractures 1: types and how bone heals",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0935",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What happens first as a broken bone begins to heal?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A hard callus forms within a few hours"
+    },
+    {
+     "key": "B",
+     "text": "A blood clot forms at the break and acts as a framework"
+    },
+    {
+     "key": "C",
+     "text": "New strong bone remodels the break at once"
+    },
+    {
+     "key": "D",
+     "text": "The bone ends dissolve before joining together again"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Right after a fracture, blood vessels at the site rupture and form a haematoma, which serves as a framework for the later stages of granulation tissue, callus and remodelling.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "callus forms later, over weeks"
+    },
+    {
+     "key": "C",
+     "rationale": "remodelling is the last stage"
+    },
+    {
+     "key": "D",
+     "rationale": "the ends do not dissolve"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1358",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0053",
+   "lesson_title": "Fractures 1: types and how bone heals",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0936",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the warning signs of compartment syndrome, what does poikilothermia mean?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The limb feels cool"
+    },
+    {
+     "key": "B",
+     "text": "The limb looks pale"
+    },
+    {
+     "key": "C",
+     "text": "The limb cannot be moved"
+    },
+    {
+     "key": "D",
+     "text": "The limb has lost feeling"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The six warning signs of acute compartment syndrome are pain, paresthesia, poikilothermia (cool skin), pallor, pulselessness and paralysis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "pallor is a separate sign"
+    },
+    {
+     "key": "C",
+     "rationale": "that is paralysis"
+    },
+    {
+     "key": "D",
+     "rationale": "that is paresthesia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1361",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0056",
+   "lesson_title": "Fracture complications 1: pressure build-up in a limb compartment",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0937",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Sumulong, 42, broke his tibia five months ago. He still has pain, walks with difficulty, and his latest X-ray shows little healing. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal healing that needs no follow-up"
+    },
+    {
+     "key": "B",
+     "text": "A new fracture from walking too much"
+    },
+    {
+     "key": "C",
+     "text": "Compartment syndrome that has developed in the leg"
+    },
+    {
+     "key": "D",
+     "text": "Possible delayed or failed union of the bone"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Ongoing pain, decreased mobility and poor progress of healing on imaging are signs of nonunion or malunion, when the normal healing of a fracture is disrupted.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "ongoing pain and poor X-ray progress are warning signs"
+    },
+    {
+     "key": "B",
+     "rationale": "the picture fits poor healing of the old break"
+    },
+    {
+     "key": "C",
+     "rationale": "compartment syndrome is an early, sudden problem"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1365",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0057",
+   "lesson_title": "Fracture complications 2: fat embolism, clots, infection, poor healing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0938",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Mr. Ignacio, 30, asks what a closed reduction of his wrist fracture means. Which explanation is correct?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The bones are joined with metal plates through a cut"
+    },
+    {
+     "key": "B",
+     "text": "The wrist is left to heal without any treatment"
+    },
+    {
+     "key": "C",
+     "text": "The bones are put back in place without an incision"
+    },
+    {
+     "key": "D",
+     "text": "The broken bone is removed and replaced with a new one"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In a closed reduction the provider moves the broken ends back into line by hand, with no cut in the skin, and then usually holds them with a cast, splint or brace.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is an open reduction with fixation"
+    },
+    {
+     "key": "B",
+     "rationale": "a reduction realigns the bones"
+    },
+    {
+     "key": "D",
+     "rationale": "the bone is realigned, not replaced"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1367",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0054",
+   "lesson_title": "Fractures 2: first aid and emergency care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0939",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ms. Abella, 26, broke her forearm six weeks ago. At her clinic visit in Iloilo, which finding best shows the fracture is healing?",
+   "options": [
+    {
+     "key": "A",
+     "text": "More pain each day than at the start"
+    },
+    {
+     "key": "B",
+     "text": "Less swelling and better movement of the arm"
+    },
+    {
+     "key": "C",
+     "text": "New numbness and cool fingers"
+    },
+    {
+     "key": "D",
+     "text": "She has stopped her exercises because of stiffness"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An expected outcome for a fracture is signs of healing within a set time, including decreased swelling and increased mobility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rising pain is a warning sign"
+    },
+    {
+     "key": "C",
+     "rationale": "these are signs of a circulation problem"
+    },
+    {
+     "key": "D",
+     "rationale": "stopping exercises slows recovery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1367",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0054",
+   "lesson_title": "Fractures 2: first aid and emergency care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0940",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-2-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lagman, 66, had surgery for a broken hip and will go home from a ward in Bulacan on an anticoagulant. What should the nurse teach to help prevent a clot in her leg?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Walk early and often as she was shown"
+    },
+    {
+     "key": "B",
+     "text": "Stay in bed until the hip feels fully healed"
+    },
+    {
+     "key": "C",
+     "text": "Massage the calf hard if it becomes sore"
+    },
+    {
+     "key": "D",
+     "text": "Stop the anticoagulant if she feels well"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Measures to prevent deep vein thrombosis after fracture repair include early mobilisation, anticoagulant therapy and compression stockings.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "early mobilisation helps prevent clots"
+    },
+    {
+     "key": "C",
+     "rationale": "massaging a sore calf may move a clot"
+    },
+    {
+     "key": "D",
+     "rationale": "the medicine is taken as prescribed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1365",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0057",
+   "lesson_title": "Fracture complications 2: fat embolism, clots, infection, poor healing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

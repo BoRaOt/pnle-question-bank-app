@@ -1,15 +1,15 @@
 {
  "app": "PNLE Question Bank",
- "source_commit": "d0628ecf868806fc39ae5d242144a0b6c7888f69",
- "date": "2026-11-29",
+ "source_commit": "8158f9fbf73a245065f36ba355c2737f1d0a3cc7",
+ "date": "2026-11-30",
  "tool_version": "app_export 1.1",
- "questions": 5918,
+ "questions": 6671,
  "per_subject": {
   "NP1": 2767,
-  "NP2": 829,
-  "NP3": 796,
-  "NP4": 715,
-  "NP5": 811
+  "NP2": 987,
+  "NP3": 957,
+  "NP4": 991,
+  "NP5": 969
  },
  "retired_duplicates": 43,
  "excluded": {
@@ -287,5 +287,5 @@
   "NP4": 0,
   "NP5": 0
  },
- "video_pointers": 1084
+ "video_pointers": 1093
 }

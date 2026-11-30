@@ -671,6 +671,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0858",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Carlo, 60, who has severe depression, eats only a few bites at each meal on the ward, and his weight is dropping. Which action should the nurse take first to improve his intake?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Offer small, frequent high-protein snacks he helps choose"
+    },
+    {
+     "key": "B",
+     "text": "Wait until his mood lifts before working on food"
+    },
+    {
+     "key": "C",
+     "text": "Serve three large meals and insist he finishes them"
+    },
+    {
+     "key": "D",
+     "text": "Stop family visits at meals so he can focus on eating"
+    }
+   ],
+   "answer": "A",
+   "rationale": "For the physical signs of depression, an open nursing text advises small, frequent snacks and drinks rich in calories and protein, letting the client help choose food, and inviting family or friends to join meals.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "his nutrition cannot wait for his mood to improve"
+    },
+    {
+     "key": "C",
+     "rationale": "large meals and pressure do not suit poor appetite"
+    },
+    {
+     "key": "D",
+     "rationale": "family or friends at meals are encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.185",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0011",
+   "lesson_title": "Depression 2: nursing care and safety",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

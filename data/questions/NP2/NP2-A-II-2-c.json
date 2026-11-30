@@ -56,6 +56,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0916",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-2-c",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What are the spontaneous, irregular and painless uterine contractions that occur throughout pregnancy called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lightening"
+    },
+    {
+     "key": "B",
+     "text": "Braxton Hicks contractions"
+    },
+    {
+     "key": "C",
+     "text": "True labour contractions"
+    },
+    {
+     "key": "D",
+     "text": "Quickening"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Braxton Hicks contractions are spontaneous, irregular, painless contractions through pregnancy that normally do not change the cervix until the final weeks.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lightening is the fetus settling into the pelvis"
+    },
+    {
+     "key": "C",
+     "rationale": "true labour contractions change the cervix"
+    },
+    {
+     "key": "D",
+     "rationale": "this is the first fetal movement the mother feels"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.488",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0235",
+   "lesson_title": "True labor or false labor?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0917",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-2-c",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "At 36 weeks, Joy tells the nurse that painless tightenings of her belly come more often on hot afternoons when she works in the market. Her checks are normal. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lie flat on her back whenever the tightenings start"
+    },
+    {
+     "key": "B",
+     "text": "Go to the hospital each time she feels a tightening, even a mild one"
+    },
+    {
+     "key": "C",
+     "text": "Stop all work and stay in bed until the birth"
+    },
+    {
+     "key": "D",
+     "text": "Drink enough fluids through the day and try a maternity belt"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Dehydration can increase Braxton Hicks contractions; adequate fluids and a maternity belt can decrease their discomfort and frequency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "lying flat is not the advised relief"
+    },
+    {
+     "key": "B",
+     "rationale": "painless, irregular tightenings with normal checks are expected"
+    },
+    {
+     "key": "C",
+     "rationale": "bed rest is not needed for these contractions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0235",
+   "lesson_title": "True labor or false labor?",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

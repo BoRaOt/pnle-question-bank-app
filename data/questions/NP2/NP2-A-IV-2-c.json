@@ -116,6 +116,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0958",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-2-c",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Joy, 18 weeks pregnant, tells the prenatal clinic nurse that she has kept vomiting for days and can hardly keep fluids down. Which complication does this symptom point to?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Normal morning sickness that needs no follow-up"
+    },
+    {
+     "key": "B",
+     "text": "Placenta previa"
+    },
+    {
+     "key": "C",
+     "text": "A urinary tract infection"
+    },
+    {
+     "key": "D",
+     "text": "Hyperemesis gravidarum or dehydration"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Persistent vomiting in the second trimester is listed with hyperemesis gravidarum and dehydration as possible complications.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "persistent vomiting in the second trimester is a warning sign"
+    },
+    {
+     "key": "B",
+     "rationale": "its sign is vaginal bleeding"
+    },
+    {
+     "key": "C",
+     "rationale": "its signs are dysuria and back pain"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.530",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0312",
+   "lesson_title": "Severe vomiting in pregnancy",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

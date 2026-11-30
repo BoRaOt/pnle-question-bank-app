@@ -666,6 +666,226 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0955",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy saw Paolo, 31, pacing and tearful at 1400 but forgot to chart it. She remembers at 1700. What should she do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Write it as if it were charted at 1400"
+    },
+    {
+     "key": "B",
+     "text": "Chart it as a late entry, noting both times"
+    },
+    {
+     "key": "C",
+     "text": "Leave it out, since the time has passed"
+    },
+    {
+     "key": "D",
+     "text": "Ask another nurse to sign it for her"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Care that was given but not charted in time is recorded as a late entry, noting the time of charting and the time the observation took place; records are never altered or falsified.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "back-dating falsifies the record"
+    },
+    {
+     "key": "C",
+     "rationale": "the observation still needs recording"
+    },
+    {
+     "key": "D",
+     "rationale": "only the nurse who saw it should chart it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.106",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0248",
+   "lesson_title": "Recording the mental state, risk and observations",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0957",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ruel, 40, becomes violent, and the team gives an emergency injection and then uses restraint. Which detail should Nurse Mia take care to record?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A short summary at the end of the shift"
+    },
+    {
+     "key": "B",
+     "text": "Her opinion of his character"
+    },
+    {
+     "key": "C",
+     "text": "The exact time of each intervention"
+    },
+    {
+     "key": "D",
+     "text": "Nothing until the doctor writes first"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In emergencies the nurse documents the specific time of each intervention, in a way that lets the sequence of events be reconstructed accurately.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a late summary loses the times"
+    },
+    {
+     "key": "B",
+     "rationale": "opinions are not objective records"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse documents her own care promptly"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.106",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0249",
+   "lesson_title": "Recording restraint, seclusion, refusals and incidents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0962",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is client information in a hospital kept on its intranet?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A private network keeps access secure and confidential"
+    },
+    {
+     "key": "B",
+     "text": "Anyone online can then read the records"
+    },
+    {
+     "key": "C",
+     "text": "Paper charts can then be thrown away"
+    },
+    {
+     "key": "D",
+     "text": "Only the clients themselves can view it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Most client data are electronic and sit on the agency intranet, a private network, so the care team can reach them securely while keeping them confidential.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "an intranet is private, not public"
+    },
+    {
+     "key": "C",
+     "rationale": "storage rules are not the purpose"
+    },
+    {
+     "key": "D",
+     "rationale": "the care team uses it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.73",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0251",
+   "lesson_title": "Confidentiality of mental health records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0965",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The provider ordered a sedating medicine for Mang Pido, 70, but Nurse Joy holds it because he is very drowsy. She has rechecked him. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Give it later without telling anyone"
+    },
+    {
+     "key": "B",
+     "text": "Throw the order away"
+    },
+    {
+     "key": "C",
+     "text": "Report her reason as agency policy requires"
+    },
+    {
+     "key": "D",
+     "text": "Wait until the next shift to mention it"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Provider orders must be carried out or, if not given, properly communicated according to agency policy, and the nurse documents what she did and why.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "giving it later without telling anyone hides the decision"
+    },
+    {
+     "key": "B",
+     "rationale": "orders are not discarded"
+    },
+    {
+     "key": "D",
+     "rationale": "a delay leaves the provider unaware"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.73",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0249",
+   "lesson_title": "Recording restraint, seclusion, refusals and incidents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

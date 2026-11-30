@@ -1971,6 +1971,611 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0779",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must the nurse document each intervention in the client's record soon after it is done?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So the nurse can leave work on time"
+    },
+    {
+     "key": "B",
+     "text": "Care that is not documented can be seen as not given"
+    },
+    {
+     "key": "C",
+     "text": "So the client can read and sign each entry in the chart"
+    },
+    {
+     "key": "D",
+     "text": "So the provider can bill for each task"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Prompt charting matters because care left out of the record counts as a failure to communicate and can lead to legal action; what is not charted is taken as not done.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the reason is communication and legal safety, not the nurse's time"
+    },
+    {
+     "key": "C",
+     "rationale": "clients do not sign nursing entries"
+    },
+    {
+     "key": "D",
+     "rationale": "billing is not the purpose of nursing documentation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.150",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0284",
+   "lesson_title": "Why nurses record: care, communication, law and quality",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0780",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bea on a ward in Pasay is charting what Mr. Ortega, 61, told her about his pain. Which entry records this subjective data correctly?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The client reports, \"My incision burns when I cough.\""
+    },
+    {
+     "key": "B",
+     "text": "The client is being dramatic about his pain"
+    },
+    {
+     "key": "C",
+     "text": "Incision red, clean and dry with no drainage"
+    },
+    {
+     "key": "D",
+     "text": "The client seems to have a lot of pain"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Subjective data is information from the client or family; when documenting what a client says, it is placed in quotation marks and introduced with words such as 'the patient reports'.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is the nurse's opinion, not the client's words"
+    },
+    {
+     "key": "C",
+     "rationale": "this is objective data the nurse observed"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a vague impression, not his own words"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.126",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0286",
+   "lesson_title": "Rules of good charting and correcting an error",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0781",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse manager of a ward in Cavite audits charting after a training session on documentation. Which finding best shows the training worked?",
+   "options": [
+    {
+     "key": "A",
+     "text": "All notes are written together at the end of the shift"
+    },
+    {
+     "key": "B",
+     "text": "Notes are longer than before the training"
+    },
+    {
+     "key": "C",
+     "text": "Nurses chart care they plan to give later"
+    },
+    {
+     "key": "D",
+     "text": "Care is charted at the time it is given"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Interventions must be documented in the record in a timely manner as they are performed, so charting at the time of care shows the training met its goal.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "end-of-shift charting is not timely"
+    },
+    {
+     "key": "B",
+     "rationale": "longer notes are not the same as timely notes"
+    },
+    {
+     "key": "C",
+     "rationale": "charting care before it is given is false"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.150",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0286",
+   "lesson_title": "Rules of good charting and correcting an error",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0907",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are a client's vital signs and laboratory results called objective data?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They are what the client says about how he feels"
+    },
+    {
+     "key": "B",
+     "text": "Another person checking can obtain the same findings"
+    },
+    {
+     "key": "C",
+     "text": "They are written only by the provider"
+    },
+    {
+     "key": "D",
+     "text": "They never change from one day to the next"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Objective data are what the nurse observes through hearing, sight, smell and touch; they are reproducible, so another person can obtain the same data, as with vital signs and lab results.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that describes subjective data"
+    },
+    {
+     "key": "C",
+     "rationale": "nurses also record objective data"
+    },
+    {
+     "key": "D",
+     "rationale": "objective data can change over time"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.127",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0286",
+   "lesson_title": "Rules of good charting and correcting an error",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0908",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What are the three sources of assessment data?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Interview, physical examination and test results"
+    },
+    {
+     "key": "B",
+     "text": "Admission, transfer and discharge notes"
+    },
+    {
+     "key": "C",
+     "text": "The nurse, the doctor and the pharmacist"
+    },
+    {
+     "key": "D",
+     "text": "Morning, afternoon and night shift reports"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Nurses gather assessment data by talking with the client, examining the body, and reviewing lab and diagnostic results.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "these are records of care, not sources of data"
+    },
+    {
+     "key": "C",
+     "rationale": "these are team members, not data sources"
+    },
+    {
+     "key": "D",
+     "rationale": "these are handoff times"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.127",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0284",
+   "lesson_title": "Why nurses record: care, communication, law and quality",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0909",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the electronic health record, where does the nurse document each medicine given?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The history and physical"
+    },
+    {
+     "key": "B",
+     "text": "The treatment administration record"
+    },
+    {
+     "key": "C",
+     "text": "The laboratory results section"
+    },
+    {
+     "key": "D",
+     "text": "The medication administration record"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Medications are charted on the electronic medication administration record, which links provider orders with pharmacists and is where nurses document medicines given.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is the provider's admission record"
+    },
+    {
+     "key": "B",
+     "rationale": "this is for treatments such as dressings"
+    },
+    {
+     "key": "C",
+     "rationale": "this holds test results"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.162",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0288",
+   "lesson_title": "Flow sheets, care plans and the bedside summary card",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0910",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse read the provider's history and physical early in a client's stay?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It lists only the client's insurance details"
+    },
+    {
+     "key": "B",
+     "text": "It is where the nurse charts each medicine"
+    },
+    {
+     "key": "C",
+     "text": "It sums up why he was admitted, his past illnesses and the plan"
+    },
+    {
+     "key": "D",
+     "text": "It replaces the nurse's own assessment of the client on arrival"
+    }
+   ],
+   "answer": "C",
+   "rationale": "The history and physical, written by the provider at admission, concisely gives the reason for admission, health and surgical history, allergies, current medicines, examination findings, diagnoses and treatment plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the H&P is a clinical summary"
+    },
+    {
+     "key": "B",
+     "rationale": "medicines are charted on the MAR"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse still does her own assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.162",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0284",
+   "lesson_title": "Why nurses record: care, communication, law and quality",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0911",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae is about to interview a newly admitted client on a ward in Iloilo. She notices the allergy section in the chart is blank. After reviewing the chart, what should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Assume he has no allergies and move on"
+    },
+    {
+     "key": "B",
+     "text": "Ask the client about allergies to verify the missing data"
+    },
+    {
+     "key": "C",
+     "text": "Copy the allergy list from another client's chart"
+    },
+    {
+     "key": "D",
+     "text": "Wait for the provider to fill it in tomorrow during morning rounds"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Reviewing the chart before the interview avoids repeating questions, but if information is incomplete or does not make sense, the nurse verifies it with the client during the interview.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "missing data must be checked, not assumed"
+    },
+    {
+     "key": "C",
+     "rationale": "this is unsafe and false"
+    },
+    {
+     "key": "D",
+     "rationale": "she can verify it now in the interview"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.127",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0284",
+   "lesson_title": "Why nurses record: care, communication, law and quality",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0912",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During an emergency on a ward in Cebu, the doctor gives a verbal order. Nurse Joan repeats it back, the doctor confirms, and she gives the medicine. Which statement from Nurse Joan completes the closed loop?",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"The medicine has been given at 11:25.\""
+    },
+    {
+     "key": "B",
+     "text": "\"I will chart it at the end of the shift.\""
+    },
+    {
+     "key": "C",
+     "text": "\"Please write the order down for me.\""
+    },
+    {
+     "key": "D",
+     "text": "\"I think the client looks a little better now.\""
+    }
+   ],
+   "answer": "A",
+   "rationale": "In closed-loop communication the receiver repeats the message, the sender confirms it, and the receiver then tells the sender the task was completed, the check-back.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this does not tell the sender the task is done"
+    },
+    {
+     "key": "C",
+     "rationale": "the order was already confirmed"
+    },
+    {
+     "key": "D",
+     "rationale": "an opinion does not report the task done"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.160",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0290",
+   "lesson_title": "Telephone and verbal orders",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0913",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Fontanilla, 70, refuses an ordered medicine on a ward in Pangasinan. After asking why and explaining its purpose, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hide the medicine in his food"
+    },
+    {
+     "key": "B",
+     "text": "Mark the medicine as given"
+    },
+    {
+     "key": "C",
+     "text": "Say nothing because he has the right to refuse his care"
+    },
+    {
+     "key": "D",
+     "text": "Inform the provider per agency policy and document it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Provider orders must be legally carried out or, if not carried out, communicated according to agency policy, so a refused dose is reported and documented.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "giving medicine without consent is unsafe and unethical"
+    },
+    {
+     "key": "B",
+     "rationale": "charting a dose not given is false"
+    },
+    {
+     "key": "C",
+     "rationale": "the refusal must still be communicated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.162",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0290",
+   "lesson_title": "Telephone and verbal orders",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0914",
+   "subject": "NP4",
+   "tos_line": "NP4-B-C",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A nurse educator on a ward in Davao reviews a student's chart entry about a client's pulse. Which entry best shows correct objective data?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Client says his heart feels like it is racing"
+    },
+    {
+     "key": "B",
+     "text": "Client seems to be anxious about his heart"
+    },
+    {
+     "key": "C",
+     "text": "Radial pulse regular and strong; skin warm and dry"
+    },
+    {
+     "key": "D",
+     "text": "Pulse probably normal, as he did not complain about it"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Objective data are observed through the senses and can be reproduced by another person, such as the pulse and how the skin feels; what the client says is subjective data.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is subjective data"
+    },
+    {
+     "key": "B",
+     "rationale": "this is an impression, not data"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a guess, not measured"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.127",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0286",
+   "lesson_title": "Rules of good charting and correcting an error",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

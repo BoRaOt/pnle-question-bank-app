@@ -1096,6 +1096,391 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0770",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Esteban, 63, was just found to have glaucoma at an eye clinic in Pampanga. His younger brother and sister ask what they should do. What should the nurse teach them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until they feel eye pain before seeing a doctor"
+    },
+    {
+     "key": "B",
+     "text": "Use their brother's eye drops to be safe"
+    },
+    {
+     "key": "C",
+     "text": "Have their own dilated eye examinations"
+    },
+    {
+     "key": "D",
+     "text": "Take vitamin pills to prevent glaucoma"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A family history of glaucoma raises the risk, and early glaucoma often has no symptoms, so relatives are taught to have comprehensive dilated eye exams.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "early glaucoma usually has no symptoms"
+    },
+    {
+     "key": "B",
+     "rationale": "medicines are not shared and are given only when needed"
+    },
+    {
+     "key": "D",
+     "rationale": "there is no known way to prevent glaucoma"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Source on file (details in description)",
+     "page": "p.2, p.1",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0088",
+   "lesson_title": "Glaucoma 1: open-angle and angle-closure",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0950",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at an eye clinic in Pampanga reviews four adults. Which client's history raises the risk of glaucoma the most?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ms. Lim, 28, who wears glasses for reading"
+    },
+    {
+     "key": "B",
+     "text": "Mr. Cruz, 35, who works at a computer all day"
+    },
+    {
+     "key": "C",
+     "text": "Mr. Ocampo, 62, with diabetes who has used steroid medicine for years"
+    },
+    {
+     "key": "D",
+     "text": "Mrs. Diaz, 40, who eats carrots every day for her eyes"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Glaucoma risk rises with age past sixty, family history, diabetes and hypertension, long-term steroid use and previous eye injury or surgery.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "needing reading glasses is not a glaucoma risk"
+    },
+    {
+     "key": "B",
+     "rationale": "screen work is not a listed risk"
+    },
+    {
+     "key": "D",
+     "rationale": "diet is not a listed risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.748",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0088",
+   "lesson_title": "Glaucoma 1: open-angle and angle-closure",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0951",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a cataract make vision cloudy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The cornea becomes scratched"
+    },
+    {
+     "key": "B",
+     "text": "Proteins in the lens clump together and block light"
+    },
+    {
+     "key": "C",
+     "text": "Pressure inside the eye damages the optic nerve"
+    },
+    {
+     "key": "D",
+     "text": "The retina pulls away from the back of the eye"
+    }
+   ],
+   "answer": "B",
+   "rationale": "A cataract forms when the balance of water and protein in the lens is disturbed; the proteins clump together, the lens turns opaque, and less light passes through.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a scratch affects the cornea, not the lens"
+    },
+    {
+     "key": "C",
+     "rationale": "that describes glaucoma"
+    },
+    {
+     "key": "D",
+     "rationale": "that is retinal detachment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.751",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0085",
+   "lesson_title": "Cataract 1: the clouded lens",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0952",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Celso, 66, a fisherman in Bohol, has worked under the strong sun without eye protection for forty years. He now has cloudy vision from a cataract. Which factor most likely added to his cataract?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Long exposure to ultraviolet light"
+    },
+    {
+     "key": "B",
+     "text": "Eating fish every day"
+    },
+    {
+     "key": "C",
+     "text": "Reading in dim light at night"
+    },
+    {
+     "key": "D",
+     "text": "Using his phone for many hours each day after fishing"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Most cataracts come with age, and years of ultraviolet light on the eyes, oxygen-related stress and changes in lens metabolism all add to them; his decades in strong sun fit this.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "diet is not the listed cause"
+    },
+    {
+     "key": "C",
+     "rationale": "dim light strains eyes but does not cause cataract"
+    },
+    {
+     "key": "D",
+     "rationale": "phone use is not a listed cause"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.751",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0085",
+   "lesson_title": "Cataract 1: the clouded lens",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0953",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Garcia, 60, has used glaucoma eye drops for six months. At her visit to an eye clinic in Cebu, which finding best shows the treatment is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her eye pressure is higher than at her last visit"
+    },
+    {
+     "key": "B",
+     "text": "Her side vision has narrowed further"
+    },
+    {
+     "key": "C",
+     "text": "She says she uses the drops only when her eyes feel tired"
+    },
+    {
+     "key": "D",
+     "text": "Her eye pressure is lower than before and her side vision is unchanged"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Glaucoma treatment aims to lower intraocular pressure to slow or halt the disease, so a lower pressure with stable vision shows the drops are working.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a rise shows the treatment is not controlling it"
+    },
+    {
+     "key": "B",
+     "rationale": "further loss shows the disease is progressing"
+    },
+    {
+     "key": "C",
+     "rationale": "irregular use does not show success"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.749",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0089",
+   "lesson_title": "Glaucoma 2: lifelong drops and what to avoid",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0954",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is myopia?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Difficulty seeing near objects clearly"
+    },
+    {
+     "key": "B",
+     "text": "Clouding of the lens"
+    },
+    {
+     "key": "C",
+     "text": "Difficulty seeing distant objects clearly"
+    },
+    {
+     "key": "D",
+     "text": "High pressure inside the eye"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Myopia, or nearsightedness, is difficulty seeing distant objects clearly; hyperopia, or farsightedness, makes near objects hard to see.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is hyperopia"
+    },
+    {
+     "key": "B",
+     "rationale": "that is a cataract"
+    },
+    {
+     "key": "D",
+     "rationale": "that is linked to glaucoma"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.747",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0084",
+   "lesson_title": "Assessing the eyes and testing vision",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0955",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-3-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Pilar, 82, has low vision from glaucoma and is admitted to a medical ward in Iloilo. After introducing herself and orienting Lola Pilar to the room, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Turn off the lights to protect her eyes"
+    },
+    {
+     "key": "B",
+     "text": "Check the room for things that could cause a fall"
+    },
+    {
+     "key": "C",
+     "text": "Move her belongings to new places each day"
+    },
+    {
+     "key": "D",
+     "text": "Keep the bed rails down and leave her alone to rest"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Safety is a priority for people with visual impairment: nurses assess environmental factors that may lead to falls or accidents.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "dim light raises fall risk"
+    },
+    {
+     "key": "C",
+     "rationale": "familiar placement helps her move safely"
+    },
+    {
+     "key": "D",
+     "rationale": "safety measures are needed for low vision"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.750",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0084",
+   "lesson_title": "Assessing the eyes and testing vision",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

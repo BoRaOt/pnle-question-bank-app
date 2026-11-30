@@ -1001,6 +1001,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0977",
+   "subject": "NP2",
+   "tos_line": "NP2-A-II-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the second stage, why does the nurse watch for perineal bulging, the presenting part coming into view, and passing of stool instead of doing repeated vaginal examinations?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vaginal examinations are never allowed in the second stage"
+    },
+    {
+     "key": "B",
+     "text": "Watching is faster than examining, so the nurse saves time"
+    },
+    {
+     "key": "C",
+     "text": "These signs tell the exact time the baby will be born"
+    },
+    {
+     "key": "D",
+     "text": "These signs show progress and avoid the infection and swelling risks of many examinations"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Perineal bulging, a visible presenting part and passing of stools show progress, and using them avoids the infection and perineal oedema risks of multiple or prolonged vaginal examinations.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "examinations are not banned, only limited"
+    },
+    {
+     "key": "B",
+     "rationale": "the reason is the woman's safety, not time"
+    },
+    {
+     "key": "C",
+     "rationale": "the signs show progress, not the exact time"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.687",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0245",
+   "lesson_title": "The first stage of labor: latent and active phases",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

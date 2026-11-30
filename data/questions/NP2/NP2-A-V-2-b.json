@@ -606,6 +606,336 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0869",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rina, 27, has not conceived after trying for a long time. She has irregular periods, acne, extra hair on her face and chest, and has gained weight. Which condition do these cues most suggest?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Endometriosis"
+    },
+    {
+     "key": "B",
+     "text": "Hypothalamic amenorrhoea"
+    },
+    {
+     "key": "C",
+     "text": "Polycystic ovary syndrome"
+    },
+    {
+     "key": "D",
+     "text": "Blocked fallopian tubes"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Irregular periods with obesity, hirsutism, acne and other signs of high androgens are cues of polycystic ovary syndrome, a common cause of anovulation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "its main cue is pelvic pain"
+    },
+    {
+     "key": "B",
+     "rationale": "this goes with weight loss and too much exercise"
+    },
+    {
+     "key": "D",
+     "rationale": "tubal blockage does not cause acne or extra hair"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.180, p.179",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0400",
+   "lesson_title": "Fertility assessment 1: the woman",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0870",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bea, 22, is a long-distance runner who has lost a lot of weight this year. She has had no periods for months and asks whether she can still have a baby later. Which cause of her missed periods is most likely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Too much prolactin from a pituitary tumour"
+    },
+    {
+     "key": "B",
+     "text": "Early menopause from her age"
+    },
+    {
+     "key": "C",
+     "text": "Fluid blocking the fallopian tubes"
+    },
+    {
+     "key": "D",
+     "text": "Too little GnRH, so she does not ovulate"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Low GnRH secretion, or hypothalamic amenorrhoea, is most common with excessive exercise, low calorie intake or significant weight loss, and it stops ovulation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nothing in her history points to a pituitary cause"
+    },
+    {
+     "key": "B",
+     "rationale": "menopause at 22 does not fit her history"
+    },
+    {
+     "key": "C",
+     "rationale": "a blocked tube does not stop periods"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.179",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0400",
+   "lesson_title": "Fertility assessment 1: the woman",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0871",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Jun, 30, and his wife have been trying for a baby for over a year. At the fertility clinic he tells the nurse he smokes marijuana most weekends. What should the nurse teach him?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Marijuana can lower a man's fertility, so stopping can help"
+    },
+    {
+     "key": "B",
+     "text": "He may keep using it as long as it is only on weekends"
+    },
+    {
+     "key": "C",
+     "text": "Marijuana affects only women's fertility"
+    },
+    {
+     "key": "D",
+     "text": "Fertility in men is not affected by any drug"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Illegal substances such as cocaine and marijuana can lead to infertility in men, so the nurse teaches that stopping can help.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "there is no safe pattern named"
+    },
+    {
+     "key": "C",
+     "rationale": "the source lists it for both men and women"
+    },
+    {
+     "key": "D",
+     "rationale": "several drugs are named as causes of male infertility"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.182",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0402",
+   "lesson_title": "Fertility assessment 2: the man",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0872",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Ella, 31, had pelvic inflammatory disease in the past and now has a fluid-filled, blocked fallopian tube. The nurse taught her about it. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "This tube problem will not affect a future pregnancy"
+    },
+    {
+     "key": "B",
+     "text": "My partner's sperm count is what matters for us now"
+    },
+    {
+     "key": "C",
+     "text": "Since my infection is gone, my tube is now open"
+    },
+    {
+     "key": "D",
+     "text": "My tube problem also raises my risk of a pregnancy outside the womb"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A hydrosalpinx blocks the movement of sperm and egg and increases the risk of ectopic pregnancy, most often in the tube.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a hydrosalpinx causes infertility and ectopic risk"
+    },
+    {
+     "key": "B",
+     "rationale": "her tubal problem also matters"
+    },
+    {
+     "key": "C",
+     "rationale": "scar tissue and fluid can remain after infection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.182",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0400",
+   "lesson_title": "Fertility assessment 1: the woman",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0873",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Mae is planning the first fertility visit for women at a clinic in Pampanga who have not conceived. Which plan best fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Seeing only the woman, since most causes are hers"
+    },
+    {
+     "key": "B",
+     "text": "An ultrasound for every woman before any history is taken"
+    },
+    {
+     "key": "C",
+     "text": "Starting fertility medicine for every woman at the first visit"
+    },
+    {
+     "key": "D",
+     "text": "A full history and physical exam that includes cycles and all medicines and drugs used"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A comprehensive history and physical can point to the cause of infertility, and medicines such as long-term NSAIDs, antipsychotics and illegal drugs can affect fertility.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "male factors cause or add to many cases"
+    },
+    {
+     "key": "B",
+     "rationale": "history guides which tests are needed"
+    },
+    {
+     "key": "C",
+     "rationale": "treatment follows assessment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.179, p.182",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0400",
+   "lesson_title": "Fertility assessment 1: the woman",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0924",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Carla, 34, tells the nurse at a women's clinic that she will wait until her early forties to have a baby, because fertility treatment can fix any problem. What should the nurse teach her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fertility usually falls with age, and treatment cannot promise to make up for it"
+    },
+    {
+     "key": "B",
+     "text": "Treatment can correct any fertility problem at any age"
+    },
+    {
+     "key": "C",
+     "text": "Age matters for men only, not for women"
+    },
+    {
+     "key": "D",
+     "text": "She should stop all planning, since pregnancy after 30 is not possible"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Fecundity falls as the woman ages; a belief that assisted reproduction can correct any problem and not knowing how fertility declines with age are reasons people delay.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this belief is listed as a reason for risky delay"
+    },
+    {
+     "key": "C",
+     "rationale": "the source describes fertility falling with the woman's age"
+    },
+    {
+     "key": "D",
+     "rationale": "many women conceive after 30"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.166",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0400",
+   "lesson_title": "Fertility assessment 1: the woman",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

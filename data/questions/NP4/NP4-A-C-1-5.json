@@ -521,6 +521,61 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0763",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which cranial nerve carries feeling from the face and controls the chewing muscles?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cranial nerve VII"
+    },
+    {
+     "key": "B",
+     "text": "Cranial nerve V"
+    },
+    {
+     "key": "C",
+     "text": "Cranial nerve III"
+    },
+    {
+     "key": "D",
+     "text": "Cranial nerve X"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The fifth cranial nerve, the trigeminal nerve, carries sensation from the face and controls the muscles of chewing; it is the nerve affected in trigeminal neuralgia.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "nerve VII moves the muscles of facial expression"
+    },
+    {
+     "key": "C",
+     "rationale": "nerve III moves the eye and lifts the eyelid"
+    },
+    {
+     "key": "D",
+     "rationale": "nerve X serves the throat and organs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.582",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0040",
+   "lesson_title": "Trigeminal neuralgia and Bell's palsy",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -1351,6 +1351,611 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0761",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Bryan, 20, is going home from an emergency room in Iloilo after a mild concussion from a basketball fall. His scans were clear. What should the nurse teach about his recovery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Go back to playing basketball tomorrow"
+    },
+    {
+     "key": "B",
+     "text": "Stay awake for two whole days"
+    },
+    {
+     "key": "C",
+     "text": "Drink alcohol to help him relax and sleep"
+    },
+    {
+     "key": "D",
+     "text": "Rest and use the pain reliever as ordered"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A mild concussion is usually managed with rest and pain relief, while a severe brain injury may need surgery, so his teaching centres on rest and the ordered pain reliever.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a mild concussion is treated with rest first"
+    },
+    {
+     "key": "B",
+     "rationale": "he does not need to stay awake; rest is advised"
+    },
+    {
+     "key": "C",
+     "rationale": "alcohol can hide warning signs and harms recovery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1273",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0032",
+   "lesson_title": "Head injury 2: observation, nursing care and what to report",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0762",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Pangilinan, 38, fell from a ladder in Pasig and hit his head. On the ward he is awake but has a headache. Which finding should the nurse report at once?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A small, dry scrape on his elbow from the fall"
+    },
+    {
+     "key": "B",
+     "text": "Feeling hungry since he missed lunch on the ward"
+    },
+    {
+     "key": "C",
+     "text": "Clear, watery fluid dripping from his nose"
+    },
+    {
+     "key": "D",
+     "text": "Mild soreness of the neck muscles after the fall"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Clear fluid draining from the nose or ears is listed among the signs of a traumatic brain injury, so it is reported at once for assessment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a minor scrape needs basic care, not urgent reporting"
+    },
+    {
+     "key": "B",
+     "rationale": "hunger is not a brain injury sign"
+    },
+    {
+     "key": "D",
+     "rationale": "mild muscle soreness is expected after a fall"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0031",
+   "lesson_title": "Head injury 1: concussion, bruising and bleeding inside the skull",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0941",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Fernando, 81, fell and hit his head at home in Batangas three days ago. Today his daughter says he is more drowsy and confused than usual. Which head injury is most likely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A simple scalp bruise"
+    },
+    {
+     "key": "B",
+     "text": "A concussion that has fully healed"
+    },
+    {
+     "key": "C",
+     "text": "A stroke unrelated to his recent fall"
+    },
+    {
+     "key": "D",
+     "text": "A subdural haematoma"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A haematoma is bleeding in and around the brain from a ruptured vessel; subdural haematomas, below the dura mater, are common in older adults after a fall.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a bruise does not cause rising drowsiness and confusion"
+    },
+    {
+     "key": "B",
+     "rationale": "worsening signs show it has not resolved"
+    },
+    {
+     "key": "C",
+     "rationale": "a recent fall in an older adult points to a bleed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1272",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0031",
+   "lesson_title": "Head injury 1: concussion, bruising and bleeding inside the skull",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0942",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which situation is called status epilepticus?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A single short seizure followed by sleep"
+    },
+    {
+     "key": "B",
+     "text": "A warning feeling before a seizure"
+    },
+    {
+     "key": "C",
+     "text": "Repeated seizures without waking fully in between"
+    },
+    {
+     "key": "D",
+     "text": "Confusion that clears within an hour after one seizure"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Status epilepticus refers to a prolonged seizure or to two or more seizures in sequence without full recovery of consciousness between them; it is an emergency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a single brief seizure with recovery is not status epilepticus"
+    },
+    {
+     "key": "B",
+     "rationale": "that is an aura"
+    },
+    {
+     "key": "D",
+     "rationale": "this is the postictal phase"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1189",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0045",
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0943",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the postictal phase of a seizure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The warning feeling just before the seizure"
+    },
+    {
+     "key": "B",
+     "text": "The recovery period after the seizure ends"
+    },
+    {
+     "key": "C",
+     "text": "The time of jerking movements"
+    },
+    {
+     "key": "D",
+     "text": "The days of mood change that come before a seizure"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Seizures may pass through prodromal, aural, ictal and postictal phases; the postictal phase is the recovery period after the seizure, when the client may be tired or confused.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the aura"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the ictal phase"
+    },
+    {
+     "key": "D",
+     "rationale": "that is the prodromal phase"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1194",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0045",
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0944",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ventura, 25, has epilepsy and works night shifts at a call centre in Pasig. He often skips meals and sleeps little. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Get enough sleep and eat regular meals, since both can trigger seizures"
+    },
+    {
+     "key": "B",
+     "text": "Drink coffee to stay alert on night shifts"
+    },
+    {
+     "key": "C",
+     "text": "Skip his medicine on days he feels well"
+    },
+    {
+     "key": "D",
+     "text": "Play fast video games to relax after work"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Seizure triggers include stress, excessive fatigue, sleep deprivation, alcohol or caffeine, dehydration or missed meals and flashing lights, so regular sleep and meals help prevent seizures.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "caffeine is a listed trigger"
+    },
+    {
+     "key": "C",
+     "rationale": "medicine is never stopped without the provider"
+    },
+    {
+     "key": "D",
+     "rationale": "flashing lights can trigger seizures"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1194",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0045",
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0945",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a clinic visit in Cavite, Mr. Dela Paz, 34, suddenly stares, smacks his lips repeatedly and wanders around the room without responding. Afterwards he cannot remember what happened. How should the nurse read this event?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A simple partial seizure"
+    },
+    {
+     "key": "B",
+     "text": "A fainting spell from low blood pressure"
+    },
+    {
+     "key": "C",
+     "text": "A generalised tonic-clonic seizure of the whole body"
+    },
+    {
+     "key": "D",
+     "text": "A complex partial seizure"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Complex partial seizures often start in the temporal lobe, with repetitive semi-coordinated movements, unawareness of the surroundings and wandering, and amnesia afterwards.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "in a simple partial seizure the client stays aware"
+    },
+    {
+     "key": "B",
+     "rationale": "fainting does not cause repetitive movements and wandering"
+    },
+    {
+     "key": "C",
+     "rationale": "there was no stiffening and jerking of the whole body"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1191",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0045",
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0946",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How does a simple partial seizure differ from a complex partial seizure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A simple partial seizure affects both sides of the brain"
+    },
+    {
+     "key": "B",
+     "text": "A simple partial seizure lasts longer"
+    },
+    {
+     "key": "C",
+     "text": "The client stays aware throughout a simple partial seizure"
+    },
+    {
+     "key": "D",
+     "text": "A simple partial seizure happens in young children"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Partial seizures occur in one cerebral hemisphere; in a simple partial seizure the client remains conscious throughout, while in a complex partial seizure awareness is lost.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "partial seizures occur in one hemisphere"
+    },
+    {
+     "key": "B",
+     "rationale": "length is not the difference"
+    },
+    {
+     "key": "D",
+     "rationale": "partial seizures are more common in adults"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1191",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0045",
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0947",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacsamana, 40, started carbamazepine for epilepsy a few weeks ago. He now has a spreading rash with sores in his mouth and eyes. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tell him a rash is a mild expected effect"
+    },
+    {
+     "key": "B",
+     "text": "Report it at once as a possible serious skin reaction"
+    },
+    {
+     "key": "C",
+     "text": "Advise him to double his dose to control the rash"
+    },
+    {
+     "key": "D",
+     "text": "Suggest a moisturising cream and review in a month"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Among the toxic effects of carbamazepine is Stevens-Johnson syndrome, an uncommon but dangerous reaction of the skin and the linings of the mouth and eyes, so this rash is reported at once.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a spreading rash with mouth sores may be a severe reaction"
+    },
+    {
+     "key": "C",
+     "rationale": "a higher dose would not treat the reaction"
+    },
+    {
+     "key": "D",
+     "rationale": "this delays care for a dangerous reaction"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1199",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0045",
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0948",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Ilagan, 52, takes oxcarbazepine for seizures. She now has a headache, is more confused than usual and feels sick. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Report it so her sodium level can be checked"
+    },
+    {
+     "key": "B",
+     "text": "Tell her to drink extra water to clear the headache"
+    },
+    {
+     "key": "C",
+     "text": "Stop the medicine at once on her own"
+    },
+    {
+     "key": "D",
+     "text": "Give her a pain reliever and ask her to rest in a dark room"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Oxcarbazepine can cause low sodium, thought to come from SIADH, as well as headache, dizziness and nausea, so new confusion with headache is reported for a sodium check.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "extra water could worsen a low sodium level"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping anti-seizure medicine can bring on seizures"
+    },
+    {
+     "key": "D",
+     "rationale": "this ignores a possible medicine effect"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1199",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0045",
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0949",
+   "subject": "NP4",
+   "tos_line": "NP4-A-C-1-4",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught the wife of Mr. Ventura, 25, who has epilepsy, about seizure triggers. Which statement shows she understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He can drink alcohol at parties as long as he takes his medicine"
+    },
+    {
+     "key": "B",
+     "text": "Stress has nothing to do with his seizures"
+    },
+    {
+     "key": "C",
+     "text": "He should stop his medicine during busy work weeks"
+    },
+    {
+     "key": "D",
+     "text": "I will help him get enough sleep and not skip meals"
+    }
+   ],
+   "answer": "D",
+   "rationale": "An expected outcome of seizure teaching is that the client and caregiver can list possible triggers, such as lack of sleep, missed meals, stress and alcohol.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "alcohol is a listed trigger"
+    },
+    {
+     "key": "B",
+     "rationale": "stress is a listed trigger"
+    },
+    {
+     "key": "C",
+     "rationale": "stopping medicine can cause more seizures"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1196",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0045",
+   "lesson_title": "Seizures on a general ward",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

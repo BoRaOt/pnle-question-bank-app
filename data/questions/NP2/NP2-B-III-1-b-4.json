@@ -181,6 +181,171 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0898",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse stress to parents that a baby's clubfoot must be treated?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Without treatment it leads to lifelong disability, deformity and pain"
+    },
+    {
+     "key": "B",
+     "text": "It will spread to the other foot if left alone"
+    },
+    {
+     "key": "C",
+     "text": "It will make the baby's legs grow unequal in length"
+    },
+    {
+     "key": "D",
+     "text": "It can never be corrected after the newborn period"
+    }
+   ],
+   "answer": "A",
+   "rationale": "If clubfoot is not treated, lifelong disability, deformity and pain result, so the family is taught the plan of care and its goals.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "clubfoot does not spread"
+    },
+    {
+     "key": "C",
+     "rationale": "the source names disability, deformity and pain"
+    },
+    {
+     "key": "D",
+     "rationale": "surgery is still possible later"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1137",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0085",
+   "lesson_title": "Clubfoot",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0899",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-4",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Baby Migo is having serial casts for clubfoot. His mother says his calf seems sore when he kicks after a cast change. What can the nurse teach her to do at home?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Remove the cast for a day to let the leg rest"
+    },
+    {
+     "key": "B",
+     "text": "Use warm or cold packs and gentle massage on the calf"
+    },
+    {
+     "key": "C",
+     "text": "Stop all of his kicking by wrapping the legs together"
+    },
+    {
+     "key": "D",
+     "text": "Keep him from moving his legs until the next visit"
+    }
+   ],
+   "answer": "B",
+   "rationale": "During casting the calf muscles may become smaller and sore with activity; heat or cold packs and massage can be used at home.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the cast must stay on to correct the foot"
+    },
+    {
+     "key": "C",
+     "rationale": "restricting movement is not the advised comfort measure"
+    },
+    {
+     "key": "D",
+     "rationale": "he does not need to be kept still"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1137",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0085",
+   "lesson_title": "Clubfoot",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0903",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-b-4",
+   "bloom": "creating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "A baby boy was born with clubfoot at a district hospital. His mother and father are frightened and ask what will happen next. Which nursing plan best fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain the Ponseti casting and brace plan, and check toes and skin under each cast"
+    },
+    {
+     "key": "B",
+     "text": "Tell them that surgery right after birth is the only treatment that really works well"
+    },
+    {
+     "key": "C",
+     "text": "Advise them to wait until he starts walking before any treatment begins"
+    },
+    {
+     "key": "D",
+     "text": "Teach them to massage the foot straight at home instead of casting it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The nurse teaches the plan of care and goals and eases fears; the gold standard is the Ponseti method, and during casting the nurse checks perfusion below the cast and the skin.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "serial casting is the gold standard"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting risks lifelong deformity"
+    },
+    {
+     "key": "D",
+     "rationale": "home massage does not replace casting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1136, p.1137",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0085",
+   "lesson_title": "Clubfoot",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -501,6 +501,281 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0815",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Iska, 79, was brought in after days of poor drinking in hot weather. Her serum sodium is high, she is very thirsty and a little confused, and she can swallow safely. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Offer salty broth to replace what she has lost"
+    },
+    {
+     "key": "B",
+     "text": "Encourage water by mouth and record intake and output"
+    },
+    {
+     "key": "C",
+     "text": "Limit her drinks to prevent fluid overload"
+    },
+    {
+     "key": "D",
+     "text": "Start a hypertonic IV fluid as standing care"
+    }
+   ],
+   "answer": "B",
+   "rationale": "High sodium pulls water out of the cells; care is accurate intake and output and more water by mouth, with slow hypotonic IV fluid only if the client cannot drink.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "added salt raises the sodium further"
+    },
+    {
+     "key": "C",
+     "rationale": "fluid limits treat low sodium, not high sodium"
+    },
+    {
+     "key": "D",
+     "rationale": "hypertonic fluid is for severe low sodium and needs an order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.329",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0099",
+   "lesson_title": "Cellular dehydration: when water leaves the cells",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0917",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a common cause of a high blood sodium?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Drinking large amounts of plain water"
+    },
+    {
+     "key": "B",
+     "text": "Overuse of hypotonic IV fluids"
+    },
+    {
+     "key": "C",
+     "text": "Water loss from not drinking enough"
+    },
+    {
+     "key": "D",
+     "text": "Eating too little salt"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Hypernatremia is typically caused by excess water loss from a lack of fluid intake, vomiting or diarrhoea, or by a high sodium intake.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too much water lowers the sodium"
+    },
+    {
+     "key": "B",
+     "rationale": "hypotonic fluid lowers the sodium"
+    },
+    {
+     "key": "D",
+     "rationale": "low salt intake does not raise sodium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.328",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0099",
+   "lesson_title": "Cellular dehydration: when water leaves the cells",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0918",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Lolo Ben, 81, was treated for a high blood sodium and cellular dehydration. The nurse checks whether the treatment has worked. Which finding shows it has?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is more irritable than yesterday"
+    },
+    {
+     "key": "B",
+     "text": "He had a seizure this morning"
+    },
+    {
+     "key": "C",
+     "text": "His thirst is stronger than on admission"
+    },
+    {
+     "key": "D",
+     "text": "He is more alert and no longer very thirsty"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Signs that hypernatremia is corrected include improved mentation and level of consciousness, a normal serum sodium and a normal thirst level.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rising irritability points to worsening"
+    },
+    {
+     "key": "B",
+     "rationale": "a seizure shows the imbalance is worse"
+    },
+    {
+     "key": "C",
+     "rationale": "stronger thirst shows the sodium is still high"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.329",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0099",
+   "lesson_title": "Cellular dehydration: when water leaves the cells",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0919",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Isko, 72, is recovering from a high blood sodium. His family brings him dried salted fish and chips every visit. What should the nurse teach the family?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bring lower-salt foods and offer him water often"
+    },
+    {
+     "key": "B",
+     "text": "Salty foods help him drink more, so keep bringing them"
+    },
+    {
+     "key": "C",
+     "text": "Bring fewer snacks but add salt to his rice"
+    },
+    {
+     "key": "D",
+     "text": "Give him water only when he asks for it"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Treatment of hypernatremia includes decreasing dietary sodium and increasing oral water intake, treating the cause.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "extra sodium works against his treatment"
+    },
+    {
+     "key": "C",
+     "rationale": "added salt still raises sodium"
+    },
+    {
+     "key": "D",
+     "rationale": "older adults may not feel thirst well; water is offered"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.328",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0099",
+   "lesson_title": "Cellular dehydration: when water leaves the cells",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0920",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-1-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ivy reviews four patients on a medical ward. Which one is most at risk of cellular dehydration from a high sodium?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man drinking large amounts of water with no salt"
+    },
+    {
+     "key": "B",
+     "text": "A woman who cannot keep fluids down after days of vomiting"
+    },
+    {
+     "key": "C",
+     "text": "A woman on a hypotonic IV fluid for high sodium"
+    },
+    {
+     "key": "D",
+     "text": "A man on a fluid limit for low sodium"
+    }
+   ],
+   "answer": "B",
+   "rationale": "High sodium pulls water out of cells (cellular dehydration); it often comes from water loss with poor intake, vomiting or diarrhoea.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "excess water lowers the sodium"
+    },
+    {
+     "key": "C",
+     "rationale": "the fluid is treating high sodium, not causing it"
+    },
+    {
+     "key": "D",
+     "rationale": "his problem is low sodium"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.328",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0099",
+   "lesson_title": "Cellular dehydration: when water leaves the cells",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

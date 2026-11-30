@@ -556,6 +556,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0959",
+   "subject": "NP2",
+   "tos_line": "NP2-A-I-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to the source, what does the physical exam at the second prenatal visit consist of?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A full pelvic exam with a Pap smear and cervical check"
+    },
+    {
+     "key": "B",
+     "text": "Documenting where the uterus is and listening to the fetal heart rate"
+    },
+    {
+     "key": "C",
+     "text": "An ultrasound to measure the size and position of the baby"
+    },
+    {
+     "key": "D",
+     "text": "An examination of the breasts and the thyroid gland only"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The physical exam at the second prenatal visit documents the location of the uterus and auscultates the fetal heart rate.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is not the listed second-visit exam"
+    },
+    {
+     "key": "C",
+     "rationale": "imaging is not the routine second-visit exam"
+    },
+    {
+     "key": "D",
+     "rationale": "these are not the listed parts"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.528",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0218",
+   "lesson_title": "Follow-up visits: what is checked each time",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

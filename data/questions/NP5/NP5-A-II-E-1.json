@@ -1381,6 +1381,556 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0876",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rico, 40, recovering from depression, set an outcome of going back to his old job by the end of the month. At the review he says he now wants to start a small business instead. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Revise the outcome with him to match his new goal"
+    },
+    {
+     "key": "B",
+     "text": "Keep the old outcome, since it was already agreed"
+    },
+    {
+     "key": "C",
+     "text": "Mark the outcome as met because he is motivated"
+    },
+    {
+     "key": "D",
+     "text": "Close the care plan, as he no longer needs one"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Evaluation asks whether the client's goals and priorities have shifted; if they have, the nurse and client revise the outcomes and plan together so care stays centred on the person.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "outcomes change when the client's goals change"
+    },
+    {
+     "key": "C",
+     "rationale": "the outcome was not reached"
+    },
+    {
+     "key": "D",
+     "rationale": "a new goal still needs a plan"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.113",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0242",
+   "lesson_title": "When outcomes are not met: revising the plan",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0877",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lea, 35, had an outcome of joining two ward activities a day, but this week she joined none. Her mood had been improving until her father died suddenly on Monday. What should the nurse consider first when revising her plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The unexpected loss and how it changed her needs"
+    },
+    {
+     "key": "B",
+     "text": "Stopping every ward activity for her"
+    },
+    {
+     "key": "C",
+     "text": "Giving her a stricter activity schedule"
+    },
+    {
+     "key": "D",
+     "text": "Labelling her as resistant to care"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When outcomes are not met, the nurse asks whether anything unanticipated occurred or the client's condition changed; a sudden death in the family can change her needs and priorities before an intervention is judged to fail.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dropping all activity removes support"
+    },
+    {
+     "key": "C",
+     "rationale": "pressure ignores the new event"
+    },
+    {
+     "key": "D",
+     "rationale": "the event, not resistance, explains the change"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.113",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0242",
+   "lesson_title": "When outcomes are not met: revising the plan",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0878",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mila, 33, scored in the severe range on the Beck Depression Inventory when she began treatment. After eight weeks of therapy and medicine, her score is in the mild range. How should the nurse interpret this change?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Her risk of suicide is now known to be zero"
+    },
+    {
+     "key": "B",
+     "text": "Her depression is cured, so care can stop"
+    },
+    {
+     "key": "C",
+     "text": "The tool cannot be used again once treatment starts"
+    },
+    {
+     "key": "D",
+     "text": "Her depression is less severe, so treatment seems to help"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The Beck Depression Inventory is a self-rating that grades depression from none to severe, so a fall from severe to mild suggests improvement, though the nurse still checks her safety and other data.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a lower score does not rule out suicide risk"
+    },
+    {
+     "key": "B",
+     "rationale": "mild depression is still depression"
+    },
+    {
+     "key": "C",
+     "rationale": "repeating the tool is how change is tracked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Mental Health and Community Concepts 2e, Open RN, 2025",
+     "page": "p.183",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0240",
+   "lesson_title": "Evaluating response to medicines and therapies",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0947",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nora, 33, has a nursing diagnosis of anxiety, but a week of relaxation teaching has not helped. The nurse now learns she hears voices telling her she is in danger. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Review whether her problem label still fits"
+    },
+    {
+     "key": "B",
+     "text": "Repeat the same relaxation teaching"
+    },
+    {
+     "key": "C",
+     "text": "Record the outcome as met"
+    },
+    {
+     "key": "D",
+     "text": "Stop all teaching with her"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When outcomes are not met, the nurse asks guide questions such as whether the nursing diagnoses are accurate for the client at this time; new data on hallucinations may change the diagnosis and plan.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "repeating a plan that failed ignores new data"
+    },
+    {
+     "key": "C",
+     "rationale": "the outcome was not met"
+    },
+    {
+     "key": "D",
+     "rationale": "she still needs care, adjusted to the new data"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.152",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0242",
+   "lesson_title": "When outcomes are not met: revising the plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0948",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ramon, 38, agreed to practise breathing exercises each evening but has not done them. He works nights and shares one room with five relatives. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He lacks motivation, so the exercises should stop"
+    },
+    {
+     "key": "B",
+     "text": "The outcome was met because he agreed to it"
+    },
+    {
+     "key": "C",
+     "text": "Breathing exercises do not help anyone"
+    },
+    {
+     "key": "D",
+     "text": "A barrier at home blocked the plan"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Evaluation asks what barriers were met as interventions were carried out; his night work and crowded home are barriers, so the plan is adjusted with him.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the problem is the setting, not his will"
+    },
+    {
+     "key": "B",
+     "rationale": "agreeing is not the same as doing"
+    },
+    {
+     "key": "C",
+     "rationale": "the exercises help many people"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.152",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0242",
+   "lesson_title": "When outcomes are not met: revising the plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0949",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In pharmacology, what is the peak of a medicine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The time it first begins to act"
+    },
+    {
+     "key": "B",
+     "text": "Its highest level, with the greatest effect"
+    },
+    {
+     "key": "C",
+     "text": "How long it keeps working"
+    },
+    {
+     "key": "D",
+     "text": "How much is needed for an effect"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The onset is when a medicine starts to act, the peak is its highest concentration with the greatest therapeutic effect, and the duration is how long it keeps producing the wanted effect.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is the onset"
+    },
+    {
+     "key": "C",
+     "rationale": "that is the duration"
+    },
+    {
+     "key": "D",
+     "rationale": "that is potency"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.29",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0240",
+   "lesson_title": "Evaluating response to medicines and therapies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0950",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse share her findings on a client's medicine effects and side effects during hand-off?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It replaces the written record"
+    },
+    {
+     "key": "B",
+     "text": "It is needed only after an error"
+    },
+    {
+     "key": "C",
+     "text": "It keeps care safe and continuous across shifts"
+    },
+    {
+     "key": "D",
+     "text": "It lets the next nurse skip assessment"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An open pharmacology text tells nurses to keep evaluating therapeutic and side effects and to document and share the findings in hand-off reports for safe continuity of care.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "findings are also documented"
+    },
+    {
+     "key": "B",
+     "rationale": "sharing is routine, not only after errors"
+    },
+    {
+     "key": "D",
+     "rationale": "each nurse still assesses the client"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.67",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0240",
+   "lesson_title": "Evaluating response to medicines and therapies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0951",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lola Ising, 80, who has kidney disease, stays drowsy far longer than expected after a sedating medicine. Her son asks why. Which explanation by the nurse is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kidney problems can make a medicine last longer"
+    },
+    {
+     "key": "B",
+     "text": "Older people cannot clear medicines at all"
+    },
+    {
+     "key": "C",
+     "text": "Drowsiness shows the medicine stopped working"
+    },
+    {
+     "key": "D",
+     "text": "Kidneys have no effect on how medicines act"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Half-life is the time for half of a medicine to leave the body and is linked to how long its effect lasts; liver disease and kidney problems can change it, so effects may last longer.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "older adults clear medicines, if more slowly"
+    },
+    {
+     "key": "C",
+     "rationale": "drowsiness is the medicine's effect lasting"
+    },
+    {
+     "key": "D",
+     "rationale": "kidney function affects how long a medicine lasts"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.21",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0240",
+   "lesson_title": "Evaluating response to medicines and therapies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0952",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Paz gave an ordered as-needed anti-anxiety medicine to Liza, 26, five minutes ago. Liza is still tense. How should the nurse interpret this?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The medicine failed, so a second dose is needed"
+    },
+    {
+     "key": "B",
+     "text": "Liza is resisting her care"
+    },
+    {
+     "key": "C",
+     "text": "The medicine has already reached its peak"
+    },
+    {
+     "key": "D",
+     "text": "It is too soon to judge the effect"
+    }
+   ],
+   "answer": "D",
+   "rationale": "The onset is when a medicine first begins to work, so its effect is evaluated after the expected onset; judging too early can lead to repeat doses that are not needed.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a repeat dose before onset is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "her tension is not resistance"
+    },
+    {
+     "key": "C",
+     "rationale": "the peak comes after the onset"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Pharmacology 2e, Open RN, 2023",
+     "page": "p.29",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0240",
+   "lesson_title": "Evaluating response to medicines and therapies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0953",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-E-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Toni, 45, still sleeps poorly after two weeks of teaching on sleep habits. His nursing diagnosis is accurate and his outcome was realistic. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Plan different interventions with him"
+    },
+    {
+     "key": "B",
+     "text": "Keep the same plan for another month"
+    },
+    {
+     "key": "C",
+     "text": "Rewrite the outcome as poor sleep"
+    },
+    {
+     "key": "D",
+     "text": "Close the care plan"
+    }
+   ],
+   "answer": "A",
+   "rationale": "When an outcome is not met and the diagnosis and outcome are sound, the guide question is whether different interventions are needed, so the nurse plans new ones with the client.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "more time with a failed plan delays help"
+    },
+    {
+     "key": "C",
+     "rationale": "the outcome should not describe the problem"
+    },
+    {
+     "key": "D",
+     "rationale": "his need is still present"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.152",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0242",
+   "lesson_title": "When outcomes are not met: revising the plan",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

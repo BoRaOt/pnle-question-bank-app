@@ -331,6 +331,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0826",
+   "subject": "NP3",
+   "tos_line": "NP3-A-D-2-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Ramos, 34, is admitted with a flare of Crohn's disease. His blood count shows a high platelet level, and he spends most of the day in bed. Which nursing check fits the risk tied to this finding?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Watch for bleeding gums and easy bruising"
+    },
+    {
+     "key": "B",
+     "text": "Watch for a slow pulse when he stands"
+    },
+    {
+     "key": "C",
+     "text": "Watch for right lower abdominal pain at night"
+    },
+    {
+     "key": "D",
+     "text": "Watch for one-sided leg swelling and sudden breathlessness"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In Crohn's disease a high platelet count raises the risk of deep vein thrombosis, pulmonary embolism and stroke; immobility adds to it, so the nurse watches for clot signs.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a high platelet level raises clot risk, not bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "a slow pulse is not the risk tied to high platelets"
+    },
+    {
+     "key": "C",
+     "rationale": "pain is part of Crohn's, but it is not the risk of high platelets"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1589",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0202",
+   "lesson_title": "Crohn's disease",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

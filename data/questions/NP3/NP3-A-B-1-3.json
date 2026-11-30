@@ -281,6 +281,1051 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0797",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Where does the clot that causes most pulmonary emboli usually start?",
+   "options": [
+    {
+     "key": "A",
+     "text": "In a deep vein, most often in the leg"
+    },
+    {
+     "key": "B",
+     "text": "In the right upper chamber of the heart"
+    },
+    {
+     "key": "C",
+     "text": "In the small arteries inside the lung itself"
+    },
+    {
+     "key": "D",
+     "text": "In an arm vein where an IV line was placed"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A pulmonary embolism is usually a clot from a deep vein thrombosis that breaks loose, travels through the veins and lodges in a lung artery.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "clots from the heart chambers mostly travel to the brain, not the lungs"
+    },
+    {
+     "key": "C",
+     "rationale": "the clot travels to the lung artery from elsewhere"
+    },
+    {
+     "key": "D",
+     "rationale": "possible, but it is not the usual starting place"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.636",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0798",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is oxygen given to a patient with a pulmonary embolism?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To break down the clot lodged in the lung artery"
+    },
+    {
+     "key": "B",
+     "text": "To prevent new clots from forming in the leg veins"
+    },
+    {
+     "key": "C",
+     "text": "To oxygenate the blood still flowing past the clot"
+    },
+    {
+     "key": "D",
+     "text": "To slow the breathing rate back to normal"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Oxygen is given so the blood that can still pass the blocked artery picks up as much oxygen as possible; anticoagulants and clot-dissolving medicine treat the clot itself.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clot-dissolving medicine does this, not oxygen"
+    },
+    {
+     "key": "B",
+     "rationale": "anticoagulants prevent new clots; oxygen does not"
+    },
+    {
+     "key": "D",
+     "rationale": "breathing may ease, but oxygen is given for the blood that bypasses the clot"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.239",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0799",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Dizon, 52, is two days after abdominal surgery. Her right calf is now warmer, redder and more swollen than the left. A student nurse suggests bending her foot upward to test for calf pain before calling anyone. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Do the foot test first and report only if the calf hurts"
+    },
+    {
+     "key": "B",
+     "text": "Put a warm pack on the calf and recheck in an hour"
+    },
+    {
+     "key": "C",
+     "text": "Compare both legs again at the next routine round"
+    },
+    {
+     "key": "D",
+     "text": "Report the findings to the provider at once for urgent testing"
+    }
+   ],
+   "answer": "D",
+   "rationale": "One-sided warmth, redness and swelling after surgery suggest a deep vein clot; the foot-bending test is no longer used to decide, and the signs are reported at once for urgent testing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the foot-bending test is no longer a reliable sign of a deep vein clot"
+    },
+    {
+     "key": "B",
+     "rationale": "a comfort measure that delays the urgent report"
+    },
+    {
+     "key": "C",
+     "rationale": "waiting lets a possible clot move to the lungs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.621",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0800",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rina, 27, takes birth control pills and smokes about ten cigarettes a day. At a clinic visit she asks how she can lower her risk of a blood clot in her lungs. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Smoke at night, when the body is resting"
+    },
+    {
+     "key": "B",
+     "text": "Stop smoking, because smoking and the pill together raise clot risk"
+    },
+    {
+     "key": "C",
+     "text": "Take the pill only on the days she does not smoke"
+    },
+    {
+     "key": "D",
+     "text": "Keep smoking but walk for half an hour each day"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Nicotine narrows the vessels and hormonal pills thicken the blood, so a woman on the pill is advised not to smoke to lower her risk of a deep vein clot or pulmonary embolism.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the timing of smoking does not remove the clot risk"
+    },
+    {
+     "key": "C",
+     "rationale": "skipping pills does not lower clot risk and makes the pill fail"
+    },
+    {
+     "key": "D",
+     "rationale": "walking helps, but smoking with the pill keeps the risk high"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0801",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Lito, 40, broke his thigh bone in a motorcycle crash. About 48 hours later he becomes short of breath and newly confused. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A normal pain response to a long-bone fracture"
+    },
+    {
+     "key": "B",
+     "text": "The effect of two days of bed rest on the lungs"
+    },
+    {
+     "key": "C",
+     "text": "Early signs of an infection at the fracture site"
+    },
+    {
+     "key": "D",
+     "text": "A possible fat embolism from the fracture that needs urgent action"
+    }
+   ],
+   "answer": "D",
+   "rationale": "After a long-bone fracture, fat can leak into the blood and lodge in the lungs or brain, usually 24 to 72 hours later; sudden breathlessness or new confusion calls for urgent action.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "breathlessness and new confusion are not expected pain signs"
+    },
+    {
+     "key": "B",
+     "rationale": "bed rest can cause problems, but the timing after a long-bone fracture points to fat embolism"
+    },
+    {
+     "key": "C",
+     "rationale": "infection does not usually cause sudden breathlessness and confusion together"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.506",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0857",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which blood test result suggests that a clotting process is active in the body?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A low platelet count"
+    },
+    {
+     "key": "B",
+     "text": "A raised haemoglobin"
+    },
+    {
+     "key": "C",
+     "text": "A raised D-dimer"
+    },
+    {
+     "key": "D",
+     "text": "A low blood sugar"
+    }
+   ],
+   "answer": "C",
+   "rationale": "D-dimer is a breakdown product of fibrin from a dissolving clot; a raised level suggests an active clotting process.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a low platelet count points to bleeding risk, not active clotting"
+    },
+    {
+     "key": "B",
+     "rationale": "haemoglobin measures red cells, not clot breakdown"
+    },
+    {
+     "key": "D",
+     "rationale": "blood sugar has no link to clot breakdown"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.622",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0858",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a negative D-dimer result useful when a deep vein clot is suspected?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It confirms that the clot has already dissolved"
+    },
+    {
+     "key": "B",
+     "text": "It shows exactly where a clot is in the leg"
+    },
+    {
+     "key": "C",
+     "text": "It means any anticoagulant can be stopped"
+    },
+    {
+     "key": "D",
+     "text": "It means a deep vein clot is unlikely"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If the D-dimer test is negative the client probably does not have a deep vein thrombosis; a duplex ultrasound is used to see a clot.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a negative result suggests no clot, not a dissolved one"
+    },
+    {
+     "key": "B",
+     "rationale": "an ultrasound shows where a clot is"
+    },
+    {
+     "key": "C",
+     "rationale": "treatment decisions are made by the provider on more than one test"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.622",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0859",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Villanueva, 58, is two days after hip surgery and has just been diagnosed with a deep vein clot in his left leg. The ward's routine order puts compression sleeves on every patient after surgery. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Put the sleeves on both legs as the routine order says"
+    },
+    {
+     "key": "B",
+     "text": "Hold the compression sleeves and tell the provider"
+    },
+    {
+     "key": "C",
+     "text": "Put a sleeve on the leg with the clot only"
+    },
+    {
+     "key": "D",
+     "text": "Massage the calf gently, then put the sleeves on"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Sequential compression devices are never used once a deep vein clot is present, because the pressure could dislodge it and cause a pulmonary embolism, stroke or heart attack.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pressure on a leg with a clot can push it into the lungs"
+    },
+    {
+     "key": "C",
+     "rationale": "the clot leg is the one most at risk from the pressure"
+    },
+    {
+     "key": "D",
+     "rationale": "rubbing a leg with a clot is avoided"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0860",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Bining, 66, has a deep vein clot in her right calf and is on an anticoagulant. During visiting hours her husband is rubbing liniment into her sore calf. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ask him to stop, as it may loosen the clot"
+    },
+    {
+     "key": "B",
+     "text": "Let him go on, since it eases her pain and helps her relax"
+    },
+    {
+     "key": "C",
+     "text": "Show him how to rub upward toward the heart"
+    },
+    {
+     "key": "D",
+     "text": "Apply the liniment herself at the next round"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In a deep vein clot the nurse avoids massaging or rubbing the affected leg and teaches the patient and family to avoid it too, because it may push the clot into the circulation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "comfort does not outweigh the risk of moving the clot"
+    },
+    {
+     "key": "C",
+     "rationale": "the direction does not make rubbing safe"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse also avoids rubbing the leg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0861",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Lim, 49, has just been diagnosed with an acute pulmonary embolism. She is breathless and anxious, and oxygen has been started. How should the nurse position her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sitting up straight, in high Fowler's"
+    },
+    {
+     "key": "B",
+     "text": "Flat on her back with her legs raised"
+    },
+    {
+     "key": "C",
+     "text": "Head down with the foot of the bed raised"
+    },
+    {
+     "key": "D",
+     "text": "On her side with the bed flat"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In acute pulmonary embolism, supplemental oxygen and raising the head of the bed to high Fowler's position help ventilation and oxygenation.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "lying flat makes breathing harder"
+    },
+    {
+     "key": "C",
+     "rationale": "a head-down tilt worsens breathing"
+    },
+    {
+     "key": "D",
+     "rationale": "a flat bed does not help her ventilation"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0862",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why are anticoagulants given to a patient with a deep vein clot?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To dissolve the clot completely within a few hours"
+    },
+    {
+     "key": "B",
+     "text": "To thin the blood so that it can carry more oxygen to the leg"
+    },
+    {
+     "key": "C",
+     "text": "To lower the blood pressure in the swollen leg"
+    },
+    {
+     "key": "D",
+     "text": "To keep the clot from growing while the body clears it"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Anticoagulants lower the blood's ability to clot, so the clot does not grow while the body reabsorbs it, and they lower the risk of new clots.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clot-dissolving medicines are a different group used in severe cases"
+    },
+    {
+     "key": "B",
+     "rationale": "anticoagulants do not raise the oxygen the blood carries"
+    },
+    {
+     "key": "C",
+     "rationale": "they do not act on blood pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.624",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0863",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mang Ricardo, 61, is going home on an anticoagulant after a deep vein clot. His wife asks what she should watch for at home. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stop the medicine as soon as a small bruise appears"
+    },
+    {
+     "key": "B",
+     "text": "Watch only for pain in the leg that had the clot"
+    },
+    {
+     "key": "C",
+     "text": "Report unusual bleeding, such as from the gums"
+    },
+    {
+     "key": "D",
+     "text": "Give an extra dose if he misses one"
+    }
+   ],
+   "answer": "C",
+   "rationale": "All anticoagulants can cause excessive bleeding, so nurses teach bleeding precautions and watch for unusual bleeding.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the medicine is not stopped without the provider"
+    },
+    {
+     "key": "B",
+     "rationale": "leg pain matters, but bleeding is the main risk of the medicine"
+    },
+    {
+     "key": "D",
+     "rationale": "doses are not doubled"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.624",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0864",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jerome has four patients on a surgical ward. Which patient has the highest risk of a pulmonary embolism?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A young man walking the ward after a minor procedure"
+    },
+    {
+     "key": "B",
+     "text": "A woman on chemotherapy, on bed rest after surgery"
+    },
+    {
+     "key": "C",
+     "text": "A woman with a sprained ankle who walks with a cane"
+    },
+    {
+     "key": "D",
+     "text": "A man with asthma that is well controlled"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Risk factors for pulmonary embolism include previous clots, immobility, prolonged bed rest after surgery, surgery itself, cancer and chemotherapy; this patient has several together.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he is mobile and has no other risk factor"
+    },
+    {
+     "key": "C",
+     "rationale": "she is still moving and has no other named risk"
+    },
+    {
+     "key": "D",
+     "rationale": "asthma is not a named clot risk factor"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.636",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0865",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lolo Emong, 80, is bedbound after a stroke and cannot walk yet. The nurse is planning care to prevent a clot in his legs. Which action fits the plan?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Move his legs through range-of-motion exercises often, passively if needed"
+    },
+    {
+     "key": "B",
+     "text": "Keep his legs still so they can rest"
+    },
+    {
+     "key": "C",
+     "text": "Limit his drinks to reduce leg swelling"
+    },
+    {
+     "key": "D",
+     "text": "Wait until he can walk to start any leg activity"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Clot prevention includes early mobilisation, frequent ambulation or passive range-of-motion exercises, and adequate hydration.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "stillness slows blood flow in the leg veins"
+    },
+    {
+     "key": "C",
+     "rationale": "good hydration helps prevent clots"
+    },
+    {
+     "key": "D",
+     "rationale": "passive exercise can start now"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0866",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can severe chronic lung disease lead to right-sided heart failure?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The left ventricle weakens from years of low oxygen"
+    },
+    {
+     "key": "B",
+     "text": "Trapped air in the chest squeezes the heart valves shut"
+    },
+    {
+     "key": "C",
+     "text": "The right ventricle strains to pump blood into the lungs"
+    },
+    {
+     "key": "D",
+     "text": "Inhaled medicines slowly weaken the heart muscle"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In severe COPD the right ventricle works harder to push blood into hyperinflated lungs; the muscle enlarges and becomes less efficient, causing cor pulmonale.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it is the right side that strains against the lungs"
+    },
+    {
+     "key": "B",
+     "rationale": "air trapping does not close the valves"
+    },
+    {
+     "key": "D",
+     "rationale": "the strain comes from the lungs, not the inhalers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.754",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0031",
+   "lesson_title": "Pulmonary hypertension and right-sided heart strain",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0867",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is right-sided heart failure caused by chronic lung disease called?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pulmonary edema"
+    },
+    {
+     "key": "B",
+     "text": "Cor pulmonale"
+    },
+    {
+     "key": "C",
+     "text": "Pleural effusion"
+    },
+    {
+     "key": "D",
+     "text": "Cardiac tamponade"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Cor pulmonale is right-sided heart failure, which can develop in clients with severe COPD.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pulmonary edema is fluid in the lungs, often from left-sided failure"
+    },
+    {
+     "key": "C",
+     "rationale": "a pleural effusion is fluid around the lung"
+    },
+    {
+     "key": "D",
+     "rationale": "tamponade is fluid pressing on the heart from outside"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.754",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0031",
+   "lesson_title": "Pulmonary hypertension and right-sided heart strain",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0868",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Torres, 45, has a deep vein clot in her right leg and is on bed rest with an anticoagulant. Which assessment should the nurse do each shift?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Press firmly on the calf to judge the size of the clot"
+    },
+    {
+     "key": "B",
+     "text": "Bend her foot upward to test for calf pain"
+    },
+    {
+     "key": "C",
+     "text": "Check only the pulse at her wrist"
+    },
+    {
+     "key": "D",
+     "text": "Check the leg's circulation, movement and feeling, and capillary refill"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In a deep vein clot the nurse does a neurovascular check of the limb using the 6 Ps and monitors capillary refill every shift, more often after a clot-removal procedure.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "pressing on the clot is avoided and does not size it"
+    },
+    {
+     "key": "B",
+     "rationale": "the foot-bending sign is not a reliable test"
+    },
+    {
+     "key": "C",
+     "rationale": "the affected leg itself must be checked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0869",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Aling Nora, 70, had abdominal surgery and was on a clot prevention plan during her five-day stay. On the day she goes home, the nurse evaluates the plan's main outcome. Which finding shows it was met?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She walked in the hallway twice a day"
+    },
+    {
+     "key": "B",
+     "text": "She had no breathlessness or chest pain"
+    },
+    {
+     "key": "C",
+     "text": "Her compression stockings were on every day"
+    },
+    {
+     "key": "D",
+     "text": "She can name two signs of a leg clot"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An expected outcome of clot prevention is that the client does not develop a pulmonary embolism, shown by the absence of breathlessness and chest pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "walking is an action of the plan, not its outcome"
+    },
+    {
+     "key": "C",
+     "rationale": "wearing stockings is an action, not the outcome"
+    },
+    {
+     "key": "D",
+     "rationale": "this shows learning, not that a clot was prevented"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.624",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0870",
+   "subject": "NP3",
+   "tos_line": "NP3-A-B-1-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Abad, 32, is admitted for surgery and is at risk for blood clots. During the admission interview, which question should the nurse include about her clot risk?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Whether she broke any bones as a child"
+    },
+    {
+     "key": "B",
+     "text": "Whether she had her eyes checked by a doctor this year"
+    },
+    {
+     "key": "C",
+     "text": "Whether anyone in her family has had blood clots"
+    },
+    {
+     "key": "D",
+     "text": "Whether she exercises on weekends"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Nurses ask about a family history of clotting disorders, because some inherited disorders, such as factor V Leiden, raise the risk of venous clots.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an old healed childhood fracture is not a current clot risk"
+    },
+    {
+     "key": "B",
+     "rationale": "eye checks have no link to clot risk"
+    },
+    {
+     "key": "D",
+     "rationale": "weekend activity says little about inherited clot risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.638",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0030",
+   "lesson_title": "Pulmonary embolism: when a clot blocks blood flow to the lung",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

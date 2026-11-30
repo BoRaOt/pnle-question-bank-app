@@ -276,6 +276,446 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0847",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which detail does a discharge summary record about the person who accompanies the patient home?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Their own medical history and allergies"
+    },
+    {
+     "key": "B",
+     "text": "Their name and relationship to the patient"
+    },
+    {
+     "key": "C",
+     "text": "Their signature taking over the legal record"
+    },
+    {
+     "key": "D",
+     "text": "The discharge teaching given to the patient"
+    }
+   ],
+   "answer": "B",
+   "rationale": "An open fundamentals text lists what a discharge summary holds: the time and way the patient left, the name and relationship of whoever accompanies the patient, the patient's condition, teaching, instructions and follow-up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that history belongs to a different person's record"
+    },
+    {
+     "key": "C",
+     "rationale": "the agency keeps the record; a companion does not sign it over"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is recorded, but it is about the patient, not the companion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.75",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0245",
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0848",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a hospital's quality team review the nursing records of the psychiatric unit?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To monitor whether standards of care are being met"
+    },
+    {
+     "key": "B",
+     "text": "To replace the spoken hand-off between shifts"
+    },
+    {
+     "key": "C",
+     "text": "To decide each client's psychiatric diagnosis"
+    },
+    {
+     "key": "D",
+     "text": "To find which nurse to punish for each error"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Records serve several purposes: continuity of care across shifts, monitoring standards of care for quality assurance, reimbursement, research and legal review. The quality team reads them to check that standards are met.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "records support continuity but do not replace the hand-off"
+    },
+    {
+     "key": "C",
+     "rationale": "diagnosis is made by the treating team, not by record review"
+    },
+    {
+     "key": "D",
+     "rationale": "quality review looks for system gaps, not blame"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0245",
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "mock3",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0900",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must an entry in the electronic health record be accurate and timely, like any paper chart?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Electronic entries can be deleted at any time without trace"
+    },
+    {
+     "key": "B",
+     "text": "Only paper charts can be used in court"
+    },
+    {
+     "key": "C",
+     "text": "Any documentation in the electronic record is a legal document"
+    },
+    {
+     "key": "D",
+     "text": "Electronic records are private notes for the nurse"
+    }
+   ],
+   "answer": "C",
+   "rationale": "An open fundamentals text states that any documentation in the electronic health record is a legal document and must be accurate and timely, with the date, time and signature of the writer.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "records are kept as legal documents"
+    },
+    {
+     "key": "B",
+     "rationale": "electronic records are legal records too"
+    },
+    {
+     "key": "D",
+     "rationale": "the record belongs to the client's care, not the nurse"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.74",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0245",
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0956",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Bert reviews his charting habits on a psychiatric ward in Laguna. Which action is NOT acceptable?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Charting as close to the time of care as possible"
+    },
+    {
+     "key": "B",
+     "text": "Naming the provider he told and the time"
+    },
+    {
+     "key": "C",
+     "text": "Recording the client's response to care"
+    },
+    {
+     "key": "D",
+     "text": "Deleting a wrong entry so the chart looks clean"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Risk management advice for nurses says to chart close to the time of care, note who was told and when, record the client's response, and never alter, delete or falsify information.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "timely charting is recommended"
+    },
+    {
+     "key": "B",
+     "rationale": "naming the provider and time is recommended"
+    },
+    {
+     "key": "C",
+     "rationale": "the client's response is recorded"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.106",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0245",
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0958",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should nursing notes be written so that a reader can reconstruct the sequence of events?",
+   "options": [
+    {
+     "key": "A",
+     "text": "So the notes can be kept as short as possible"
+    },
+    {
+     "key": "B",
+     "text": "So the nurse can be blamed for mistakes"
+    },
+    {
+     "key": "C",
+     "text": "So that only doctors can follow them"
+    },
+    {
+     "key": "D",
+     "text": "So assessments, calls and actions can be traced accurately"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Documentation should allow accurate reconstruction of assessments, who was notified and the order of events, which supports safe care and legal review.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "completeness matters more than brevity"
+    },
+    {
+     "key": "B",
+     "rationale": "the aim is accuracy, not blame"
+    },
+    {
+     "key": "C",
+     "rationale": "the whole team reads the notes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.106",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0245",
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0959",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is an electronic health record?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A real-time, client-centred record open securely to authorised users"
+    },
+    {
+     "key": "B",
+     "text": "A paper chart that is kept at the bedside"
+    },
+    {
+     "key": "C",
+     "text": "A nurse's private notebook"
+    },
+    {
+     "key": "D",
+     "text": "A public website of client records"
+    }
+   ],
+   "answer": "A",
+   "rationale": "An electronic health record is a real-time, client-centred record that gives authorised users instant, secure access through the agency's private network.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it is electronic, not paper"
+    },
+    {
+     "key": "C",
+     "rationale": "it is the agency's legal record"
+    },
+    {
+     "key": "D",
+     "rationale": "access is limited to authorised users"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.73",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0245",
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0961",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Rosa, 58, is being moved from the psychiatric ward to a hospital in another city for heart surgery. Which report should Nurse Lyn prepare?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A brief spoken note only"
+    },
+    {
+     "key": "B",
+     "text": "A detailed transfer report"
+    },
+    {
+     "key": "C",
+     "text": "A discharge summary for home"
+    },
+    {
+     "key": "D",
+     "text": "An incident report"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Transfer reports carry the same kind of information as a bedside hand-off but in more detail when the client goes to another agency, and agencies often give checklists to keep them complete.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a transfer to another agency needs more detail"
+    },
+    {
+     "key": "C",
+     "rationale": "she is not going home"
+    },
+    {
+     "key": "D",
+     "rationale": "no incident has occurred"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.72",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0245",
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0963",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Jessa orients a student caring for Mang Teodoro, 61, who was admitted yesterday. Which teaching point about his discharge teaching is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is given only on the day he leaves"
+    },
+    {
+     "key": "B",
+     "text": "It is left to the doctor"
+    },
+    {
+     "key": "C",
+     "text": "It starts now and continues through his stay"
+    },
+    {
+     "key": "D",
+     "text": "It is written but never discussed"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Discharge teaching usually starts at admission and continues throughout the stay, and the discharge summary records the teaching and instructions given.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "waiting until the last day is too late"
+    },
+    {
+     "key": "B",
+     "rationale": "nurses give much of this teaching"
+    },
+    {
+     "key": "D",
+     "rationale": "teaching is spoken as well as written"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Fundamentals 2e, Open RN, 2024",
+     "page": "p.76",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0245",
+   "lesson_title": "The elements of documentation in psychiatric nursing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

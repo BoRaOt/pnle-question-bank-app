@@ -1,0 +1,391 @@
+{
+ "subject": "NP5",
+ "tos_line": "NP5-A-III-F-3-5",
+ "questions": [
+  {
+   "id": "Q-NP5-0846",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Rommel, 29, a tourist, comes up from a deep scuba dive off Batangas. Within a few minutes he becomes confused and then loses consciousness. How should the nurse at the resort clinic interpret these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nitrogen narcosis that will clear by itself now that he is out of the water"
+    },
+    {
+     "key": "B",
+     "text": "Middle ear squeeze from failing to equalise on the way down"
+    },
+    {
+     "key": "C",
+     "text": "Fluid in the lungs from immersion that began during the descent"
+    },
+    {
+     "key": "D",
+     "text": "A gas bubble in the arteries from lung overexpansion is likely"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A US travel health text (CDC Yellow Book) says to suspect arterial gas embolism in any diver who surfaces unconscious or loses consciousness soon after surfacing; it is an emergency needing oxygen, life support and urgent recompression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "narcosis clears on ascent and is not seen after the dive"
+    },
+    {
+     "key": "B",
+     "rationale": "ear squeeze causes ear pain, fullness and dizziness, not coma"
+    },
+    {
+     "key": "C",
+     "rationale": "immersion pulmonary oedema causes breathlessness and frothy sputum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CDC Yellow Book 2026: Scuba Diving: Decompression Illness…",
+     "page": "p.5, p.6",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0379",
+   "lesson_title": "Diving emergencies",
+   "exam_set": "mock2",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0894",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "According to a US travel health text, what is the most common injury in scuba divers?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Decompression sickness"
+    },
+    {
+     "key": "B",
+     "text": "Middle ear barotrauma"
+    },
+    {
+     "key": "C",
+     "text": "Arterial gas embolism"
+    },
+    {
+     "key": "D",
+     "text": "Nitrogen narcosis"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The CDC Yellow Book names middle ear barotrauma, the ear squeeze from failing to equalise pressure on descent, as the most common injury in divers; gas bubble injuries are less common but more dangerous.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "decompression sickness is less common"
+    },
+    {
+     "key": "C",
+     "rationale": "gas embolism is uncommon but serious"
+    },
+    {
+     "key": "D",
+     "rationale": "narcosis is an effect at depth, not the commonest injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CDC Yellow Book 2026: Scuba Diving: Decompression Illness…",
+     "page": "p.4",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0379",
+   "lesson_title": "Diving emergencies",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0895",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why should a diver treated for arterial gas embolism be sent quickly to a hyperbaric oxygen facility even when he seems fully recovered?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Relapses can occur after an apparent recovery"
+    },
+    {
+     "key": "B",
+     "text": "Surface recovery is not expected in this injury"
+    },
+    {
+     "key": "C",
+     "text": "The facility is needed to finish paperwork"
+    },
+    {
+     "key": "D",
+     "text": "Recompression is meant for ear injuries"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The CDC Yellow Book advises rapid evacuation to a hyperbaric facility for every diver with arterial gas embolism, even after apparent full recovery, because relapses can and do occur.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the concern is relapse after improvement"
+    },
+    {
+     "key": "C",
+     "rationale": "the facility gives treatment, not paperwork"
+    },
+    {
+     "key": "D",
+     "rationale": "recompression treats gas bubble injuries"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CDC Yellow Book 2026: Scuba Diving: Decompression Illness…",
+     "page": "p.5",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0379",
+   "lesson_title": "Diving emergencies",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0993",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ella, 26, a diver at a resort in Palawan, develops joint pain and tingling in her hands soon after her last dive. She is awake and breathing well. What should the nurse do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Let her sleep it off before deciding"
+    },
+    {
+     "key": "B",
+     "text": "Send her on her flight home today"
+    },
+    {
+     "key": "C",
+     "text": "Give her a hot shower to ease the pain"
+    },
+    {
+     "key": "D",
+     "text": "Give her high-flow oxygen and arrange urgent recompression"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Unusual symptoms soon after a dive suggest decompression illness; first aid is high-concentration oxygen as soon as possible, with fluids, and the definitive treatment is recompression in a hyperbaric chamber.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "delay is unsafe"
+    },
+    {
+     "key": "B",
+     "rationale": "flying soon after a dive raises the risk"
+    },
+    {
+     "key": "C",
+     "rationale": "heat does not treat bubble injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CDC Yellow Book 2026: Scuba Diving: Decompression Illness…",
+     "page": "p.7",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0379",
+   "lesson_title": "Diving emergencies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0994",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ria gives safety teaching to tourists at a dive shop in Batangas who plan to fly home after diving. Which teaching point is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fly straight after diving to clear the gas"
+    },
+    {
+     "key": "B",
+     "text": "Wait before flying, since early altitude raises risk"
+    },
+    {
+     "key": "C",
+     "text": "Altitude has no effect after a dive"
+    },
+    {
+     "key": "D",
+     "text": "Diving right after a flight is unsafe by law"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The risk of decompression sickness rises when divers go to altitude too soon after a dive, so the CDC Yellow Book advises waiting before flying; there are no guidelines on diving after flying.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "early flying raises, not lowers, the risk"
+    },
+    {
+     "key": "C",
+     "rationale": "altitude matters after a dive"
+    },
+    {
+     "key": "D",
+     "rationale": "no such rule is given"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CDC Yellow Book 2026: Scuba Diving: Decompression Illness…",
+     "page": "p.7",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0379",
+   "lesson_title": "Diving emergencies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0995",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the definitive treatment of decompression illness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Rest and pain relievers at home"
+    },
+    {
+     "key": "B",
+     "text": "Antibiotics through a vein"
+    },
+    {
+     "key": "C",
+     "text": "Recompression with oxygen in a hyperbaric chamber"
+    },
+    {
+     "key": "D",
+     "text": "Cooling the body with ice"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Treatment starts with early recognition and oxygen, but the definitive treatment of decompression illness is recompression and oxygen in a hyperbaric chamber.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "rest does not remove the gas bubbles"
+    },
+    {
+     "key": "B",
+     "rationale": "it is not an infection"
+    },
+    {
+     "key": "D",
+     "rationale": "cooling does not treat bubble injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CDC Yellow Book 2026: Scuba Diving: Decompression Illness…",
+     "page": "p.7",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0379",
+   "lesson_title": "Diving emergencies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0996",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-F-3-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why do bubbles form in the tissues in decompression sickness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dissolved gas separates out as he rises"
+    },
+    {
+     "key": "B",
+     "text": "Water enters the lungs during the dive"
+    },
+    {
+     "key": "C",
+     "text": "The diver breathes too much oxygen"
+    },
+    {
+     "key": "D",
+     "text": "The ear fails to equalise on descent"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Breathing air under pressure dissolves extra nitrogen in the tissues, more with depth and time; on ascent some gas can separate from solution and form bubbles that block blood flow.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "water in the lungs is drowning"
+    },
+    {
+     "key": "C",
+     "rationale": "high oxygen causes seizures, not bubbles"
+    },
+    {
+     "key": "D",
+     "rationale": "ear squeeze is barotrauma, not bubble injury"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CDC Yellow Book 2026: Scuba Diving: Decompression Illness…",
+     "page": "p.6",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0379",
+   "lesson_title": "Diving emergencies",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  }
+ ]
+}

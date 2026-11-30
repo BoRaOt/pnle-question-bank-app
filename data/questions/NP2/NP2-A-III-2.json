@@ -56,6 +56,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0925",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a mother who is not immune to rubella given the vaccine after birth instead of during pregnancy?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The vaccine works better if given in the newborn's first week of life"
+    },
+    {
+     "key": "B",
+     "text": "The vaccine is live and unsafe in pregnancy, and protects her next pregnancy"
+    },
+    {
+     "key": "C",
+     "text": "The vaccine is needed only by mothers who are breastfeeding their babies"
+    },
+    {
+     "key": "D",
+     "text": "The vaccine prevents heavy bleeding in the days after the birth"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Rubella vaccine is live and not safe in pregnancy, so a non-immune mother receives it postpartum to protect herself and any later pregnancy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the vaccine is for the mother, not timed for the baby"
+    },
+    {
+     "key": "C",
+     "rationale": "immunity, not feeding, is the reason"
+    },
+    {
+     "key": "D",
+     "rationale": "it has no role in postpartum bleeding"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.920",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0279",
+   "lesson_title": "The aims of nursing care in the puerperium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0926",
+   "subject": "NP2",
+   "tos_line": "NP2-A-III-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Before discharge, Aling Lyn, who is not immune to rubella, receives the rubella vaccine on the postpartum ward. She asks what she should remember now. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She must stop breastfeeding for a week"
+    },
+    {
+     "key": "B",
+     "text": "Avoid becoming pregnant for the period her provider advises after this live vaccine"
+    },
+    {
+     "key": "C",
+     "text": "Have the vaccine again at her next prenatal visit"
+    },
+    {
+     "key": "D",
+     "text": "Keep the baby away from all visitors for a month"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The rubella vaccine is a live vaccine given before discharge, and the nurse teaches the mother to avoid pregnancy for a set time after it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stopping breastfeeding is not the listed teaching"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not given during pregnancy"
+    },
+    {
+     "key": "D",
+     "rationale": "visitor limits are not the listed teaching"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.920",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0279",
+   "lesson_title": "The aims of nursing care in the puerperium",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

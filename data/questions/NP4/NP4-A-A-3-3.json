@@ -2116,6 +2116,1386 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0736",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Cabrera, 33, has a flare of Crohn's disease and is admitted to a ward in Quezon City. A liquid diet is ordered, and he asks why he cannot eat his usual meals. What should the nurse explain?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A liquid diet lets the inflamed bowel rest"
+    },
+    {
+     "key": "B",
+     "text": "A liquid diet cures the disease for good"
+    },
+    {
+     "key": "C",
+     "text": "A liquid diet prepares him for surgery today"
+    },
+    {
+     "key": "D",
+     "text": "A liquid diet stops the need for his medicines"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In inflammatory bowel disease a liquid diet may be part of the plan to rest the intestines while the team treats the flare; neither form of the disease can be cured.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "Crohn's disease has no cure; the diet rests the bowel"
+    },
+    {
+     "key": "C",
+     "rationale": "nothing says surgery is planned"
+    },
+    {
+     "key": "D",
+     "rationale": "diet supports but does not replace medicines"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.814",
+     "origin": "us_open"
+    },
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1583",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0166",
+   "lesson_title": "Piles, anal tears and fistulas",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0737",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Pineda, 27, has months of loose stools without blood, cramping pain in the right lower abdomen and weight loss. The doctor also finds an opening near her anus that drains pus. Which condition do these findings fit best?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ulcerative colitis"
+    },
+    {
+     "key": "B",
+     "text": "Irritable bowel syndrome"
+    },
+    {
+     "key": "C",
+     "text": "Appendicitis"
+    },
+    {
+     "key": "D",
+     "text": "Crohn's disease"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Crohn's disease affects all layers of the bowel; it typically gives non-bloody diarrhoea, right lower abdominal pain and weight loss, and fistulas or abscesses may be present.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it usually gives bloody diarrhoea and rarely causes fistulas"
+    },
+    {
+     "key": "B",
+     "rationale": "it does not cause weight loss or fistulas"
+    },
+    {
+     "key": "C",
+     "rationale": "appendicitis is sudden, not months of symptoms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1588",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0166",
+   "lesson_title": "Piles, anal tears and fistulas",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0738",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Javier, 61, comes to a clinic in Dagupan for a blood pressure check. He mentions that his bowel habits have changed over two months, his stools sometimes have blood, and he has lost weight without trying. Which finding should the nurse report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "His blood pressure reading"
+    },
+    {
+     "key": "B",
+     "text": "His soft stools after eating less rice"
+    },
+    {
+     "key": "C",
+     "text": "The bloody stools and weight loss"
+    },
+    {
+     "key": "D",
+     "text": "His tiredness after work"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A change in bowel habits, bloody stools and unexplained weight loss are presenting signs of colorectal cancer, so the nurse reports them for further tests.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he came for a routine check and the bowel signs are the concern"
+    },
+    {
+     "key": "B",
+     "rationale": "softer stools after a diet change are not an alarm sign"
+    },
+    {
+     "key": "D",
+     "rationale": "tiredness alone is common; the bowel signs need reporting"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.811",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0169",
+   "lesson_title": "Care before and after bowel surgery",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0739",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mrs. Uy, 35, has Crohn's disease and finished a month of treatment for a flare. At her clinic visit in Davao the nurse reviews her progress. Which finding best shows the treatment is working?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She feels thirsty and her heart rate is fast"
+    },
+    {
+     "key": "B",
+     "text": "Fewer loose stools and her weight holding steady"
+    },
+    {
+     "key": "C",
+     "text": "She says the drainage from her fistula is heavier"
+    },
+    {
+     "key": "D",
+     "text": "She has lost more weight since the last visit"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Crohn's disease commonly causes diarrhoea and weight loss, and a flare brings a fast pulse, fever and dehydration; fewer loose stools with a steady weight show the flare is settling.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a fast pulse and thirst suggest dehydration, not improvement"
+    },
+    {
+     "key": "C",
+     "rationale": "more drainage shows the disease is still active"
+    },
+    {
+     "key": "D",
+     "rationale": "weight loss is a sign of active disease"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1588",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0166",
+   "lesson_title": "Piles, anal tears and fistulas",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0824",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is rebound tenderness?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pain that is worse when pressure on a tender spot is let go"
+    },
+    {
+     "key": "B",
+     "text": "Pain that is worse while the hand presses down"
+    },
+    {
+     "key": "C",
+     "text": "Pain that moves from the belly to the shoulder"
+    },
+    {
+     "key": "D",
+     "text": "Pain that is felt only when the client coughs or laughs hard"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Rebound tenderness is pain that is more severe when pressure on a tender area is released than while it is pressed; it is common in appendicitis.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "rebound pain is felt on release, not on pressing"
+    },
+    {
+     "key": "C",
+     "rationale": "that is referred pain"
+    },
+    {
+     "key": "D",
+     "rationale": "rebound tenderness is tested by releasing pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1523",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0163",
+   "lesson_title": "Appendicitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0825",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a blocked appendix become damaged and start to die?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Stomach acid flows into it and burns it"
+    },
+    {
+     "key": "B",
+     "text": "It twists around the small intestine"
+    },
+    {
+     "key": "C",
+     "text": "It runs out of the mucus it needs to stay healthy"
+    },
+    {
+     "key": "D",
+     "text": "Pressure builds inside it and cuts off its blood flow"
+    }
+   ],
+   "answer": "D",
+   "rationale": "When the opening of the appendix is blocked, pressure rises inside it, small blood vessels close, mucus builds up and blood flow falls, which leads to tissue death and bacterial overgrowth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "acid does not reach the appendix"
+    },
+    {
+     "key": "B",
+     "rationale": "the cause is a blocked opening, not twisting"
+    },
+    {
+     "key": "C",
+     "rationale": "it fills with mucus, which adds to the swelling"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1522",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0163",
+   "lesson_title": "Appendicitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0826",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Arnel, 17, is admitted to a district hospital in Leyte with appendicitis and is waiting for an appendectomy. He has been placed on nothing by mouth. What should the nurse expect to give next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A laxative to clear the bowel first"
+    },
+    {
+     "key": "B",
+     "text": "A full meal to give energy for surgery"
+    },
+    {
+     "key": "C",
+     "text": "IV fluids and antibiotics as ordered"
+    },
+    {
+     "key": "D",
+     "text": "A hot water bottle on his right lower belly to ease the pain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Before an appendectomy the client is kept nothing by mouth to lower aspiration risk, given IV fluids to prevent or correct dehydration and given antibiotics to prevent infection.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "laxatives are avoided in appendicitis"
+    },
+    {
+     "key": "B",
+     "rationale": "he must stay nothing by mouth to lower aspiration risk"
+    },
+    {
+     "key": "D",
+     "rationale": "heat is avoided over an inflamed appendix"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1526",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0163",
+   "lesson_title": "Appendicitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0827",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ms. Dimaculangan, 21, says her pain began around the whole belly last night and has now settled in the right lower part. It hurts more when the nurse lets go after pressing there, and she has a fever and no appetite. How should the nurse read these findings?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A typical pattern of gallstones"
+    },
+    {
+     "key": "B",
+     "text": "A typical pattern of appendicitis"
+    },
+    {
+     "key": "C",
+     "text": "A typical pattern of a stomach ulcer"
+    },
+    {
+     "key": "D",
+     "text": "Gas pain that will pass if she walks around for a while"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In appendicitis the pain is at first spread over the belly and later settles low on the right; pain on release of pressure, poor appetite, nausea and fever often go with it.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "gallbladder pain is in the right upper part after fatty meals"
+    },
+    {
+     "key": "C",
+     "rationale": "ulcer pain is in the upper belly and linked to meals"
+    },
+    {
+     "key": "D",
+     "rationale": "fever, shifting pain and rebound point to appendicitis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1523",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0163",
+   "lesson_title": "Appendicitis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0828",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Where is the pain of diverticulitis most often felt?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The left lower part of the abdomen"
+    },
+    {
+     "key": "B",
+     "text": "The right upper part of the abdomen"
+    },
+    {
+     "key": "C",
+     "text": "Around the navel only"
+    },
+    {
+     "key": "D",
+     "text": "Behind the breastbone"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Diverticulitis usually hurts low on the left side of the belly, and bowel changes, fever and nausea may come with the pain.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this is typical of gallbladder pain"
+    },
+    {
+     "key": "C",
+     "rationale": "this is where appendicitis pain often begins"
+    },
+    {
+     "key": "D",
+     "rationale": "this is typical of heartburn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1550",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0162",
+   "lesson_title": "Diverticular disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0829",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A barangay nurse in Negros talks with four adults about their daily meals and habits. Whose pattern puts them at the greatest risk of pouches forming in the colon wall?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ms. Reyes, 30, who eats vegetables and fruit daily"
+    },
+    {
+     "key": "B",
+     "text": "Mr. Cruz, 25, who jogs every morning and eats brown rice"
+    },
+    {
+     "key": "C",
+     "text": "Mrs. Lim, 40, who drinks plenty of water and walks"
+    },
+    {
+     "key": "D",
+     "text": "Mr. Tan, 64, who smokes and eats red meat and few vegetables"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Low fibre intake and a high intake of red meat and fatty food are the main risk factors for diverticular disease, along with obesity, smoking, some medicines and older age.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a high-fibre diet lowers the risk"
+    },
+    {
+     "key": "B",
+     "rationale": "he is young and eats fibre"
+    },
+    {
+     "key": "C",
+     "rationale": "these habits do not raise the risk"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1549",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0162",
+   "lesson_title": "Diverticular disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0830",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Robles, 52, has mild diverticulitis and will be treated at home in Iloilo with oral antibiotics. She asks what she may eat and drink for now. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eat high-fibre raw vegetables right away"
+    },
+    {
+     "key": "B",
+     "text": "Limit all fluids to rest her bowel"
+    },
+    {
+     "key": "C",
+     "text": "Stay on clear liquids for now and drink plenty of fluids"
+    },
+    {
+     "key": "D",
+     "text": "Eat large fatty meals to keep up her strength during the flare"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Treatment for diverticulitis is bowel rest, more fluids and antibiotics; clients treated at home may be on a clear liquid diet with increased fluids by mouth.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the bowel is rested first during a flare"
+    },
+    {
+     "key": "B",
+     "rationale": "fluids should be increased"
+    },
+    {
+     "key": "D",
+     "rationale": "fatty meals do not rest the bowel"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1555",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0162",
+   "lesson_title": "Diverticular disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0831",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Four clients with diverticulitis are seen at an emergency room in Tarlac. Which client is most likely to need admission rather than home care?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mr. Gomez, 45, with mild pain who drinks well"
+    },
+    {
+     "key": "B",
+     "text": "Lolo Andres, 78, who vomits whenever he drinks"
+    },
+    {
+     "key": "C",
+     "text": "Ms. Ong, 38, who has loose stools but no fever"
+    },
+    {
+     "key": "D",
+     "text": "Mr. Dizon, 50, who wants pain tablets for home use"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Hospital care for diverticulitis is considered for heavy vomiting, inability to keep liquids down, older age, weak immunity or a complication, so the older man who cannot hold fluids needs admission.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "he can take liquids and may be treated at home"
+    },
+    {
+     "key": "C",
+     "rationale": "she is stable and taking fluids"
+    },
+    {
+     "key": "D",
+     "rationale": "a request for tablets does not show a need for admission"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1555",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0162",
+   "lesson_title": "Diverticular disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0832",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is diverticulitis with an abscess or a perforation called complicated diverticulitis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Inflammation has led to a further problem such as a hole or pus collection"
+    },
+    {
+     "key": "B",
+     "text": "It affects both the small and large bowel at once"
+    },
+    {
+     "key": "C",
+     "text": "It happens in a client who has diabetes as well"
+    },
+    {
+     "key": "D",
+     "text": "It needs more than one kind of pain medicine"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Uncomplicated diverticulitis is inflammation alone; complicated diverticulitis is diverticulitis with an abscess, perforation, fistula or bowel blockage.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the word refers to added problems, not location"
+    },
+    {
+     "key": "C",
+     "rationale": "other illnesses do not make it complicated"
+    },
+    {
+     "key": "D",
+     "rationale": "the label is not about pain treatment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1549",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0162",
+   "lesson_title": "Diverticular disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0833",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Mr. Villanueva, 61, was treated for diverticulitis with constipation. At his follow-up visit in Laguna the nurse checks his expected outcomes. Which finding shows the bowel outcome is met?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He still needs to strain to pass hard stools"
+    },
+    {
+     "key": "B",
+     "text": "He has watery stools many times a day"
+    },
+    {
+     "key": "C",
+     "text": "He has not passed any stool for four days since he went home"
+    },
+    {
+     "key": "D",
+     "text": "He passes formed stools without straining or urgency"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Expected outcomes for diverticulitis include passing bowel movements without straining and passing formed stools in a non-urgent way.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "straining shows the outcome is not yet met"
+    },
+    {
+     "key": "B",
+     "rationale": "frequent loose stools are not the goal"
+    },
+    {
+     "key": "C",
+     "rationale": "no stool shows the constipation continues"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1555",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0162",
+   "lesson_title": "Diverticular disease",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0834",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can a client with a bowel obstruction have watery diarrhoea instead of no stool at all?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The blockage makes the bowel absorb too much water"
+    },
+    {
+     "key": "B",
+     "text": "The antibiotics given always cause diarrhoea"
+    },
+    {
+     "key": "C",
+     "text": "Only liquid stool can get past the blockage"
+    },
+    {
+     "key": "D",
+     "text": "The blockage has fully cleared by itself"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In a bowel obstruction the client may be unable to pass stool, or may have diarrhoea because only liquid stool can pass the obstruction; vomiting, distension and inability to pass gas are also common.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an obstruction reduces absorption"
+    },
+    {
+     "key": "B",
+     "rationale": "the diarrhoea comes from the blockage itself"
+    },
+    {
+     "key": "D",
+     "rationale": "liquid passing does not mean the blockage is gone"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1613",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0158",
+   "lesson_title": "Bowel obstruction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0835",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Lacson, 70, has had a bowel obstruction for two days. Yesterday his bowel sounds were loud and frequent; today the nurse hears almost none. How should the nurse read this change?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The obstruction has cleared and the bowel is resting"
+    },
+    {
+     "key": "B",
+     "text": "The obstruction may be getting worse"
+    },
+    {
+     "key": "C",
+     "text": "The stethoscope was placed too lightly"
+    },
+    {
+     "key": "D",
+     "text": "The bowel is now digesting food more slowly but normally"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Bowel sounds may be increased early in an obstruction and decreased or absent in later stages, so a fall from loud to absent sounds suggests progression.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sounds fade in later stages of obstruction"
+    },
+    {
+     "key": "C",
+     "rationale": "the change follows the known course of obstruction"
+    },
+    {
+     "key": "D",
+     "rationale": "normal digestion does not explain absent sounds here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1613",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0158",
+   "lesson_title": "Bowel obstruction",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0836",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is a hernia called when its contents cannot be pushed back into place?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Incarcerated hernia"
+    },
+    {
+     "key": "B",
+     "text": "Reducible hernia"
+    },
+    {
+     "key": "C",
+     "text": "Hiatal hernia"
+    },
+    {
+     "key": "D",
+     "text": "Ventral hernia"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A reducible hernia can be pushed back into its normal place; an incarcerated hernia cannot be reduced and can go on to strangulate.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a reducible hernia can be pushed back"
+    },
+    {
+     "key": "C",
+     "rationale": "this names where it occurs, not whether it can be reduced"
+    },
+    {
+     "key": "D",
+     "rationale": "this names a hernia of the abdominal wall"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1625",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0159",
+   "lesson_title": "Hernias",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0837",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is an incarcerated hernia watched closely?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It always goes back in by itself overnight"
+    },
+    {
+     "key": "B",
+     "text": "It spreads infection to the lungs"
+    },
+    {
+     "key": "C",
+     "text": "It turns into a hiatal hernia over time"
+    },
+    {
+     "key": "D",
+     "text": "It can become strangulated and lose its blood supply"
+    }
+   ],
+   "answer": "D",
+   "rationale": "An incarcerated hernia cannot be pushed back and can become strangulated, when reduced blood flow lowers the oxygen supply to the trapped tissue; this is an emergency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an incarcerated hernia cannot be reduced"
+    },
+    {
+     "key": "B",
+     "rationale": "the danger is loss of blood flow, not lung infection"
+    },
+    {
+     "key": "C",
+     "rationale": "hernia types do not change into one another"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1625",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0159",
+   "lesson_title": "Hernias",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0838",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The nurse at a surgical clinic in Davao reviews four adults. Which client is most at risk of a hernia at the site of an old incision?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mr. Lim, 30, an office worker with no past surgery"
+    },
+    {
+     "key": "B",
+     "text": "Ms. Cruz, 25, who swims daily"
+    },
+    {
+     "key": "C",
+     "text": "Mrs. Garcia, 55, who is obese and had abdominal surgery last year"
+    },
+    {
+     "key": "D",
+     "text": "Mr. Uy, 40, who had a broken arm set last month at a clinic in Davao"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Ventral hernias are linked to previous surgery, which causes incisional hernias, trauma to the abdominal wall and stress on the wall from obesity or repeated weight change.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "no previous incision means no incisional hernia risk"
+    },
+    {
+     "key": "B",
+     "rationale": "she has no listed risk factor"
+    },
+    {
+     "key": "D",
+     "rationale": "an arm injury does not affect the abdominal wall"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Health Alterations, Open RN, 2025",
+     "page": "p.1625",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0159",
+   "lesson_title": "Hernias",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0992",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In a two-piece ostomy appliance, what is the barrier, or wafer?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The skin-sticking ring fitted to the stoma"
+    },
+    {
+     "key": "B",
+     "text": "The bag that collects the stool"
+    },
+    {
+     "key": "C",
+     "text": "The clip that closes the drain end"
+    },
+    {
+     "key": "D",
+     "text": "The deodorant drops placed inside the bag"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A two-piece set has an ostomy barrier, or wafer, which sticks to the skin and has a hole fitted around the stoma, and a pouch that clicks onto it and collects waste.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "that is the pouch"
+    },
+    {
+     "key": "C",
+     "rationale": "the clip closes the pouch"
+    },
+    {
+     "key": "D",
+     "rationale": "drops reduce odour; they are not the barrier"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.835",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0167",
+   "lesson_title": "Colostomy and ileostomy care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0993",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why must an ostomy pouching system be fully sealed around the stoma?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To keep the stoma from producing any stool"
+    },
+    {
+     "key": "B",
+     "text": "To let the client feel when stool is coming"
+    },
+    {
+     "key": "C",
+     "text": "To allow the pouch to stay on for several months at a time"
+    },
+    {
+     "key": "D",
+     "text": "To stop leaks and protect the nearby skin"
+    }
+   ],
+   "answer": "D",
+   "rationale": "A full seal keeps stool from escaping and shields the skin next to the stoma; the client cannot feel or hold back what the stoma passes.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the seal does not stop output"
+    },
+    {
+     "key": "B",
+     "rationale": "a stoma has no sensation"
+    },
+    {
+     "key": "C",
+     "rationale": "pouches are changed far more often"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.835",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0167",
+   "lesson_title": "Colostomy and ileostomy care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0994",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Herrera, 63, has a colostomy and says the skin under his appliance itches and the pouch smells even though it was put on yesterday. After checking the stoma, what should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave it on until the usual change day"
+    },
+    {
+     "key": "B",
+     "text": "Spray perfume on the outside of the pouch"
+    },
+    {
+     "key": "C",
+     "text": "Change the pouching system now"
+    },
+    {
+     "key": "D",
+     "text": "Tape the edges down more tightly and leave it on for the rest of the week"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A pouching system can stay on for some days, yet leaking, smell, exposed skin or itching are all reasons to replace it early.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "itching and odour are reasons to change early"
+    },
+    {
+     "key": "B",
+     "rationale": "this hides the problem but does not fix the seal"
+    },
+    {
+     "key": "D",
+     "rationale": "a leaking seal needs replacement"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.835",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0167",
+   "lesson_title": "Colostomy and ileostomy care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0995",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Cuenca, 58, has a new ileostomy and the skin around her stoma has become red and sore at home in Laguna. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave the appliance off for a day to air the skin"
+    },
+    {
+     "key": "B",
+     "text": "Check the size of the opening and clean and protect the skin"
+    },
+    {
+     "key": "C",
+     "text": "Use a wafer opening much larger than the stoma"
+    },
+    {
+     "key": "D",
+     "text": "Wash the skin with alcohol at each change"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Skin excoriation around a stoma is prevented by checking the appliance size, cleaning the skin between changes and using creams, skin barriers or powders to protect it from stool.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "stool on the skin causes more damage"
+    },
+    {
+     "key": "C",
+     "rationale": "a large opening exposes skin to stool"
+    },
+    {
+     "key": "D",
+     "rationale": "alcohol irritates sore skin"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.836",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0167",
+   "lesson_title": "Colostomy and ileostomy care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0996",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "How is a continent ileostomy emptied?",
+   "options": [
+    {
+     "key": "A",
+     "text": "With a catheter passed through the stoma into the internal pouch"
+    },
+    {
+     "key": "B",
+     "text": "It empties into an outside pouch all the time"
+    },
+    {
+     "key": "C",
+     "text": "Through the anus several times a day"
+    },
+    {
+     "key": "D",
+     "text": "By pressing on the abdomen until it drains"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In a continent ileostomy an internal pouch is made inside the abdomen, and the client empties it a few times a day with a catheter through the stoma.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "a continent ileostomy has an inner pouch"
+    },
+    {
+     "key": "C",
+     "rationale": "this describes an ileoanal pouch"
+    },
+    {
+     "key": "D",
+     "rationale": "it is drained with a catheter"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.836",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0167",
+   "lesson_title": "Colostomy and ileostomy care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0997",
+   "subject": "NP4",
+   "tos_line": "NP4-A-A-3-3",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Sison, 60, will have bowel surgery with a planned colostomy at a hospital in Manila. After the surgeon explains the plan, what should the nurse expect before surgery?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The stoma site will be chosen during the surgery only"
+    },
+    {
+     "key": "B",
+     "text": "He will be taught nothing until after surgery"
+    },
+    {
+     "key": "C",
+     "text": "His family will be kept out of the teaching sessions about the stoma"
+    },
+    {
+     "key": "D",
+     "text": "A wound and ostomy nurse will see him to plan the stoma site"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Before surgery, a certified wound and ostomy nurse working with the surgeon usually helps prepare the client and chooses the best stoma location, and teaching involves the family.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the site is usually planned before surgery"
+    },
+    {
+     "key": "B",
+     "rationale": "teaching begins before surgery"
+    },
+    {
+     "key": "C",
+     "rationale": "family involvement is encouraged"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.833",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0167",
+   "lesson_title": "Colostomy and ileostomy care",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

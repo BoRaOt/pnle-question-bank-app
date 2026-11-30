@@ -221,6 +221,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0897",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-4",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why is a newborn of a mother with diabetes checked carefully for injuries from the birth?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby's larger size makes a hard delivery more likely"
+    },
+    {
+     "key": "B",
+     "text": "The mother's medicines weaken the baby's skin"
+    },
+    {
+     "key": "C",
+     "text": "The baby's bones are softer than other babies' bones"
+    },
+    {
+     "key": "D",
+     "text": "Diabetes in the mother always causes a long labour"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Babies of mothers with diabetes are often macrosomic, and because of their larger size, delivery injuries are common.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "the source does not link her medicines to injury"
+    },
+    {
+     "key": "C",
+     "rationale": "the source names size, not soft bones"
+    },
+    {
+     "key": "D",
+     "rationale": "the stated reason is the baby's size"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1137",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0063",
+   "lesson_title": "The large-for-dates baby and the baby of a mother with diabetes",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -276,6 +276,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0981",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-o",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse tell a woman in labour that some pain medicines can lengthen labour?",
+   "options": [
+    {
+     "key": "A",
+     "text": "They always cause the baby to be born early"
+    },
+    {
+     "key": "B",
+     "text": "Depending on the drug and its strength, they may weaken contractions"
+    },
+    {
+     "key": "C",
+     "text": "They stop the fetal heart for a short time"
+    },
+    {
+     "key": "D",
+     "text": "They make the cervix close again partly or fully"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Depending on the drugs used and their concentrations, pain medication may weaken uterine contractions and prolong labour.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "they are linked to longer, not earlier, labour"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not the stated effect"
+    },
+    {
+     "key": "D",
+     "rationale": "they do not close the cervix"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.116",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0360",
+   "lesson_title": "Pain relief in labor 1: medicines by injection and by breathing",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

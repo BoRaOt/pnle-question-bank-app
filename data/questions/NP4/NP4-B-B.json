@@ -1796,6 +1796,831 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP4-0776",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the name for the practice in which the receiver repeats an instruction back so the sender can confirm it was understood?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Closed-loop communication"
+    },
+    {
+     "key": "B",
+     "text": "Bedside handoff"
+    },
+    {
+     "key": "C",
+     "text": "Charting by exception"
+    },
+    {
+     "key": "D",
+     "text": "The two-challenge rule"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Closed-loop communication lets the sender hear the message reflected back and confirm it was received correctly, while the receiver can verify the action to be taken.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "bedside handoff is a shift report given with the client"
+    },
+    {
+     "key": "C",
+     "rationale": "this is a way of documenting"
+    },
+    {
+     "key": "D",
+     "rationale": "this is speaking up twice about a safety concern"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.43",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0272",
+   "lesson_title": "Structured hand-off between shifts and between units",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0777",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a busy shift on a medical ward in Taguig, the charge nurse tells Nurse Mika to recheck the blood pressure of the client in bed 4 and report back. Nurse Mika nods. What should Nurse Mika do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Say OK and go to another task first"
+    },
+    {
+     "key": "B",
+     "text": "Ask a nursing aide to remember it for her"
+    },
+    {
+     "key": "C",
+     "text": "Wait until the end of shift to report"
+    },
+    {
+     "key": "D",
+     "text": "Repeat the instruction back to the sender"
+    }
+   ],
+   "answer": "D",
+   "rationale": "With closed-loop communication the receiver repeats the instruction so both can confirm it; if the receiver only nods or says OK, the sender may wrongly assume the message was received.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a nod or OK lets the sender assume the message was understood"
+    },
+    {
+     "key": "B",
+     "rationale": "passing it on adds a chance of error"
+    },
+    {
+     "key": "C",
+     "rationale": "she was asked to report back after the recheck"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.43",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0272",
+   "lesson_title": "Structured hand-off between shifts and between units",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0778",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two nurses on a surgical ward in Iloilo discuss a client's new cancer results in the hallway outside his room while visitors walk past. How should this be judged?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It is good teamwork because it saves time"
+    },
+    {
+     "key": "B",
+     "text": "It is acceptable if they speak quietly"
+    },
+    {
+     "key": "C",
+     "text": "It puts his confidentiality at risk"
+    },
+    {
+     "key": "D",
+     "text": "It is acceptable because both nurses care for him"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Discussing client information in a hallway where others may overhear can breach confidentiality; sensitive details should never be discussed freely, and bedside handoff includes the client instead.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "saving time does not justify exposing private details"
+    },
+    {
+     "key": "B",
+     "rationale": "others may still overhear private information"
+    },
+    {
+     "key": "D",
+     "rationale": "both are on the team, but the place is the problem"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.113",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0272",
+   "lesson_title": "Structured hand-off between shifts and between units",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0877",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In the ISBARR format for reporting to a provider, what does the first letter, I, stand for?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Intervention"
+    },
+    {
+     "key": "B",
+     "text": "Illness severity"
+    },
+    {
+     "key": "C",
+     "text": "Instructions"
+    },
+    {
+     "key": "D",
+     "text": "Introduction"
+    }
+   ],
+   "answer": "D",
+   "rationale": "ISBARR stands for Introduction, Situation, Background, Assessment, Request or recommendations and Repeat back; the caller first gives their name, role and agency.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "interventions are not the first part of the call"
+    },
+    {
+     "key": "B",
+     "rationale": "illness severity begins the I-PASS handoff, not ISBARR"
+    },
+    {
+     "key": "C",
+     "rationale": "instructions are not a part of ISBARR"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.157",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0272",
+   "lesson_title": "Structured hand-off between shifts and between units",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0878",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Karen on a surgical ward in Pasig notices that a client's wound looks more red and painful than at the start of the shift. She plans to call the surgeon. What should she do first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Call the surgeon at once and describe what she remembers"
+    },
+    {
+     "key": "B",
+     "text": "Write an incident report about the wound"
+    },
+    {
+     "key": "C",
+     "text": "Assess the client and review the current orders"
+    },
+    {
+     "key": "D",
+     "text": "Ask the client's family to watch the wound for a few hours"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Before using ISBARR to call a provider about a change, nurses prepare by assessing the client and reviewing current orders, including any standing orders.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "she should gather current findings and orders before calling"
+    },
+    {
+     "key": "B",
+     "rationale": "a worsening wound is not an incident"
+    },
+    {
+     "key": "D",
+     "rationale": "the nurse must assess the client herself"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.157",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0272",
+   "lesson_title": "Structured hand-off between shifts and between units",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0879",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ella calls the provider about a client's rising temperature using ISBARR. The provider gives two new orders over the phone. What should Nurse Ella do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Hang up and carry out the orders from memory"
+    },
+    {
+     "key": "B",
+     "text": "Repeat the orders back and then document the call"
+    },
+    {
+     "key": "C",
+     "text": "Ask the ward clerk to write the orders later"
+    },
+    {
+     "key": "D",
+     "text": "Wait until the provider comes to the ward to sign the orders in person"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The last step of ISBARR is repeat back: new orders from a provider are repeated to confirm accuracy, and the communication is documented in the client's chart.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "orders are repeated back to confirm accuracy"
+    },
+    {
+     "key": "C",
+     "rationale": "the nurse who took the orders confirms and documents them"
+    },
+    {
+     "key": "D",
+     "rationale": "repeating back and documenting comes first"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.157",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0272",
+   "lesson_title": "Structured hand-off between shifts and between units",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0880",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which four teamwork skills does the TeamSTEPPS framework build on?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Communication, leadership, situation monitoring and mutual support"
+    },
+    {
+     "key": "B",
+     "text": "Planning, staffing, budgeting and reporting"
+    },
+    {
+     "key": "C",
+     "text": "Assessment, diagnosis, planning and evaluation"
+    },
+    {
+     "key": "D",
+     "text": "Hand hygiene, gloving, gowning and masking"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The TeamSTEPPS model, made to improve team performance and client safety, starts from a clear team structure and then four skills: talking clearly, leading, watching the situation and backing each other up.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "these are management tasks, not the TeamSTEPPS skills"
+    },
+    {
+     "key": "C",
+     "rationale": "these are steps of the nursing process"
+    },
+    {
+     "key": "D",
+     "rationale": "these are infection control steps"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.165",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0269",
+   "lesson_title": "Who is on the team? Roles of each profession",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0881",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does a charge nurse hold a brief huddle with the team during a busy shift?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To write the incident reports for the shift"
+    },
+    {
+     "key": "B",
+     "text": "To give each nurse a yearly performance rating"
+    },
+    {
+     "key": "C",
+     "text": "To replace the handoff report at the end of the shift"
+    },
+    {
+     "key": "D",
+     "text": "To share what is happening and adjust the team's plan"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Huddles are short team meetings at the start of or during a shift; they keep everyone aware of the unit, confirm the plan and change it when the situation shifts.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a huddle is a short planning meeting, not report writing"
+    },
+    {
+     "key": "B",
+     "rationale": "ratings are not done in huddles"
+    },
+    {
+     "key": "C",
+     "rationale": "a huddle does not replace handoff"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.167",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0273",
+   "lesson_title": "Team rounds, case conferences and discharge planning together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0882",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the team hold a debrief after a cardiac arrest code on the ward?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To decide who was to blame for the arrest"
+    },
+    {
+     "key": "B",
+     "text": "To tell the family that the client has died"
+    },
+    {
+     "key": "C",
+     "text": "To review how the team worked and learn from it"
+    },
+    {
+     "key": "D",
+     "text": "To restock the emergency cart before the next shift begins"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A debrief is an informal session after a significant event, such as a code, that improves team performance by reinforcing positive behaviours and reflecting on lessons learned.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a debrief reinforces good actions and lessons, not blame"
+    },
+    {
+     "key": "B",
+     "rationale": "this is a separate conversation"
+    },
+    {
+     "key": "D",
+     "rationale": "restocking is a task, not the purpose of a debrief"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.167",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0273",
+   "lesson_title": "Team rounds, case conferences and discharge planning together",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0883",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ramon took a cold medicine that makes him drowsy before his night shift on a ward in Cebu. Using the I'M SAFE checklist, how should he judge his situation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He is safe to work because cold medicine is common and sold freely"
+    },
+    {
+     "key": "B",
+     "text": "His safety to work is reduced, so he tells the charge nurse"
+    },
+    {
+     "key": "C",
+     "text": "He should drink coffee and say nothing"
+    },
+    {
+     "key": "D",
+     "text": "He only needs to report it if a client is harmed"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The I'M SAFE checklist covers illness, medication, stress, alcohol and drugs, fatigue and eating and elimination; a team member whose ability to give safe care is reduced by one of these should speak up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "medication that causes drowsiness is one of the checklist items"
+    },
+    {
+     "key": "C",
+     "rationale": "hiding the problem puts clients at risk"
+    },
+    {
+     "key": "D",
+     "rationale": "the checklist is used before harm occurs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.168",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0269",
+   "lesson_title": "Who is on the team? Roles of each profession",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0884",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a busy shift in Davao, Nurse Gina notices that a co-worker has hung an IV bag with the wrong rate and quietly points it out so it is fixed. How is her action best described?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cross monitoring within the team"
+    },
+    {
+     "key": "B",
+     "text": "Interfering in a co-worker's assignment"
+    },
+    {
+     "key": "C",
+     "text": "Delegation of a nursing task"
+    },
+    {
+     "key": "D",
+     "text": "A breach of the client's privacy"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Cross monitoring means watching team members' actions, providing a safety net, catching mistakes quickly and supporting each other.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "catching errors for each other is part of teamwork"
+    },
+    {
+     "key": "C",
+     "rationale": "she did not hand over a task"
+    },
+    {
+     "key": "D",
+     "rationale": "checking an IV rate does not breach privacy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.168",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0269",
+   "lesson_title": "Who is on the team? Roles of each profession",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0885",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A nursing aide on a ward in Quezon City sees a resident about to start a procedure without checking the client's allergy band. The aide wants to speak up. What should the aide do first, using assertive statements?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Wait until after the procedure to mention it"
+    },
+    {
+     "key": "B",
+     "text": "Tell the client's family instead of the resident"
+    },
+    {
+     "key": "C",
+     "text": "Say nothing, since aides are below residents"
+    },
+    {
+     "key": "D",
+     "text": "Make an opening to get the resident's attention"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Whatever their rank, a worker who sees a safety risk speaks firmly and respectfully to the person deciding: first get their attention, then name the worry and the problem, suggest a fix and agree what happens next.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a safety concern is raised before harm occurs"
+    },
+    {
+     "key": "B",
+     "rationale": "the concern goes to the decision-maker"
+    },
+    {
+     "key": "C",
+     "rationale": "all team members should speak up, whatever their rank"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.170",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0274",
+   "lesson_title": "Speaking up for a patient when you disagree",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0886",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn must give feedback to a new nurse who skipped hand hygiene. Which way of giving it best meets the guidance on feedback?",
+   "options": [
+    {
+     "key": "A",
+     "text": "In front of the client to make the point clear"
+    },
+    {
+     "key": "B",
+     "text": "At the end of the month in a group meeting"
+    },
+    {
+     "key": "C",
+     "text": "Privately and soon after, naming the act and how to improve"
+    },
+    {
+     "key": "D",
+     "text": "By telling other nurses about it so the word spreads on the ward"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Good feedback is specific, directed toward improvement and considerate, with privacy provided and negative information given fairly and respectfully.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "privacy is provided when giving feedback"
+    },
+    {
+     "key": "B",
+     "rationale": "feedback should be timely and specific"
+    },
+    {
+     "key": "D",
+     "rationale": "this is neither considerate nor direct"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.170",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0274",
+   "lesson_title": "Speaking up for a patient when you disagree",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0887",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Joy, newly hired at a hospital in Manila, is afraid to call a senior consultant about a worsening client because of his rank. Which barrier to team communication does this show?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Generational differences"
+    },
+    {
+     "key": "B",
+     "text": "Organizational hierarchy"
+    },
+    {
+     "key": "C",
+     "text": "Differences in language"
+    },
+    {
+     "key": "D",
+     "text": "Differences in schedules and work routines between the two of them"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Barriers to interprofessional communication include personal values, personality differences, organizational hierarchy, generational differences and differences in language and jargon; fear of a senior's rank reflects hierarchy.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the barrier here is rank, not age"
+    },
+    {
+     "key": "C",
+     "rationale": "they share a language; rank is the problem"
+    },
+    {
+     "key": "D",
+     "rationale": "the problem is fear of rank, not timing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.156",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0277",
+   "lesson_title": "Working across cultures and professions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP4-0888",
+   "subject": "NP4",
+   "tos_line": "NP4-B-B",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Bautista, 66, a market vendor in Tarlac, attends a family meeting with the care team. The doctor has just explained her plan using many medical terms, and she looks confused. What should the nurse do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Explain the plan again in everyday words she can understand"
+    },
+    {
+     "key": "B",
+     "text": "Hand her a medical textbook to read at home"
+    },
+    {
+     "key": "C",
+     "text": "Move on, since the doctor has already explained"
+    },
+    {
+     "key": "D",
+     "text": "Ask her to sign the consent form so the plan can start today"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Team members communicate with clients and families in a form they can understand, avoiding discipline-specific terminology when possible.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "plain words, not more technical material, help her"
+    },
+    {
+     "key": "C",
+     "rationale": "she still does not understand"
+    },
+    {
+     "key": "D",
+     "rationale": "understanding must come before consent"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Management and Professional Concepts 2e, Open RN, 2024",
+     "page": "p.155",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP4-0277",
+   "lesson_title": "Working across cultures and professions",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

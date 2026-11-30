@@ -281,6 +281,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0914",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-b",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under the MNCHN strategy, who leads the community health team at the barangay level?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The barangay captain"
+    },
+    {
+     "key": "B",
+     "text": "The municipal health officer"
+    },
+    {
+     "key": "C",
+     "text": "The midwife"
+    },
+    {
+     "key": "D",
+     "text": "The traditional birth attendant"
+    }
+   ],
+   "answer": "C",
+   "rationale": "At the barangay level, a community health team led by the midwife provides information and basic health services to households.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "officials may be members but do not lead"
+    },
+    {
+     "key": "B",
+     "rationale": "the officer works at the municipal level"
+    },
+    {
+     "key": "D",
+     "rationale": "birth attendants may be members of the team"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.44",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0330",
+   "lesson_title": "Government programs for safe pregnancy and birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0915",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-3-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Mercy is a barangay health worker on the community health team in a purok of Samar. A family with a newly pregnant mother does not know where to get care. What navigation task can she do for them?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Examine the mother herself and decide whether her pregnancy is high-risk or not"
+    },
+    {
+     "key": "B",
+     "text": "Tell the family which services are available and where, and discuss how to pay for them"
+    },
+    {
+     "key": "C",
+     "text": "Give the mother the medicines for her pregnancy from the barangay supply"
+    },
+    {
+     "key": "D",
+     "text": "Deliver the baby at home herself when labour starts, so the family can save money"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Navigation by the team includes assessing health risks, helping families make health plans, informing them of available services and where to get them, and discussing financing options.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "clinical risk decisions need a skilled provider"
+    },
+    {
+     "key": "C",
+     "rationale": "prescribing is not a navigation task"
+    },
+    {
+     "key": "D",
+     "rationale": "births are planned in a facility with skilled attendants"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MNCHN Strategy Manual of Operations, 2nd ed., DOH, 2011",
+     "page": "p.44",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP2-0330",
+   "lesson_title": "Government programs for safe pregnancy and birth",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

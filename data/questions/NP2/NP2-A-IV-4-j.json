@@ -171,6 +171,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0946",
+   "subject": "NP2",
+   "tos_line": "NP2-A-IV-4-j",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "While relieving a prolapsed cord, why does the nurse avoid handling the cord itself?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Touching it will make the fetus turn into a breech position"
+    },
+    {
+     "key": "B",
+     "text": "The cord may spasm and blood flow to the fetus may fall"
+    },
+    {
+     "key": "C",
+     "text": "The cord may tear easily while it lies in the vagina"
+    },
+    {
+     "key": "D",
+     "text": "Handling the cord causes the mother a great deal of pain"
+    }
+   ],
+   "answer": "B",
+   "rationale": "The nurse lifts the presenting part off the cord but avoids touching the cord, because it can spasm and decrease perfusion to the fetus.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "touching the cord does not change the lie"
+    },
+    {
+     "key": "C",
+     "rationale": "tearing is not the stated risk"
+    },
+    {
+     "key": "D",
+     "rationale": "the cord has no pain fibres"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.866",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0354",
+   "lesson_title": "Cord prolapse",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

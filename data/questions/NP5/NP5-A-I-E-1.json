@@ -1186,6 +1186,61 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0855",
+   "subject": "NP5",
+   "tos_line": "NP5-A-I-E-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which term describes speech in which words are linked by their sound, such as cat, bat and mat?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Word salad"
+    },
+    {
+     "key": "B",
+     "text": "Clang association"
+    },
+    {
+     "key": "C",
+     "text": "Neologism"
+    },
+    {
+     "key": "D",
+     "text": "Perseveration"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Clang association links words by sound rather than meaning; word salad is a random mix of words, a neologism is a made-up word, and perseveration repeats the same words or ideas.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "word salad joins words at random, not by sound"
+    },
+    {
+     "key": "C",
+     "rationale": "a neologism is a newly made-up word"
+    },
+    {
+     "key": "D",
+     "rationale": "perseveration repeats the same words or ideas"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Psychiatric-Mental Health Nursing, OpenStax, 2024",
+     "page": "p.463",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0002",
+   "lesson_title": "Schizophrenia 1: positive and negative symptoms",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

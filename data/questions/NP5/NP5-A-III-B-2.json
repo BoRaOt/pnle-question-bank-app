@@ -276,6 +276,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0882",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is afterload?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The stretch of the ventricles just before they contract"
+    },
+    {
+     "key": "B",
+     "text": "The resistance the ventricles must overcome to eject blood"
+    },
+    {
+     "key": "C",
+     "text": "The strength of the heart muscle's contraction"
+    },
+    {
+     "key": "D",
+     "text": "The volume of blood pumped each minute"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Afterload is the resistance the ventricles must overcome to pump blood out, shaped by vessel tone, blood thickness and the heart's structure; preload is the stretch before contraction and contractility is its strength.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "that is preload"
+    },
+    {
+     "key": "C",
+     "rationale": "that is contractility"
+    },
+    {
+     "key": "D",
+     "rationale": "that product is the cardiac output"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1406",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0307",
+   "lesson_title": "Watching pressure and flow: arterial and central lines",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0883",
+   "subject": "NP5",
+   "tos_line": "NP5-A-III-B-2",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "The son of Mang Pido, 70, in the ICU with heart failure, asks why the team worries about his father's heart rate, which has stayed fast for hours. Which teaching point by the nurse is accurate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A fast rate helps output at first, but the heart then tires"
+    },
+    {
+     "key": "B",
+     "text": "A fast rate always means the heart is pumping better"
+    },
+    {
+     "key": "C",
+     "text": "Heart rate has no effect on how much blood is pumped"
+    },
+    {
+     "key": "D",
+     "text": "A fast rate only matters if his blood pressure is high"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Cardiac output is stroke volume times heart rate; a faster rate can first raise output as compensation, but over time the heart tires and output falls, so a lasting fast rate is a warning sign.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "output can fall once the heart tires"
+    },
+    {
+     "key": "C",
+     "rationale": "rate is one of the two parts of cardiac output"
+    },
+    {
+     "key": "D",
+     "rationale": "the concern is the tiring heart, whatever the pressure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.1406",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0307",
+   "lesson_title": "Watching pressure and flow: arterial and central lines",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

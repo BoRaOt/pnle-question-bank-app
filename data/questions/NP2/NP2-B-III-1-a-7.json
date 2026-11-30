@@ -111,6 +111,116 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0895",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-7",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which fetal alcohol spectrum disorder is the most severe form, with both nervous system problems and birth defects?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Partial fetal alcohol syndrome"
+    },
+    {
+     "key": "B",
+     "text": "Alcohol-related neurodevelopmental disorder"
+    },
+    {
+     "key": "C",
+     "text": "Fetal alcohol syndrome"
+    },
+    {
+     "key": "D",
+     "text": "Alcohol-related birth defects"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Fetal alcohol syndrome is the most severe presentation, including both neurodevelopmental disorders and birth defects, with characteristic facial features.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it has some but not all of the hallmark signs"
+    },
+    {
+     "key": "B",
+     "rationale": "it involves learning and behaviour problems only"
+    },
+    {
+     "key": "D",
+     "rationale": "it involves birth defects only"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1126",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0068",
+   "lesson_title": "Fetal alcohol syndrome",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0902",
+   "subject": "NP2",
+   "tos_line": "NP2-B-III-1-a-7",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Two women in Iloilo each drank alcohol during pregnancy. One baby has clear signs of a fetal alcohol disorder and the other seems unaffected. Which explanation best fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only the type of drink matters, not the amount"
+    },
+    {
+     "key": "B",
+     "text": "The second baby was protected because she was a girl"
+    },
+    {
+     "key": "C",
+     "text": "Timing, amount and pattern of drinking, genes and the mother's metabolism"
+    },
+    {
+     "key": "D",
+     "text": "Alcohol in pregnancy harms the baby only in the last month"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Genetic susceptibility, the drinking pattern, the timing in relation to fetal development, the amount, and the mother's metabolism and tolerance all affect the outcome.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "amount is one of the named factors"
+    },
+    {
+     "key": "B",
+     "rationale": "sex of the baby is not a named factor"
+    },
+    {
+     "key": "D",
+     "rationale": "timing in relation to fetal development matters at any stage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.1126",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0068",
+   "lesson_title": "Fetal alcohol syndrome",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

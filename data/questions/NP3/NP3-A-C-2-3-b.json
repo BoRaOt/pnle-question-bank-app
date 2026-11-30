@@ -441,6 +441,336 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP3-0812",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mr. Torralba, 60, has had nasogastric suction for four days after bowel surgery. He is now breathing more slowly than before and seems confused. What should the nurse do?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Raise the suction pressure to drain the stomach better"
+    },
+    {
+     "key": "B",
+     "text": "Report the signs of possible metabolic alkalosis to the provider"
+    },
+    {
+     "key": "C",
+     "text": "Coach him to breathe faster to raise his oxygen"
+    },
+    {
+     "key": "D",
+     "text": "Record the findings and recheck at the end of the shift"
+    }
+   ],
+   "answer": "B",
+   "rationale": "Suction removes stomach acid and can cause metabolic alkalosis; slow breathing and confusion are signs, and the nurse reports them because untreated alkalosis can cause low blood pressure and heart problems.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more suction removes more acid and worsens alkalosis"
+    },
+    {
+     "key": "C",
+     "rationale": "the slower breathing is the lungs keeping carbon dioxide to balance the alkalosis"
+    },
+    {
+     "key": "D",
+     "rationale": "uncorrected alkalosis can lead to low blood pressure and heart problems"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0134",
+   "lesson_title": "Metabolic alkalosis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0813",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Lyn reviews four patients on a medical ward this morning. Which patient is most at risk of metabolic acidosis from lactic acid?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A man in shock with poor tissue blood flow"
+    },
+    {
+     "key": "B",
+     "text": "A woman on nasogastric suction for two days"
+    },
+    {
+     "key": "C",
+     "text": "A man breathing very fast during a panic attack"
+    },
+    {
+     "key": "D",
+     "text": "A woman who drinks baking soda for heartburn"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Lactic acidosis, a common cause of metabolic acidosis in hospital, comes from poor oxygen delivery to the tissues, as in shock.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "loss of stomach acid points to alkalosis"
+    },
+    {
+     "key": "C",
+     "rationale": "fast breathing from anxiety causes respiratory alkalosis"
+    },
+    {
+     "key": "D",
+     "rationale": "extra base causes alkalosis, not acidosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0133",
+   "lesson_title": "Metabolic acidosis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0814",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Aquino, 66, was given IV sodium bicarbonate for severe acidosis. Her latest blood gas now shows metabolic alkalosis, and the bicarbonate drip is still running. What should the nurse expect the provider to order?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Run the bicarbonate faster to finish the bag"
+    },
+    {
+     "key": "B",
+     "text": "Start nasogastric suction to drain the stomach"
+    },
+    {
+     "key": "C",
+     "text": "Stop the sodium bicarbonate infusion"
+    },
+    {
+     "key": "D",
+     "text": "Give a diuretic to remove the extra base"
+    }
+   ],
+   "answer": "C",
+   "rationale": "IV bicarbonate adds base and can cause metabolic alkalosis; when this happens the bicarbonate is stopped and the cause is treated.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "more bicarbonate adds base and worsens the alkalosis"
+    },
+    {
+     "key": "B",
+     "rationale": "suction removes acid and would worsen alkalosis"
+    },
+    {
+     "key": "D",
+     "rationale": "diuretics can themselves cause metabolic alkalosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.341",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0134",
+   "lesson_title": "Metabolic alkalosis",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0914",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which is a common cause of metabolic acidosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Prolonged vomiting"
+    },
+    {
+     "key": "B",
+     "text": "Nasogastric suction"
+    },
+    {
+     "key": "C",
+     "text": "Diabetic ketoacidosis"
+    },
+    {
+     "key": "D",
+     "text": "Fast breathing from pain"
+    }
+   ],
+   "answer": "C",
+   "rationale": "A common cause of metabolic acidosis is diabetic ketoacidosis, in which ketones build up from a lack of insulin; lactic acidosis, diarrhoea and kidney disease are others.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "vomiting loses acid and causes alkalosis"
+    },
+    {
+     "key": "B",
+     "rationale": "suction removes acid and causes alkalosis"
+    },
+    {
+     "key": "D",
+     "rationale": "fast breathing causes respiratory alkalosis"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0133",
+   "lesson_title": "Metabolic acidosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0915",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why can severe kidney disease lead to metabolic acidosis?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The kidneys make too much bicarbonate"
+    },
+    {
+     "key": "B",
+     "text": "The kidneys lose stomach acid in the urine"
+    },
+    {
+     "key": "C",
+     "text": "Fluid overload dilutes the acid in the blood"
+    },
+    {
+     "key": "D",
+     "text": "The kidneys cannot get rid of enough acid"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Normally the kidneys excrete acids and reabsorb bicarbonate; renal disease impairs the kidneys' ability to eliminate acid, so acid builds up.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "too much bicarbonate would cause alkalosis"
+    },
+    {
+     "key": "B",
+     "rationale": "stomach acid is not lost through the kidneys"
+    },
+    {
+     "key": "C",
+     "rationale": "dilution does not cause acidosis here"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0133",
+   "lesson_title": "Metabolic acidosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP3-0916",
+   "subject": "NP3",
+   "tos_line": "NP3-A-C-2-3-b",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Mrs. Reyes, 41, is admitted with diabetic ketoacidosis and metabolic acidosis. She is dry and breathing deeply. Which orders should the nurse expect?",
+   "options": [
+    {
+     "key": "A",
+     "text": "IV fluids with close blood sugar control"
+    },
+    {
+     "key": "B",
+     "text": "A strict fluid limit to protect her kidneys"
+    },
+    {
+     "key": "C",
+     "text": "Nasogastric suction to remove extra acid"
+    },
+    {
+     "key": "D",
+     "text": "Oxygen alone until her breathing slows"
+    }
+   ],
+   "answer": "A",
+   "rationale": "Treatment of metabolic acidosis includes IV fluids to improve hydration, tight glucose management and circulatory support, based on the cause.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "she needs fluids to correct dehydration"
+    },
+    {
+     "key": "C",
+     "rationale": "suction removes stomach acid and is not the treatment"
+    },
+    {
+     "key": "D",
+     "rationale": "her deep breathing is compensation; the cause must be treated"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Medical-Surgical Nursing, OpenStax, 2024",
+     "page": "p.340",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP3-0133",
+   "lesson_title": "Metabolic acidosis",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

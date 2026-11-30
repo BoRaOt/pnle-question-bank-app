@@ -166,6 +166,336 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP5-0906",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does the nurse inspect the catheter tip after removing a peripheral IV cannula?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To check that no piece broke off"
+    },
+    {
+     "key": "B",
+     "text": "To measure how long it stayed in place"
+    },
+    {
+     "key": "C",
+     "text": "To check the drip rate of the last infusion"
+    },
+    {
+     "key": "D",
+     "text": "To decide which fluid to give next"
+    }
+   ],
+   "answer": "A",
+   "rationale": "A small part of a cannula can break off and travel in the blood as a catheter embolism, so on removal the nurse checks that the tip is intact.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "dwell time is recorded, not seen on the tip"
+    },
+    {
+     "key": "C",
+     "rationale": "the drip rate is set on the pump or clamp"
+    },
+    {
+     "key": "D",
+     "rationale": "the fluid is set by the order"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.35",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0389",
+   "lesson_title": "Technology at the bedside: the nurse looks at the patient first",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0907",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Nurse Ben checks the IV set-up of four clients. Which finding shows a risk of air embolism?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A drip chamber partly filled with fluid"
+    },
+    {
+     "key": "B",
+     "text": "A saline lock that is flushed and clamped"
+    },
+    {
+     "key": "C",
+     "text": "A pump set to the ordered rate"
+    },
+    {
+     "key": "D",
+     "text": "Tubing attached to a client before it was primed"
+    }
+   ],
+   "answer": "D",
+   "rationale": "IV tubing must be primed with solution before it is attached so that air does not enter the circulation and cause an air embolism; a partly filled drip chamber lets air rise out of the fluid.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a partly filled chamber is the correct set-up"
+    },
+    {
+     "key": "B",
+     "rationale": "a flushed, clamped lock is correct care"
+    },
+    {
+     "key": "C",
+     "rationale": "a correct rate does not cause air entry"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.24",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0389",
+   "lesson_title": "Technology at the bedside: the nurse looks at the patient first",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0908",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-1",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "Nurse Tess straightened a kinked chest tube for Mang Abe, 57. Which finding at her recheck shows the tube is open again?",
+   "options": [
+    {
+     "key": "A",
+     "text": "There is constant bubbling in the water seal chamber"
+    },
+    {
+     "key": "B",
+     "text": "The collection chamber has stayed exactly the same"
+    },
+    {
+     "key": "C",
+     "text": "The water seal water rises and falls with his breathing"
+    },
+    {
+     "key": "D",
+     "text": "The suction chamber has stopped bubbling"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Water in the water seal chamber that rises with inhalation and falls with exhalation, called tidaling, shows the chest tube is patent; continuous bubbling there may mean an air leak.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "constant bubbling may mean an air leak"
+    },
+    {
+     "key": "B",
+     "rationale": "no change in drainage does not prove patency"
+    },
+    {
+     "key": "D",
+     "rationale": "suction bubbling relates to the suction set-up"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.153",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0389",
+   "lesson_title": "Technology at the bedside: the nurse looks at the patient first",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0999",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-1",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which part of a primary IV administration set is used to regulate or stop an infusion by gravity?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The sterile spike"
+    },
+    {
+     "key": "B",
+     "text": "The roller clamp"
+    },
+    {
+     "key": "C",
+     "text": "The drip chamber"
+    },
+    {
+     "key": "D",
+     "text": "The saline lock"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In a primary IV set the roller clamp regulates the speed or stops a gravity infusion; the spike enters the bag, the drip chamber lets air rise out of the fluid, and a saline lock gives access without a running infusion.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the spike enters the fluid bag"
+    },
+    {
+     "key": "C",
+     "rationale": "the drip chamber lets air separate"
+    },
+    {
+     "key": "D",
+     "rationale": "a saline lock is a short extension set"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.23",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0389",
+   "lesson_title": "Technology at the bedside: the nurse looks at the patient first",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-1000",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does an IV set have a drip chamber that is only partly filled?",
+   "options": [
+    {
+     "key": "A",
+     "text": "It lets air separate from the fluid"
+    },
+    {
+     "key": "B",
+     "text": "It warms the fluid before it enters the vein"
+    },
+    {
+     "key": "C",
+     "text": "It filters bacteria out of the fluid"
+    },
+    {
+     "key": "D",
+     "text": "It stores extra fluid for emergencies"
+    }
+   ],
+   "answer": "A",
+   "rationale": "The drip chamber lets air rise out of the fluid so that it is not passed to the client, and it is kept only partly full so drops can be seen and counted.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "it does not warm fluid"
+    },
+    {
+     "key": "C",
+     "rationale": "it is not a filter"
+    },
+    {
+     "key": "D",
+     "rationale": "it does not store extra fluid"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.23",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0389",
+   "lesson_title": "Technology at the bedside: the nurse looks at the patient first",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-1001",
+   "subject": "NP5",
+   "tos_line": "NP5-B-IV-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Ramil, 36, has finished his IV antibiotic and will keep his saline lock for later doses. The nurse has disconnected the tubing. What should she do next?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leave it open to air until the next dose"
+    },
+    {
+     "key": "B",
+     "text": "Remove the cannula at once"
+    },
+    {
+     "key": "C",
+     "text": "Flush and clamp it as agency policy says"
+    },
+    {
+     "key": "D",
+     "text": "Fill the lock with the antibiotic"
+    }
+   ],
+   "answer": "C",
+   "rationale": "When a saline lock is not in use it is flushed as agency policy directs and then clamped, which keeps it sterile and stops blood flowing out of the extension tubing.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "an open lock risks infection and bleeding"
+    },
+    {
+     "key": "B",
+     "rationale": "it is kept for later doses"
+    },
+    {
+     "key": "D",
+     "rationale": "medicine is not left in the lock"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nursing Advanced Skills, Open RN, 2023",
+     "page": "p.25",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP5-0389",
+   "lesson_title": "Technology at the bedside: the nurse looks at the patient first",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }

@@ -336,6 +336,336 @@
    "exam_set": "diagnostic",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0880",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "In Bowlby's stages of attachment, which stage is marked by the infant choosing a primary caregiver and crying to protest that person's absence?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pre-attachment"
+    },
+    {
+     "key": "B",
+     "text": "Clear-cut attachment"
+    },
+    {
+     "key": "C",
+     "text": "Attachment in the making"
+    },
+    {
+     "key": "D",
+     "text": "Reciprocal relationship formation"
+    }
+   ],
+   "answer": "B",
+   "rationale": "In clear-cut attachment the infant has identified a primary caregiver, tries to stay close and cries in protest at separation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the baby has no preference yet about who gives care"
+    },
+    {
+     "key": "C",
+     "rationale": "preference for familiar people is only beginning"
+    },
+    {
+     "key": "D",
+     "rationale": "by then the toddler tolerates the caregiver's absence"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.228",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0173",
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0881",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "What is the fear reaction an infant shows toward people he does not often see, such as a grandparent who seldom visits?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Separation anxiety"
+    },
+    {
+     "key": "B",
+     "text": "Social referencing"
+    },
+    {
+     "key": "C",
+     "text": "Stranger anxiety"
+    },
+    {
+     "key": "D",
+     "text": "Avoidant attachment"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Stranger anxiety is a fear reaction to people the infant does not often see, and it occurs even when familiar family members are near.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "this is distress when the primary caregiver leaves"
+    },
+    {
+     "key": "B",
+     "rationale": "this is glancing at the caregiver to read a situation"
+    },
+    {
+     "key": "D",
+     "rationale": "this is a pattern of indifference to the caregiver"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.227",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0173",
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0882",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Aling Josie tells the nurse at the well-baby clinic that her 15-month-old son cries and clings every time she leaves for work. She asks if something is wrong with him. What should the nurse teach?",
+   "options": [
+    {
+     "key": "A",
+     "text": "She should stop working for now until he is older and calmer"
+    },
+    {
+     "key": "B",
+     "text": "He has an attachment disorder and should be seen soon by a child specialist in town"
+    },
+    {
+     "key": "C",
+     "text": "Crying at her leaving is common at this age and shows his bond with her"
+    },
+    {
+     "key": "D",
+     "text": "She should leave without saying goodbye so that he does not notice"
+    }
+   ],
+   "answer": "C",
+   "rationale": "Separation anxiety is distress at the primary caregiver's leaving and tends to peak in the second year; it reflects a clear-cut attachment.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "the behaviour is a normal stage, not a reason to stop work"
+    },
+    {
+     "key": "B",
+     "rationale": "this distress is expected in clear-cut attachment"
+    },
+    {
+     "key": "D",
+     "rationale": "sneaking away does not address a normal stage"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.228",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0173",
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0883",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lani's 1-month-old baby is calm when any relative holds and feeds her. Lani worries the baby does not know her own mother yet. What should the nurse tell her?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The baby should already prefer her mother by now, so she needs a check-up soon"
+    },
+    {
+     "key": "B",
+     "text": "Lani should stop letting relatives hold the baby for the next months"
+    },
+    {
+     "key": "C",
+     "text": "At this age babies accept care from anyone as long as their needs are met"
+    },
+    {
+     "key": "D",
+     "text": "The baby is already showing signs of an avoidant attachment"
+    }
+   ],
+   "answer": "C",
+   "rationale": "In Bowlby's pre-attachment stage, infants show indiscriminate social responsiveness: they have no preference about who gives care as long as their needs are met.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "preference for familiar caregivers comes later"
+    },
+    {
+     "key": "B",
+     "rationale": "care from others does not harm attachment at this stage"
+    },
+    {
+     "key": "D",
+     "rationale": "avoidant patterns are seen later, in the second year"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.227",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0173",
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0884",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "During a developmental check at a district hospital, Nurse Ivy watches 13-month-old Paolo with his mother. He makes little eye contact with her, does not seem upset when she leaves, and hardly responds when she returns. Which attachment pattern does this resemble?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Secure attachment"
+    },
+    {
+     "key": "B",
+     "text": "Insecure ambivalent attachment"
+    },
+    {
+     "key": "C",
+     "text": "Clear-cut attachment"
+    },
+    {
+     "key": "D",
+     "text": "Insecure avoidant attachment"
+    }
+   ],
+   "answer": "D",
+   "rationale": "In Ainsworth's description, avoidant infants make less eye contact, are less upset when the caregiver leaves and respond little on return; culture shapes how such patterns are read.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a secure infant is upset at separation and glad at reunion"
+    },
+    {
+     "key": "B",
+     "rationale": "an ambivalent infant is very distressed and also upset at reunion"
+    },
+    {
+     "key": "C",
+     "rationale": "this is one of Bowlby's stages, not a pattern of behaviour"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.229, p.230",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0173",
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0885",
+   "subject": "NP2",
+   "tos_line": "NP2-B-I-5",
+   "bloom": "evaluating",
+   "difficulty": "difficult",
+   "format": "single_best_answer",
+   "stem": "The nurse taught the parents of Mico, now two and a half, about Bowlby's last stage of attachment. At the next visit, which finding shows that Mico has reached this stage?",
+   "options": [
+    {
+     "key": "A",
+     "text": "He protests less when his mother leaves, since he knows she will come back"
+    },
+    {
+     "key": "B",
+     "text": "He accepts care from any adult with no preference"
+    },
+    {
+     "key": "C",
+     "text": "He cries hard and cannot be soothed whenever she leaves"
+    },
+    {
+     "key": "D",
+     "text": "He has just begun to prefer familiar faces over strangers"
+    }
+   ],
+   "answer": "A",
+   "rationale": "In reciprocal relationship formation, toddlers understand that relationships exist even when the person is absent, so the absence becomes tolerable and protest cries decrease.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "this fits the first stage"
+    },
+    {
+     "key": "C",
+     "rationale": "intense protest fits the earlier clear-cut stage"
+    },
+    {
+     "key": "D",
+     "rationale": "this fits attachment in the making"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lifespan Development, OpenStax, 2024",
+     "page": "p.228",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0173",
+   "lesson_title": "Bowlby: attachment and separation",
+   "exam_set": "diagnostic",
+   "picture": null,
+   "version": 1
   }
  ]
 }

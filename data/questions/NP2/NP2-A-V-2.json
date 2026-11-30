@@ -166,6 +166,171 @@
    "exam_set": "none",
    "picture": null,
    "version": 1
+  },
+  {
+   "id": "Q-NP2-0921",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2",
+   "bloom": "remembering",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Which hormone, released by the growing ovarian follicles, makes the endometrium thicken in the proliferative phase?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Estrogen"
+    },
+    {
+     "key": "B",
+     "text": "Progesterone"
+    },
+    {
+     "key": "C",
+     "text": "Oxytocin"
+    },
+    {
+     "key": "D",
+     "text": "Prolactin"
+    }
+   ],
+   "answer": "A",
+   "rationale": "As the follicles enlarge they secrete estrogen, which signals the endometrium to proliferate and thicken in the proliferative phase.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "progesterone rises after ovulation in the secretory phase"
+    },
+    {
+     "key": "C",
+     "rationale": "oxytocin acts in labour and milk let-down"
+    },
+    {
+     "key": "D",
+     "rationale": "prolactin acts on milk production"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.165",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0395",
+   "lesson_title": "Fertilization and implantation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0922",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does menstruation begin when an egg is not fertilized and no pregnancy occurs?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Estrogen from the follicle rises suddenly"
+    },
+    {
+     "key": "B",
+     "text": "Prolactin rises and stops the lining from growing"
+    },
+    {
+     "key": "C",
+     "text": "The uterus contracts strongly each month to push out the egg that was not used"
+    },
+    {
+     "key": "D",
+     "text": "Progesterone from the corpus luteum falls, so the lining breaks down"
+    }
+   ],
+   "answer": "D",
+   "rationale": "If pregnancy does not occur, declining progesterone from the corpus luteum triggers the endometrium to break down and slough off as menstruation.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "a fall in progesterone, not a rise in estrogen, triggers it"
+    },
+    {
+     "key": "B",
+     "rationale": "prolactin is not the trigger named"
+    },
+    {
+     "key": "C",
+     "rationale": "menstruation is the lining sloughing, not expelling an egg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.165",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0395",
+   "lesson_title": "Fertilization and implantation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP2-0923",
+   "subject": "NP2",
+   "tos_line": "NP2-A-V-2",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A couple in Laguna timed sex well around ovulation, and the nurse explains that an egg was probably fertilized, yet no pregnancy followed. Which explanation best fits the source?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sperm cannot survive in the female tract for even a day"
+    },
+    {
+     "key": "B",
+     "text": "The egg was released too late to be fertilized"
+    },
+    {
+     "key": "C",
+     "text": "Fertilization always leads to pregnancy, so it did not happen"
+    },
+    {
+     "key": "D",
+     "text": "The fertilized egg did not implant in the uterine lining"
+    }
+   ],
+   "answer": "D",
+   "rationale": "Even when a fertilized egg results, pregnancy does not occur unless the zygote implants properly in the uterine lining and triggers the pregnancy hormones.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "sperm can live several days in the female tract"
+    },
+    {
+     "key": "B",
+     "rationale": "the stem says fertilization probably occurred"
+    },
+    {
+     "key": "C",
+     "rationale": "fertilization alone does not make a pregnancy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Maternal-Newborn Nursing, OpenStax, 2024",
+     "page": "p.166",
+     "origin": "us_open"
+    }
+   ],
+   "lesson_id": "NP2-0395",
+   "lesson_title": "Fertilization and implantation",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
   }
  ]
 }
