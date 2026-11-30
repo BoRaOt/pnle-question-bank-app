@@ -10,7 +10,7 @@ import { drawLines, pickFrom, arrangeOptions, shuffle, dueFirst } from '../engin
 import { isQuick, rapidTimeLeft, rapidOver, RAPID_SECONDS } from '../engine/session.js';
 import { recordAnswer, addTime, addSession } from '../engine/store.js';
 import { rapidMix, studyQueue, rateCard, RATINGS } from '../engine/cards.js';
-import { cardFace, ratingButtons } from './cards.js';
+import { cardFace, ratingButtons, flipInPlace } from './cards.js';
 
 const ROUND_POOL = 40;
 let timerId = null;
@@ -41,7 +41,7 @@ export async function startRapid(btn) {
       cards = []; // questions only when the cards cannot be opened
     }
     const list = rapidMix(qs, cards).map((x) => (x.kind === 'q' ? { q: x.item, shown: arrangeOptions(x.item) } : { card: x.item }));
-    app.rapid = { list, i: 0, startedAt: null, res: [], cards: [], chosen: null, flipped: false };
+    app.rapid = { list, i: 0, startedAt: null, res: [], cards: [], chosen: null, flipped: false, seen: false };
     go('#/rapid');
   } finally {
     if (btn) btn.disabled = false;
@@ -89,10 +89,12 @@ function begin(main) {
       const k = e.key.toLowerCase();
       const cur = app.rapid && !app.rapid.done ? app.rapid.list[app.rapid.i] : null;
       if (cur && cur.card) {
-        if ((e.key === ' ' || e.code === 'Space') && !app.rapid.flipped) {
+        const tag = (e.target && e.target.tagName) || '';
+        if (e.defaultPrevented) return;
+        if ((e.key === ' ' || e.code === 'Space') && !/^(BUTTON|A)$/.test(tag)) {
           e.preventDefault();
-          flipCard(main);
-        } else if (app.rapid.flipped && ['1', '2', '3'].includes(e.key)) {
+          flipCard(main, 'key');
+        } else if (app.rapid.seen && ['1', '2', '3'].includes(e.key)) {
           e.preventDefault();
           rateRapidCard(main, RATINGS[Number(e.key) - 1][0]);
         }
@@ -122,9 +124,9 @@ function render(main) {
     main.append(h('div', { class: 'qhead' },
       h('span', { text: `Rapid fire · ${right} right so far · flashcard` }),
       h('span', { class: 'timer', id: 'rf-timer', role: 'timer', text: `${Math.ceil(rapidTimeLeft(r.startedAt, Date.now()))} s left` })));
-    main.append(h('h1', { class: 'sr-only', text: 'Flashcard' }), cardFace(it.card, { flipped: r.flipped, onFlip: () => flipCard(main) }));
-    if (r.flipped) main.append(ratingButtons((x) => rateRapidCard(main, x)));
-    main.append(h('p', { class: 'small muted', text: 'Space to flip, then 1 Knew it, 2 Not sure, 3 Missed.' }));
+    main.append(h('h1', { class: 'sr-only', text: 'Flashcard' }), cardFace(it.card, { flipped: r.flipped, onFlip: (src) => flipCard(main, src) }));
+    if (r.seen) main.append(ratingButtons((x) => rateRapidCard(main, x)));
+    main.append(h('p', { class: 'small muted', text: 'Space or Enter turns the card over, then 1 Knew it, 2 Not sure, 3 Missed.' }));
     const f = main.querySelector(r.flipped ? '[data-rate]' : '#flip');
     if (f) f.focus();
     return;
@@ -171,21 +173,21 @@ function pick(main, orig) {
   render(main);
 }
 
-function flipCard(main) {
+function flipCard(main, source) {
   const r = app.rapid;
-  if (r.flipped || r.done) return;
-  r.flipped = true;
-  render(main);
+  if (r.done) return;
+  flipInPlace(main, r, source, (x) => rateRapidCard(main, x));
 }
 
 function rateRapidCard(main, rating) {
   const r = app.rapid;
   const it = r.list[r.i];
-  if (!r.flipped || r.done || !it || !it.card) return;
+  if (!r.seen || r.done || !it || !it.card) return;
   update((p) => rateCard(p, it.card, rating, Date.now()));
   r.cards.push({ card: it.card, rating });
   announce(RATINGS.find((x) => x[0] === rating)[1]);
   r.flipped = false;
+  r.seen = false;
   next(main);
 }
 

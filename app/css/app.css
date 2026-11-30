@@ -300,9 +300,31 @@ dialog::backdrop { background: rgba(0, 0, 0, 0.45); }
 figure.qpic { margin: 0 0 0.25rem; max-width: 100%; overflow: hidden; }
 figure.qpic img { display: block; width: 100%; max-width: 100%; height: auto; }
 figure.qpic figcaption { margin-top: 0.35rem; color: var(--text); overflow-wrap: anywhere; }
-.flashcard { background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 1rem; margin: 0.75rem 0; box-shadow: var(--shadow); overflow-wrap: anywhere; }
-.flashcard.flipped { border-style: dashed; }
-.flashcard .card-front { font-size: 1.2rem; margin: 0.25rem 0 0.75rem; }
+/* Stage 10: a flashcard with two faces in one grid cell (as tall as the
+   taller face); only one face shows. It turns about the vertical axis, or
+   fades when motion is reduced. */
+.flashcard-wrap { margin: 0.75rem 0; min-width: 0; }
+.flashcard-stage { perspective: 1200px; }
+.flashcard { display: grid; position: relative; transform-style: preserve-3d; }
+.flashcard > .card-face {
+  grid-area: 1 / 1; min-width: 0; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: var(--radius);
+  padding: 1rem; box-shadow: var(--shadow); overflow-wrap: anywhere; cursor: pointer; -webkit-backface-visibility: hidden; backface-visibility: hidden;
+}
+.flashcard > .face-back { transform: rotateY(180deg); border-style: dashed; }
+.flashcard.flipped { transform: rotateY(180deg); }
+.flashcard .card-front { font-size: 1.2rem; font-weight: 700; margin: 0.25rem 0 0.75rem; }
 .flashcard .card-back { font-size: 1.05rem; font-weight: 600; }
+.flashcard .card-hint { margin: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion="reduce"]) .flashcard { transition: transform 0.45s ease; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flashcard, .flashcard.flipped, .flashcard > .face-back { transform: none; }
+  .flashcard > .card-face { transition: opacity 0.15s linear, visibility 0.15s linear; }
+  .flashcard > .card-face[aria-hidden="true"] { opacity: 0; visibility: hidden; }
+}
+:root[data-motion="reduce"] .flashcard, :root[data-motion="reduce"] .flashcard.flipped, :root[data-motion="reduce"] .flashcard > .face-back { transform: none; transition: none; }
+:root[data-motion="reduce"] .flashcard > .card-face { transition: opacity 0.15s linear, visibility 0.15s linear; }
+:root[data-motion="reduce"] .flashcard > .card-face[aria-hidden="true"] { opacity: 0; visibility: hidden; }
 .card-side { text-transform: uppercase; letter-spacing: 0.04em; margin: 0; }
 .covered { border-left: 3px solid var(--line); padding-left: 0.6rem; overflow-wrap: anywhere; }
