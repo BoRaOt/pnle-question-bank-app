@@ -11,15 +11,15 @@ practice questions.
 - **Works offline** once opened, and can be installed on a phone like an app.
 
 <!-- counts: written by tools/readme-counts.mjs from PUBLISHED-FROM.json and data/questions/index.json -->
-This version: 6,671 questions, 764 flashcards and 43 diagrams, published on 2026-11-30.
+This version: 6,713 questions, 771 flashcards and 43 diagrams, published on 2026-11-30.
 
 | Subject | Questions | Flashcards | Diagrams |
 |---|---|---|---|
-| NP1 | 2,767 | 764 | 39 |
+| NP1 | 2,788 | 771 | 39 |
 | NP2 | 987 | 0 | 1 |
 | NP3 | 957 | 0 | 2 |
-| NP4 | 991 | 0 | 1 |
-| NP5 | 969 | 0 | 0 |
+| NP4 | 992 | 0 | 1 |
+| NP5 | 989 | 0 | 0 |
 <!-- end of counts -->
 
 ## What is in it
