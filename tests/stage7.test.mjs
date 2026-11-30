@@ -368,7 +368,8 @@ test('flashcard screen: front then back read aloud, Space and 1, 2, 3 keys, word
   assert.match(s, /'Back'/);
   assert.deepEqual(C.RATINGS.map((r) => r[1]), ['Knew it', 'Not sure', 'Missed']);
   assert.match(s, /coveredLine\(card\.lesson_id\)/);
-  assert.match(s, /originLabel\(s\.origin\)/);
+  assert.match(s, /sourcesToggle\(card\.sources/);
+  assert.match(read('app/js/ui/feedback.js'), /originLabel\(s\.origin\)/);
   assert.match(s, /Table of Specifications \(TOS\) line: /);
   assert.match(read('app/js/ui/learn.js'), /'Lessons are coming later'/);
   assert.doesNotMatch(read('app/js/ui/learn.js'), /Lessons and flashcards are coming later/);

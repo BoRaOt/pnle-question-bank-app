@@ -48,7 +48,7 @@ test('flashcard CSS: two faces in one grid cell, 3D turn of about 0.45 s, fade o
 test('flashcard code: the hidden face is aria-hidden, inert and not focusable; the card is a button with a name', () => {
   assert.match(cardsJs, /hidden\.setAttribute\('aria-hidden', 'true'\)/);
   assert.match(cardsJs, /hidden\.setAttribute\('inert', ''\)/);
-  assert.match(cardsJs, /hidden\.setAttribute\('tabindex', '-1'\)/);
+  assert.match(cardsJs, /hidden\.querySelector\('\.card-tap'\)\.setAttribute\('tabindex', '-1'\)/);
   assert.match(cardsJs, /role: 'button'/);
   assert.match(cardsJs, /`Flashcard, front: \$\{sentence\(card\.front\)\} Turn over\.`/);
   assert.match(cardsJs, /'Tap the card to turn it over'/);
@@ -58,7 +58,7 @@ test('flashcard code: the hidden face is aria-hidden, inert and not focusable; t
 
 test('service worker cache version is bumped for Stage 10', () => {
   const v = read('sw.js').match(/APP_VERSION = '([^']+)'/)[1];
-  assert.equal(v, '2.3.0');
+  assert.equal(v, '2.4.0');
 });
 
 test('flashcards in a browser: one face at a time, turn and turn back, keys, next card on the front, reduce motion fades, longest cards fit 360 px',
@@ -93,8 +93,8 @@ test('flashcards in a browser: one face at a time, turn and turn back, keys, nex
       const front = (await page.textContent('#card-front')).trim();
       const back = (await page.textContent('.card-back')).trim();
       assert.deepEqual(await exposed(), ['front'], 'only the front is exposed at the start');
-      assert.equal(await page.getAttribute('.face-back', 'tabindex'), '-1');
-      assert.equal(await page.getAttribute('.face-front', 'aria-label'), `Flashcard, front: ${/[.?!]$/.test(front) ? front : `${front}.`} Turn over.`);
+      assert.equal(await page.getAttribute('.face-back .card-tap', 'tabindex'), '-1');
+      assert.equal(await page.getAttribute('.face-front .card-tap', 'aria-label'), `Flashcard, front: ${/[.?!]$/.test(front) ? front : `${front}.`} Turn over.`);
       let snap = await page.locator('.flashcard').ariaSnapshot();
       assert.ok(snap.includes('Flashcard, front:') && !snap.includes('Flashcard, back:') && !snap.includes(back), 'the accessibility tree has the front only');
       assert.equal(await page.$('[data-rate]'), null, 'no rating before the back is seen');
@@ -113,14 +113,14 @@ test('flashcards in a browser: one face at a time, turn and turn back, keys, nex
       assert.match(await page.textContent('.face-back'), /Philippine|WHO|Open or US source, not Philippine|Other source/);
 
       // Tap again: back to the front; rating still possible.
-      await page.click('.face-back');
+      await page.click('.face-back .card-tap');
       await settle();
       assert.deepEqual(await exposed(), ['front']);
       assert.equal(await turned(), 'none');
       assert.ok(await page.$('[data-rate]'), 'the rating buttons stay once the back was seen');
 
       // Enter on the focused card turns it; Space turns it back.
-      await page.focus('.face-front');
+      await page.focus('.face-front .card-tap');
       await page.keyboard.press('Enter');
       assert.deepEqual(await exposed(), ['back']);
       await page.keyboard.press('Space');
@@ -186,7 +186,7 @@ test('flashcards in a browser: one face at a time, turn and turn back, keys, nex
 
       // Reduce motion (device): the same.
       await page.emulateMedia({ reducedMotion: 'reduce' });
-      await page.click('.face-back');
+      await page.click('.face-back .card-tap');
       await page.click('.face-front');
       assert.equal(await turned(), 'none');
       assert.equal(await page.$eval('.flashcard', (el) => getComputedStyle(el).transitionDuration), '0s');

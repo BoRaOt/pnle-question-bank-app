@@ -10,7 +10,7 @@ import { app, update, go } from '../app.js';
 import { rateCard, studyQueue, dueCardIds, RATINGS, CARD_TYPES, PLAN_CARDS } from '../engine/cards.js';
 import { coveredText } from '../engine/data.js';
 import { addSession, markDone } from '../engine/store.js';
-import { originLabel } from './feedback.js';
+import { sourcesToggle } from './feedback.js';
 
 let keyHandler = null;
 
@@ -21,42 +21,50 @@ export function coveredLine(lessonId) {
 }
 
 export function cardSources(card) {
-  const list = Array.isArray(card.sources) ? card.sources : [];
-  if (!list.length) return null;
-  return h('div', { class: 'why' }, h('h3', { text: list.length > 1 ? 'Sources' : 'Source' }),
-    h('ul', { class: 'sources' }, list.map((s) => h('li', {}, String(s.name || ''), h('span', { class: 'tag', text: originLabel(s.origin) })))));
+  return sourcesToggle(card.sources, { withPage: false });
 }
 
 // Text with an end mark, for the card's accessible name.
 const sentence = (t) => (/[.?!]$/.test(String(t).trim()) ? String(t).trim() : `${String(t).trim()}.`);
 
 // One card, two faces: only one face is visible (and in the accessibility
-// tree) at a time. The whole face is the tap target; tapping it or the
+// tree) at a time. Tapping a face (anywhere but its Sources button) or the
 // "Flip" button turns the card over (a 3D turn, or a short fade when motion
-// is reduced). flipped: start on the back. onFlip(source): called on a turn,
-// source is 'card' or 'button'. Both faces sit in one grid cell, so the card
-// is as tall as the taller face and nothing jumps when it turns.
+// is reduced). Each face holds a focusable "card" button (.card-tap) with a
+// name; on the back, the Sources toggle and the "Covered in" line sit after
+// it, so the keyboard order is card, Sources, rating buttons. flipped: start
+// on the back. onFlip(source): called on a turn, source is 'card' or
+// 'button'. Both faces sit in one grid cell, so the card is as tall as the
+// taller face and nothing jumps when it turns.
 export function cardFace(card, { flipped = false, onFlip = null } = {}) {
   const type = CARD_TYPES[card.type] || 'Card';
-  const front = h('div', { class: 'card-face face-front', role: 'button', 'data-face': 'front', 'aria-label': `Flashcard, front: ${sentence(card.front)} Turn over.` },
+  const frontTap = h('div', { class: 'card-tap', role: 'button', 'data-face': 'front', 'aria-label': `Flashcard, front: ${sentence(card.front)} Turn over.` },
     h('p', { class: 'card-side small muted', text: 'Front' }),
     h('p', { class: 'card-front', id: 'card-front', text: card.front }),
     h('p', { class: 'card-hint small muted', text: 'Tap the card to turn it over' }));
-  const back = h('div', { class: 'card-face face-back', role: 'button', 'data-face': 'back', 'aria-label': `Flashcard, back: ${sentence(card.back)} Turn over.`, 'aria-describedby': 'card-details' },
+  const covered = coveredLine(card.lesson_id);
+  if (covered) covered.id = 'card-covered';
+  const backTap = h('div', { class: 'card-tap', role: 'button', 'data-face': 'back', 'aria-label': `Flashcard, back: ${sentence(card.back)} Turn over.`, 'aria-describedby': covered ? 'card-details card-covered' : 'card-details' },
     h('p', { class: 'card-side small muted', text: 'Back' }),
     h('p', { class: 'card-back', text: card.back }),
     h('div', { class: 'card-details', id: 'card-details' },
-      h('p', { class: 'small' }, h('strong', { text: 'Table of Specifications (TOS) line: ' }), app.tos ? app.tos.name(card.tos_line) : card.tos_line),
-      cardSources(card),
-      coveredLine(card.lesson_id)));
+      h('p', { class: 'small' }, h('strong', { text: 'Table of Specifications (TOS) line: ' }), app.tos ? app.tos.name(card.tos_line) : card.tos_line)));
+  const front = h('div', { class: 'card-face face-front', 'data-face': 'front' }, frontTap);
+  const back = h('div', { class: 'card-face face-back', 'data-face': 'back' }, backTap, cardSources(card), covered);
   const inner = h('div', { class: 'flashcard' }, front, back);
   const box = h('section', { class: 'flashcard-wrap', 'aria-label': `Flashcard, ${type}` },
     h('p', { class: 'small muted', text: `${type} · ${card.subject}` }),
     h('div', { class: 'flashcard-stage' }, inner),
     h('div', { class: 'sr-only card-live', 'aria-live': 'polite' }));
   for (const face of [front, back]) {
-    face.addEventListener('click', () => onFlip && onFlip('card'));
-    face.addEventListener('keydown', (e) => {
+    // The Sources toggle opens and closes its list; it never turns the card.
+    face.addEventListener('click', (e) => {
+      if (e.target.closest('.src')) return;
+      if (onFlip) onFlip('card');
+    });
+  }
+  for (const tap of [frontTap, backTap]) {
+    tap.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ' || e.code === 'Space') {
         e.preventDefault();
         if (onFlip) onFlip('card');
@@ -72,6 +80,7 @@ export function cardFace(card, { flipped = false, onFlip = null } = {}) {
 
 // Show one face and hide the other (aria-hidden, inert, not focusable).
 // Unless quiet, the back text is read out through the card's live region.
+// Returns the visible face's card button.
 export function turnCard(box, toBack, { quiet = false } = {}) {
   const inner = box.querySelector('.flashcard');
   const shown = box.querySelector(toBack ? '.face-back' : '.face-front');
@@ -79,15 +88,15 @@ export function turnCard(box, toBack, { quiet = false } = {}) {
   inner.classList.toggle('flipped', toBack);
   shown.removeAttribute('aria-hidden');
   shown.removeAttribute('inert');
-  shown.setAttribute('tabindex', '0');
+  shown.querySelector('.card-tap').setAttribute('tabindex', '0');
   hidden.setAttribute('aria-hidden', 'true');
   hidden.setAttribute('inert', '');
-  hidden.setAttribute('tabindex', '-1');
+  hidden.querySelector('.card-tap').setAttribute('tabindex', '-1');
   if (!quiet) {
     const live = box.querySelector('.card-live');
     live.textContent = toBack ? `Back: ${shown.querySelector('.card-back').textContent}` : '';
   }
-  return shown;
+  return shown.querySelector('.card-tap');
 }
 
 // Turn the card on screen and put the rating buttons under it once the
@@ -214,7 +223,7 @@ function rate(main, rating) {
   s.i += 1;
   if (s.i >= s.cards.length) return finish(main);
   render(main);
-  const f = main.querySelector('.face-front');
+  const f = main.querySelector('.face-front .card-tap');
   if (f) f.focus();
 }
 

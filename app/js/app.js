@@ -2,7 +2,7 @@
 
 import { createStore } from './engine/store.js';
 
-export const APP_VERSION = '2.3.0';
+export const APP_VERSION = '2.4.0';
 
 function safeStorage() {
   try {

@@ -21,16 +21,45 @@ function cap(text) {
   return t ? t[0].toUpperCase() + t.slice(1) : t;
 }
 
-export function sourcesBlock(q) {
-  const list = Array.isArray(q.sources) ? q.sources : [];
+// The one short tag shown beside the closed "Sources" button: the best
+// origin among the sources (Philippine, then WHO, then open or US).
+export function bestOriginTag(list) {
+  const has = (o) => (list || []).some((s) => s && s.origin === o);
+  if (has('philippine')) return 'Philippine';
+  if (has('who')) return 'WHO';
+  if (has('us_open')) return 'Not Philippine';
+  return null;
+}
+
+// A "Sources (n)" toggle button, closed by default, with the best-origin
+// tag beside it; the list under it shows each source's name, page and
+// origin. withPage: show the page after the name (questions; cards have none).
+let sourcesSeq = 0;
+export function sourcesToggle(sources, { withPage = true } = {}) {
+  const list = Array.isArray(sources) ? sources : [];
   if (!list.length) return null;
-  return h('div', { class: 'why' },
-    h('h3', { text: list.length > 1 ? 'Sources' : 'Source' }),
-    h('ul', { class: 'sources' }, list.map((s) =>
-      h('li', {},
-        String(s.name || ''),
-        s.page ? `, ${s.page}` : '',
-        h('span', { class: 'tag', text: originLabel(s.origin) })))));
+  const id = `src-${(sourcesSeq += 1)}`;
+  const ul = h('ul', { class: 'sources', id, hidden: true }, list.map((s) =>
+    h('li', {},
+      String(s.name || ''),
+      withPage && s.page ? `, ${s.page}` : '',
+      h('span', { class: 'tag', text: originLabel(s.origin) }))));
+  const btn = h('button', { type: 'button', class: 'src-toggle', 'aria-expanded': 'false', 'aria-controls': id, 'aria-label': `Sources, ${list.length}` },
+    h('span', { text: `Sources (${list.length})` }), h('span', { class: 'chev', 'aria-hidden': 'true', text: '▾' }));
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    ul.hidden = !open;
+  });
+  const best = bestOriginTag(list);
+  return h('div', { class: 'why src' },
+    h('div', { class: 'src-row' }, btn,
+      best ? h('span', { class: 'tag src-best' }, h('span', { class: 'sr-only', text: 'Best source: ' }), best) : null),
+    ul);
+}
+
+export function sourcesBlock(q) {
+  return sourcesToggle(q.sources);
 }
 
 // The question's diagram, under the stem, with its alt text written out
