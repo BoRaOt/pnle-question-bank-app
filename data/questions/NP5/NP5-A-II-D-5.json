@@ -168,6 +168,61 @@
    "version": 1
   },
   {
+   "id": "Q-NP5-0584",
+   "subject": "NP5",
+   "tos_line": "NP5-A-II-D-5",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Under RA 11036, why must a restraint order be reviewed by the facility's internal review board?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To protect the user's rights"
+    },
+    {
+     "key": "B",
+     "text": "To decide the hospital bill"
+    },
+    {
+     "key": "C",
+     "text": "To punish the nurse who applied it"
+    },
+    {
+     "key": "D",
+     "text": "To end all use of restraint"
+    }
+   ],
+   "answer": "A",
+   "rationale": "RA 11036 allows restraint during emergencies only under safeguards, including the attending professional's order and review by the internal review board within a set period.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "billing is not the purpose"
+    },
+    {
+     "key": "C",
+     "rationale": "review protects rights"
+    },
+    {
+     "key": "D",
+     "rationale": "restraint may be used under safeguards"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP5-0213",
+   "lesson_title": "Restraint and seclusion: last resort and close monitoring",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP5-0817",
    "subject": "NP5",
    "tos_line": "NP5-A-II-D-5",

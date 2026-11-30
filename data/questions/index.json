@@ -1,18 +1,18 @@
 {
  "title": "PNLE Question Bank: question counts",
- "total": 6671,
+ "total": 6713,
  "subjects": {
   "NP1": {
-   "questions": 2767,
+   "questions": 2788,
    "tos_lines": {
     "NP1-A-I-A": 199,
     "NP1-A-I-B": 410,
     "NP1-A-II-A": 198,
     "NP1-A-II-B": 208,
-    "NP1-A-III-A": 393,
+    "NP1-A-III-A": 404,
     "NP1-A-IV-A": 112,
     "NP1-A-IV-B": 75,
-    "NP1-A-IV-C": 134,
+    "NP1-A-IV-C": 144,
     "NP1-A-IV-D": 112,
     "NP1-A-IV-E": 199,
     "NP1-A-IV-F": 92,
@@ -211,7 +211,7 @@
    }
   },
   "NP4": {
-   "questions": 991,
+   "questions": 992,
    "tos_lines": {
     "NP4-A-A-1": 74,
     "NP4-A-A-2": 53,
@@ -244,16 +244,17 @@
     "NP4-A-C-4-1": 32,
     "NP4-B-A": 46,
     "NP4-B-B": 47,
-    "NP4-B-C": 46,
+    "NP4-B-C": 47,
     "NP4-B-D": 47
    }
   },
   "NP5": {
-   "questions": 969,
+   "questions": 989,
    "tos_lines": {
-    "NP5-A-I-A": 10,
+    "NP5-A-I-A": 17,
+    "NP5-A-I-A-1": 5,
     "NP5-A-I-B-1": 7,
-    "NP5-A-I-B-2": 12,
+    "NP5-A-I-B-2": 13,
     "NP5-A-I-B-3": 8,
     "NP5-A-I-C": 6,
     "NP5-A-I-C-1": 4,
@@ -305,7 +306,7 @@
     "NP5-A-II-D-2": 6,
     "NP5-A-II-D-3": 3,
     "NP5-A-II-D-4": 3,
-    "NP5-A-II-D-5": 4,
+    "NP5-A-II-D-5": 5,
     "NP5-A-II-D-6": 2,
     "NP5-A-II-D-7": 3,
     "NP5-A-II-D-9": 4,
@@ -365,9 +366,9 @@
     "NP5-B-I-2": 5,
     "NP5-B-I-3": 5,
     "NP5-B-II": 13,
-    "NP5-B-II-1": 16,
+    "NP5-B-II-1": 20,
     "NP5-B-II-2": 10,
-    "NP5-B-III": 40,
+    "NP5-B-III": 42,
     "NP5-B-IV-1": 9,
     "NP5-B-IV-2": 15,
     "NP5-B-IV-3": 9,
@@ -377,16 +378,16 @@
   }
  },
  "flashcards": {
-  "total": 764,
+  "total": 771,
   "subjects": {
    "NP1": {
-    "cards": 764,
+    "cards": 771,
     "tos_lines": {
      "NP1-A-I-A": 6,
      "NP1-A-I-B": 88,
      "NP1-A-II-A": 77,
      "NP1-A-II-B": 50,
-     "NP1-A-III-A": 41,
+     "NP1-A-III-A": 48,
      "NP1-A-IV-A": 31,
      "NP1-A-IV-B": 12,
      "NP1-A-IV-C": 56,
@@ -475,6 +476,6 @@
   ]
  },
  "video_pointers": {
-  "total": 1093
+  "total": 1097
  }
 }

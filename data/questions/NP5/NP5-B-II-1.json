@@ -113,6 +113,61 @@
    "version": 1
   },
   {
+   "id": "Q-NP5-0090",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "analyzing",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "A reporter calls the ward asking whether a celebrity is admitted for depression. Which response should the nurse give first?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Share details since the person is famous"
+    },
+    {
+     "key": "B",
+     "text": "Decline to share any information about clients"
+    },
+    {
+     "key": "C",
+     "text": "Ask the client later if it was fine to share"
+    },
+    {
+     "key": "D",
+     "text": "Confirm the admission but not the diagnosis"
+    }
+   ],
+   "answer": "B",
+   "rationale": "RA 11036 keeps all information about the service user confidential and bars disclosure to third parties without written consent except in listed legal cases.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "fame is not an exception"
+    },
+    {
+     "key": "C",
+     "rationale": "consent comes first"
+    },
+    {
+     "key": "D",
+     "rationale": "even admission is confidential"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP5-0251",
+   "lesson_title": "Confidentiality of mental health records",
+   "exam_set": "mock1",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP5-0189",
    "subject": "NP5",
    "tos_line": "NP5-B-II-1",
@@ -448,6 +503,116 @@
    "version": 1
   },
   {
+   "id": "Q-NP5-0603",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "understanding",
+   "difficulty": "easy",
+   "format": "single_best_answer",
+   "stem": "Why does RA 11036 allow a mental health record to be disclosed when a life-threatening emergency exists?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To prevent harm to people"
+    },
+    {
+     "key": "B",
+     "text": "To let anyone read records in an emergency"
+    },
+    {
+     "key": "C",
+     "text": "To speed up billing"
+    },
+    {
+     "key": "D",
+     "text": "To inform the media"
+    }
+   ],
+   "answer": "A",
+   "rationale": "RA 11036 lists exceptions to confidentiality, including a life-threatening emergency where disclosure is needed to prevent harm to the user or others.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "disclosure is limited"
+    },
+    {
+     "key": "C",
+     "rationale": "this is not an exception"
+    },
+    {
+     "key": "D",
+     "rationale": "this is not an exception"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP5-0251",
+   "lesson_title": "Confidentiality of mental health records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0606",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Kristine, 16, tells the clinic nurse her stepfather abuses her. The nurse is writing her record. Under RA 11036, which statement applies?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The record should leave out the abuse"
+    },
+    {
+     "key": "B",
+     "text": "Only her stepfather may consent to disclosure"
+    },
+    {
+     "key": "C",
+     "text": "Nothing can ever be disclosed about a minor"
+    },
+    {
+     "key": "D",
+     "text": "Disclosure is allowed for suspected child abuse"
+    }
+   ],
+   "answer": "D",
+   "rationale": "RA 11036 permits disclosure without consent when the user is a child and the attending professional reasonably believes the child is being abused.",
+   "wrong_option_rationales": [
+    {
+     "key": "A",
+     "rationale": "it should be documented"
+    },
+    {
+     "key": "B",
+     "rationale": "he is the suspected abuser"
+    },
+    {
+     "key": "C",
+     "rationale": "this is an exception"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.4",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP5-0251",
+   "lesson_title": "Confidentiality of mental health records",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
    "id": "Q-NP5-0622",
    "subject": "NP5",
    "tos_line": "NP5-B-II-1",
@@ -553,6 +718,66 @@
    ],
    "lesson_id": "NP5-0249",
    "lesson_title": "Recording restraint, seclusion, refusals and incidents",
+   "exam_set": "none",
+   "picture": null,
+   "version": 1
+  },
+  {
+   "id": "Q-NP5-0624",
+   "subject": "NP5",
+   "tos_line": "NP5-B-II-1",
+   "bloom": "applying",
+   "difficulty": "moderate",
+   "format": "single_best_answer",
+   "stem": "Lucas, 40, a service user, asks Nurse Bea whether his employer can see his psychiatric record. Which response applies under Philippine law?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Not without his written consent"
+    },
+    {
+     "key": "B",
+     "text": "Yes, if a colleague asks politely"
+    },
+    {
+     "key": "C",
+     "text": "Yes, employers may always see it"
+    },
+    {
+     "key": "D",
+     "text": "Only if the employer pays for his care"
+    }
+   ],
+   "answer": "A",
+   "rationale": "RA 11036 keeps records from outsiders unless the user or legal representative consents in writing or a listed exception applies, and RA 10173 treats health data as sensitive.",
+   "wrong_option_rationales": [
+    {
+     "key": "B",
+     "rationale": "consent is needed"
+    },
+    {
+     "key": "C",
+     "rationale": "consent is needed"
+    },
+    {
+     "key": "D",
+     "rationale": "payment does not allow it"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Republic Act No. 11036, Mental Health Act, 2018 (Lawphil)",
+     "page": "p.4",
+     "origin": "philippine"
+    },
+    {
+     "name": "RA 10173, Data Privacy Act, 2012",
+     "page": "p.6",
+     "origin": "philippine"
+    }
+   ],
+   "lesson_id": "NP5-0251",
+   "lesson_title": "Confidentiality of mental health records",
    "exam_set": "none",
    "picture": null,
    "version": 1
