@@ -124,6 +124,21 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
     await page.click('#rf-start');
     await page.waitForSelector('#rf-timer');
     assert.match(await page.textContent('#rf-timer'), /^\d+ s left$/);
+    // A flashcard comes after two questions and turns over the same way.
+    for (let i = 0; i < 4 && !(await page.$('.flashcard')); i++) {
+      await page.waitForSelector('.option, .flashcard');
+      if (await page.$('.flashcard')) break;
+      await page.keyboard.press('a');
+      await page.waitForSelector('#next');
+      await page.keyboard.press('Enter');
+    }
+    await page.waitForSelector('.flashcard');
+    await page.click('.face-front');
+    await page.waitForTimeout(600);
+    assert.ok(await page.isVisible('.card-back'));
+    assert.equal(await page.getAttribute('.face-front', 'aria-hidden'), 'true');
+    await page.keyboard.press('2');
+    await page.waitForSelector('.option');
 
     // Stage 7. A question with a diagram, on a phone-sized screen: the
     // picture is under the stem, fits the width, has its alt text, and hides.
@@ -167,18 +182,26 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
     assert.match(await page.textContent('.feedback .covered'), /^Covered in: playlist NP\d .+, video NP\d-\w+, .+/);
     await page.setViewportSize({ width: 1280, height: 720 });
 
-    // Flip a flashcard and rate it with the keyboard.
+    // Flashcards turn over: tap the card, the back replaces the front; rate; the next card shows its front.
     await page.goto(`${base}#/learn/NP1`);
     await page.click('button:has-text("Study 10 NP1 flashcards")');
     await page.waitForSelector('#card-front');
-    assert.equal(await page.$('.card-back'), null, 'the back is hidden before the flip');
-    await page.keyboard.press('Space');
-    await page.waitForSelector('.card-back');
-    assert.match(await page.textContent('.card-back-wrap'), /Table of Specifications \(TOS\) line: /);
-    assert.match(await page.textContent('.card-back-wrap'), /Philippine|WHO|Open or US source, not Philippine|Other source/);
-    assert.equal(await page.getAttribute('.card-back-wrap', 'aria-live'), 'polite');
+    const shownFace = () => page.$$eval('.flashcard .card-face', (els) => els.filter((e) => e.getAttribute('aria-hidden') !== 'true').map((e) => e.dataset.face));
+    assert.deepEqual(await shownFace(), ['front'], 'the back is hidden before the turn');
+    assert.equal(await page.$('[data-rate]'), null);
+    await page.click('.face-front');
+    await page.waitForSelector('.face-front[aria-hidden=true]', { state: 'attached' });
+    await page.waitForTimeout(600);
+    assert.deepEqual(await shownFace(), ['back']);
+    assert.ok(await page.isVisible('.card-back'), 'the back text is visible');
+    assert.equal(await page.getAttribute('.face-front', 'aria-hidden'), 'true', 'the front is hidden');
+    assert.ok(await page.$eval('.face-front', (el) => el.inert), 'the front cannot be reached');
+    assert.match(await page.textContent('.face-back'), /Table of Specifications \(TOS\) line: /);
+    assert.match(await page.textContent('.face-back'), /Philippine|WHO|Open or US source, not Philippine|Other source/);
+    assert.equal(await page.getAttribute('.card-live', 'aria-live'), 'polite');
     await page.keyboard.press('1');
     await page.waitForSelector('text=Card 2 of');
+    assert.deepEqual(await shownFace(), ['front'], 'the next card shows its front');
     await page.click('#flip');
     await page.click('[data-rate=missed]');
     await page.waitForSelector('text=Card 3 of');
@@ -187,7 +210,7 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
       const cur = JSON.parse(localStorage.getItem('pnleqb:current'));
       return Object.keys(JSON.parse(localStorage.getItem(`pnleqb:progress:${cur}`)).cards || {}).length;
     });
-    assert.equal(cards, 2, 'two cards rated and saved');
+    assert.equal(cards, 3, 'three cards rated and saved (one in Rapid fire, two in Learn)');
 
     // Stage 9. Diagnostic for NP3: a full set of 100 in the data, so it starts with 100 questions.
     await page.goto(`${base}#/practice`);

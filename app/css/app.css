@@ -304,7 +304,7 @@ figure.qpic figcaption { margin-top: 0.35rem; color: var(--text); overflow-wrap:
    taller face); only one face shows. It turns about the vertical axis, or
    fades when motion is reduced. */
 .flashcard-wrap { margin: 0.75rem 0; min-width: 0; }
-.flashcard-stage { perspective: 1200px; }
+.flashcard-stage { perspective: 1200px; position: relative; z-index: 0; isolation: isolate; }
 .flashcard { display: grid; position: relative; transform-style: preserve-3d; }
 .flashcard > .card-face {
   grid-area: 1 / 1; min-width: 0; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: var(--radius);

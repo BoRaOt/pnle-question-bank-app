@@ -27,6 +27,9 @@ export function cardSources(card) {
     h('ul', { class: 'sources' }, list.map((s) => h('li', {}, String(s.name || ''), h('span', { class: 'tag', text: originLabel(s.origin) })))));
 }
 
+// Text with an end mark, for the card's accessible name.
+const sentence = (t) => (/[.?!]$/.test(String(t).trim()) ? String(t).trim() : `${String(t).trim()}.`);
+
 // One card, two faces: only one face is visible (and in the accessibility
 // tree) at a time. The whole face is the tap target; tapping it or the
 // "Flip" button turns the card over (a 3D turn, or a short fade when motion
@@ -35,11 +38,11 @@ export function cardSources(card) {
 // is as tall as the taller face and nothing jumps when it turns.
 export function cardFace(card, { flipped = false, onFlip = null } = {}) {
   const type = CARD_TYPES[card.type] || 'Card';
-  const front = h('div', { class: 'card-face face-front', role: 'button', 'data-face': 'front', 'aria-label': `Flashcard, front: ${card.front}. Turn over.` },
+  const front = h('div', { class: 'card-face face-front', role: 'button', 'data-face': 'front', 'aria-label': `Flashcard, front: ${sentence(card.front)} Turn over.` },
     h('p', { class: 'card-side small muted', text: 'Front' }),
     h('p', { class: 'card-front', id: 'card-front', text: card.front }),
     h('p', { class: 'card-hint small muted', text: 'Tap the card to turn it over' }));
-  const back = h('div', { class: 'card-face face-back', role: 'button', 'data-face': 'back', 'aria-label': `Flashcard, back: ${card.back}. Turn over.`, 'aria-describedby': 'card-details' },
+  const back = h('div', { class: 'card-face face-back', role: 'button', 'data-face': 'back', 'aria-label': `Flashcard, back: ${sentence(card.back)} Turn over.`, 'aria-describedby': 'card-details' },
     h('p', { class: 'card-side small muted', text: 'Back' }),
     h('p', { class: 'card-back', text: card.back }),
     h('div', { class: 'card-details', id: 'card-details' },
@@ -100,7 +103,7 @@ export function flipInPlace(main, state, source, onRate) {
   if (state.seen && !main.querySelector('[data-rate]')) box.after(ratingButtons(onRate));
   if (source === 'button') main.querySelector('#flip').focus();
   else if (source === 'key' && state.flipped) main.querySelector('[data-rate]').focus();
-  else shown.focus();
+  else shown.focus({ preventScroll: source === 'card' });
 }
 
 export function ratingButtons(onRate) {
