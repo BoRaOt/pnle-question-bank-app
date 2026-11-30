@@ -81,6 +81,16 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
       await page.waitForSelector('.verdict');
       assert.match(await page.textContent('.verdict'), /^(✓ Right|✗ Not right)/);
       await footer();
+      if (i === 0) {
+        // Sources sit behind a small toggle: hidden, opened, a source name, closed.
+        assert.equal(await page.isVisible('.feedback .sources'), false, 'the sources list is hidden at first');
+        await page.click('.feedback .src-toggle');
+        assert.equal(await page.getAttribute('.feedback .src-toggle', 'aria-expanded'), 'true');
+        assert.ok((await page.textContent('.feedback .sources li')).trim().length > 3, 'a source name shows');
+        assert.ok(await page.isVisible('.feedback .sources li'));
+        await page.click('.feedback .src-toggle');
+        assert.equal(await page.isVisible('.feedback .sources'), false, 'closed again');
+      }
       await page.click('#next');
     }
     await page.waitForSelector('h1:has-text("Results")');
@@ -133,7 +143,7 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
       await page.keyboard.press('Enter');
     }
     await page.waitForSelector('.flashcard');
-    await page.click('.face-front');
+    await page.click('.face-front .card-tap');
     await page.waitForTimeout(600);
     assert.ok(await page.isVisible('.card-back'));
     assert.equal(await page.getAttribute('.face-front', 'aria-hidden'), 'true');
@@ -189,7 +199,7 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
     const shownFace = () => page.$$eval('.flashcard .card-face', (els) => els.filter((e) => e.getAttribute('aria-hidden') !== 'true').map((e) => e.dataset.face));
     assert.deepEqual(await shownFace(), ['front'], 'the back is hidden before the turn');
     assert.equal(await page.$('[data-rate]'), null);
-    await page.click('.face-front');
+    await page.click('.face-front .card-tap');
     await page.waitForSelector('.face-front[aria-hidden=true]', { state: 'attached' });
     await page.waitForTimeout(600);
     assert.deepEqual(await shownFace(), ['back']);
@@ -198,6 +208,7 @@ test('smoke: profile, tab bar, quick quiz with rating, results, part exam leave 
     assert.ok(await page.$eval('.face-front', (el) => el.inert), 'the front cannot be reached');
     assert.match(await page.textContent('.face-back'), /Table of Specifications \(TOS\) line: /);
     assert.match(await page.textContent('.face-back'), /Philippine|WHO|Open or US source, not Philippine|Other source/);
+    assert.equal(await page.isVisible('.face-back .sources'), false, 'card sources closed');
     assert.equal(await page.getAttribute('.card-live', 'aria-live'), 'polite');
     await page.keyboard.press('1');
     await page.waitForSelector('text=Card 2 of');

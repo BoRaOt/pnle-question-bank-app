@@ -45,7 +45,7 @@ export function sourcesToggle(sources, { withPage = true } = {}) {
       withPage && s.page ? `, ${s.page}` : '',
       h('span', { class: 'tag', text: originLabel(s.origin) }))));
   const btn = h('button', { type: 'button', class: 'src-toggle', 'aria-expanded': 'false', 'aria-controls': id, 'aria-label': `Sources, ${list.length}` },
-    h('span', { text: `Sources (${list.length})` }), h('span', { class: 'chev', 'aria-hidden': 'true', text: '▾' }));
+    h('span', { class: 'src-label', text: `Sources (${list.length})` }), h('span', { class: 'chev', 'aria-hidden': 'true', text: '▾' }));
   btn.addEventListener('click', () => {
     const open = btn.getAttribute('aria-expanded') !== 'true';
     btn.setAttribute('aria-expanded', String(open));

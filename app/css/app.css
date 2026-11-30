@@ -230,9 +230,10 @@ button.link { border: none; background: none; padding: 0.25rem; min-height: 44px
 .src-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.5rem; }
 button.src-toggle {
   border: none; background: none; color: var(--accent); font-weight: 600; min-height: 44px; min-width: 44px; padding: 0.25rem 0.35rem;
-  margin-left: -0.35rem; gap: 0.3rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+  margin-left: -0.35rem; gap: 0.3rem; text-decoration: none; cursor: pointer;
 }
-button.src-toggle .chev { display: inline-block; text-decoration: none; }
+button.src-toggle .src-label { text-decoration: underline; text-underline-offset: 3px; }
+button.src-toggle .chev { display: inline-block; }
 button.src-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
 .src-best { margin-left: 0; }
 .sources[hidden] { display: none; }
